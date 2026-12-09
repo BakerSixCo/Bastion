@@ -1,5 +1,5 @@
 {
- "about": "guides_build.py: the PC filter (guide_test.py variant \"common\", guide-tuned-1) on the tuning questions; the phone's GuideFilter must list the same pages",
+ "about": "guides_build.py: the PC filter guide_test.py variant \"common\", guide-tuned-1; the phone's GuideFilter must list the same pages",
  "limit": 5,
  "functionWords": [
   "a",
@@ -10526,6 +10526,127 @@
    "q": "the a of",
    "terms": [],
    "pages": [],
+   "unknown": []
+  },
+  {
+   "q": "dehydrated",
+   "terms": [
+    "dehydrat"
+   ],
+   "pages": [],
+   "unknown": [
+    "dehydrat"
+   ]
+  },
+  {
+   "q": "signs of dehydration",
+   "terms": [
+    "sign",
+    "dehydration"
+   ],
+   "pages": [
+    "medlineplus-dehydration"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "my hands are burning",
+   "terms": [
+    "hand",
+    "burn"
+   ],
+   "pages": [
+    "nps-campfires"
+   ],
+   "unknown": [
+    "hand"
+   ]
+  },
+  {
+   "q": "bitten by a dog",
+   "terms": [
+    "bitten",
+    "dog"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "nps-deva-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "stings and bites",
+   "terms": [
+    "sting",
+    "bit"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-niosh-venomous-snakes",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "frostbitten toes",
+   "terms": [
+    "frostbitten",
+    "toe"
+   ],
+   "pages": [],
+   "unknown": [
+    "frostbitten",
+    "toe"
+   ]
+  },
+  {
+   "q": "choked on food",
+   "terms": [
+    "chok",
+    "food"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "hypothermic hiker",
+   "terms": [
+    "hypothermic",
+    "hiker"
+   ],
+   "pages": [],
+   "unknown": [
+    "hypothermic",
+    "hiker"
+   ]
+  },
+  {
+   "q": "lightning strikes",
+   "terms": [
+    "lightn",
+    "strik"
+   ],
+   "pages": [
+    "nws-lightning-outdoors"
+   ],
+   "unknown": [
+    "strik"
+   ]
+  },
+  {
+   "q": "drowned",
+   "terms": [
+    "drown"
+   ],
+   "pages": [
+    "noaa-rip-current-safety",
+    "nws-rip-current-faqs"
+   ],
    "unknown": []
   }
  ]

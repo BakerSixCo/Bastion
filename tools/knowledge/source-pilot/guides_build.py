@@ -23,8 +23,11 @@ import questions  # noqa: E402
 ROOT = HERE.parents[2]
 ASSET = ROOT / "android" / "app" / "src" / "main" / "assets" / "knowledge" / "guides.json"
 GOLDEN = ROOT / "android" / "app" / "src" / "test" / "resources" / "guides-filter-golden.json"
+GOLDEN_WORDS = GOLDEN.with_name("guides-filter-golden-words.json")      # guide_v2.py: the hybrid's word part
 EXTRA = ["my buddy got bit by a rattlesnake what do I do", "what are the signs of malaria", "snake", "bleeding",
-         "Heat stroke", "hypothermia what to do", "how long do I boil water", "KI dose for a child", "", "the a of"]
+         "Heat stroke", "hypothermia what to do", "how long do I boil water", "KI dose for a child", "", "the a of",
+         "dehydrated", "signs of dehydration", "my hands are burning", "bitten by a dog", "stings and bites",
+         "frostbitten toes", "choked on food", "hypothermic hiker", "lightning strikes", "drowned"]
 
 
 def row(r):
@@ -64,16 +67,21 @@ def build():
             "pages": pages, "topics": proto["topics"], "pinned": proto["pinned"]}
 
 
-def golden():
-    f = guide_test.Filter(guide_test.PAGES, "common")
+def golden(words=False):
+    """The plain filter's golden cases, or (words) guide_v2.py's: the Snowball word part of the meaning hybrid."""
+    import guide_v2
+    f = guide_v2.candidate() if words else guide_test.Filter(guide_test.PAGES, "common")
+    terms_of = guide_v2.terms_of if words else matcher.terms_of
     asked = [i["question"] for i in measure.load(questions.TUNING)]
     asked += [i["question"] for i in measure.load(HERE / "paraphrases-tuning.jsonl")] + EXTRA
     cases = []
     for q in asked:
         listed, unknown = f(q)
-        cases.append({"q": q, "terms": matcher.terms_of(q), "pages": listed, "unknown": unknown})
-    return {"about": "guides_build.py: the PC filter (guide_test.py variant \"common\", guide-tuned-1) on the tuning "
-                     "questions; the phone's GuideFilter must list the same pages", "limit": guide_test.LIMIT,
+        cases.append({"q": q, "terms": terms_of(q), "pages": listed, "unknown": unknown})
+    which = ("guide_v2.py (variant \"common\" with the Snowball stemmer: the meaning hybrid's word part); the phone's "
+             "GuideFilter with Stemmer.SNOWBALL" if words else
+             "guide_test.py variant \"common\", guide-tuned-1; the phone's GuideFilter")
+    return {"about": f"guides_build.py: the PC filter {which} must list the same pages", "limit": guide_test.LIMIT,
             "functionWords": sorted(matcher.FUNCTION_WORDS), "cases": cases}
 
 
@@ -82,6 +90,8 @@ def main():
     ASSET.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     GOLDEN.parent.mkdir(parents=True, exist_ok=True)
     GOLDEN.write_text(json.dumps(golden(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    GOLDEN_WORDS.write_text(json.dumps(golden(words=True), ensure_ascii=False, indent=1) + "\n", encoding="utf-8",
+                            newline="\n")
     print(f"{len(data['pages'])} pages, {len(data['topics'])} topics -> {ASSET.relative_to(ROOT)} "
           f"({ASSET.stat().st_size // 1024} KB); golden -> {GOLDEN.relative_to(ROOT)}")
 

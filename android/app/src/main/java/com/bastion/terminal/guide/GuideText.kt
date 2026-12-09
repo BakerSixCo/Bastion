@@ -15,6 +15,8 @@ object GuideText {
     const val EMERGENCIES = "Emergencies"
     const val ALL_TOPICS = "All topics"
     const val RESULTS = "Pages with these words"
+    /** The results heading when some typed words are in no guide: the pages hold only the others (guide-challenge-1). */
+    const val RESULTS_PARTIAL = "Pages with only your other words"
     const val NO_MATCH = "No matching guide. Individual questions are not covered."
     const val SHOW_ALL = "Show all topics"
     const val SEARCH_LIBRARY = "Search the library"

@@ -13,7 +13,10 @@ import java.io.File
  * same order, and the same words no guide holds.
  */
 class GuideFilterTest {
-    private val golden = JSONObject(requireNotNull(javaClass.getResourceAsStream("/guides-filter-golden.json")).bufferedReader().use { it.readText() })
+    private val golden = json("/guides-filter-golden.json")
+    private val goldenWords = json("/guides-filter-golden-words.json")
+
+    private fun json(name: String) = JSONObject(requireNotNull(javaClass.getResourceAsStream(name)).bufferedReader().use { it.readText() })
     private val guides = GuideStore.parse(asset().readText())
 
     @Test
@@ -36,6 +39,34 @@ class GuideFilterTest {
             if (got != want) wrong += "\"$q\": want $want, got $got"
         }
         assertEquals("cases that differ from the PC filter", emptyList<String>(), wrong)
+    }
+
+    /** The meaning hybrid's word part (Stemmer.SNOWBALL) lists what guide_v2.py lists (guide-challenge-1's frozen code). */
+    @Test
+    fun everyWordsGoldenCaseListsWhatGuideV2Lists() {
+        val cases = goldenWords.getJSONArray("cases")
+        assertTrue("the golden file has its cases", cases.length() > 500)
+        val wrong = ArrayList<String>()
+        for (i in 0 until cases.length()) {
+            val c = cases.getJSONObject(i)
+            val q = c.getString("q")
+            val r = guides.snowballFilter.filter(q)
+            val want = Triple(strings(c.getJSONArray("terms")), strings(c.getJSONArray("pages")), strings(c.getJSONArray("unknown")))
+            val got = Triple(r.terms, r.hits.map { it.id }, r.unknown)
+            if (got != want) wrong += "\"$q\": want $want, got $got"
+        }
+        assertEquals("cases that differ from guide_v2.py", emptyList<String>(), wrong)
+    }
+
+    @Test
+    fun snowballStemsLikeThePcPackage() {
+        // Expected stems from the PC's Python snowballstemmer 3.0.1 (guide_v2.py), the same Snowball source.
+        val cases = mapOf(
+            "burns" to "burn", "bleeding" to "bleed", "snake" to "snake", "snakes" to "snake", "injuries" to "injuri",
+            "agreed" to "agre", "rabies" to "rabi", "doses" to "dose", "dehydrated" to "dehydr",
+            "dehydration" to "dehydr", "buddy" to "buddi", "rattlesnakes" to "rattlesnak", "bitten" to "bitten",
+        )
+        cases.forEach { (word, stem) -> assertEquals(word, stem, GuideFilter.snowball(word)) }
     }
 
     @Test

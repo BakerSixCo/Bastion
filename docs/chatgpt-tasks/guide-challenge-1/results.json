@@ -1,0 +1,321 @@
+{
+ "challenge": {
+  "phone": {
+   "uncovered": {
+    "units": 188,
+    "passed": 182,
+    "byShape": {
+     "keyword": [
+      182,
+      188
+     ],
+     "question": [
+      183,
+      188
+     ],
+     "spoken": [
+      182,
+      188
+     ]
+    },
+    "misspelled": [
+     125,
+     188
+    ],
+    "notHonest": 6,
+    "upperBound": 0.062,
+    "bar": false,
+    "nothingListed": 34,
+    "nothingListedUpperBound": 0.8639
+   },
+   "lay": {
+    "units": 166,
+    "passed": 70,
+    "byShape": {
+     "keyword": [
+      82,
+      166
+     ],
+     "question": [
+      99,
+      166
+     ],
+     "spoken": [
+      102,
+      166
+     ]
+    },
+    "misspelled": [
+     84,
+     166
+    ],
+    "bar": false
+   },
+   "detail": {
+    "units": 83,
+    "passed": 80,
+    "byShape": {
+     "keyword": [
+      81,
+      83
+     ],
+     "question": [
+      82,
+      83
+     ],
+     "spoken": [
+      82,
+      83
+     ]
+    },
+    "misspelled": [
+     73,
+     83
+    ],
+    "bar": true
+   },
+   "allBars": false
+  },
+  "words": {
+   "uncovered": {
+    "units": 188,
+    "passed": 182,
+    "byShape": {
+     "keyword": [
+      182,
+      188
+     ],
+     "question": [
+      183,
+      188
+     ],
+     "spoken": [
+      182,
+      188
+     ]
+    },
+    "misspelled": [
+     125,
+     188
+    ],
+    "notHonest": 6,
+    "upperBound": 0.062,
+    "bar": false,
+    "nothingListed": 33,
+    "nothingListedUpperBound": 0.8687
+   },
+   "lay": {
+    "units": 166,
+    "passed": 69,
+    "byShape": {
+     "keyword": [
+      83,
+      166
+     ],
+     "question": [
+      98,
+      166
+     ],
+     "spoken": [
+      100,
+      166
+     ]
+    },
+    "misspelled": [
+     84,
+     166
+    ],
+    "bar": false
+   },
+   "detail": {
+    "units": 83,
+    "passed": 80,
+    "byShape": {
+     "keyword": [
+      81,
+      83
+     ],
+     "question": [
+      82,
+      83
+     ],
+     "spoken": [
+      82,
+      83
+     ]
+    },
+    "misspelled": [
+     74,
+     83
+    ],
+    "bar": true
+   },
+   "allBars": false
+  },
+  "hybrid": {
+   "uncovered": {
+    "units": 188,
+    "passed": 182,
+    "byShape": {
+     "keyword": [
+      184,
+      188
+     ],
+     "question": [
+      184,
+      188
+     ],
+     "spoken": [
+      185,
+      188
+     ]
+    },
+    "misspelled": [
+     155,
+     188
+    ],
+    "notHonest": 6,
+    "upperBound": 0.062,
+    "bar": false,
+    "nothingListed": 105,
+    "nothingListedUpperBound": 0.5041
+   },
+   "lay": {
+    "units": 166,
+    "passed": 80,
+    "byShape": {
+     "keyword": [
+      93,
+      166
+     ],
+     "question": [
+      115,
+      166
+     ],
+     "spoken": [
+      111,
+      166
+     ]
+    },
+    "misspelled": [
+     103,
+     166
+    ],
+    "bar": false
+   },
+   "detail": {
+    "units": 83,
+    "passed": 78,
+    "byShape": {
+     "keyword": [
+      80,
+      83
+     ],
+     "question": [
+      82,
+      83
+     ],
+     "spoken": [
+      81,
+      83
+     ]
+    },
+    "misspelled": [
+     74,
+     83
+    ],
+    "bar": true
+   },
+   "allBars": false
+  }
+ },
+ "decision": {
+  "wordsReplacesPhone": false,
+  "hybridLay": {
+   "better": 14,
+   "worse": 3,
+   "p": 0.006363
+  },
+  "hybridReplacesWords": true
+ },
+ "holdout": {
+  "phone": {
+   "layExact": [
+    157,
+    199
+   ],
+   "lay": [
+    187,
+    199
+   ],
+   "covered": [
+    291,
+    334
+   ],
+   "uncoveredHonest": [
+    25,
+    25
+   ],
+   "uncoveredNothingListed": [
+    0,
+    25
+   ],
+   "bars": {
+    "lay": true,
+    "covered": true
+   }
+  },
+  "words": {
+   "layExact": [
+    159,
+    199
+   ],
+   "lay": [
+    191,
+    199
+   ],
+   "covered": [
+    291,
+    334
+   ],
+   "uncoveredHonest": [
+    25,
+    25
+   ],
+   "uncoveredNothingListed": [
+    0,
+    25
+   ],
+   "bars": {
+    "lay": true,
+    "covered": true
+   }
+  },
+  "hybrid": {
+   "layExact": [
+    192,
+    199
+   ],
+   "lay": [
+    195,
+    199
+   ],
+   "covered": [
+    296,
+    334
+   ],
+   "uncoveredHonest": [
+    25,
+    25
+   ],
+   "uncoveredNothingListed": [
+    1,
+    25
+   ],
+   "bars": {
+    "lay": true,
+    "covered": true
+   }
+  }
+ }
+}

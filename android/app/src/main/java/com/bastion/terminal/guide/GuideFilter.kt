@@ -1,5 +1,6 @@
 package com.bastion.terminal.guide
 
+import org.tartarus.snowball.ext.englishStemmer
 import java.math.BigInteger
 
 /**
@@ -16,7 +17,14 @@ import java.math.BigInteger
  * No regular expressions: tokens are runs of Unicode letters and numbers, found by code point, so Android's ICU and
  * the JVM cannot disagree (CLAUDE.md, `RegexLiteralPortabilityTest`).
  */
-class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT) {
+class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val stemmer: Stemmer = Stemmer.LIGHT) {
+    /**
+     * LIGHT: matcher.py's light stemmer, the phone's plain filter. SNOWBALL: the Snowball English stemmer, the word part
+     * of the meaning hybrid (guide_v2.py, frozen in guide-challenge-1; `docs/chatgpt-tasks/guide-challenge-1-report.md`:
+     * on its own it did not beat LIGHT on the sealed set, so the plain filter keeps LIGHT).
+     */
+    enum class Stemmer { LIGHT, SNOWBALL }
+
     /** A page as the filter sees it: its id and the stemmed words of its title, topic names and headings. */
     class Doc(val id: String, val words: Set<String>)
 
@@ -44,10 +52,10 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT) {
      * first), then page order; at most [limit].
      */
     fun filter(query: String): Result {
-        val terms = termsOf(query)
+        val terms = termsOf(query, stemmer)
         // The user's word for each term (the last one typed, as the prototype shows it).
         val said = HashMap<String, String>()
-        for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) said[stem(w)] = w
+        for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) said[stem(w, stemmer)] = w
         val unknown = terms.filter { it !in df }
         // Common: held by at least a fifth of the pages, tested in integers as guide_test.py does (5·df ≥ n).
         val rare = terms.filter { 5L * (df[it] ?: 0) < docs.size }.toSet()
@@ -98,18 +106,33 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT) {
         }
 
         /** Distinct content terms of a text, in order (matcher.terms_of). */
-        fun termsOf(text: String): List<String> {
+        fun termsOf(text: String, stemmer: Stemmer = Stemmer.LIGHT): List<String> {
             val out = ArrayList<String>()
             for (w in tokens(text)) {
                 if (length(w) < 2 || w in FUNCTION_WORDS) continue
-                val t = stem(w)
+                val t = stem(w, stemmer)
                 if (t !in out) out += t
             }
             return out
         }
 
         /** Every word of a text as a term, function words too (matcher.words_of). */
-        fun wordsOf(text: String): List<String> = tokens(text).map { stem(it) }
+        fun wordsOf(text: String, stemmer: Stemmer = Stemmer.LIGHT): List<String> = tokens(text).map { stem(it, stemmer) }
+
+        fun stem(word: String, stemmer: Stemmer): String = if (stemmer == Stemmer.LIGHT) stem(word) else snowball(word)
+
+        /**
+         * The Snowball English (Porter2) stemmer: the official Snowball 3.0.1 Java code, vendored unchanged
+         * (`org/tartarus/snowball/README.md`), as the PC's guide_v2.py (Python snowballstemmer 3.0.1, the same Snowball
+         * source). One stemmer object, used under its lock: it keeps state between calls.
+         */
+        fun snowball(word: String): String = synchronized(SNOWBALL) {
+            SNOWBALL.setCurrent(word)
+            SNOWBALL.stem()
+            SNOWBALL.getCurrent()
+        }
+
+        private val SNOWBALL = englishStemmer()
 
         /** Light stemming, alike for query and page: plural, -ing, -ed, a final e, a doubled consonant (matcher.stem). */
         fun stem(word: String): String {

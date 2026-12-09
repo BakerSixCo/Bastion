@@ -352,7 +352,7 @@ private fun LazyListScope.results(
         }
         return
     }
-    item { ListHeading(GuideText.RESULTS) }
+    item { ListHeading(if (result.unknownWords.isEmpty()) GuideText.RESULTS else GuideText.RESULTS_PARTIAL) }
     items(result.hits, key = { it.id }) { hit ->
         val page = guides.byId.getValue(hit.id)
         Card(onClick = { onResult(hit) }, modifier = Modifier.fillMaxWidth().padding(bottom = 10.dp)) {

@@ -119,6 +119,18 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     page.
   - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
     next device-owner test.
+- **Sealed Guides test opened once (guide-challenge-1 + holdout, 12-08; PC; `docs/chatgpt-tasks/guide-challenge-1-report.md`).**
+  - Three frozen candidates were scored: the phone's filter, words (Snowball stemmer), and hybrid (words +
+    EmbeddingGemma 2 on LiteRT-LM 0.19.1).
+  - **Lay situations** (bar 80%): 70, 69 and 80 of 166. All three fail.
+  - **Uncovered topics:** honest 182/188 for all three, a 6.2% bound against the 5% bar. Nothing listed: 34, 33 and
+    105.
+  - **Details** pass: 80, 80 and 78 of 83.
+  - **The holdout** passes for all three (hybrid lay 195/199, covered 296/334).
+  - **By the pre-registered rules:** the phone keeps its plain filter (Snowball gave no gain on fresh data). The
+    hybrid replaces it after the phone-vs-PC parity check: lay 14 better and 3 worse than words (McNemar p = 0.006),
+    with no more near misses.
+  - The Guides screen now titles results "Pages with only your other words" when some typed words are in no guide.
 - **Official entry terms and a subject gate (guide-entry-1, 12-08, owner "Yes, build them"; PC, tuning set;
   `docs/chatgpt-tasks/guide-entry-1-report.md`).**
   - 55 MedlinePlus "also called" and "see" names for 22 topics (`tools/knowledge/entry-terms/`) changed almost

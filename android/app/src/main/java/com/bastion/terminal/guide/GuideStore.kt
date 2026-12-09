@@ -34,9 +34,9 @@ data class GuidePage(
     val sections: List<GuideSection>,
 ) {
     /** What the filter matches: the stemmed words of the title, the topic names and every heading. */
-    fun filterWords(): Set<String> {
+    fun filterWords(stemmer: GuideFilter.Stemmer = GuideFilter.Stemmer.LIGHT): Set<String> {
         val heads = sections.flatMap { it.path }.toSortedSet()
-        return GuideFilter.wordsOf((listOf(title) + topics + heads).joinToString(" ")).toSet()
+        return GuideFilter.wordsOf((listOf(title) + topics + heads).joinToString(" "), stemmer).toSet()
     }
 
     /**
@@ -59,6 +59,12 @@ class Guides(val pages: List<GuidePage>, val topics: List<GuideTopic>, val pinne
     val byId: Map<String, GuidePage> = pages.associateBy { it.id }
     val topicByName: Map<String, GuideTopic> = topics.associateBy { it.name }
     val filter: GuideFilter by lazy { GuideFilter(pages.map { GuideFilter.Doc(it.id, it.filterWords()) }) }
+
+    /** The meaning hybrid's word part (Snowball stemmer, guide_v2.py); not shown on its own. */
+    val snowballFilter: GuideFilter by lazy {
+        val s = GuideFilter.Stemmer.SNOWBALL
+        GuideFilter(pages.map { GuideFilter.Doc(it.id, it.filterWords(s)) }, stemmer = s)
+    }
 }
 
 /**

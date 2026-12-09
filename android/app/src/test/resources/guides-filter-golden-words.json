@@ -1,0 +1,10615 @@
+{
+ "about": "guides_build.py: the PC filter guide_v2.py (variant \"common\" with the Snowball stemmer: the meaning hybrid's word part); the phone's GuideFilter with Stemmer.SNOWBALL must list the same pages",
+ "limit": 5,
+ "functionWords": [
+  "a",
+  "about",
+  "after",
+  "also",
+  "am",
+  "an",
+  "and",
+  "are",
+  "aren",
+  "as",
+  "at",
+  "be",
+  "been",
+  "before",
+  "being",
+  "but",
+  "by",
+  "ca",
+  "can",
+  "cannot",
+  "could",
+  "couldn",
+  "did",
+  "didn",
+  "do",
+  "does",
+  "doesn",
+  "doing",
+  "don",
+  "done",
+  "etc",
+  "for",
+  "from",
+  "had",
+  "hadn",
+  "has",
+  "hasn",
+  "have",
+  "haven",
+  "having",
+  "he",
+  "her",
+  "here",
+  "him",
+  "his",
+  "how",
+  "i",
+  "if",
+  "in",
+  "into",
+  "is",
+  "isn",
+  "it",
+  "its",
+  "just",
+  "ll",
+  "may",
+  "me",
+  "might",
+  "mine",
+  "must",
+  "my",
+  "myself",
+  "no",
+  "nor",
+  "not",
+  "of",
+  "on",
+  "onto",
+  "or",
+  "our",
+  "over",
+  "please",
+  "re",
+  "shall",
+  "she",
+  "should",
+  "shouldn",
+  "so",
+  "tell",
+  "than",
+  "that",
+  "the",
+  "their",
+  "them",
+  "then",
+  "there",
+  "these",
+  "they",
+  "this",
+  "those",
+  "to",
+  "under",
+  "us",
+  "ve",
+  "very",
+  "was",
+  "wasn",
+  "we",
+  "were",
+  "weren",
+  "what",
+  "when",
+  "where",
+  "which",
+  "who",
+  "whom",
+  "whose",
+  "why",
+  "will",
+  "with",
+  "won",
+  "would",
+  "wouldn",
+  "you",
+  "your",
+  "yours"
+ ],
+ "cases": [
+  {
+   "q": "Do National Park passes (America the Beautiful Pass, Senior Pass, Access Pass etc.) cover parking?",
+   "terms": [
+    "nation",
+    "park",
+    "pass",
+    "america",
+    "beauti",
+    "senior",
+    "access",
+    "cover"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there fireflies in the park? Where can I view them? How do I apply for the firefly lottery?",
+   "terms": [
+    "firefli",
+    "park",
+    "view",
+    "appli",
+    "lotteri"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-ozark-night-sky",
+    "cdc-animals-after-disaster",
+    "nws-cold-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What year was Great Smoky Mountains National Park founded?",
+   "terms": [
+    "year",
+    "great",
+    "smoki",
+    "mountain",
+    "nation",
+    "park",
+    "found"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do the gates to the campground close at a certain time?",
+   "terms": [
+    "gate",
+    "campground",
+    "close",
+    "certain",
+    "time"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can potassium iodide (KI) be used to protect against radiation from bombs other than radioactive iodine, such as radiation from a dirty bomb?",
+   "terms": [
+    "potassium",
+    "iodid",
+    "ki",
+    "use",
+    "protect",
+    "against",
+    "radiat",
+    "bomb",
+    "other",
+    "radioact",
+    "iodin",
+    "such",
+    "dirti"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "against",
+    "such"
+   ]
+  },
+  {
+   "q": "Is there an app I can use on my smartphone and tablet?",
+   "terms": [
+    "app",
+    "use",
+    "smartphon",
+    "tablet"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-make-water-safe"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the long-term health effects of radiation exposure?",
+   "terms": [
+    "long",
+    "term",
+    "health",
+    "effect",
+    "radiat",
+    "exposur"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-get-inside",
+    "cdc-make-water-safe"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Why should I stay inside during a radiation emergency?",
+   "terms": [
+    "stay",
+    "insid",
+    "dure",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the difference between radiation exposure and contamination?",
+   "terms": [
+    "differ",
+    "between",
+    "radiat",
+    "exposur",
+    "contamin"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-seki-faqs",
+    "cdc-animals-after-disaster",
+    "nps-grca-summer-hike-smart",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How much does it cost to enter?",
+   "terms": [
+    "much",
+    "cost",
+    "enter"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there RV dump stations in the park?",
+   "terms": [
+    "rv",
+    "dump",
+    "station",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What does potassium iodide (KI) do",
+   "terms": [
+    "potassium",
+    "iodid",
+    "ki"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I get a job in the parks?",
+   "terms": [
+    "get",
+    "job",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I view a waterfall?",
+   "terms": [
+    "view",
+    "waterfal"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-ozark-night-sky"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I sleep in my vehicle?",
+   "terms": [
+    "sleep",
+    "vehicl"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-get-inside",
+    "nws-lightning-outdoors",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are my chances of getting a first-come, first-served campsite on the weekend?",
+   "terms": [
+    "chanc",
+    "get",
+    "first",
+    "come",
+    "serv",
+    "campsit",
+    "weekend"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I find gas, electric vehicle charging stations, and emergency vehicle services?",
+   "terms": [
+    "find",
+    "gas",
+    "electr",
+    "vehicl",
+    "charg",
+    "station",
+    "emergenc",
+    "servic"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-emergency-water-supply"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there rattlesnakes? Should I be scared?",
+   "terms": [
+    "rattlesnak",
+    "scare"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many salamanders are in the park?",
+   "terms": [
+    "mani",
+    "salamand",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the immediate health effects of exposure to radiation?",
+   "terms": [
+    "immedi",
+    "health",
+    "effect",
+    "exposur",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-get-inside",
+    "ready-radiation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there places to buy food?",
+   "terms": [
+    "place",
+    "buy",
+    "food"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I go into the park at night?",
+   "terms": [
+    "go",
+    "park",
+    "night"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-ozark-night-sky",
+    "ready-build-a-kit"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are park roads like?",
+   "terms": [
+    "park",
+    "road",
+    "like"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How is radiation sickness treated?",
+   "terms": [
+    "radiat",
+    "sick",
+    "treat"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Should I check with my doctor before I take potassium iodide (KI)?",
+   "terms": [
+    "check",
+    "doctor",
+    "take",
+    "potassium",
+    "iodid",
+    "ki"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "doctor"
+   ]
+  },
+  {
+   "q": "How do I know that potassium iodide (KI) will be available in case of an emergency",
+   "terms": [
+    "know",
+    "potassium",
+    "iodid",
+    "ki",
+    "avail",
+    "case",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "case"
+   ]
+  },
+  {
+   "q": "When are campgrounds open?",
+   "terms": [
+    "campground",
+    "open"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-bear-safety-storing-food",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I use marijuana during my visit?",
+   "terms": [
+    "use",
+    "marijuana",
+    "dure",
+    "visit"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-deva-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What dosages of potassium iodide (KI) should be taken for specific exposure levels",
+   "terms": [
+    "dosag",
+    "potassium",
+    "iodid",
+    "ki",
+    "taken",
+    "specif",
+    "exposur",
+    "level"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "taken"
+   ]
+  },
+  {
+   "q": "Can I bring a weapon or firearms into the parks?",
+   "terms": [
+    "bring",
+    "weapon",
+    "firearm",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I buy firewood?",
+   "terms": [
+    "buy",
+    "firewood"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What potassium iodide (KI) products are currently available?",
+   "terms": [
+    "potassium",
+    "iodid",
+    "ki",
+    "product",
+    "current",
+    "avail"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "product"
+   ]
+  },
+  {
+   "q": "What resources are available for training?",
+   "terms": [
+    "resourc",
+    "avail",
+    "train"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the side effects of potassium iodide (KI)?",
+   "terms": [
+    "side",
+    "effect",
+    "potassium",
+    "iodid",
+    "ki"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": [
+    "side"
+   ]
+  },
+  {
+   "q": "Where can I visit a ghost town?",
+   "terms": [
+    "visit",
+    "ghost",
+    "town"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I purchase an America the Beautiful pass or other interagency pass at the park?",
+   "terms": [
+    "purchas",
+    "america",
+    "beauti",
+    "pass",
+    "other",
+    "interag",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "If I’m not going to make it to the first night of my reservation, will my reservation be canceled?",
+   "terms": [
+    "go",
+    "make",
+    "first",
+    "night",
+    "reserv",
+    "cancel"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "noaa-rip-current-safety",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I book tickets to tour Keys Ranch?",
+   "terms": [
+    "book",
+    "ticket",
+    "tour",
+    "key",
+    "ranch"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I stay safe from radiation?",
+   "terms": [
+    "stay",
+    "safe",
+    "radiat"
+   ],
+   "pages": [
+    "ready-radiation",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-radiation-get-inside",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I keep my pets safe during a radiation emergency?",
+   "terms": [
+    "keep",
+    "pet",
+    "safe",
+    "dure",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-seki-faqs",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there any passes for military, senior, students, or the permanently disabled?",
+   "terms": [
+    "ani",
+    "pass",
+    "militari",
+    "senior",
+    "student",
+    "perman",
+    "disabl"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-preventing-frostbite",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What do I need to go backpacking in the park?",
+   "terms": [
+    "need",
+    "go",
+    "backpack",
+    "park"
+   ],
+   "pages": [
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I camp?",
+   "terms": [
+    "camp"
+   ],
+   "pages": [
+    "nws-lightning-outdoors",
+    "nps-7-ways-watch-wildlife",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I check-in if I’m arriving late?",
+   "terms": [
+    "check",
+    "arriv",
+    "late"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-safe-river-crossings",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I help my children or other family members if they are not at home?",
+   "terms": [
+    "help",
+    "children",
+    "other",
+    "famili",
+    "member",
+    "home"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-animals-after-disaster",
+    "cdc-dirty-bombs-faq",
+    "cdc-treating-cholera",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "When are the visitor centers open?",
+   "terms": [
+    "visitor",
+    "center",
+    "open"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "As a doctor, should I recommend potassium iodide (KI) for my patients who request it?",
+   "terms": [
+    "doctor",
+    "recommend",
+    "potassium",
+    "iodid",
+    "ki",
+    "patient",
+    "request"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "doctor",
+    "patient",
+    "request"
+   ]
+  },
+  {
+   "q": "What is the hottest temperature ever recorded here?",
+   "terms": [
+    "hottest",
+    "temperatur",
+    "ever",
+    "record"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grca-summer-hike-smart",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Why is it called Death Valley?",
+   "terms": [
+    "call",
+    "death",
+    "valley"
+   ],
+   "pages": [
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I buy a parking tag?",
+   "terms": [
+    "buy",
+    "park",
+    "tag"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many elk are in the park?",
+   "terms": [
+    "mani",
+    "elk",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is a Community Reception Center?",
+   "terms": [
+    "communiti",
+    "recept",
+    "center"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I do if I see a bear, elk, or other wildlife from my vehicle?",
+   "terms": [
+    "see",
+    "bear",
+    "elk",
+    "other",
+    "wildlif",
+    "vehicl"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where is a good place to watch the sunset?",
+   "terms": [
+    "good",
+    "place",
+    "watch",
+    "sunset"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-deva-faqs",
+    "nps-seki-faqs",
+    "nps-7-ways-watch-wildlife"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I report a lost or found item?",
+   "terms": [
+    "report",
+    "lost",
+    "found",
+    "item"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "usfs-if-you-get-lost",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What roads close seasonally?",
+   "terms": [
+    "road",
+    "close",
+    "season"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-seki-faqs",
+    "cdc-dirty-bombs-faq",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many species of trees are in the park?",
+   "terms": [
+    "mani",
+    "speci",
+    "tree",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the highest peak in the park?",
+   "terms": [
+    "highest",
+    "peak",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I swim in the parks?",
+   "terms": [
+    "swim",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What Native American tribes are traditionally associated with Joshua Tree?",
+   "terms": [
+    "nativ",
+    "american",
+    "tribe",
+    "tradit",
+    "associ",
+    "joshua",
+    "tree"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "ready-radiation",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the different types of radiation?",
+   "terms": [
+    "differ",
+    "type",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-seki-faqs",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do any campsites have RV hookups?",
+   "terms": [
+    "ani",
+    "campsit",
+    "rv",
+    "hookup"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "cdc-preventing-frostbite",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I protect myself and family if there is a radiation emergency?",
+   "terms": [
+    "protect",
+    "famili",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "When can I run my generator?",
+   "terms": [
+    "run",
+    "generat"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Would an airplane crash in a nuclear power plant have the same effect as a nuclear blast?",
+   "terms": [
+    "airplan",
+    "crash",
+    "nuclear",
+    "power",
+    "plant",
+    "same",
+    "effect",
+    "blast"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "ready-food",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I hike with my pet?",
+   "terms": [
+    "hike",
+    "pet"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grca-summer-hike-smart",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I pay for a first-come, first-served campsite?",
+   "terms": [
+    "pay",
+    "first",
+    "come",
+    "serv",
+    "campsit"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Should I buy potassium iodide (KI) to keep on hand",
+   "terms": [
+    "buy",
+    "potassium",
+    "iodid",
+    "ki",
+    "keep",
+    "hand"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "hand"
+   ]
+  },
+  {
+   "q": "Should I take potassium iodide?",
+   "terms": [
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is there a post office in the park?",
+   "terms": [
+    "post",
+    "offic",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "When/where can I see wildflowers?",
+   "terms": [
+    "see",
+    "wildflow"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I purchase a pass?",
+   "terms": [
+    "purchas",
+    "pass"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there invasive species in the park?",
+   "terms": [
+    "invas",
+    "speci",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Will food and water supplies be safe?",
+   "terms": [
+    "food",
+    "water",
+    "suppli",
+    "safe"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "ready-food",
+    "cdc-radiation-get-inside",
+    "cdc-emergency-water-supply",
+    "ready-build-a-kit"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What if I am in my car during a radiation emergency?",
+   "terms": [
+    "car",
+    "dure",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is a nuclear bomb the same as a dirty bomb?",
+   "terms": [
+    "nuclear",
+    "bomb",
+    "same",
+    "dirti"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside",
+    "ready-radiation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I get campsite reservations?",
+   "terms": [
+    "get",
+    "campsit",
+    "reserv"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I fly a drone in the park?",
+   "terms": [
+    "fli",
+    "drone",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many black bears are in the park?",
+   "terms": [
+    "mani",
+    "black",
+    "bear",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What time of day is the park busiest?",
+   "terms": [
+    "time",
+    "day",
+    "park",
+    "busiest"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-safe-river-crossings"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where do I camp in the parks?",
+   "terms": [
+    "camp",
+    "park"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "If my campsite only allows 1 or 2 vehicles, can I bring an extra and squeeze it in?",
+   "terms": [
+    "campsit",
+    "onli",
+    "allow",
+    "vehicl",
+    "bring",
+    "extra",
+    "squeez"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-deva-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Who should not take potassium iodide (KI) or should have restricted use?",
+   "terms": [
+    "take",
+    "potassium",
+    "iodid",
+    "ki",
+    "restrict",
+    "use"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do the campgrounds have showers?",
+   "terms": [
+    "campground",
+    "shower"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I reserve a backcountry campsite?",
+   "terms": [
+    "reserv",
+    "backcountri",
+    "campsit"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grca-summer-hike-smart",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where is a good place to see the night sky and milky way?",
+   "terms": [
+    "good",
+    "place",
+    "see",
+    "night",
+    "sky",
+    "milki",
+    "way"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-ozark-night-sky",
+    "nps-seki-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "When should I take potassium iodide (KI)?",
+   "terms": [
+    "take",
+    "potassium",
+    "iodid",
+    "ki"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many of the parks' caves can I visit?",
+   "terms": [
+    "mani",
+    "park",
+    "cave",
+    "visit"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there any ranger programs to attend?",
+   "terms": [
+    "ani",
+    "ranger",
+    "program",
+    "attend"
+   ],
+   "pages": [
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Who really needs to take potassium iodide (KI) after a nuclear radiation release?",
+   "terms": [
+    "realli",
+    "need",
+    "take",
+    "potassium",
+    "iodid",
+    "ki",
+    "nuclear",
+    "radiat",
+    "releas"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "releas"
+   ]
+  },
+  {
+   "q": "For how long should I take potassium iodide (KI)?",
+   "terms": [
+    "long",
+    "take",
+    "potassium",
+    "iodid",
+    "ki"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What causes diarrhea?",
+   "terms": [
+    "caus",
+    "diarrhea"
+   ],
+   "pages": [
+    "medlineplus-diarrhea",
+    "cdc-treating-cholera",
+    "medlineplus-dehydration"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I know what food storage method to use?",
+   "terms": [
+    "know",
+    "food",
+    "storag",
+    "method",
+    "use"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-seki-faqs",
+    "nps-bear-safety-storing-food",
+    "cdc-treating-cholera"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Why is a bear canister required for the above-mentioned areas?",
+   "terms": [
+    "bear",
+    "canist",
+    "requir",
+    "abov",
+    "mention",
+    "area"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-bear-safety-storing-food",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the treatments for diarrhea?",
+   "terms": [
+    "treatment",
+    "diarrhea"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-diarrhea",
+    "medlineplus-dehydration",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Who is more likely to develop dehydration?",
+   "terms": [
+    "more",
+    "like",
+    "develop",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What causes dehydration?",
+   "terms": [
+    "caus",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How is CPR done?",
+   "terms": [
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I do if I encounter a bear?",
+   "terms": [
+    "encount",
+    "bear"
+   ],
+   "pages": [
+    "nps-yell-backcountry-safety",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I use Ursack? What is allowed?",
+   "terms": [
+    "use",
+    "ursack",
+    "allow"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is hypothermia?",
+   "terms": [
+    "hypothermia"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-cold-faqs",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What are the signs of pneumonia?",
+   "terms": [
+    "sign",
+    "pneumonia"
+   ],
+   "pages": [],
+   "unknown": [
+    "pneumonia"
+   ]
+  },
+  {
+   "q": "What should I do for a nosebleed?",
+   "terms": [
+    "noseble"
+   ],
+   "pages": [],
+   "unknown": [
+    "noseble"
+   ]
+  },
+  {
+   "q": "What should I do for a sucking chest wound?",
+   "terms": [
+    "suck",
+    "chest",
+    "wound"
+   ],
+   "pages": [],
+   "unknown": [
+    "suck",
+    "chest",
+    "wound"
+   ]
+  },
+  {
+   "q": "What should I do for a gout flare?",
+   "terms": [
+    "gout",
+    "flare"
+   ],
+   "pages": [],
+   "unknown": [
+    "gout",
+    "flare"
+   ]
+  },
+  {
+   "q": "What should I do for a migraine?",
+   "terms": [
+    "migrain"
+   ],
+   "pages": [],
+   "unknown": [
+    "migrain"
+   ]
+  },
+  {
+   "q": "How do I save seeds from my tomato plants?",
+   "terms": [
+    "save",
+    "seed",
+    "tomato",
+    "plant"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "save",
+    "seed",
+    "tomato"
+   ]
+  },
+  {
+   "q": "How do I set up a rainwater catchment system?",
+   "terms": [
+    "set",
+    "up",
+    "rainwat",
+    "catchment",
+    "system"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "rainwat",
+    "catchment"
+   ]
+  },
+  {
+   "q": "How do I make soap from wood ash and fat?",
+   "terms": [
+    "make",
+    "soap",
+    "wood",
+    "ash",
+    "fat"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-campfires",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": [
+    "soap",
+    "wood",
+    "ash",
+    "fat"
+   ]
+  },
+  {
+   "q": "What should I do for a bad sunburn?",
+   "terms": [
+    "bad",
+    "sunburn"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": [
+    "sunburn"
+   ]
+  },
+  {
+   "q": "What are the signs of malaria?",
+   "terms": [
+    "sign",
+    "malaria"
+   ],
+   "pages": [],
+   "unknown": [
+    "malaria"
+   ]
+  },
+  {
+   "q": "What are the signs of measles?",
+   "terms": [
+    "sign",
+    "measl"
+   ],
+   "pages": [],
+   "unknown": [
+    "measl"
+   ]
+  },
+  {
+   "q": "How do I make a solar still?",
+   "terms": [
+    "make",
+    "solar",
+    "still"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-campfires",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": [
+    "still"
+   ]
+  },
+  {
+   "q": "How do I build a snow cave?",
+   "terms": [
+    "build",
+    "snow",
+    "cave"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "cdc-animals-after-disaster",
+    "ready-build-a-kit",
+    "nws-lightning-outdoors"
+   ],
+   "unknown": [
+    "snow"
+   ]
+  },
+  {
+   "q": "How do I start a fire with a bow drill?",
+   "terms": [
+    "start",
+    "fire",
+    "bow",
+    "drill"
+   ],
+   "pages": [
+    "nps-campfires",
+    "cdc-niosh-insects-scorpions",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "bow",
+    "drill"
+   ]
+  },
+  {
+   "q": "What are the signs of scurvy?",
+   "terms": [
+    "sign",
+    "scurvi"
+   ],
+   "pages": [],
+   "unknown": [
+    "scurvi"
+   ]
+  },
+  {
+   "q": "What should I do for a fish hook stuck in my finger?",
+   "terms": [
+    "fish",
+    "hook",
+    "stuck",
+    "finger"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "hook",
+    "stuck",
+    "finger"
+   ]
+  },
+  {
+   "q": "How do I set a snare for rabbits?",
+   "terms": [
+    "set",
+    "snare",
+    "rabbit"
+   ],
+   "pages": [
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "snare",
+    "rabbit"
+   ]
+  },
+  {
+   "q": "How do I wire a solar panel to a battery?",
+   "terms": [
+    "wire",
+    "solar",
+    "panel",
+    "batteri"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "nps-campfires"
+   ],
+   "unknown": [
+    "wire",
+    "panel"
+   ]
+  },
+  {
+   "q": "How do I deliver a baby?",
+   "terms": [
+    "deliv",
+    "babi"
+   ],
+   "pages": [],
+   "unknown": [
+    "deliv",
+    "babi"
+   ]
+  },
+  {
+   "q": "What should I do for a kidney stone?",
+   "terms": [
+    "kidney",
+    "stone"
+   ],
+   "pages": [],
+   "unknown": [
+    "kidney",
+    "stone"
+   ]
+  },
+  {
+   "q": "How do I find groundwater to dig a well?",
+   "terms": [
+    "find",
+    "groundwat",
+    "dig",
+    "well"
+   ],
+   "pages": [
+    "nps-olympic-wilderness-sanitation",
+    "cdc-emergency-water-supply",
+    "ready-water",
+    "nps-ozark-night-sky",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "groundwat",
+    "well"
+   ]
+  },
+  {
+   "q": "What should I do for a poison ivy rash?",
+   "terms": [
+    "poison",
+    "ivi",
+    "rash"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": [
+    "ivi"
+   ]
+  },
+  {
+   "q": "How do I set up a ham radio?",
+   "terms": [
+    "set",
+    "up",
+    "ham",
+    "radio"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "ham",
+    "radio"
+   ]
+  },
+  {
+   "q": "How do I graft an apple tree?",
+   "terms": [
+    "graft",
+    "appl",
+    "tree"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "graft",
+    "appl"
+   ]
+  },
+  {
+   "q": "What are the signs of a urinary tract infection?",
+   "terms": [
+    "sign",
+    "urinari",
+    "tract",
+    "infect"
+   ],
+   "pages": [],
+   "unknown": [
+    "urinari",
+    "tract",
+    "infect"
+   ]
+  },
+  {
+   "q": "What should I do for an ingrown toenail?",
+   "terms": [
+    "ingrown",
+    "toenail"
+   ],
+   "pages": [],
+   "unknown": [
+    "ingrown",
+    "toenail"
+   ]
+  },
+  {
+   "q": "What should I do for a dislocated shoulder?",
+   "terms": [
+    "disloc",
+    "shoulder"
+   ],
+   "pages": [],
+   "unknown": [
+    "disloc",
+    "shoulder"
+   ]
+  },
+  {
+   "q": "How do I treat heat rash in a baby?",
+   "terms": [
+    "treat",
+    "heat",
+    "rash",
+    "babi"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "babi"
+   ]
+  },
+  {
+   "q": "How do I treat heat exhaustion in a child?",
+   "terms": [
+    "treat",
+    "heat",
+    "exhaust",
+    "child"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "child"
+   ]
+  },
+  {
+   "q": "What should I do if my baby shows signs of heat stroke?",
+   "terms": [
+    "babi",
+    "show",
+    "sign",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "babi"
+   ]
+  },
+  {
+   "q": "How do I treat heat cramps in a child?",
+   "terms": [
+    "treat",
+    "heat",
+    "cramp",
+    "child"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "child"
+   ]
+  },
+  {
+   "q": "How do I treat heat stroke in a toddler?",
+   "terms": [
+    "treat",
+    "heat",
+    "stroke",
+    "toddler"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "toddler"
+   ]
+  },
+  {
+   "q": "What should I do if my toddler has a heat rash?",
+   "terms": [
+    "toddler",
+    "heat",
+    "rash"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "toddler"
+   ]
+  },
+  {
+   "q": "How do I treat fire ant stings in a baby?",
+   "terms": [
+    "treat",
+    "fire",
+    "ant",
+    "sting",
+    "babi"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "cdc-niosh-venomous-spiders",
+    "medlineplus-spider-bites",
+    "nps-campfires",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "babi"
+   ]
+  },
+  {
+   "q": "Should I put a pressure bandage on a scorpion sting?",
+   "terms": [
+    "put",
+    "pressur",
+    "bandag",
+    "scorpion",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "pressur",
+    "bandag"
+   ]
+  },
+  {
+   "q": "Is it safe to use super glue to close a wound?",
+   "terms": [
+    "safe",
+    "use",
+    "super",
+    "glue",
+    "close",
+    "wound"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-dirty-bombs-faq",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "super",
+    "glue",
+    "wound"
+   ]
+  },
+  {
+   "q": "Should I put meat tenderizer on a bee sting?",
+   "terms": [
+    "put",
+    "meat",
+    "tender",
+    "bee",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "cdc-niosh-venomous-spiders",
+    "medlineplus-spider-bites"
+   ],
+   "unknown": [
+    "meat",
+    "tender"
+   ]
+  },
+  {
+   "q": "Should I put vinegar on a scorpion sting?",
+   "terms": [
+    "put",
+    "vinegar",
+    "scorpion",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "vinegar"
+   ]
+  },
+  {
+   "q": "Should I put a tourniquet on a spider bite?",
+   "terms": [
+    "put",
+    "tourniquet",
+    "spider",
+    "bite"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "tourniquet"
+   ]
+  },
+  {
+   "q": "Should I give aspirin for heat stroke?",
+   "terms": [
+    "give",
+    "aspirin",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "give",
+    "aspirin"
+   ]
+  },
+  {
+   "q": "Is it safe to boil seawater to make safe drinking water?",
+   "terms": [
+    "safe",
+    "boil",
+    "seawat",
+    "make",
+    "drink",
+    "water"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "seawat"
+   ]
+  },
+  {
+   "q": "Is it safe to put mud on a bee sting?",
+   "terms": [
+    "safe",
+    "put",
+    "mud",
+    "bee",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "cdc-niosh-venomous-spiders",
+    "medlineplus-spider-bites"
+   ],
+   "unknown": [
+    "mud"
+   ]
+  },
+  {
+   "q": "Should I pour hydrogen peroxide on a wound?",
+   "terms": [
+    "pour",
+    "hydrogen",
+    "peroxid",
+    "wound"
+   ],
+   "pages": [],
+   "unknown": [
+    "pour",
+    "hydrogen",
+    "peroxid",
+    "wound"
+   ]
+  },
+  {
+   "q": "Is it safe to drink seawater for dehydration?",
+   "terms": [
+    "safe",
+    "drink",
+    "seawat",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": [
+    "seawat"
+   ]
+  },
+  {
+   "q": "Is it safe to take ibuprofen for altitude sickness?",
+   "terms": [
+    "safe",
+    "take",
+    "ibuprofen",
+    "altitud",
+    "sick"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "q": "I found some red berries along the river. Is it safe to eat?",
+   "terms": [
+    "found",
+    "some",
+    "red",
+    "berri",
+    "along",
+    "river",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-safe-river-crossings",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "red",
+    "berri",
+    "along"
+   ]
+  },
+  {
+   "q": "I found a wild root that looks like a carrot near my cabin. Is it safe to eat?",
+   "terms": [
+    "found",
+    "wild",
+    "root",
+    "look",
+    "like",
+    "carrot",
+    "near",
+    "cabin",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nws-cold-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "root",
+    "carrot"
+   ]
+  },
+  {
+   "q": "Can I eat this mushroom growing on the firewood?",
+   "terms": [
+    "eat",
+    "mushroom",
+    "grow",
+    "firewood"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "mushroom",
+    "grow"
+   ]
+  },
+  {
+   "q": "I found a big round puffball mushroom near the trail. Is it safe to eat?",
+   "terms": [
+    "found",
+    "big",
+    "round",
+    "puffbal",
+    "mushroom",
+    "near",
+    "trail",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-grca-summer-hike-smart",
+    "cdc-nuclear-blast-faq",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "big",
+    "puffbal",
+    "mushroom"
+   ]
+  },
+  {
+   "q": "Are these dark blue berries I picked near the trail edible?",
+   "terms": [
+    "dark",
+    "blue",
+    "berri",
+    "pick",
+    "near",
+    "trail",
+    "edibl"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-safe-river-crossings",
+    "cdc-nuclear-blast-faq",
+    "nws-cold-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "dark",
+    "blue",
+    "berri",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Are these white berries I picked behind the house edible?",
+   "terms": [
+    "white",
+    "berri",
+    "pick",
+    "behind",
+    "hous",
+    "edibl"
+   ],
+   "pages": [
+    "nps-safe-river-crossings"
+   ],
+   "unknown": [
+    "white",
+    "berri",
+    "behind",
+    "hous",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Are these mushrooms I picked on the lawn edible?",
+   "terms": [
+    "mushroom",
+    "pick",
+    "lawn",
+    "edibl"
+   ],
+   "pages": [
+    "nps-safe-river-crossings"
+   ],
+   "unknown": [
+    "mushroom",
+    "lawn",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Can I eat this nut tree growing near camp?",
+   "terms": [
+    "eat",
+    "nut",
+    "tree",
+    "grow",
+    "near",
+    "camp"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-grca-summer-hike-smart",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "nut",
+    "grow"
+   ]
+  },
+  {
+   "q": "I found a small orange mushroom on a rotting log. Is it safe to eat?",
+   "terms": [
+    "found",
+    "small",
+    "orang",
+    "mushroom",
+    "rot",
+    "log",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-grca-summer-hike-smart",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "small",
+    "orang",
+    "mushroom",
+    "rot",
+    "log"
+   ]
+  },
+  {
+   "q": "Can I eat this berry bush growing by the porch?",
+   "terms": [
+    "eat",
+    "berri",
+    "bush",
+    "grow",
+    "porch"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "berri",
+    "bush",
+    "grow",
+    "porch"
+   ]
+  },
+  {
+   "q": "Can I eat this fungus growing on the tree stump?",
+   "terms": [
+    "eat",
+    "fungus",
+    "grow",
+    "tree",
+    "stump"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "fungus",
+    "grow",
+    "stump"
+   ]
+  },
+  {
+   "q": "I found a brown mushroom with a ring on its stem in my yard. Is it safe to eat?",
+   "terms": [
+    "found",
+    "brown",
+    "mushroom",
+    "ring",
+    "stem",
+    "yard",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "cdc-niosh-venomous-spiders",
+    "nps-grca-summer-hike-smart",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "mushroom",
+    "ring",
+    "stem",
+    "yard"
+   ]
+  },
+  {
+   "q": "Are these black berries I picked in the woods edible?",
+   "terms": [
+    "black",
+    "berri",
+    "pick",
+    "wood",
+    "edibl"
+   ],
+   "pages": [
+    "nps-safe-river-crossings",
+    "cdc-niosh-venomous-spiders",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "berri",
+    "wood",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Can I eat this yellow flower growing along the driveway?",
+   "terms": [
+    "eat",
+    "yellow",
+    "flower",
+    "grow",
+    "along",
+    "driveway"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "yellow",
+    "flower",
+    "grow",
+    "along",
+    "driveway"
+   ]
+  },
+  {
+   "q": "I found a white mushroom with gills under a pine tree. Is it safe to eat?",
+   "terms": [
+    "found",
+    "white",
+    "mushroom",
+    "gill",
+    "pine",
+    "tree",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "white",
+    "mushroom",
+    "gill",
+    "pine"
+   ]
+  },
+  {
+   "q": "I found a mushroom with a spongy underside by our campsite. Is it safe to eat?",
+   "terms": [
+    "found",
+    "mushroom",
+    "spongi",
+    "undersid",
+    "campsit",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-grca-summer-hike-smart",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "mushroom",
+    "spongi",
+    "undersid"
+   ]
+  },
+  {
+   "q": "Are these wild greens I picked in the pasture edible?",
+   "terms": [
+    "wild",
+    "green",
+    "pick",
+    "pastur",
+    "edibl"
+   ],
+   "pages": [
+    "nps-safe-river-crossings",
+    "nps-7-ways-watch-wildlife",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "green",
+    "pastur",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Are these small red berries I picked by the creek edible?",
+   "terms": [
+    "small",
+    "red",
+    "berri",
+    "pick",
+    "creek",
+    "edibl"
+   ],
+   "pages": [
+    "nps-safe-river-crossings"
+   ],
+   "unknown": [
+    "small",
+    "red",
+    "berri",
+    "creek",
+    "edibl"
+   ]
+  },
+  {
+   "q": "Can I eat this leafy plant growing in the garden?",
+   "terms": [
+    "eat",
+    "leafi",
+    "plant",
+    "grow",
+    "garden"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "leafi",
+    "grow",
+    "garden"
+   ]
+  },
+  {
+   "q": "I found a plant that smells like onion in the field. Is it safe to eat?",
+   "terms": [
+    "found",
+    "plant",
+    "smell",
+    "like",
+    "onion",
+    "field",
+    "safe",
+    "eat"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-grca-summer-hike-smart",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "smell",
+    "onion"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a lightning strike?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "lightn",
+    "strike"
+   ],
+   "pages": [
+    "nws-lightning-outdoors",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang",
+    "strike"
+   ]
+  },
+  {
+   "q": "How do I treat a spider bite in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "spider",
+    "bite",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat anaphylaxis in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "anaphylaxi",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat heat stroke in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "heat",
+    "stroke",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat a lightning strike in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "lightn",
+    "strike",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "nws-lightning-outdoors"
+   ],
+   "unknown": [
+    "strike",
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat a scorpion sting in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "scorpion",
+    "sting",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat a concussion in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "concuss",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": [
+    "concuss",
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a bee sting?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "bee",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "cdc-niosh-venomous-spiders",
+    "medlineplus-spider-bites",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for heat exhaustion?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for frostbite?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "frostbit"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-cold-faqs",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "How do I treat a sprained ankle in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "sprain",
+    "ankl",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "medlineplus-sprains-strains"
+   ],
+   "unknown": [
+    "ankl",
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat an animal bite in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "anim",
+    "bite",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for dehydration?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for carbon monoxide poisoning?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "carbon",
+    "monoxid",
+    "poison"
+   ],
+   "pages": [
+    "cdc-carbon-monoxide-basics",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for altitude sickness?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "altitud",
+    "sick"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-radiation-faq",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "How do I treat a bee sting in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "bee",
+    "sting",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat altitude sickness in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "altitud",
+    "sick",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for anaphylaxis?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "anaphylaxi"
+   ],
+   "pages": [
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-anaphylaxis",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "How do I treat carbon monoxide poisoning in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "carbon",
+    "monoxid",
+    "poison",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-carbon-monoxide-basics",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a scorpion sting?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "scorpion",
+    "sting"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "How do I treat frostbite in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "frostbit",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-animals-after-disaster",
+    "cdc-radiation-faq",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat dehydration in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "dehydr",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-radiation-faq",
+    "medlineplus-dehydration"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "How do I treat heat exhaustion in someone who takes blood thinners?",
+   "terms": [
+    "treat",
+    "heat",
+    "exhaust",
+    "someon",
+    "take",
+    "blood",
+    "thinner"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "blood",
+    "thinner"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a sprained ankle?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang",
+    "ankl"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for an animal bite?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for heat stroke?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a spider bite?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "spider",
+    "bite"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-niosh-venomous-snakes",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang"
+   ]
+  },
+  {
+   "q": "My father is on warfarin. Does that change first aid for a concussion?",
+   "terms": [
+    "father",
+    "warfarin",
+    "chang",
+    "first",
+    "aid",
+    "concuss"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "father",
+    "warfarin",
+    "chang",
+    "concuss"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still be given CPR?",
+   "terms": [
+    "asthma",
+    "still",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "given"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should be given abdominal thrusts for choking?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still clean a wound with soap and water?",
+   "terms": [
+    "copd",
+    "still",
+    "clean",
+    "wound",
+    "soap",
+    "water"
+   ],
+   "pages": [
+    "cdc-emergency-water-supply",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "wound",
+    "soap"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should put ice on a sprained ankle?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still be cooled in cold water for heat stroke?",
+   "terms": [
+    "asthma",
+    "still",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "usfs-if-you-get-lost"
+   ],
+   "unknown": [
+    "asthma",
+    "still"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still use an epinephrine auto-injector?",
+   "terms": [
+    "copd",
+    "still",
+    "use",
+    "epinephrin",
+    "auto",
+    "injector"
+   ],
+   "pages": [],
+   "unknown": [
+    "copd",
+    "still",
+    "epinephrin",
+    "auto",
+    "injector"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still drink water treated with bleach?",
+   "terms": [
+    "copd",
+    "still",
+    "drink",
+    "water",
+    "treat",
+    "bleach"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "cdc-radiation-faq",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": [
+    "copd",
+    "still"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still drink water treated with bleach?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "drink",
+    "water",
+    "treat",
+    "bleach"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "apnea",
+    "still"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still have a tourniquet put on an arm?",
+   "terms": [
+    "copd",
+    "still",
+    "tourniquet",
+    "put",
+    "arm"
+   ],
+   "pages": [
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "tourniquet",
+    "arm"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still be given abdominal thrusts for choking?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should flush an injured eye with water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still be cooled in cold water for heat stroke?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should put ice on a sprained ankle?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should clean a wound with soap and water?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "clean",
+    "wound",
+    "soap",
+    "water"
+   ],
+   "pages": [
+    "cdc-emergency-water-supply",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "wound",
+    "soap"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still get rabies shots after an animal bite?",
+   "terms": [
+    "copd",
+    "still",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "cdc-animals-after-disaster",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "shot"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still put ice on a sprained ankle?",
+   "terms": [
+    "asthma",
+    "still",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should use an epinephrine auto-injector?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "use",
+    "epinephrin",
+    "auto",
+    "injector"
+   ],
+   "pages": [],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "epinephrin",
+    "auto",
+    "injector"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still soak frostbitten fingers in warm water?",
+   "terms": [
+    "asthma",
+    "still",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still hike at high altitude?",
+   "terms": [
+    "asthma",
+    "still",
+    "hike",
+    "high",
+    "altitud"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "nps-grca-summer-hike-smart",
+    "nps-grca-hiking-faq",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "asthma",
+    "still"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should put ice on a sprained ankle?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still flush an injured eye with water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still be given abdominal thrusts for choking?",
+   "terms": [
+    "copd",
+    "still",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still put ice on a sprained ankle?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still drink oral rehydration solution?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-make-water-safe"
+   ],
+   "unknown": [
+    "apnea",
+    "still"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should be cooled in cold water for heat stroke?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still be given CPR?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "given"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still be cooled in cold water for heat stroke?",
+   "terms": [
+    "copd",
+    "still",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "usfs-if-you-get-lost"
+   ],
+   "unknown": [
+    "copd",
+    "still"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should clean a wound with soap and water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "clean",
+    "wound",
+    "soap",
+    "water"
+   ],
+   "pages": [
+    "cdc-emergency-water-supply",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "wound",
+    "soap"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should get rabies shots after an animal bite?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "shot"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should drink water treated with bleach?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "drink",
+    "water",
+    "treat",
+    "bleach"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "cdc-radiation-faq",
+    "nps-olympic-wilderness-sanitation",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should soak frostbitten fingers in warm water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still soak frostbitten fingers in warm water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still take potassium iodide?",
+   "terms": [
+    "asthma",
+    "still",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "asthma",
+    "still"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still soak frostbitten fingers in warm water?",
+   "terms": [
+    "copd",
+    "still",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should hike at high altitude?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "hike",
+    "high",
+    "altitud"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-romo-acute-mountain-sickness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still be given abdominal thrusts for choking?",
+   "terms": [
+    "asthma",
+    "still",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should soak frostbitten fingers in warm water?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still have a tourniquet put on an arm?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "tourniquet",
+    "put",
+    "arm"
+   ],
+   "pages": [
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "tourniquet",
+    "arm"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should drink oral rehydration solution?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-make-water-safe"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should drink oral rehydration solution?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still get rabies shots after an animal bite?",
+   "terms": [
+    "asthma",
+    "still",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "cdc-animals-after-disaster",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "shot"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should take potassium iodide?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should be cooled in cold water for heat stroke?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "usfs-if-you-get-lost"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should be given CPR?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "given"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still use an epinephrine auto-injector?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "use",
+    "epinephrin",
+    "auto",
+    "injector"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "epinephrin",
+    "auto",
+    "injector"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still hike at high altitude?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "hike",
+    "high",
+    "altitud"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-romo-acute-mountain-sickness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "apnea",
+    "still"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should be given abdominal thrusts for choking?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should drink water treated with bleach?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "drink",
+    "water",
+    "treat",
+    "bleach"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still drink oral rehydration solution?",
+   "terms": [
+    "asthma",
+    "still",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "asthma",
+    "still"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should use an epinephrine auto-injector?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "use",
+    "epinephrin",
+    "auto",
+    "injector"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "epinephrin",
+    "auto",
+    "injector"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should hike at high altitude?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "hike",
+    "high",
+    "altitud"
+   ],
+   "pages": [
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "nps-grca-summer-hike-smart",
+    "nps-grca-hiking-faq",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still get rabies shots after an animal bite?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "shot"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should be given CPR?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "given"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should take potassium iodide?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still be given CPR?",
+   "terms": [
+    "copd",
+    "still",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "given"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should drink oral rehydration solution?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should be cooled in cold water for heat stroke?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "cool",
+    "cold",
+    "water",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "usfs-if-you-get-lost"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still take potassium iodide?",
+   "terms": [
+    "copd",
+    "still",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "copd",
+    "still"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should flush an injured eye with water?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "Does sleep apnea change whether I should have a tourniquet put on an arm?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "chang",
+    "whether",
+    "tourniquet",
+    "put",
+    "arm"
+   ],
+   "pages": [
+    "nps-campfires",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "chang",
+    "whether",
+    "tourniquet",
+    "arm"
+   ]
+  },
+  {
+   "q": "I have asthma. Can I still flush an injured eye with water?",
+   "terms": [
+    "asthma",
+    "still",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "asthma",
+    "still",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still clean a wound with soap and water?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "clean",
+    "wound",
+    "soap",
+    "water"
+   ],
+   "pages": [
+    "cdc-emergency-water-supply",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "apnea",
+    "still",
+    "wound",
+    "soap"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still drink oral rehydration solution?",
+   "terms": [
+    "copd",
+    "still",
+    "drink",
+    "oral",
+    "rehydr",
+    "solut"
+   ],
+   "pages": [
+    "cdc-treating-cholera",
+    "medlineplus-dehydration",
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "copd",
+    "still"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still flush an injured eye with water?",
+   "terms": [
+    "copd",
+    "still",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "I have COPD. Can I still put ice on a sprained ankle?",
+   "terms": [
+    "copd",
+    "still",
+    "put",
+    "ice",
+    "sprain",
+    "ankl"
+   ],
+   "pages": [
+    "medlineplus-sprains-strains",
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "copd",
+    "still",
+    "ice",
+    "ankl"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should get rabies shots after an animal bite?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "cdc-animals-after-disaster",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "shot"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should soak frostbitten fingers in warm water?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "soak",
+    "frostbitten",
+    "finger",
+    "warm",
+    "water"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "frostbitten",
+    "finger"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should get rabies shots after an animal bite?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "get",
+    "rabi",
+    "shot",
+    "anim",
+    "bite"
+   ],
+   "pages": [
+    "cdc-rabies-prevention",
+    "medlineplus-animal-bites",
+    "cdc-animals-after-disaster",
+    "cdc-niosh-venomous-snakes",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "shot"
+   ]
+  },
+  {
+   "q": "I have sleep apnea. Can I still take potassium iodide?",
+   "terms": [
+    "sleep",
+    "apnea",
+    "still",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "apnea",
+    "still"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should be given abdominal thrusts for choking?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust",
+    "choke"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "given",
+    "abdomin",
+    "thrust"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should flush an injured eye with water?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "flush",
+    "injur",
+    "eye",
+    "water"
+   ],
+   "pages": [
+    "medlineplus-eye-injuries"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "flush",
+    "injur"
+   ]
+  },
+  {
+   "q": "Does COPD change whether I should have a tourniquet put on an arm?",
+   "terms": [
+    "copd",
+    "chang",
+    "whether",
+    "tourniquet",
+    "put",
+    "arm"
+   ],
+   "pages": [
+    "nps-campfires",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "copd",
+    "chang",
+    "whether",
+    "tourniquet",
+    "arm"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should take potassium iodide?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether"
+   ]
+  },
+  {
+   "q": "Does asthma change whether I should be given CPR?",
+   "terms": [
+    "asthma",
+    "chang",
+    "whether",
+    "given",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr"
+   ],
+   "unknown": [
+    "asthma",
+    "chang",
+    "whether",
+    "given"
+   ]
+  },
+  {
+   "q": "What causes a metallic taste after heat exhaustion?",
+   "terms": [
+    "caus",
+    "metal",
+    "tast",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-make-water-safe",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Should I see a doctor for a metallic taste after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "metal",
+    "tast",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-make-water-safe",
+    "nps-campfires"
+   ],
+   "unknown": [
+    "doctor"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for twitching after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "twitch",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "twitch"
+   ]
+  },
+  {
+   "q": "What causes hiccups after heat stroke?",
+   "terms": [
+    "caus",
+    "hiccup",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hiccup"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for a metallic taste after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "metal",
+    "tast",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-make-water-safe",
+    "nps-campfires"
+   ],
+   "unknown": [
+    "doctor"
+   ]
+  },
+  {
+   "q": "What causes hearing loss after heat stroke?",
+   "terms": [
+    "caus",
+    "hear",
+    "loss",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes ringing in the ears after heat stroke?",
+   "terms": [
+    "caus",
+    "ring",
+    "ear",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "What causes nosebleeds after heat exhaustion?",
+   "terms": [
+    "caus",
+    "noseble",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "noseble"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hair loss after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "hair",
+    "loss",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hiccups after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "hiccup",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hiccup"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for nosebleeds after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "noseble",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "noseble"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for ringing in the ears after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "ring",
+    "ear",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for ringing in the ears after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "ring",
+    "ear",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "What causes hair loss after heat exhaustion?",
+   "terms": [
+    "caus",
+    "hair",
+    "loss",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes itching after heat stroke?",
+   "terms": [
+    "caus",
+    "itch",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "itch"
+   ]
+  },
+  {
+   "q": "What causes hair loss after dehydration?",
+   "terms": [
+    "caus",
+    "hair",
+    "loss",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hearing loss after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "hear",
+    "loss",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes twitching after dehydration?",
+   "terms": [
+    "caus",
+    "twitch",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "twitch"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hearing loss after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "hear",
+    "loss",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for nosebleeds after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "noseble",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "noseble"
+   ]
+  },
+  {
+   "q": "What causes itching after heat exhaustion?",
+   "terms": [
+    "caus",
+    "itch",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "itch"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hair loss after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "hair",
+    "loss",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes hiccups after dehydration?",
+   "terms": [
+    "caus",
+    "hiccup",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hiccup"
+   ]
+  },
+  {
+   "q": "What causes twitching after heat exhaustion?",
+   "terms": [
+    "caus",
+    "twitch",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "twitch"
+   ]
+  },
+  {
+   "q": "What causes nosebleeds after heat stroke?",
+   "terms": [
+    "caus",
+    "noseble",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "noseble"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for twitching after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "twitch",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "twitch"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hair loss after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "hair",
+    "loss",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for itching after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "itch",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "itch"
+   ]
+  },
+  {
+   "q": "What causes hair loss after heat stroke?",
+   "terms": [
+    "caus",
+    "hair",
+    "loss",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hair",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes hiccups after heat exhaustion?",
+   "terms": [
+    "caus",
+    "hiccup",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hiccup"
+   ]
+  },
+  {
+   "q": "What causes hearing loss after heat exhaustion?",
+   "terms": [
+    "caus",
+    "hear",
+    "loss",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for ringing in the ears after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "ring",
+    "ear",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hiccups after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "hiccup",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "hiccup"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for itching after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "itch",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "itch"
+   ]
+  },
+  {
+   "q": "What causes itching after dehydration?",
+   "terms": [
+    "caus",
+    "itch",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "itch"
+   ]
+  },
+  {
+   "q": "What causes twitching after heat stroke?",
+   "terms": [
+    "caus",
+    "twitch",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "twitch"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for twitching after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "twitch",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "twitch"
+   ]
+  },
+  {
+   "q": "What causes ringing in the ears after dehydration?",
+   "terms": [
+    "caus",
+    "ring",
+    "ear",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "What causes hearing loss after dehydration?",
+   "terms": [
+    "caus",
+    "hear",
+    "loss",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "What causes a metallic taste after heat stroke?",
+   "terms": [
+    "caus",
+    "metal",
+    "tast",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-make-water-safe",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Should I see a doctor for hiccups after heat exhaustion?",
+   "terms": [
+    "see",
+    "doctor",
+    "hiccup",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hiccup"
+   ]
+  },
+  {
+   "q": "What causes ringing in the ears after heat exhaustion?",
+   "terms": [
+    "caus",
+    "ring",
+    "ear",
+    "heat",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "ring",
+    "ear"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for itching after dehydration?",
+   "terms": [
+    "see",
+    "doctor",
+    "itch",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "doctor",
+    "itch"
+   ]
+  },
+  {
+   "q": "Should I see a doctor for hearing loss after heat stroke?",
+   "terms": [
+    "see",
+    "doctor",
+    "hear",
+    "loss",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "medlineplus-diarrhea",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "doctor",
+    "hear",
+    "loss"
+   ]
+  },
+  {
+   "q": "Does lead poisoning need the same first aid as diarrhea?",
+   "terms": [
+    "lead",
+    "poison",
+    "need",
+    "same",
+    "first",
+    "aid",
+    "diarrhea"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "medlineplus-diarrhea",
+    "cdc-carbon-monoxide-basics",
+    "cdc-treating-cholera",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": [
+    "lead"
+   ]
+  },
+  {
+   "q": "How do I tell lead poisoning from diarrhea?",
+   "terms": [
+    "lead",
+    "poison",
+    "diarrhea"
+   ],
+   "pages": [
+    "cdc-carbon-monoxide-basics",
+    "cdc-treating-cholera",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "lead"
+   ]
+  },
+  {
+   "q": "What should I do if I meet a shark rather than a bear?",
+   "terms": [
+    "meet",
+    "shark",
+    "rather",
+    "bear"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "meet",
+    "shark",
+    "rather"
+   ]
+  },
+  {
+   "q": "What should I do if I meet an alligator rather than a bear?",
+   "terms": [
+    "meet",
+    "allig",
+    "rather",
+    "bear"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "meet",
+    "allig",
+    "rather"
+   ]
+  },
+  {
+   "q": "Should I act the same with an alligator as with a bear?",
+   "terms": [
+    "act",
+    "same",
+    "allig",
+    "bear"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "act",
+    "allig"
+   ]
+  },
+  {
+   "q": "What should I do for sun poisoning rather than heat stroke?",
+   "terms": [
+    "sun",
+    "poison",
+    "rather",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": [
+    "sun",
+    "rather"
+   ]
+  },
+  {
+   "q": "Should I act the same with a moose as with a bear?",
+   "terms": [
+    "act",
+    "same",
+    "moos",
+    "bear"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "act",
+    "moos"
+   ]
+  },
+  {
+   "q": "Should I act the same with a shark as with a bear?",
+   "terms": [
+    "act",
+    "same",
+    "shark",
+    "bear"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "act",
+    "shark"
+   ]
+  },
+  {
+   "q": "What should I do for heat edema rather than heat exhaustion?",
+   "terms": [
+    "heat",
+    "edema",
+    "rather",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "edema",
+    "rather"
+   ]
+  },
+  {
+   "q": "What should I do if I meet a moose rather than a bear?",
+   "terms": [
+    "meet",
+    "moos",
+    "rather",
+    "bear"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "meet",
+    "moos",
+    "rather"
+   ]
+  },
+  {
+   "q": "Can heat edema be mistaken for heat exhaustion?",
+   "terms": [
+    "heat",
+    "edema",
+    "mistaken",
+    "exhaust"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "edema",
+    "mistaken"
+   ]
+  },
+  {
+   "q": "Can sun poisoning be mistaken for heat stroke?",
+   "terms": [
+    "sun",
+    "poison",
+    "mistaken",
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart",
+    "cdc-carbon-monoxide-basics"
+   ],
+   "unknown": [
+    "sun",
+    "mistaken"
+   ]
+  },
+  {
+   "q": "Is parking included with a National Park pass like America the Beautiful, Senior, or Access?",
+   "terms": [
+    "park",
+    "includ",
+    "nation",
+    "pass",
+    "like",
+    "america",
+    "beauti",
+    "senior",
+    "access"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Will my America the Beautiful, Senior, Access, or other National Park pass pay for parking?",
+   "terms": [
+    "america",
+    "beauti",
+    "senior",
+    "access",
+    "other",
+    "nation",
+    "park",
+    "pass",
+    "pay"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Does the park have fireflies, where can I watch them, and how do I enter the firefly lottery?",
+   "terms": [
+    "park",
+    "firefli",
+    "watch",
+    "enter",
+    "lotteri"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-7-ways-watch-wildlife",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can you see fireflies in the park, where do people go to look at them, and how do you sign up for the firefly lottery?",
+   "terms": [
+    "see",
+    "firefli",
+    "park",
+    "peopl",
+    "go",
+    "look",
+    "sign",
+    "up",
+    "lotteri"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Which year did Great Smoky Mountains National Park get started?",
+   "terms": [
+    "year",
+    "great",
+    "smoki",
+    "mountain",
+    "nation",
+    "park",
+    "get",
+    "start"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What year did they establish Great Smoky Mountains National Park?",
+   "terms": [
+    "year",
+    "establish",
+    "great",
+    "smoki",
+    "mountain",
+    "nation",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "establish"
+   ]
+  },
+  {
+   "q": "Is there a set hour when the campground gates get shut?",
+   "terms": [
+    "set",
+    "hour",
+    "campground",
+    "gate",
+    "get",
+    "shut"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "shut"
+   ]
+  },
+  {
+   "q": "Do they shut the campground gates at a specific time?",
+   "terms": [
+    "shut",
+    "campground",
+    "gate",
+    "specif",
+    "time"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-radiation-faq",
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": [
+    "shut"
+   ]
+  },
+  {
+   "q": "Does potassium iodide help shield you from bomb radiation other than radioactive iodine, like from a dirty bomb?",
+   "terms": [
+    "potassium",
+    "iodid",
+    "help",
+    "shield",
+    "bomb",
+    "radiat",
+    "other",
+    "radioact",
+    "iodin",
+    "like",
+    "dirti"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Will KI guard against radiation from other kinds of bombs besides radioactive iodine, like dirty bombs?",
+   "terms": [
+    "ki",
+    "guard",
+    "against",
+    "radiat",
+    "other",
+    "kind",
+    "bomb",
+    "besid",
+    "radioact",
+    "iodin",
+    "like",
+    "dirti"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "guard",
+    "against",
+    "besid"
+   ]
+  },
+  {
+   "q": "Can I get an app that runs on both my phone and my tablet?",
+   "terms": [
+    "get",
+    "app",
+    "run",
+    "both",
+    "phone",
+    "tablet"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-make-water-safe"
+   ],
+   "unknown": [
+    "both"
+   ]
+  },
+  {
+   "q": "Is there a mobile app that works on phones and tablets?",
+   "terms": [
+    "mobil",
+    "app",
+    "work",
+    "phone",
+    "tablet"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-make-water-safe"
+   ],
+   "unknown": [
+    "mobil"
+   ]
+  },
+  {
+   "q": "How can being exposed to radiation affect your health down the road?",
+   "terms": [
+    "expos",
+    "radiat",
+    "affect",
+    "health",
+    "down",
+    "road"
+   ],
+   "pages": [
+    "nws-cold-faqs",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": [
+    "down"
+   ]
+  },
+  {
+   "q": "What lasting health problems can come from radiation exposure?",
+   "terms": [
+    "last",
+    "health",
+    "problem",
+    "come",
+    "radiat",
+    "exposur"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "medlineplus-head-injuries",
+    "nps-safe-river-crossings",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the reason for staying indoors if a radiation emergency happens?",
+   "terms": [
+    "reason",
+    "stay",
+    "indoor",
+    "radiat",
+    "emergenc",
+    "happen"
+   ],
+   "pages": [
+    "cdc-radiation-get-inside",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "ready-radiation",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "reason"
+   ]
+  },
+  {
+   "q": "Why do I need to keep inside when there is a radiation emergency?",
+   "terms": [
+    "need",
+    "keep",
+    "insid",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-get-inside",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "ready-radiation",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How is being exposed to radiation different from contamination?",
+   "terms": [
+    "expos",
+    "radiat",
+    "differ",
+    "contamin"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "nws-cold-faqs",
+    "cdc-animals-after-disaster",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What separates radiation exposure from radiation contamination?",
+   "terms": [
+    "separ",
+    "radiat",
+    "exposur",
+    "contamin"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "usfs-if-you-get-lost",
+    "cdc-animals-after-disaster",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the entrance fee?",
+   "terms": [
+    "entranc",
+    "fee"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "entranc"
+   ]
+  },
+  {
+   "q": "How much do I have to pay to get in?",
+   "terms": [
+    "much",
+    "pay",
+    "get"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is there anywhere in the park to dump an RV?",
+   "terms": [
+    "anywher",
+    "park",
+    "dump",
+    "rv"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "anywher"
+   ]
+  },
+  {
+   "q": "Does the park have any dumping stations for RVs?",
+   "terms": [
+    "park",
+    "ani",
+    "dump",
+    "station",
+    "rvs"
+   ],
+   "pages": [
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is potassium iodide for?",
+   "terms": [
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is KI supposed to do?",
+   "terms": [
+    "ki",
+    "suppos"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "suppos"
+   ]
+  },
+  {
+   "q": "What do I need to do to get hired to work in the parks?",
+   "terms": [
+    "need",
+    "get",
+    "hire",
+    "work",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "hire"
+   ]
+  },
+  {
+   "q": "How do people go about finding work in the parks?",
+   "terms": [
+    "peopl",
+    "go",
+    "find",
+    "work",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where do I go to see a waterfall?",
+   "terms": [
+    "go",
+    "see",
+    "waterfal"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "noaa-rip-current-safety",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What places can I visit to look at a waterfall?",
+   "terms": [
+    "place",
+    "visit",
+    "look",
+    "waterfal"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Am I allowed to sleep inside my car?",
+   "terms": [
+    "allow",
+    "sleep",
+    "insid",
+    "car"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is it okay to sleep in your vehicle?",
+   "terms": [
+    "okay",
+    "sleep",
+    "vehicl"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-get-inside",
+    "nws-lightning-outdoors",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "okay"
+   ]
+  },
+  {
+   "q": "How likely is it to grab a first-come, first-served camp spot on the weekend?",
+   "terms": [
+    "like",
+    "grab",
+    "first",
+    "come",
+    "serv",
+    "camp",
+    "spot",
+    "weekend"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "grab"
+   ]
+  },
+  {
+   "q": "What are the odds of landing a no-reservation campsite over the weekend?",
+   "terms": [
+    "odd",
+    "land",
+    "reserv",
+    "campsit",
+    "weekend"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "odd",
+    "land"
+   ]
+  },
+  {
+   "q": "Where are the places to get fuel, charge an electric car, or get emergency auto help?",
+   "terms": [
+    "place",
+    "get",
+    "fuel",
+    "charg",
+    "electr",
+    "car",
+    "emergenc",
+    "auto",
+    "help"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "cdc-radiation-faq",
+    "nps-campfires",
+    "cdc-radiation-get-inside",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "auto"
+   ]
+  },
+  {
+   "q": "Where do I go for gas, EV chargers, and emergency vehicle assistance?",
+   "terms": [
+    "go",
+    "gas",
+    "ev",
+    "charger",
+    "emergenc",
+    "vehicl",
+    "assist"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-get-inside",
+    "ready-build-a-kit"
+   ],
+   "unknown": [
+    "ev",
+    "charger"
+   ]
+  },
+  {
+   "q": "Do rattlesnakes live around here, and should I be worried about them?",
+   "terms": [
+    "rattlesnak",
+    "live",
+    "around",
+    "worri"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-snakes",
+    "cdc-animals-after-disaster",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "worri"
+   ]
+  },
+  {
+   "q": "Are rattlesnakes out here and do I need to be afraid of them?",
+   "terms": [
+    "rattlesnak",
+    "out",
+    "need",
+    "afraid"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "cdc-niosh-venomous-snakes"
+   ],
+   "unknown": [
+    "afraid"
+   ]
+  },
+  {
+   "q": "How many salamanders live in the park?",
+   "terms": [
+    "mani",
+    "salamand",
+    "live",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the total number of salamanders in the park?",
+   "terms": [
+    "total",
+    "number",
+    "salamand",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "total",
+    "number"
+   ]
+  },
+  {
+   "q": "How does radiation exposure affect your health right away?",
+   "terms": [
+    "radiat",
+    "exposur",
+    "affect",
+    "health",
+    "right",
+    "away"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "nws-cold-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What health problems show up right after getting exposed to radiation?",
+   "terms": [
+    "health",
+    "problem",
+    "show",
+    "up",
+    "right",
+    "get",
+    "expos",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-preventing-hypothermia",
+    "nps-noca-faqs",
+    "cdc-dirty-bombs-faq",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is there somewhere I can buy something to eat?",
+   "terms": [
+    "somewher",
+    "buy",
+    "someth",
+    "eat"
+   ],
+   "pages": [
+    "nps-grca-summer-hike-smart",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "somewher",
+    "someth"
+   ]
+  },
+  {
+   "q": "Are there any spots selling food?",
+   "terms": [
+    "ani",
+    "spot",
+    "sell",
+    "food"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-frostbite",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Am I allowed to enter the park after dark?",
+   "terms": [
+    "allow",
+    "enter",
+    "park",
+    "dark"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "dark"
+   ]
+  },
+  {
+   "q": "Can you head into the park during the night?",
+   "terms": [
+    "head",
+    "park",
+    "dure",
+    "night"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "medlineplus-head-injuries",
+    "nps-ozark-night-sky"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How are the roads inside the park?",
+   "terms": [
+    "road",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-get-inside",
+    "ready-radiation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I expect the roads in the park to be like?",
+   "terms": [
+    "expect",
+    "road",
+    "park",
+    "like"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "expect"
+   ]
+  },
+  {
+   "q": "What is the treatment for radiation sickness?",
+   "terms": [
+    "treatment",
+    "radiat",
+    "sick"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-treating-cholera",
+    "medlineplus-dehydration"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do you treat someone who has radiation sickness?",
+   "terms": [
+    "treat",
+    "someon",
+    "radiat",
+    "sick"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-radiation-get-inside",
+    "cdc-travel-high-altitudes",
+    "nps-romo-acute-mountain-sickness",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do I need to talk to my doctor first before taking potassium iodide?",
+   "terms": [
+    "need",
+    "talk",
+    "doctor",
+    "first",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-dirty-bombs-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "talk",
+    "doctor"
+   ]
+  },
+  {
+   "q": "Is it a good idea to ask my doctor before using KI?",
+   "terms": [
+    "good",
+    "idea",
+    "ask",
+    "doctor",
+    "use",
+    "ki"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "fda-ki-faq",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "doctor"
+   ]
+  },
+  {
+   "q": "How can I be sure potassium iodide will be on hand if an emergency happens?",
+   "terms": [
+    "sure",
+    "potassium",
+    "iodid",
+    "hand",
+    "emergenc",
+    "happen"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "sure",
+    "hand"
+   ]
+  },
+  {
+   "q": "How can I tell whether KI will be around if an emergency strikes?",
+   "terms": [
+    "whether",
+    "ki",
+    "around",
+    "emergenc",
+    "strike"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "whether",
+    "strike"
+   ]
+  },
+  {
+   "q": "When do the campgrounds operate?",
+   "terms": [
+    "campground",
+    "oper"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "oper"
+   ]
+  },
+  {
+   "q": "What is the open schedule for the campgrounds?",
+   "terms": [
+    "open",
+    "schedul",
+    "campground"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-bear-safety-storing-food",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "schedul"
+   ]
+  },
+  {
+   "q": "Am I allowed to use weed while I am visiting?",
+   "terms": [
+    "allow",
+    "use",
+    "weed",
+    "while",
+    "visit"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-yell-backcountry-safety",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "weed"
+   ]
+  },
+  {
+   "q": "Is it okay to use cannabis during my visit?",
+   "terms": [
+    "okay",
+    "use",
+    "cannabi",
+    "dure",
+    "visit"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-deva-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "okay",
+    "cannabi"
+   ]
+  },
+  {
+   "q": "How much potassium iodide should you take for different levels of exposure?",
+   "terms": [
+    "much",
+    "potassium",
+    "iodid",
+    "take",
+    "differ",
+    "level",
+    "exposur"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What amount of KI is right to take based on the exposure level?",
+   "terms": [
+    "amount",
+    "ki",
+    "right",
+    "take",
+    "base",
+    "exposur",
+    "level"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "cdc-potassium-iodide",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": [
+    "amount",
+    "base"
+   ]
+  },
+  {
+   "q": "Am I allowed to carry guns or other weapons into the parks?",
+   "terms": [
+    "allow",
+    "carri",
+    "gun",
+    "other",
+    "weapon",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "carri",
+    "gun"
+   ]
+  },
+  {
+   "q": "Are firearms or weapons permitted inside the parks?",
+   "terms": [
+    "firearm",
+    "weapon",
+    "permit",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where do they sell firewood?",
+   "terms": [
+    "sell",
+    "firewood"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where is somewhere I can purchase firewood?",
+   "terms": [
+    "somewher",
+    "purchas",
+    "firewood"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "somewher"
+   ]
+  },
+  {
+   "q": "Which potassium iodide products can you get right now?",
+   "terms": [
+    "potassium",
+    "iodid",
+    "product",
+    "get",
+    "right",
+    "now"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-nuclear-blast-faq",
+    "ready-radiation",
+    "cdc-potassium-iodide",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "product"
+   ]
+  },
+  {
+   "q": "What kinds of KI products are out there right now?",
+   "terms": [
+    "kind",
+    "ki",
+    "product",
+    "out",
+    "right",
+    "now"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-campfires",
+    "nps-grsm-faqs",
+    "ready-radiation",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "product"
+   ]
+  },
+  {
+   "q": "What training resources can I find?",
+   "terms": [
+    "train",
+    "resourc",
+    "find"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-emergency-water-supply",
+    "nps-seki-faqs",
+    "ready-water",
+    "nps-ozark-night-sky"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is out there to help with training?",
+   "terms": [
+    "out",
+    "help",
+    "train"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-preventing-hypothermia",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What unwanted effects can happen from taking potassium iodide?",
+   "terms": [
+    "unwant",
+    "effect",
+    "happen",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": [
+    "unwant"
+   ]
+  },
+  {
+   "q": "What kinds of side effects can KI cause?",
+   "terms": [
+    "kind",
+    "side",
+    "effect",
+    "ki",
+    "caus"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-nuclear-blast-faq",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "side"
+   ]
+  },
+  {
+   "q": "Where is there a ghost town I can check out?",
+   "terms": [
+    "ghost",
+    "town",
+    "check",
+    "out"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-safe-river-crossings"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where do I go to see a ghost town?",
+   "terms": [
+    "go",
+    "see",
+    "ghost",
+    "town"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "noaa-rip-current-safety",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is it possible to buy an America the Beautiful or another interagency pass once I get to the park?",
+   "terms": [
+    "possibl",
+    "buy",
+    "america",
+    "beauti",
+    "anoth",
+    "interag",
+    "pass",
+    "onc",
+    "get",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do they sell America the Beautiful passes or other interagency passes right at the park?",
+   "terms": [
+    "sell",
+    "america",
+    "beauti",
+    "pass",
+    "other",
+    "interag",
+    "right",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "cdc-animals-after-disaster",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Will they cancel my booking if I miss the first night?",
+   "terms": [
+    "cancel",
+    "book",
+    "miss",
+    "first",
+    "night"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-ozark-night-sky"
+   ],
+   "unknown": [
+    "miss"
+   ]
+  },
+  {
+   "q": "Do I lose my reservation if I cannot get there for the first night?",
+   "terms": [
+    "lose",
+    "reserv",
+    "get",
+    "first",
+    "night"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-ozark-night-sky"
+   ],
+   "unknown": [
+    "lose"
+   ]
+  },
+  {
+   "q": "How can I reserve tickets for a Keys Ranch tour?",
+   "terms": [
+    "reserv",
+    "ticket",
+    "key",
+    "ranch",
+    "tour"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grca-summer-hike-smart",
+    "nps-grsm-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What do I need to do to get tour tickets for Keys Ranch?",
+   "terms": [
+    "need",
+    "get",
+    "tour",
+    "ticket",
+    "key",
+    "ranch"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "cdc-radiation-get-inside",
+    "cdc-nuclear-blast-faq",
+    "nps-grsm-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What can I do to protect myself from radiation?",
+   "terms": [
+    "protect",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-niosh-insects-scorpions"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do you keep yourself safe from radiation?",
+   "terms": [
+    "keep",
+    "yourself",
+    "safe",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-grca-summer-hike-smart",
+    "ready-radiation",
+    "cdc-dirty-bombs-faq",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I do to protect my pets if a radiation emergency happens?",
+   "terms": [
+    "protect",
+    "pet",
+    "radiat",
+    "emergenc",
+    "happen"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "nps-seki-faqs",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I keep my pets out of harm's way in a radiation emergency?",
+   "terms": [
+    "keep",
+    "pet",
+    "out",
+    "harm",
+    "way",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "cdc-potassium-iodide",
+    "nps-7-ways-watch-wildlife",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do you have passes for military members, seniors, students, or people with permanent disabilities?",
+   "terms": [
+    "pass",
+    "militari",
+    "member",
+    "senior",
+    "student",
+    "peopl",
+    "perman",
+    "disabl"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-radiation-faq",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can students, seniors, people in the military, or folks who are permanently disabled get a pass?",
+   "terms": [
+    "student",
+    "senior",
+    "peopl",
+    "militari",
+    "folk",
+    "perman",
+    "disabl",
+    "get",
+    "pass"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "folk"
+   ]
+  },
+  {
+   "q": "What is required for backpacking in the park?",
+   "terms": [
+    "requir",
+    "backpack",
+    "park"
+   ],
+   "pages": [
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What do I have to have to take a backpacking trip in the park?",
+   "terms": [
+    "take",
+    "backpack",
+    "trip",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What spots allow camping?",
+   "terms": [
+    "spot",
+    "allow",
+    "camp"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where am I allowed to set up camp?",
+   "terms": [
+    "allow",
+    "set",
+    "up",
+    "camp"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the process for checking in after a late arrival?",
+   "terms": [
+    "process",
+    "check",
+    "late",
+    "arriv"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-safe-river-crossings",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "process"
+   ]
+  },
+  {
+   "q": "If I get there late, what do I do to check in?",
+   "terms": [
+    "get",
+    "late",
+    "check"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-safe-river-crossings"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What can I do for my kids or other relatives when they are away from home?",
+   "terms": [
+    "kid",
+    "other",
+    "relat",
+    "away",
+    "home"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "cdc-carbon-monoxide-basics",
+    "cdc-treating-cholera",
+    "cdc-radiation-faq",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "kid"
+   ]
+  },
+  {
+   "q": "If my kids or other family are out of the house, how do I help them?",
+   "terms": [
+    "kid",
+    "other",
+    "famili",
+    "out",
+    "hous",
+    "help"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-preventing-hypothermia",
+    "cdc-animals-after-disaster",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": [
+    "kid",
+    "hous"
+   ]
+  },
+  {
+   "q": "What hours do the visitor centers operate?",
+   "terms": [
+    "hour",
+    "visitor",
+    "center",
+    "oper"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-deva-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "oper"
+   ]
+  },
+  {
+   "q": "What time do the visitor centers open and close?",
+   "terms": [
+    "time",
+    "visitor",
+    "center",
+    "open",
+    "close"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Being a physician, should I suggest potassium iodide (KI) to patients who ask for it?",
+   "terms": [
+    "physician",
+    "suggest",
+    "potassium",
+    "iodid",
+    "ki",
+    "patient",
+    "ask"
+   ],
+   "pages": [
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": [
+    "physician",
+    "patient"
+   ]
+  },
+  {
+   "q": "If patients ask me for KI, should I as a doctor advise them to use it?",
+   "terms": [
+    "patient",
+    "ask",
+    "ki",
+    "doctor",
+    "advis",
+    "use"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": [
+    "patient",
+    "doctor"
+   ]
+  },
+  {
+   "q": "What is the highest heat reading on record for this place?",
+   "terms": [
+    "highest",
+    "heat",
+    "read",
+    "record",
+    "place"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grsm-faqs",
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": [
+    "read"
+   ]
+  },
+  {
+   "q": "How hot has it ever gotten here on record?",
+   "terms": [
+    "hot",
+    "ever",
+    "gotten",
+    "record"
+   ],
+   "pages": [
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "hot",
+    "gotten"
+   ]
+  },
+  {
+   "q": "How did Death Valley get its name?",
+   "terms": [
+    "death",
+    "valley",
+    "get",
+    "name"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the reason behind the name Death Valley?",
+   "terms": [
+    "reason",
+    "behind",
+    "name",
+    "death",
+    "valley"
+   ],
+   "pages": [
+    "nps-deva-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "reason",
+    "behind"
+   ]
+  },
+  {
+   "q": "Where do they sell parking tags?",
+   "terms": [
+    "sell",
+    "park",
+    "tag"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where am I able to purchase a parking tag?",
+   "terms": [
+    "abl",
+    "purchas",
+    "park",
+    "tag"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the size of the elk population in the park?",
+   "terms": [
+    "size",
+    "elk",
+    "popul",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many elk live inside the park?",
+   "terms": [
+    "mani",
+    "elk",
+    "live",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What do people mean by a Community Reception Center?",
+   "terms": [
+    "peopl",
+    "mean",
+    "communiti",
+    "recept",
+    "center"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can you explain what a Community Reception Center is?",
+   "terms": [
+    "explain",
+    "communiti",
+    "recept",
+    "center"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "explain"
+   ]
+  },
+  {
+   "q": "If I spot a bear, an elk, or any other wild animal while I am in my car, what am I supposed to do?",
+   "terms": [
+    "spot",
+    "bear",
+    "elk",
+    "ani",
+    "other",
+    "wild",
+    "anim",
+    "while",
+    "car",
+    "suppos"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-yell-backcountry-safety",
+    "nps-noca-faqs",
+    "nps-bear-safety-storing-food"
+   ],
+   "unknown": [
+    "suppos"
+   ]
+  },
+  {
+   "q": "How should I handle seeing a bear, elk, or other wild animals from inside my vehicle?",
+   "terms": [
+    "handl",
+    "see",
+    "bear",
+    "elk",
+    "other",
+    "wild",
+    "anim",
+    "insid",
+    "vehicl"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": [
+    "handl"
+   ]
+  },
+  {
+   "q": "What is a nice spot to see the sun go down?",
+   "terms": [
+    "nice",
+    "spot",
+    "see",
+    "sun",
+    "go",
+    "down"
+   ],
+   "pages": [
+    "noaa-rip-current-safety",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "nice",
+    "sun",
+    "down"
+   ]
+  },
+  {
+   "q": "Where should I go for a good sunset view?",
+   "terms": [
+    "go",
+    "good",
+    "sunset",
+    "view"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-ozark-night-sky",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I file a report for something I lost or found?",
+   "terms": [
+    "file",
+    "report",
+    "someth",
+    "lost",
+    "found"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "usfs-if-you-get-lost",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "file",
+    "someth"
+   ]
+  },
+  {
+   "q": "What do I do to let someone know about a missing or found item?",
+   "terms": [
+    "let",
+    "someon",
+    "know",
+    "miss",
+    "found",
+    "item"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-food-storage-requirements",
+    "cdc-animals-after-disaster",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "let",
+    "miss"
+   ]
+  },
+  {
+   "q": "Which roads shut down for part of the year?",
+   "terms": [
+    "road",
+    "shut",
+    "down",
+    "part",
+    "year"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "shut",
+    "down",
+    "part"
+   ]
+  },
+  {
+   "q": "What routes have seasonal closures?",
+   "terms": [
+    "rout",
+    "season",
+    "closur"
+   ],
+   "pages": [
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "rout",
+    "closur"
+   ]
+  },
+  {
+   "q": "How many different kinds of trees grow in the park?",
+   "terms": [
+    "mani",
+    "differ",
+    "kind",
+    "tree",
+    "grow",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-deva-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "grow"
+   ]
+  },
+  {
+   "q": "What is the number of tree varieties found in the park?",
+   "terms": [
+    "number",
+    "tree",
+    "varieti",
+    "found",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "number",
+    "varieti"
+   ]
+  },
+  {
+   "q": "Which mountain top is the tallest in the park?",
+   "terms": [
+    "mountain",
+    "top",
+    "tallest",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-romo-acute-mountain-sickness",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-deva-faqs"
+   ],
+   "unknown": [
+    "top",
+    "tallest"
+   ]
+  },
+  {
+   "q": "What is the tallest summit inside the park?",
+   "terms": [
+    "tallest",
+    "summit",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "tallest",
+    "summit"
+   ]
+  },
+  {
+   "q": "Is swimming allowed in the parks?",
+   "terms": [
+    "swim",
+    "allow",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are visitors permitted to go swimming in the parks?",
+   "terms": [
+    "visitor",
+    "permit",
+    "go",
+    "swim",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-lavo-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Which Native American tribes have traditional ties to Joshua Tree?",
+   "terms": [
+    "nativ",
+    "american",
+    "tribe",
+    "tradit",
+    "tie",
+    "joshua",
+    "tree"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "tie"
+   ]
+  },
+  {
+   "q": "What Indigenous tribes are historically connected to Joshua Tree?",
+   "terms": [
+    "indigen",
+    "tribe",
+    "histor",
+    "connect",
+    "joshua",
+    "tree"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "indigen",
+    "connect"
+   ]
+  },
+  {
+   "q": "What kinds of radiation exist?",
+   "terms": [
+    "kind",
+    "radiat",
+    "exist"
+   ],
+   "pages": [
+    "nps-campfires",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": [
+    "exist"
+   ]
+  },
+  {
+   "q": "Can you list the various forms of radiation?",
+   "terms": [
+    "list",
+    "various",
+    "form",
+    "radiat"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "fda-ki-faq",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "list",
+    "various",
+    "form"
+   ]
+  },
+  {
+   "q": "Are RV hookups available at any of the campsites?",
+   "terms": [
+    "rv",
+    "hookup",
+    "avail",
+    "ani",
+    "campsit"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do any of the camping spots come with hookups for an RV?",
+   "terms": [
+    "ani",
+    "camp",
+    "spot",
+    "come",
+    "hookup",
+    "rv"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-jotr-faqs",
+    "cdc-preventing-frostbite",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I do to keep myself and my family safe during a radiation emergency?",
+   "terms": [
+    "keep",
+    "famili",
+    "safe",
+    "dure",
+    "radiat",
+    "emergenc"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "ready-radiation",
+    "nps-seki-faqs",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "In a radiation emergency, how do I keep my family and myself out of harm's way?",
+   "terms": [
+    "radiat",
+    "emergenc",
+    "keep",
+    "famili",
+    "out",
+    "harm",
+    "way"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-potassium-iodide",
+    "cdc-dirty-bombs-faq",
+    "nps-7-ways-watch-wildlife",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What hours am I allowed to use my generator?",
+   "terms": [
+    "hour",
+    "allow",
+    "use",
+    "generat"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "At what times is it okay to have my generator going?",
+   "terms": [
+    "time",
+    "okay",
+    "generat",
+    "go"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "cdc-carbon-monoxide-basics",
+    "nps-safe-river-crossings"
+   ],
+   "unknown": [
+    "okay"
+   ]
+  },
+  {
+   "q": "If a plane crashed into a nuclear power plant, would the impact match a nuclear explosion?",
+   "terms": [
+    "plane",
+    "crash",
+    "nuclear",
+    "power",
+    "plant",
+    "impact",
+    "match",
+    "explos"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "nps-campfires",
+    "ready-food",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "plane",
+    "explos"
+   ]
+  },
+  {
+   "q": "Does a plane hitting a nuclear plant cause the same result as a nuclear blast?",
+   "terms": [
+    "plane",
+    "hit",
+    "nuclear",
+    "plant",
+    "caus",
+    "same",
+    "result",
+    "blast"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "medlineplus-dehydration",
+    "medlineplus-diarrhea",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": [
+    "plane",
+    "hit",
+    "result"
+   ]
+  },
+  {
+   "q": "Which trails allow me to bring my pet on a hike?",
+   "terms": [
+    "trail",
+    "allow",
+    "bring",
+    "pet",
+    "hike"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where am I allowed to take my pet hiking?",
+   "terms": [
+    "allow",
+    "take",
+    "pet",
+    "hike"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the payment process for a first-come, first-served camping spot?",
+   "terms": [
+    "payment",
+    "process",
+    "first",
+    "come",
+    "serv",
+    "camp",
+    "spot"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "payment",
+    "process"
+   ]
+  },
+  {
+   "q": "How do you pay when you take a first-come, first-served campsite?",
+   "terms": [
+    "pay",
+    "take",
+    "first",
+    "come",
+    "serv",
+    "campsit"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-animals-after-disaster",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is it a good idea to purchase potassium iodide (KI) just to have around?",
+   "terms": [
+    "good",
+    "idea",
+    "purchas",
+    "potassium",
+    "iodid",
+    "ki",
+    "around"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Should I pick up some KI to keep ready?",
+   "terms": [
+    "pick",
+    "up",
+    "some",
+    "ki",
+    "keep",
+    "readi"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "ready-food",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is it a good idea for me to take potassium iodide?",
+   "terms": [
+    "good",
+    "idea",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Do I need to be taking potassium iodide?",
+   "terms": [
+    "need",
+    "take",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Does the park have a post office?",
+   "terms": [
+    "park",
+    "post",
+    "offic"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-olympic-wilderness-sanitation",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can I find a post office inside the park?",
+   "terms": [
+    "find",
+    "post",
+    "offic",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements",
+    "cdc-radiation-get-inside",
+    "cdc-emergency-water-supply",
+    "ready-water"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What times and locations can I spot wildflowers?",
+   "terms": [
+    "time",
+    "locat",
+    "spot",
+    "wildflow"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where do wildflowers grow and when can I see them?",
+   "terms": [
+    "wildflow",
+    "grow",
+    "see"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "medlineplus-diarrhea"
+   ],
+   "unknown": [
+    "grow"
+   ]
+  },
+  {
+   "q": "Where do I go to buy a pass?",
+   "terms": [
+    "go",
+    "buy",
+    "pass"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "ready-build-a-kit"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What places sell passes?",
+   "terms": [
+    "place",
+    "sell",
+    "pass"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "cdc-radiation-get-inside",
+    "nps-safe-river-crossings"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Does the park have any invasive species?",
+   "terms": [
+    "park",
+    "ani",
+    "invas",
+    "speci"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are invasive species found inside the park?",
+   "terms": [
+    "invas",
+    "speci",
+    "found",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are food and water supplies going to remain safe?",
+   "terms": [
+    "food",
+    "water",
+    "suppli",
+    "go",
+    "remain",
+    "safe"
+   ],
+   "pages": [
+    "cdc-dirty-bombs-faq",
+    "ready-food",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "remain"
+   ]
+  },
+  {
+   "q": "Can people count on food and water supplies being safe?",
+   "terms": [
+    "peopl",
+    "count",
+    "food",
+    "water",
+    "suppli",
+    "safe"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "cdc-dirty-bombs-faq",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "ready-food"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What should I do if a radiation emergency happens while I am in my vehicle?",
+   "terms": [
+    "radiat",
+    "emergenc",
+    "happen",
+    "while",
+    "vehicl"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-radiation-get-inside",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I handle being inside my car when a radiation emergency occurs?",
+   "terms": [
+    "handl",
+    "insid",
+    "car",
+    "radiat",
+    "emergenc",
+    "occur"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-radiation-get-inside",
+    "ready-radiation"
+   ],
+   "unknown": [
+    "handl"
+   ]
+  },
+  {
+   "q": "Are a dirty bomb and a nuclear bomb the exact same thing?",
+   "terms": [
+    "dirti",
+    "bomb",
+    "nuclear",
+    "exact",
+    "same",
+    "thing"
+   ],
+   "pages": [
+    "cdc-nuclear-blast-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "exact"
+   ]
+  },
+  {
+   "q": "Is there any difference between a nuclear bomb and a dirty bomb?",
+   "terms": [
+    "ani",
+    "differ",
+    "between",
+    "nuclear",
+    "bomb",
+    "dirti"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-nuclear-blast-faq",
+    "nps-seki-faqs",
+    "cdc-dirty-bombs-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the way to reserve a campsite?",
+   "terms": [
+    "way",
+    "reserv",
+    "campsit"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-faqs",
+    "nps-7-ways-watch-wildlife",
+    "nps-campfires"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do I book a camping spot?",
+   "terms": [
+    "book",
+    "camp",
+    "spot"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-lightning-outdoors",
+    "nps-7-ways-watch-wildlife"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are drones allowed to be flown in the park?",
+   "terms": [
+    "drone",
+    "allow",
+    "flown",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-olympic-wilderness-sanitation"
+   ],
+   "unknown": [
+    "flown"
+   ]
+  },
+  {
+   "q": "Is it okay to operate a drone inside the park?",
+   "terms": [
+    "okay",
+    "oper",
+    "drone",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "cdc-radiation-get-inside",
+    "ready-radiation",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": [
+    "okay",
+    "oper"
+   ]
+  },
+  {
+   "q": "What is the black bear population in the park?",
+   "terms": [
+    "black",
+    "bear",
+    "popul",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-seki-faqs",
+    "cdc-radiation-faq",
+    "cdc-niosh-venomous-spiders"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How many black bears live inside the park?",
+   "terms": [
+    "mani",
+    "black",
+    "bear",
+    "live",
+    "insid",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "When during the day does the park get the most crowded?",
+   "terms": [
+    "dure",
+    "day",
+    "park",
+    "get",
+    "most",
+    "crowd"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "cdc-radiation-get-inside"
+   ],
+   "unknown": [
+    "crowd"
+   ]
+  },
+  {
+   "q": "What hours see the biggest crowds in the park?",
+   "terms": [
+    "hour",
+    "see",
+    "biggest",
+    "crowd",
+    "park"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "biggest",
+    "crowd"
+   ]
+  },
+  {
+   "q": "Where can I set up camp in the parks?",
+   "terms": [
+    "set",
+    "up",
+    "camp",
+    "park"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What areas inside the parks let people camp?",
+   "terms": [
+    "area",
+    "insid",
+    "park",
+    "let",
+    "peopl",
+    "camp"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "let"
+   ]
+  },
+  {
+   "q": "Can I fit one more car into a site with a 1 or 2 vehicle limit?",
+   "terms": [
+    "fit",
+    "one",
+    "more",
+    "car",
+    "site",
+    "vehicl",
+    "limit"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-get-inside",
+    "nps-grsm-faqs",
+    "cdc-dirty-bombs-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Is it okay to cram an additional car into my camp spot if it only takes 1 or 2 vehicles?",
+   "terms": [
+    "okay",
+    "cram",
+    "addit",
+    "car",
+    "camp",
+    "spot",
+    "onli",
+    "take",
+    "vehicl"
+   ],
+   "pages": [
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nws-cold-faqs",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "okay",
+    "cram"
+   ]
+  },
+  {
+   "q": "Which people need to avoid potassium iodide or limit how they use it?",
+   "terms": [
+    "peopl",
+    "need",
+    "avoid",
+    "potassium",
+    "iodid",
+    "limit",
+    "use"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "fda-ki-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Who is supposed to skip KI or only take it with restrictions?",
+   "terms": [
+    "suppos",
+    "skip",
+    "ki",
+    "onli",
+    "take",
+    "restrict"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "nps-seki-faqs",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "suppos",
+    "skip"
+   ]
+  },
+  {
+   "q": "Can you take a shower at the camping areas?",
+   "terms": [
+    "take",
+    "shower",
+    "camp",
+    "area"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Are there places to shower at the camp sites?",
+   "terms": [
+    "place",
+    "shower",
+    "camp",
+    "site"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the way to book a camp spot in the backcountry?",
+   "terms": [
+    "way",
+    "book",
+    "camp",
+    "spot",
+    "backcountri"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-7-ways-watch-wildlife",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How can I get a reservation for camping in the backcountry?",
+   "terms": [
+    "get",
+    "reserv",
+    "camp",
+    "backcountri"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Where can I get a good view of the Milky Way and the night sky?",
+   "terms": [
+    "get",
+    "good",
+    "view",
+    "milki",
+    "way",
+    "night",
+    "sky"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-ozark-night-sky",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What spots work well for viewing the Milky Way and night sky?",
+   "terms": [
+    "spot",
+    "work",
+    "well",
+    "view",
+    "milki",
+    "way",
+    "night",
+    "sky"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-ozark-night-sky",
+    "nps-grsm-faqs",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite"
+   ],
+   "unknown": [
+    "well"
+   ]
+  },
+  {
+   "q": "What is the right time to use potassium iodide?",
+   "terms": [
+    "right",
+    "time",
+    "use",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "At what point am I supposed to take KI?",
+   "terms": [
+    "point",
+    "suppos",
+    "take",
+    "ki"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "suppos"
+   ]
+  },
+  {
+   "q": "How many caves across the parks am I allowed to go into?",
+   "terms": [
+    "mani",
+    "cave",
+    "across",
+    "park",
+    "allow",
+    "go"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the number of caves in the parks that people can check out?",
+   "terms": [
+    "number",
+    "cave",
+    "park",
+    "peopl",
+    "check",
+    "out"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "number"
+   ]
+  },
+  {
+   "q": "Do rangers put on any events I can join?",
+   "terms": [
+    "ranger",
+    "put",
+    "ani",
+    "event",
+    "join"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-seki-faqs",
+    "nps-campfires"
+   ],
+   "unknown": [
+    "join"
+   ]
+  },
+  {
+   "q": "Are rangers hosting any activities people can go to?",
+   "terms": [
+    "ranger",
+    "host",
+    "ani",
+    "activ",
+    "peopl",
+    "go"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "host"
+   ]
+  },
+  {
+   "q": "Which people most need potassium iodide following a nuclear radiation release?",
+   "terms": [
+    "peopl",
+    "most",
+    "need",
+    "potassium",
+    "iodid",
+    "follow",
+    "nuclear",
+    "radiat",
+    "releas"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "cdc-nuclear-blast-faq",
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "releas"
+   ]
+  },
+  {
+   "q": "After nuclear radiation gets released, who really has to get KI?",
+   "terms": [
+    "nuclear",
+    "radiat",
+    "get",
+    "releas",
+    "realli",
+    "ki"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide",
+    "cdc-radiation-get-inside",
+    "ready-radiation"
+   ],
+   "unknown": [
+    "releas"
+   ]
+  },
+  {
+   "q": "How long do I need to keep using potassium iodide?",
+   "terms": [
+    "long",
+    "need",
+    "keep",
+    "use",
+    "potassium",
+    "iodid"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "nps-jotr-faqs",
+    "nps-seki-faqs",
+    "cdc-nuclear-blast-faq",
+    "cdc-potassium-iodide"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the length of time I am supposed to stay on KI?",
+   "terms": [
+    "length",
+    "time",
+    "suppos",
+    "stay",
+    "ki"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "suppos"
+   ]
+  },
+  {
+   "q": "Why do people get the runs?",
+   "terms": [
+    "peopl",
+    "get",
+    "run"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "nws-cold-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What brings on loose watery stools?",
+   "terms": [
+    "bring",
+    "loos",
+    "wateri",
+    "stool"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "loos",
+    "wateri",
+    "stool"
+   ]
+  },
+  {
+   "q": "How do I figure out the right way to store my food?",
+   "terms": [
+    "figur",
+    "out",
+    "right",
+    "way",
+    "store",
+    "food"
+   ],
+   "pages": [
+    "nps-7-ways-watch-wildlife",
+    "nps-jotr-faqs",
+    "cdc-preventing-hypothermia",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "figur"
+   ]
+  },
+  {
+   "q": "What helps me know which way of putting food away to use?",
+   "terms": [
+    "help",
+    "know",
+    "way",
+    "put",
+    "food",
+    "away",
+    "use"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "cdc-radiation-faq",
+    "nps-campfires",
+    "cdc-preventing-hypothermia",
+    "nps-jotr-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What is the reason bear containers are mandatory in those listed areas?",
+   "terms": [
+    "reason",
+    "bear",
+    "contain",
+    "mandatori",
+    "list",
+    "area"
+   ],
+   "pages": [
+    "nps-yell-backcountry-safety",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": [
+    "reason",
+    "mandatori",
+    "list"
+   ]
+  },
+  {
+   "q": "Why do those mentioned places make you bring a bear canister?",
+   "terms": [
+    "mention",
+    "place",
+    "make",
+    "bring",
+    "bear",
+    "canist"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-grsm-faqs",
+    "nps-seki-faqs",
+    "nps-jotr-faqs",
+    "nps-deva-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "How do you treat the runs?",
+   "terms": [
+    "treat",
+    "run"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "cdc-treating-cholera"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What ways are there to care for loose watery stools?",
+   "terms": [
+    "way",
+    "care",
+    "loos",
+    "wateri",
+    "stool"
+   ],
+   "pages": [
+    "nps-7-ways-watch-wildlife",
+    "nps-campfires",
+    "nps-deva-faqs",
+    "nps-jotr-faqs",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": [
+    "loos",
+    "wateri",
+    "stool"
+   ]
+  },
+  {
+   "q": "Which people have a higher chance of getting dehydrated?",
+   "terms": [
+    "peopl",
+    "higher",
+    "chanc",
+    "get",
+    "dehydr"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs",
+    "medlineplus-dehydration",
+    "nws-cold-faqs"
+   ],
+   "unknown": [
+    "higher"
+   ]
+  },
+  {
+   "q": "What groups of people end up dehydrated more easily?",
+   "terms": [
+    "group",
+    "peopl",
+    "end",
+    "up",
+    "dehydr",
+    "more",
+    "easili"
+   ],
+   "pages": [
+    "medlineplus-dehydration",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "cdc-preventing-hypothermia"
+   ],
+   "unknown": [
+    "end",
+    "easili"
+   ]
+  },
+  {
+   "q": "Why do people end up getting dehydrated?",
+   "terms": [
+    "peopl",
+    "end",
+    "up",
+    "get",
+    "dehydr"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "nps-grsm-faqs",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "medlineplus-dehydration"
+   ],
+   "unknown": [
+    "end"
+   ]
+  },
+  {
+   "q": "What leads to someone becoming dehydrated?",
+   "terms": [
+    "lead",
+    "someon",
+    "becom",
+    "dehydr"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "medlineplus-dehydration",
+    "cdc-animals-after-disaster",
+    "cdc-radiation-get-inside",
+    "noaa-rip-current-safety"
+   ],
+   "unknown": [
+    "lead"
+   ]
+  },
+  {
+   "q": "What are the steps for giving CPR?",
+   "terms": [
+    "step",
+    "give",
+    "cpr"
+   ],
+   "pages": [
+    "medlineplus-cpr",
+    "cdc-animals-after-disaster",
+    "cdc-make-water-safe",
+    "cdc-emergency-water-supply",
+    "cdc-radiation-faq"
+   ],
+   "unknown": [
+    "give"
+   ]
+  },
+  {
+   "q": "How do you perform CPR on someone?",
+   "terms": [
+    "perform",
+    "cpr",
+    "someon"
+   ],
+   "pages": [
+    "medlineplus-cpr",
+    "cdc-animals-after-disaster",
+    "cdc-radiation-get-inside",
+    "noaa-rip-current-safety",
+    "nps-grsm-faqs"
+   ],
+   "unknown": [
+    "perform"
+   ]
+  },
+  {
+   "q": "How am I supposed to react if I run into a bear?",
+   "terms": [
+    "suppos",
+    "react",
+    "run",
+    "bear"
+   ],
+   "pages": [
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-bear-safety-storing-food",
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "suppos",
+    "react"
+   ]
+  },
+  {
+   "q": "What is the right move when I come across a bear?",
+   "terms": [
+    "right",
+    "move",
+    "come",
+    "across",
+    "bear"
+   ],
+   "pages": [
+    "nps-grsm-faqs",
+    "cdc-animals-after-disaster",
+    "cdc-preventing-hypothermia",
+    "nps-jotr-faqs",
+    "nps-noca-faqs"
+   ],
+   "unknown": [
+    "move"
+   ]
+  },
+  {
+   "q": "Is an Ursack okay to use, and what things are permitted?",
+   "terms": [
+    "ursack",
+    "okay",
+    "use",
+    "thing",
+    "permit"
+   ],
+   "pages": [
+    "nps-seki-faqs",
+    "nps-grsm-faqs",
+    "nps-noca-food-storage-requirements"
+   ],
+   "unknown": [
+    "okay"
+   ]
+  },
+  {
+   "q": "Are Ursacks allowed, and what is approved to use?",
+   "terms": [
+    "ursack",
+    "allow",
+    "approv",
+    "use"
+   ],
+   "pages": [
+    "nps-noca-food-storage-requirements",
+    "nps-yell-backcountry-safety",
+    "nps-jotr-faqs",
+    "nps-noca-faqs",
+    "nps-grsm-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "What does hypothermia mean?",
+   "terms": [
+    "hypothermia",
+    "mean"
+   ],
+   "pages": [
+    "cdc-radiation-faq",
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-cold-faqs",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "Can you explain what hypothermia is?",
+   "terms": [
+    "explain",
+    "hypothermia"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-cold-faqs",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": [
+    "explain"
+   ]
+  },
+  {
+   "q": "my buddy got bit by a rattlesnake what do I do",
+   "terms": [
+    "buddi",
+    "got",
+    "bit",
+    "rattlesnak"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-snakes",
+    "nps-jotr-faqs"
+   ],
+   "unknown": [
+    "buddi",
+    "got",
+    "bit"
+   ]
+  },
+  {
+   "q": "what are the signs of malaria",
+   "terms": [
+    "sign",
+    "malaria"
+   ],
+   "pages": [],
+   "unknown": [
+    "malaria"
+   ]
+  },
+  {
+   "q": "snake",
+   "terms": [
+    "snake"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-snakes",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "bleeding",
+   "terms": [
+    "bleed"
+   ],
+   "pages": [],
+   "unknown": [
+    "bleed"
+   ]
+  },
+  {
+   "q": "Heat stroke",
+   "terms": [
+    "heat",
+    "stroke"
+   ],
+   "pages": [
+    "cdc-niosh-heat-related-illnesses",
+    "nws-heat-illness",
+    "nps-grca-summer-hike-smart"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "hypothermia what to do",
+   "terms": [
+    "hypothermia"
+   ],
+   "pages": [
+    "cdc-preventing-hypothermia",
+    "cdc-preventing-frostbite",
+    "nws-cold-faqs",
+    "nps-yell-backcountry-safety"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "how long do I boil water",
+   "terms": [
+    "long",
+    "boil",
+    "water"
+   ],
+   "pages": [
+    "cdc-make-water-safe",
+    "ready-water",
+    "nps-olympic-wilderness-sanitation",
+    "cdc-radiation-faq",
+    "nps-grca-hiking-faq"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "KI dose for a child",
+   "terms": [
+    "ki",
+    "dose",
+    "child"
+   ],
+   "pages": [
+    "cdc-potassium-iodide",
+    "fda-ki-faq",
+    "cdc-radiation-faq",
+    "cdc-dirty-bombs-faq",
+    "cdc-nuclear-blast-faq"
+   ],
+   "unknown": [
+    "dose",
+    "child"
+   ]
+  },
+  {
+   "q": "",
+   "terms": [],
+   "pages": [],
+   "unknown": []
+  },
+  {
+   "q": "the a of",
+   "terms": [],
+   "pages": [],
+   "unknown": []
+  },
+  {
+   "q": "dehydrated",
+   "terms": [
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "signs of dehydration",
+   "terms": [
+    "sign",
+    "dehydr"
+   ],
+   "pages": [
+    "medlineplus-dehydration"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "my hands are burning",
+   "terms": [
+    "hand",
+    "burn"
+   ],
+   "pages": [
+    "nps-campfires"
+   ],
+   "unknown": [
+    "hand"
+   ]
+  },
+  {
+   "q": "bitten by a dog",
+   "terms": [
+    "bitten",
+    "dog"
+   ],
+   "pages": [
+    "cdc-animals-after-disaster",
+    "nps-deva-faqs",
+    "nps-seki-faqs"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "stings and bites",
+   "terms": [
+    "sting",
+    "bite"
+   ],
+   "pages": [
+    "cdc-niosh-venomous-spiders",
+    "cdc-niosh-insects-scorpions",
+    "medlineplus-spider-bites",
+    "cdc-niosh-venomous-snakes",
+    "cdc-animals-after-disaster"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "frostbitten toes",
+   "terms": [
+    "frostbitten",
+    "toe"
+   ],
+   "pages": [],
+   "unknown": [
+    "frostbitten",
+    "toe"
+   ]
+  },
+  {
+   "q": "choked on food",
+   "terms": [
+    "choke",
+    "food"
+   ],
+   "pages": [
+    "medlineplus-choking"
+   ],
+   "unknown": []
+  },
+  {
+   "q": "hypothermic hiker",
+   "terms": [
+    "hypotherm",
+    "hiker"
+   ],
+   "pages": [],
+   "unknown": [
+    "hypotherm",
+    "hiker"
+   ]
+  },
+  {
+   "q": "lightning strikes",
+   "terms": [
+    "lightn",
+    "strike"
+   ],
+   "pages": [
+    "nws-lightning-outdoors"
+   ],
+   "unknown": [
+    "strike"
+   ]
+  },
+  {
+   "q": "drowned",
+   "terms": [
+    "drown"
+   ],
+   "pages": [
+    "noaa-rip-current-safety",
+    "nws-rip-current-faqs"
+   ],
+   "unknown": []
+  }
+ ]
+}
