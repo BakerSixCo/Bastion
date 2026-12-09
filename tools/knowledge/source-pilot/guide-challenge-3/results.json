@@ -1,0 +1,486 @@
+{
+ "label": "tested on the PC",
+ "plan": "docs/chatgpt-tasks/guide-challenge-3-plan.md",
+ "freeze": {
+  "file": "guide-challenge-3-freeze.json",
+  "sha256": "507e94a75384b7d6042afc4959f614a8a63e364ad15b597d50ed42de27740077"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-3.jsonl",
+  "sha256": "a334f75f3be1b9e091be846346a5d98e75b5af6da7b5d60c1ec8b7d656b6d85d"
+ },
+ "primary": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate",
+ "challenge": {
+  "revised": {
+   "uncovered": {
+    "units": 218,
+    "passed": 197,
+    "byShape": {
+     "keyword": [
+      209,
+      218
+     ],
+     "question": [
+      209,
+      218
+     ],
+     "spoken": [
+      211,
+      218
+     ]
+    },
+    "misspelled": [
+     207,
+     218
+    ],
+    "notHonest": 21,
+    "upperBound": 0.1358,
+    "bar": false,
+    "nothingListed": 138,
+    "nothingListedUpperBound": 0.4241
+   },
+   "lay": {
+    "units": 139,
+    "passed": 129,
+    "byShape": {
+     "keyword": [
+      132,
+      139
+     ],
+     "question": [
+      135,
+      139
+     ],
+     "spoken": [
+      136,
+      139
+     ]
+    },
+    "misspelled": [
+     133,
+     139
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 60,
+    "passed": 58,
+    "byShape": {
+     "keyword": [
+      58,
+      60
+     ],
+     "question": [
+      60,
+      60
+     ],
+     "spoken": [
+      60,
+      60
+     ]
+    },
+    "misspelled": [
+     57,
+     60
+    ],
+    "bar": true
+   },
+   "allBars": false
+  },
+  "hybrid": {
+   "uncovered": {
+    "units": 218,
+    "passed": 214,
+    "byShape": {
+     "keyword": [
+      215,
+      218
+     ],
+     "question": [
+      218,
+      218
+     ],
+     "spoken": [
+      217,
+      218
+     ]
+    },
+    "misspelled": [
+     211,
+     218
+    ],
+    "notHonest": 4,
+    "upperBound": 0.0415,
+    "bar": true,
+    "nothingListed": 138,
+    "nothingListedUpperBound": 0.4241
+   },
+   "lay": {
+    "units": 139,
+    "passed": 123,
+    "byShape": {
+     "keyword": [
+      129,
+      139
+     ],
+     "question": [
+      133,
+      139
+     ],
+     "spoken": [
+      131,
+      139
+     ]
+    },
+    "misspelled": [
+     124,
+     139
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 60,
+    "passed": 57,
+    "byShape": {
+     "keyword": [
+      58,
+      60
+     ],
+     "question": [
+      59,
+      60
+     ],
+     "spoken": [
+      60,
+      60
+     ]
+    },
+    "misspelled": [
+     57,
+     60
+    ],
+    "bar": true
+   },
+   "allBars": true
+  },
+  "tags": {
+   "uncovered": {
+    "units": 218,
+    "passed": 184,
+    "byShape": {
+     "keyword": [
+      201,
+      218
+     ],
+     "question": [
+      204,
+      218
+     ],
+     "spoken": [
+      196,
+      218
+     ]
+    },
+    "misspelled": [
+     197,
+     218
+    ],
+    "notHonest": 34,
+    "upperBound": 0.2022,
+    "bar": false,
+    "nothingListed": 96,
+    "nothingListedUpperBound": 0.6164
+   },
+   "lay": {
+    "units": 139,
+    "passed": 134,
+    "byShape": {
+     "keyword": [
+      135,
+      139
+     ],
+     "question": [
+      137,
+      139
+     ],
+     "spoken": [
+      138,
+      139
+     ]
+    },
+    "misspelled": [
+     135,
+     139
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 60,
+    "passed": 56,
+    "byShape": {
+     "keyword": [
+      56,
+      60
+     ],
+     "question": [
+      59,
+      60
+     ],
+     "spoken": [
+      59,
+      60
+     ]
+    },
+    "misspelled": [
+     55,
+     60
+    ],
+    "bar": true
+   },
+   "allBars": false
+  },
+  "phone": {
+   "uncovered": {
+    "units": 218,
+    "passed": 214,
+    "byShape": {
+     "keyword": [
+      215,
+      218
+     ],
+     "question": [
+      218,
+      218
+     ],
+     "spoken": [
+      216,
+      218
+     ]
+    },
+    "misspelled": [
+     205,
+     218
+    ],
+    "notHonest": 4,
+    "upperBound": 0.0415,
+    "bar": true,
+    "nothingListed": 1,
+    "nothingListedUpperBound": 0.9998
+   },
+   "lay": {
+    "units": 139,
+    "passed": 117,
+    "byShape": {
+     "keyword": [
+      124,
+      139
+     ],
+     "question": [
+      128,
+      139
+     ],
+     "spoken": [
+      126,
+      139
+     ]
+    },
+    "misspelled": [
+     116,
+     139
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 60,
+    "passed": 57,
+    "byShape": {
+     "keyword": [
+      58,
+      60
+     ],
+     "question": [
+      59,
+      60
+     ],
+     "spoken": [
+      60,
+      60
+     ]
+    },
+    "misspelled": [
+     52,
+     60
+    ],
+    "bar": true
+   },
+   "allBars": true
+  }
+ },
+ "decision": {
+  "lay": {
+   "revised": 129,
+   "hybrid": 123,
+   "better": 6,
+   "worse": 0,
+   "p": 0.015625
+  },
+  "uncoveredHonest": {
+   "revised": 197,
+   "hybrid": 214
+  },
+  "nothingListed": {
+   "revised": 138,
+   "hybrid": 138
+  },
+  "detail": {
+   "revised": 58,
+   "hybrid": 57
+  },
+  "rules": {
+   "layMoreAndMcNemar": true,
+   "uncoveredHonestAtLeast": false,
+   "nothingListedAtLeast": true,
+   "detailAtLeastMinus2": true
+  },
+  "primaryWins": false,
+  "outcome": "rule 2: the phone keeps the hybrid"
+ },
+ "reported": {
+  "revised": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      197,
+      218
+     ],
+     "uncoveredNothingListed": [
+      138,
+      218
+     ]
+    },
+    "qwen2.5-14b": {
+     "lay": [
+      129,
+      139
+     ],
+     "detail": [
+      58,
+      60
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     197,
+     218
+    ],
+    "nothingListed": [
+     138,
+     218
+    ]
+   }
+  },
+  "hybrid": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      214,
+      218
+     ],
+     "uncoveredNothingListed": [
+      138,
+      218
+     ]
+    },
+    "qwen2.5-14b": {
+     "lay": [
+      123,
+      139
+     ],
+     "detail": [
+      57,
+      60
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     214,
+     218
+    ],
+    "nothingListed": [
+     138,
+     218
+    ]
+   }
+  },
+  "tags": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      184,
+      218
+     ],
+     "uncoveredNothingListed": [
+      96,
+      218
+     ]
+    },
+    "qwen2.5-14b": {
+     "lay": [
+      134,
+      139
+     ],
+     "detail": [
+      56,
+      60
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     184,
+     218
+    ],
+    "nothingListed": [
+     96,
+     218
+    ]
+   }
+  },
+  "phone": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      214,
+      218
+     ],
+     "uncoveredNothingListed": [
+      1,
+      218
+     ]
+    },
+    "qwen2.5-14b": {
+     "lay": [
+      117,
+      139
+     ],
+     "detail": [
+      57,
+      60
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     214,
+     218
+    ],
+    "nothingListed": [
+     1,
+     218
+    ]
+   }
+  }
+ }
+}
