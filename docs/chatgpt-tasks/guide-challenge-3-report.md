@@ -85,6 +85,17 @@ Reported, no bar:
 - **The tags alone still find the most right pages** (134 of 139) and list the most pages for uncovered topics (96
   quiet against 138).
 
+## Post hoc check (Claude, 12-09, after the opening; changes no decision)
+
+- **Checked on set 3 itself, uncovered part only, counts only, with the frozen code.** The revised candidate was judged
+  with its own stemmer (`guide_v2.terms_of`, the Snowball stems its unknown words are written in). It scored 214 of
+  218 honest, the same as the hybrid (bound 4.15%), with nothing listed still 138. So the whole 197 vs 214 gap was the
+  harness.
+- **This is post hoc on a spent set.** Rule 2 stands as applied.
+- **Fixed:** `guide_honest.honest` no longer has a default stemmer. A filter that does not name its `terms_of` is
+  refused. Every candidate names one (`guide_tags.snowball`, `guide_test.Filter`). The fix is checked by
+  `test_honest.py`.
+
 ## Next
 
 - **Release:** no change. The hybrid stays the Guides search (rule 2).

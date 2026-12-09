@@ -31,8 +31,13 @@ def topic_named(question, unknown, terms, terms_of=matcher.terms_of):
 
 
 def honest(f, question, terms):
+    """Every filter carries `terms_of`, the stemmer its unknown words are written in. There is no default: judging
+    Snowball stems with matcher's stemmer marked words the screen names as in no guide as not named (guide-challenge-3:
+    revised scored 197 of 218 judged so, 214 with its own stemmer; the hybrid 214)."""
+    terms_of = getattr(f, "terms_of", None)
+    if terms_of is None:
+        raise TypeError(f"{f!r} carries no terms_of: the stemmer its unknown words use must be named")
     listed, unknown = f(question)
-    terms_of = getattr(f, "terms_of", matcher.terms_of)
     return (not listed) or topic_named(question, unknown, terms, terms_of), bool(listed)
 
 

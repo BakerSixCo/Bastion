@@ -415,8 +415,17 @@ with Meshtastic and ATAK").
       - **3/3 on the method.** Decide listing and order separately. The warning words come only from the official pages.
         Any new threshold is set by risk control on held-out writers.
       - **guide-challenge-3 tests "revised" as planned.** On dev it is 54 lines better than the hybrid and 0 worse.
+      - **guide-challenge-3 (opened 12-09, tested on the PC; `docs/chatgpt-tasks/guide-challenge-3-report.md`).**
+        - Revised found the right page for more lay situations: 129 vs 123 of 139 (6 better, 0 worse, p = 0.016).
+        - Nothing listed was tied at 138 vs 138 of 218, and detail was 58 vs 57 of 60.
+        - It failed on uncovered honest: 197 vs 214. So by rule 2 the phone keeps the hybrid.
+        - The gap was a scoring bug. The judge read revised's Snowball stems with another stemmer. Post hoc, judged with
+          its own stemmer, revised scores 214. The judge now refuses a search that does not name its stemmer
+          (`test_honest.py`).
+      - **Next: guide-challenge-4 re-tests revised** with the fixed judge on a fresh sealed set (same writers, same
+        rules).
       - **Then a second door, for questions the hybrid leaves empty (2/3).** It must pass its own sealed set
-        (guide-challenge-4).
+        (guide-challenge-5).
 22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there
     will be no asking people questions you will do it all. Period. This is you working and me telling you what to do
     unless I want trinity assistance.").

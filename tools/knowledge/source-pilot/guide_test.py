@@ -49,6 +49,7 @@ class Filter:
 
     def __init__(self, pages, mode):
         self.pages, self.mode = pages, mode
+        self.terms_of = matcher.terms_of          # the stemmer of the unknown words it returns (guide_honest.honest)
         df = collections.Counter(w for p in pages for w in p["words"])
         self.df = df
         n = len(pages)

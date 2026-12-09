@@ -207,7 +207,7 @@ class Search:
                            if x["all"][i] >= high and self.ids[i] not in listed]
             unknown = sorted(t for t in terms if df[t] == 0)
             return listed[:gt.LIMIT], unknown
-        return f
+        return snowball(f)
 
     def gated(self, low=0.62, high=0.73, common=0.2, min_score=0.0, margin=None, tau=None, fuse=None):
         """The owner's tag ranking, listed only where meaning agrees: a page with a tag-word match (score above
@@ -235,7 +235,7 @@ class Search:
                 order = sorted(keep, key=lambda i: (-(1 / (fuse + by_tag[i]) + 1 / (fuse + by_meaning[i])), i))
             unknown = sorted(t for t in terms if df[t] == 0)
             return [self.ids[i] for i in order][:gt.LIMIT], unknown
-        return f
+        return snowball(f)
 
     def whole(self, high=0.73, low=0.62):
         def f(question):
@@ -244,7 +244,7 @@ class Search:
             listed = [self.ids[i] for i in order
                       if x["all"][i] >= high or (self.ids[i] in x["rare"] and x["all"][i] >= low)][:gt.LIMIT]
             return listed, x["unknown"]
-        return f
+        return snowball(f)
 
     def half(self):
         """Round the stored vectors to float16, as the phone's asset stores them."""
@@ -258,7 +258,7 @@ class Search:
         return self.gated(**FINAL)
 
     def shipped(self):
-        return lambda question: self.hybrid(question)
+        return snowball(lambda question: self.hybrid(question))
 
     def revised(self, order="tags"):
         """After guide-challenge-2 (12-09): the tags rank, the names-only hybrid's threshold lists. Nothing is listed
@@ -284,7 +284,14 @@ class Search:
                     score[p] += 1 / (5 + r)
             first = {p: i for i, p in enumerate(ranked + [p for p in listed if p not in ranked])}
             return sorted(score, key=lambda p: (-score[p], first[p]))[:gt.LIMIT], unknown
-        return f
+        return snowball(f)
+
+
+def snowball(f):
+    """Name the stemmer of f's unknown words (Snowball, guide_v2.terms_of) for guide_honest.honest, which has no default
+    since guide-challenge-3. owner() returns raw keywords and names none, so judging it fails loudly."""
+    f.terms_of = guide_v2.terms_of
+    return f
 
 
 def candidate():

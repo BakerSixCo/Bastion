@@ -125,6 +125,11 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     (nothing listed 102 vs 142 of 222; honest 195 vs 222) and 57 vs 61 of 67 details. By the pre-registered rule the
     app is back on the hybrid (JVM tests and lint pass). Next: tags rank, the hybrid's threshold decides whether
     anything is listed; measured on the unsealed sets, then a fresh sealed set (guide-challenge-3).
+  - guide-challenge-3 (tested on the PC, 12-09; `docs/chatgpt-tasks/guide-challenge-3-report.md`): revised found more
+    right pages (lay 129 vs 123 of 139, p = 0.016), was tied on nothing listed (138 vs 138 of 218) and on detail (58 vs
+    57 of 60), but was scored 197 vs 214 honest, so the app keeps the hybrid. The gap was a stemmer bug in the PC judge;
+    post hoc, revised scores 214. The judge is fixed (`test_honest.py`). Next: guide-challenge-4 re-tests revised on a
+    fresh sealed set.
   - 966 tags and 487 situations for the 57 pages (Claude, from each page's text; every snippet verbatim, checked by
     code), 199 hidden "not covered" entries, ranking frozen as `guide_tags.FINAL` (`tools/knowledge/guide-tags/`).
   - PC, tuned on a Gemini dev set (optimistic): right page in the first 5 for 295 of 342 everyday situations (names-only
