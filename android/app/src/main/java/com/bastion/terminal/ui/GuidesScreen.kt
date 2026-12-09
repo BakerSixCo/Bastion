@@ -73,6 +73,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.ai.AskSession
 import com.bastion.terminal.guide.GuideFilter
+import com.bastion.terminal.guide.GuideMeaning
 import com.bastion.terminal.guide.GuidePage
 import com.bastion.terminal.guide.GuideRow
 import com.bastion.terminal.guide.GuideStore
@@ -82,6 +83,9 @@ import com.bastion.terminal.guide.Guides
 import com.bastion.terminal.speech.PushToTalk
 import com.bastion.terminal.speech.SpeechText
 import java.time.LocalDate
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 
 /** What the Guides screen shows while it reads its pages. */
 private sealed interface GuideLoad {
@@ -243,7 +247,20 @@ private fun GuideBrowse(
         heard = h.text
         ptt.consumed()
     }
-    val result = remember(guides, query) { if (query.isBlank()) null else guides.filter.filter(query) }
+    // Meaning search (guide-challenge-1's hybrid) when its model is on the phone and its vectors match these pages;
+    // word search otherwise, and the screen says which.
+    val meaningState by GuideMeaning.state.collectAsState()
+    LaunchedEffect(Unit) { GuideMeaning.prepare(ctx) }
+    val meaning = (meaningState as? GuideMeaning.State.Ready)?.meaning
+    val hybrid = guides.hybrid
+    var result by remember { mutableStateOf<GuideFilter.Result?>(null) }
+    LaunchedEffect(guides, query, meaning, hybrid) {
+        if (query.isBlank()) { result = null; return@LaunchedEffect }
+        if (meaning == null || hybrid == null) { result = guides.filter.filter(query); return@LaunchedEffect }
+        delay(MEANING_PAUSE_MS)        // typing: embed once the words stop changing
+        result = withContext(Dispatchers.Default) { runCatching { hybrid.filter(query, meaning.queryVector(query)) }.getOrNull() }
+            ?: guides.filter.filter(query)
+    }
     // A new filter shows its list from the top; coming back from a page keeps the place.
     val list = rememberLazyListState()
     var shownQuery by rememberSaveable { mutableStateOf(query) }
@@ -285,13 +302,17 @@ private fun GuideBrowse(
         }
         Text(GuideText.HINT, Modifier.padding(top = 4.dp), style = MaterialTheme.typography.bodySmall, color = dim)
         GuideVoiceLine(talk, heard?.takeIf { it == query }, micRefused)
+        GuideText.searchMode(meaningState, guides.hybridRefused)?.let {
+            Text(it, Modifier.padding(top = 2.dp), style = MaterialTheme.typography.bodySmall, color = dim)
+        }
         LazyColumn(
             Modifier.weight(1f).fillMaxWidth(),
             state = list,
             contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp),
         ) {
-            if (result == null) topicIndex(guides, onTopic, onLibrary)
-            else results(guides, result, onResult, onShowAll = { onQuery(""); heard = null }, onLibrary = onLibrary)
+            val shown = result
+            if (shown == null) topicIndex(guides, onTopic, onLibrary)
+            else results(guides, shown, onResult, onShowAll = { onQuery(""); heard = null }, onLibrary = onLibrary)
         }
     }
 }
@@ -352,13 +373,25 @@ private fun LazyListScope.results(
         }
         return
     }
-    item { ListHeading(if (result.unknownWords.isEmpty()) GuideText.RESULTS else GuideText.RESULTS_PARTIAL) }
+    item {
+        ListHeading(
+            when {
+                result.hits.any { it.words.isEmpty() } -> GuideText.RESULTS_MEANING
+                result.unknownWords.isEmpty() -> GuideText.RESULTS
+                else -> GuideText.RESULTS_PARTIAL
+            },
+        )
+    }
     items(result.hits, key = { it.id }) { hit ->
         val page = guides.byId.getValue(hit.id)
         Card(onClick = { onResult(hit) }, modifier = Modifier.fillMaxWidth().padding(bottom = 10.dp)) {
             Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(page.title, style = MaterialTheme.typography.titleMedium)
-                Text(GuideText.wordsFound(page, hit.words), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(
+                    if (hit.words.isEmpty()) GuideText.meaningFound(page) else GuideText.wordsFound(page, hit.words),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
     }
@@ -641,3 +674,6 @@ private fun LibrarySearch(
         AskScreen(Modifier.weight(1f), onOpen = onOpen, onOpenZim = onOpenZim)
     }
 }
+
+/** How long typing must pause before the question is embedded (meaning search). */
+private const val MEANING_PAUSE_MS = 250L

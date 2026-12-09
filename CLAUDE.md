@@ -20,7 +20,12 @@ the 2–4 GB chat model had no measured safe role, so release builds never impor
 spoken words only find topic names and headings, never an answer. The user's own documents and ZIMs are found by
 library search, shown verbatim. No AI writes answers from either. On-phone AI is
 speech in/out; meaning-based ranking (an embedding model) only if it beats plain search on the PC without more near
-misses.
+misses. It did (guide-challenge-1, 12-08): Guides rank page names (never page text) with EmbeddingGemma 2 (Apache-2.0)
+on LiteRT-LM, CPU (`guide/GuideHybrid`; `guide/GuideMeaning` is the only file that creates an embedding engine,
+`ChatModelGateTest`). The model is a managed asset like the speech model (`Android/media/com.bastion.terminal/embedding/`,
+copied by `provision.ps1`, SHA-256 checked, never downloaded); without it Guides use word search and say so. Page
+vectors are built on the PC (`tools/knowledge/source-pilot/guide_hybrid_build.py`); the phone must list exactly what the
+PC lists (`GuideHybridTest` on the JVM, `GuideMeaningParityTest` on a device).
 
 **Out of scope:** home automation (no Home Assistant, no home server, no
 home-control agent), cloud AI fallback in field mode, custom ROMs/rooting

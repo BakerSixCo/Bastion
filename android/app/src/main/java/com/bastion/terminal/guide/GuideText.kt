@@ -17,6 +17,9 @@ object GuideText {
     const val RESULTS = "Pages with these words"
     /** The results heading when some typed words are in no guide: the pages hold only the others (guide-challenge-1). */
     const val RESULTS_PARTIAL = "Pages with only your other words"
+
+    /** Some page is listed by meaning alone (no typed word in its names). */
+    const val RESULTS_MEANING = "Pages with your words or close in meaning"
     const val NO_MATCH = "No matching guide. Individual questions are not covered."
     const val SHOW_ALL = "Show all topics"
     const val SEARCH_LIBRARY = "Search the library"
@@ -40,6 +43,18 @@ object GuideText {
     fun wordsFound(page: GuidePage, words: List<String>): String = "${page.publisher} · words found: ${words.joinToString(", ")}"
 
     fun unknown(words: List<String>): String = "Words not in any guide: ${words.joinToString(", ")}"
+
+    /** A page listed by meaning alone (no typed word is in its names). */
+    fun meaningFound(page: GuidePage): String = "${page.publisher} · close in meaning to your words"
+
+    /** Which search the screen is using, when it is not the full one; null when meaning search is on. */
+    fun searchMode(state: GuideMeaning.State, refused: String?): String? = when {
+        refused != null -> "Word search only: meaning search is off ($refused)."
+        state is GuideMeaning.State.Missing -> "Word search only: the meaning model is not on this phone."
+        state is GuideMeaning.State.Preparing -> "Preparing meaning search…"
+        state is GuideMeaning.State.Failed -> "Word search only: the meaning model could not start (${state.reason})."
+        else -> null
+    }
 
     /** A page's date in a topic's list: the publisher's review date, else its edition; ISO dates written out. */
     fun listDate(page: GuidePage): String? {

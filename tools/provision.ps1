@@ -27,7 +27,9 @@ param(
     [switch]$Sd,
     # Debug/eval phones only: also copy the .litertlm chat model that suits the phone's memory. Release builds
     # never use one (owner 2026-12-07); phone-check.ps1 takes the same switch.
-    [switch]$WithChatModel
+    [switch]$WithChatModel,
+    # The Guides meaning model (EmbeddingGemma 2, Apache-2.0; guide-challenge-1): the measured file, by SHA-256.
+    [string]$MeaningModel = (Join-Path $HOME '.cache\bastion-models\embeddinggemma-2-740m\embeddinggemma-2-740m.litertlm')
 )
 $ErrorActionPreference = 'Stop'
 $adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
@@ -133,6 +135,21 @@ if (Test-Path $speech) {
         A shell mkdir -p "/sdcard/Android/media/$pkg/speech" | Out-Null
         A push $m.FullName "/sdcard/Android/media/$pkg/speech/" | Select-Object -Last 1
     }
+}
+
+# Guides meaning search (guide-challenge-1 hybrid): the measured EmbeddingGemma 2 file -> BASTION's embedding folder.
+# Opened in place by path, never imported or downloaded by the app; without it Guides use word search and say so.
+$meaningSha = 'e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c'
+if (Test-Path $MeaningModel) {
+    if ((Get-FileHash -Algorithm SHA256 $MeaningModel).Hash.ToLower() -ne $meaningSha) {
+        Write-Warning "Meaning model at $MeaningModel is not the measured file (SHA-256) - not copied."
+    } else {
+        Write-Host "Meaning model: $(Split-Path $MeaningModel -Leaf)"
+        A shell mkdir -p "/sdcard/Android/media/$pkg/embedding" | Out-Null
+        A push $MeaningModel "/sdcard/Android/media/$pkg/embedding/" | Select-Object -Last 1
+    }
+} else {
+    Write-Host "No meaning model at $MeaningModel - Guides will use word search only."
 }
 
 # Files pushed over adb are not in Android's media index until it rescans, so the file picker

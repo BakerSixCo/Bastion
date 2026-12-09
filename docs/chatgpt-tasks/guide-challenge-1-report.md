@@ -57,10 +57,29 @@ The misspelled shape is reported only:
 - **The holdout (publisher-style questions and Gemini paraphrases) passes easily for all three.** Lay recall measured
   on paraphrases overstates real lay use. The challenge set's situations are the harder, truer test.
 
+## Phone parity (trinity step 4, 12-08)
+
+The rule was written into the golden file before any phone ran: every case lists the PC's pages in the PC's order (a
+case may differ only where a page's PC score is within 0.005 of a floor, at most 1% of cases), and the phone's question
+vectors have cosine at least 0.999 with the PC's.
+
+- Golden: 578 cases (tuning questions, paraphrases, the Guides filter extras and the pilot; no sealed question), built
+  by `tools/knowledge/source-pilot/guide_hybrid_build.py` from the frozen `guide_hybrid.py` (its pinned hash is
+  unchanged). Page vectors: 867 names of 57 pages, `assets/knowledge/guides-vectors.bin` (2.6 MB).
+- JVM (`GuideHybridTest`): the Snowball word part gives the PC's rare-word pages and unknown words for all 578 cases;
+  with the PC's question vectors the phone lists the PC's pages in order, scores within 1e-5.
+- Device (`GuideMeaningParityTest`, **tested on emulator**, x86_64, CPU): **578 of 578 identical, worst cosine
+  1.000000**. Engine opens in 16 s; median 320 ms per question, 90th percentile 470 ms.
+- The Guides screen uses the hybrid once the model is ready (about 30 s the first time, including the one-time SHA-256
+  check), and word search before that or without the model, with a line saying which. On the emulator, "snake bite"
+  listed the PC's pages in the PC's order; "my buddy got bit by a rattler" listed nothing on both (the known lay gap:
+  "bit" and "rattler" are in no page name, and the best meaning score, 0.693, is under the 0.73 floor).
+- Not yet tested on a physical phone (S24+ timing and memory).
+
 ## Next
 
-- Build the hybrid on the phone and check parity with the PC: the same model file and runtime (LiteRT-LM 0.19.1 is
-  already in the app). It ships when parity passes.
+- Time and memory on the S24+ when the owner next provisions it (`provision.ps1` now copies the model;
+  `phone-check.ps1` checks it).
 - Lay situations need a new lever, measured on fresh sealed data. Candidates:
   - official plain-language names per topic, such as MedlinePlus "also called" names (guide-entry-1 found few lay
     phrasings there);

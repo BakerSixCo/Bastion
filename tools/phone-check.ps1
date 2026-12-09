@@ -155,6 +155,10 @@ Info 'Kiosk (lock task)' $(if ($lockTask.Trim() -eq 'LOCKED') { 'LOCKED: instrum
 $speechModel = (A shell 'ls /sdcard/Android/media/com.bastion.terminal/speech/*/am/final.mdl 2>/dev/null') -match 'final\.mdl'
 Check 'Speech model' $speechModel 'push-to-talk model in BASTION''s speech folder (provision.ps1 copies kit\speech)'
 
+# Guides meaning search needs the measured EmbeddingGemma 2 file (guide-challenge-1); the app checks its SHA-256 itself.
+$meaningSize = (A shell 'stat -c %s /sdcard/Android/media/com.bastion.terminal/embedding/embeddinggemma-2-740m.litertlm 2>/dev/null')
+Check 'Meaning model' ("$meaningSize".Trim() -eq '484622336') 'EmbeddingGemma 2 in BASTION''s embedding folder (provision.ps1 copies it)'
+
 $df = (A shell df -h /data) -split "`n" | Select-Object -Last 1
 Info 'Storage' ($df -replace '\s+', ' ')
 

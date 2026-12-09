@@ -45,6 +45,20 @@ class ChatModelGateTest {
         assertEquals(listOf("ai/LocalAi.kt"), creators)
     }
 
+    /**
+     * The Guides meaning hybrid's embedding model (EmbeddingGemma 2) is not a chat model: it is created in one file,
+     * which never makes a chat engine, a conversation or the chat-model runtime.
+     */
+    @Test
+    fun onlyGuideMeaningCreatesAnEmbeddingEngineAndNoChatModel() {
+        val creators = mainFiles().filter { "EmbeddingEngine(" in code(it.readText()) }.map(::rel).toList()
+        assertEquals(listOf("guide/GuideMeaning.kt"), creators)
+        val text = code(read("guide/GuideMeaning.kt"))
+        for (chat in listOf("""\bEngine\(""", """\bEngineConfig\(""", "Conversation", "LiteRtLmModel", "LocalAi", "Session")) {
+            assertFalse("GuideMeaning must not use $chat", Regex(chat).containsMatchIn(text))
+        }
+    }
+
     @Test
     fun everyDoorInLocalAiChecksThePolicyFirst() {
         val lines = read("ai/LocalAi.kt").lines()

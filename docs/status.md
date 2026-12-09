@@ -119,6 +119,11 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     page.
   - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
     next device-owner test.
+- **Guides meaning search on the phone (12-08; parity tested on emulator).** The frozen hybrid (Snowball words +
+  EmbeddingGemma 2 over page names) now runs in the app: `guide/GuideHybrid`, `guide/GuideMeaning`. Phone vs PC: 578 of
+  578 golden cases identical, question vectors cosine 1.000000 (`GuideMeaningParityTest`, emulator; median 320 ms per
+  question). Without the model, word search, said on screen. `provision.ps1` copies the model; `phone-check.ps1` checks
+  it. Not yet run on the S24+.
 - **Sealed Guides test opened once (guide-challenge-1 + holdout, 12-08; PC; `docs/chatgpt-tasks/guide-challenge-1-report.md`).**
   - Three frozen candidates were scored: the phone's filter, words (Snowball stemmer), and hybrid (words +
     EmbeddingGemma 2 on LiteRT-LM 0.19.1).
