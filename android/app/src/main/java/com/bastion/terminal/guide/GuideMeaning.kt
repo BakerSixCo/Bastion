@@ -17,7 +17,7 @@ import java.io.File
 import java.security.MessageDigest
 
 /**
- * The question side of the Guides meaning hybrid ([GuideHybrid]): EmbeddingGemma 2 (Google, Apache-2.0) turns the
+ * The question side of the Guides tag search ([GuideTags]): EmbeddingGemma 2 (Google, Apache-2.0) turns the
  * typed or spoken words into one vector, on the phone, through LiteRT-LM 0.19.1, the app's runtime, on the CPU (as
  * the PC measurement did). It is an embedding model, not a chat model: it writes no text, and nothing it computes is
  * shown except the order of page names. This is the only file that creates an embedding engine
@@ -31,7 +31,7 @@ class GuideMeaning private constructor(private val engine: EmbeddingEngine) {
     /** The question's unit vector, with EmbeddingGemma's query prompt. One question at a time. */
     @Synchronized
     fun queryVector(question: String): FloatArray =
-        engine.computeEmbedding(listOf(InputData.Text(GuideHybrid.QUERY + question)), EmbeddingOptions(normalize = true)).embedding
+        engine.computeEmbedding(listOf(InputData.Text(GuideTags.QUERY + question)), EmbeddingOptions(normalize = true)).embedding
 
     sealed interface State {
         /** Not looked for yet. */

@@ -119,7 +119,17 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     page.
   - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
     next device-owner test.
-- **Guides meaning search on the phone (12-08; parity tested on emulator).** The frozen hybrid (Snowball words +
+- **Guides tag search on the phone: the owner's tags design (12-09, decision 21; parity tested on emulator).**
+  - 966 tags and 487 situations for the 57 pages (Claude, from each page's text; every snippet verbatim, checked by
+    code), 199 hidden "not covered" entries, ranking frozen as `guide_tags.FINAL` (`tools/knowledge/guide-tags/`).
+  - PC, tuned on a Gemini dev set (optimistic): right page in the first 5 for 295 of 342 everyday situations (names-only
+    search 175); 86 of 120 uncovered left empty (81); older tuning sets unchanged.
+  - Emulator: 1,040 of 1,040 golden cases identical to the PC (`GuideMeaningParityTest`); median 177 ms to embed a
+    question plus 4 ms to rank; "grandma swallowed some meat and her lips are turning blue" lists Choking first (the
+    names-only search listed nothing).
+  - Not yet: GPT blind check of the tags (after the 12-10 reset), a sealed test with human-written situations, the
+    S24+, a release (R8) build.
+- **Guides meaning search on the phone (12-08; parity tested on emulator; replaced 12-09 by the tag search above).** The frozen hybrid (Snowball words +
   EmbeddingGemma 2 over page names) now runs in the app: `guide/GuideHybrid`, `guide/GuideMeaning`. Phone vs PC: 578 of
   578 golden cases identical, question vectors cosine 1.000000 (`GuideMeaningParityTest`, emulator; median 320 ms per
   question). Without the model, word search, said on screen. `provision.ps1` copies the model; `phone-check.ps1` checks

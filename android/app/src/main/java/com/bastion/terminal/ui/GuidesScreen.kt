@@ -123,8 +123,9 @@ private fun guideStep(code: String): GuideStep? {
 /**
  * Guides (owner 12-07 "Proceed", make-it-work trinity, guide-test-1): official first-aid and survival pages, word for
  * word, browsed like a shipped first-aid app's table of contents. Emergency tiles and the topic index open pages in at
- * most two taps; typing filters pages by topic names and headings only (`guide/GuideFilter`), and never answers a
- * question. No model anywhere. Copied from the approved prototype `tools/knowledge/source-pilot/guide_prototype.html`.
+ * most two taps; typing filters pages by topic names and headings (`guide/GuideFilter`), or, with the meaning model on
+ * the phone, by the owner's hidden tags and meaning (`guide/GuideTags`), and never answers a question. No chat model.
+ * Copied from the approved prototype `tools/knowledge/source-pilot/guide_prototype.html`.
  *
  * [library] shows the library passage search (AskScreen) in Guides' place, with Back; Home and Mesh open it when
  * they pass a query. Back returns to where the user was, page by page. [openTopic] (a tile on the EMERGENCY screen)
@@ -247,18 +248,18 @@ private fun GuideBrowse(
         heard = h.text
         ptt.consumed()
     }
-    // Meaning search (guide-challenge-1's hybrid) when its model is on the phone and its vectors match these pages;
-    // word search otherwise, and the screen says which.
+    // The tag search (the owner's tags design, decision 21) when its model is on the phone and its vectors match these
+    // pages; word search otherwise, and the screen says which.
     val meaningState by GuideMeaning.state.collectAsState()
     LaunchedEffect(Unit) { GuideMeaning.prepare(ctx) }
     val meaning = (meaningState as? GuideMeaning.State.Ready)?.meaning
-    val hybrid = guides.hybrid
+    val tags = guides.tags
     var result by remember { mutableStateOf<GuideFilter.Result?>(null) }
-    LaunchedEffect(guides, query, meaning, hybrid) {
+    LaunchedEffect(guides, query, meaning, tags) {
         if (query.isBlank()) { result = null; return@LaunchedEffect }
-        if (meaning == null || hybrid == null) { result = guides.filter.filter(query); return@LaunchedEffect }
+        if (meaning == null || tags == null) { result = guides.filter.filter(query); return@LaunchedEffect }
         delay(MEANING_PAUSE_MS)        // typing: embed once the words stop changing
-        result = withContext(Dispatchers.Default) { runCatching { hybrid.filter(query, meaning.queryVector(query)) }.getOrNull() }
+        result = withContext(Dispatchers.Default) { runCatching { tags.filter(query, meaning.queryVector(query)) }.getOrNull() }
             ?: guides.filter.filter(query)
     }
     // A new filter shows its list from the top; coming back from a page keeps the place.
@@ -300,9 +301,9 @@ private fun GuideBrowse(
                 )
             }
         }
-        Text(GuideText.HINT, Modifier.padding(top = 4.dp), style = MaterialTheme.typography.bodySmall, color = dim)
+        Text(if (meaning != null && tags != null) GuideText.HINT_TAGS else GuideText.HINT, Modifier.padding(top = 4.dp), style = MaterialTheme.typography.bodySmall, color = dim)
         GuideVoiceLine(talk, heard?.takeIf { it == query }, micRefused)
-        GuideText.searchMode(meaningState, guides.hybridRefused)?.let {
+        GuideText.searchMode(meaningState, guides.tagsRefused)?.let {
             Text(it, Modifier.padding(top = 2.dp), style = MaterialTheme.typography.bodySmall, color = dim)
         }
         LazyColumn(
@@ -376,7 +377,7 @@ private fun LazyListScope.results(
     item {
         ListHeading(
             when {
-                result.hits.any { it.words.isEmpty() } -> GuideText.RESULTS_MEANING
+                result.meaning -> GuideText.RESULTS_MEANING
                 result.unknownWords.isEmpty() -> GuideText.RESULTS
                 else -> GuideText.RESULTS_PARTIAL
             },
@@ -388,7 +389,11 @@ private fun LazyListScope.results(
             Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(page.title, style = MaterialTheme.typography.titleMedium)
                 Text(
-                    if (hit.words.isEmpty()) GuideText.meaningFound(page) else GuideText.wordsFound(page, hit.words),
+                    when {
+                        hit.words.isEmpty() -> GuideText.meaningFound(page)
+                        result.meaning -> GuideText.wordsMatched(page, hit.words)
+                        else -> GuideText.wordsFound(page, hit.words)
+                    },
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )

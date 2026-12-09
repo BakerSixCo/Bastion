@@ -61,17 +61,11 @@ class Guides(val pages: List<GuidePage>, val topics: List<GuideTopic>, val pinne
     val filter: GuideFilter by lazy { GuideFilter(pages.map { GuideFilter.Doc(it.id, it.filterWords()) }) }
 
     /**
-     * The meaning hybrid, set by [GuideStore.load] when the page-name vectors match these pages; null otherwise, with
-     * [hybridRefused] saying why. It still needs the model on the phone ([GuideMeaning]).
+     * The tag search (build-sheet decision 21), set by [GuideStore.load] when the search vectors match these pages; null
+     * otherwise, with [tagsRefused] saying why. It still needs the model on the phone ([GuideMeaning]).
      */
-    @Volatile var hybrid: GuideHybrid? = null
-    @Volatile var hybridRefused: String? = null
-
-    /** The meaning hybrid's word part (Snowball stemmer, guide_v2.py); not shown on its own. */
-    val snowballFilter: GuideFilter by lazy {
-        val s = GuideFilter.Stemmer.SNOWBALL
-        GuideFilter(pages.map { GuideFilter.Doc(it.id, it.filterWords(s)) }, stemmer = s)
-    }
+    @Volatile var tags: GuideTags? = null
+    @Volatile var tagsRefused: String? = null
 }
 
 /**
@@ -98,8 +92,8 @@ object GuideStore {
             }.mapCatching { parse(it) }.getOrNull()?.takeIf { it.pages.isNotEmpty() }?.also { g ->
                 runCatching {
                     val bytes = context.applicationContext.assets.open(GuideVectors.ASSET).use { it.readBytes() }
-                    GuideHybrid(g, GuideVectors.parse(bytes))
-                }.onSuccess { g.hybrid = it }.onFailure { g.hybridRefused = it.message ?: it.javaClass.simpleName }
+                    GuideTags(g, GuideVectors.parse(bytes))
+                }.onSuccess { g.tags = it }.onFailure { g.tagsRefused = it.message ?: it.javaClass.simpleName }
                 cached = g
             }
         }
