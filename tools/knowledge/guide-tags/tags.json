@@ -1,0 +1,6159 @@
+{
+ "about": "Hidden search tags per Guides page (build-sheet decision 21). Never shown. Each item's s is a verbatim snippet of the page.",
+ "pages": {
+  "cdc-animals-after-disaster": {
+   "tags": [
+    {
+     "t": "snake in house",
+     "s": "If you see a snake in your home, immediately call the animal control agency"
+    },
+    {
+     "t": "bitten in floodwater",
+     "s": "If you are walking in high water, you may feel a bite"
+    },
+    {
+     "t": "after hurricane",
+     "s": "After a disaster, such as a hurricane, rats, mice and other pests"
+    },
+    {
+     "t": "after flood",
+     "s": "Immediately following a hurricane, flooding occurs."
+    },
+    {
+     "t": "two puncture marks",
+     "s": "A pair of puncture marks at the wound"
+    },
+    {
+     "t": "fang marks",
+     "s": "A pair of puncture marks at the wound"
+    },
+    {
+     "t": "swelling around bite",
+     "s": "Redness and swelling around the bite"
+    },
+    {
+     "t": "numb tingling face",
+     "s": "Numbness or tingling around your face and/or limbs"
+    },
+    {
+     "t": "vision problems",
+     "s": "Disturbed vision • Increased salivation and sweating"
+    },
+    {
+     "t": "drooling",
+     "s": "Increased salivation and sweating"
+    },
+    {
+     "t": "rats in house",
+     "s": "rats, mice and other pests might get in your home or building"
+    },
+    {
+     "t": "rodent droppings",
+     "s": "Do not vacuum or sweep rodent urine, rodent droppings"
+    },
+    {
+     "t": "floodwater mosquitoes",
+     "s": "This results in very large populations of floodwater mosquitoes."
+    },
+    {
+     "t": "stray animals",
+     "s": "Avoid wild or stray animals. Call local authorities to handle animals."
+    },
+    {
+     "t": "dead animals",
+     "s": "Get rid of dead animals, according to guidelines from your local animal control authority"
+    },
+    {
+     "t": "abandoned house",
+     "s": "Damaged or abandoned homes and other buildings may be infested with rodents."
+    },
+    {
+     "t": "snake under debris",
+     "s": "those that may be hiding under debris or other objects"
+    },
+    {
+     "t": "snake swimming",
+     "s": "snakes that may be swimming in the water to get to higher ground"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a snake bit me while wading through flood water",
+     "s": "If you are walking in high water, you may feel a bite"
+    },
+    {
+     "t": "there's a snake in my house after the hurricane",
+     "s": "be cautious of snakes that may have sought shelter in your home"
+    },
+    {
+     "t": "felt something bite my leg in the floodwater, not sure what it was",
+     "s": "You may think it is another kind of bite or scratch."
+    },
+    {
+     "t": "two puncture marks on his leg and it's swelling",
+     "s": "A pair of puncture marks at the wound"
+    },
+    {
+     "t": "rats got into the house after the flood",
+     "s": "rats, mice and other pests might get in your home or building"
+    },
+    {
+     "t": "mouse droppings all over the house after the storm",
+     "s": "Do not vacuum or sweep rodent urine, rodent droppings"
+    },
+    {
+     "t": "going back into our flooded home, worried about snakes",
+     "s": "When you return to your home, be cautious of snakes"
+    },
+    {
+     "t": "swarms of mosquitoes after the hurricane flooding",
+     "s": "This results in very large populations of floodwater mosquitoes."
+    },
+    {
+     "t": "dead animals near the house after the flood",
+     "s": "Get rid of dead animals, according to guidelines from your local animal control authority"
+    }
+   ]
+  },
+  "cdc-carbon-monoxide-basics": {
+   "tags": [
+    {
+     "t": "generator indoors",
+     "s": "Never use a generator inside your home or garage"
+    },
+    {
+     "t": "generator in garage",
+     "s": "Never use a generator inside your home or garage"
+    },
+    {
+     "t": "car in garage",
+     "s": "Never run your car or truck inside a garage that is attached to a house"
+    },
+    {
+     "t": "charcoal indoors",
+     "s": "Never burn charcoal indoors. Burning charcoal"
+    },
+    {
+     "t": "camp stove inside",
+     "s": "Never use a portable gas camp stove indoors."
+    },
+    {
+     "t": "heater indoors",
+     "s": "Do not use portable flameless chemical heaters indoors."
+    },
+    {
+     "t": "headache and dizziness",
+     "s": "The most common symptoms of CO poisoning are headache, dizziness, weakness"
+    },
+    {
+     "t": "feels like flu",
+     "s": "CO symptoms are often described as"
+    },
+    {
+     "t": "passed out",
+     "s": "it can make you pass out or kill you"
+    },
+    {
+     "t": "odorless gas",
+     "s": "an odorless, colorless gas that kills without warning"
+    },
+    {
+     "t": "exhaust fumes",
+     "s": "A small leak in the exhaust system can lead to a buildup of CO"
+    },
+    {
+     "t": "exhaust in car",
+     "s": "CO from the exhaust will be pulled into the car or SUV."
+    },
+    {
+     "t": "co detector",
+     "s": "Install battery-operated or battery back-up CO detectors near every sleeping area"
+    },
+    {
+     "t": "co alarm",
+     "s": "in addition to sounding an alarm"
+    },
+    {
+     "t": "gas furnace",
+     "s": "Many household items including gas- and oil-burning furnaces, portable generators"
+    },
+    {
+     "t": "gas oven heating",
+     "s": "Never heat your house with a gas oven."
+    },
+    {
+     "t": "blocked chimney",
+     "s": "Chimneys can be blocked by debris, which can cause CO to build up"
+    },
+    {
+     "t": "fumes in cabin",
+     "s": "cause CO to build up inside your home or cabin."
+    }
+   ],
+   "situations": [
+    {
+     "t": "running the generator in the garage and everyone has a headache",
+     "s": "Never use a generator inside your home or garage"
+    },
+    {
+     "t": "we used the camp stove inside and now feel dizzy",
+     "s": "Never use a portable gas camp stove indoors."
+    },
+    {
+     "t": "whole family feels like they have the flu since the heater came on",
+     "s": "CO symptoms are often described as"
+    },
+    {
+     "t": "burned charcoal inside the cabin to stay warm and now feel sick",
+     "s": "Never burn charcoal indoors. Burning charcoal"
+    },
+    {
+     "t": "he was running the truck in the garage and passed out",
+     "s": "Never run your car or truck inside a garage that is attached to a house"
+    },
+    {
+     "t": "the carbon monoxide detector is going off",
+     "s": "in addition to sounding an alarm"
+    },
+    {
+     "t": "headache and confused after heating the house with the gas oven",
+     "s": "Never heat your house with a gas oven."
+    },
+    {
+     "t": "weird smell coming from our gas refrigerator",
+     "s": "An odor from your gas refrigerator can mean it could be leaking CO."
+    }
+   ]
+  },
+  "cdc-emergency-water-supply": {
+   "tags": [
+    {
+     "t": "how much water",
+     "s": "Store at least 1 gallon of water per person, per day for 3 days."
+    },
+    {
+     "t": "gallons per person",
+     "s": "Store at least 1 gallon of water per day for each person."
+    },
+    {
+     "t": "stockpile water",
+     "s": "Try to store a 2-week supply if possible."
+    },
+    {
+     "t": "water jugs",
+     "s": "it is best to use FDA-approved food-grade water storage containers."
+    },
+    {
+     "t": "water containers",
+     "s": "Use clean containers to collect and store your water."
+    },
+    {
+     "t": "bottled water",
+     "s": "Unopened, commercially bottled water is the safest and most reliable source"
+    },
+    {
+     "t": "old stored water",
+     "s": "replace the water every 6 months."
+    },
+    {
+     "t": "expired water",
+     "s": "Observe the expiration date for store-bought water."
+    },
+    {
+     "t": "no safe water",
+     "s": "safe drinking water may not be available."
+    },
+    {
+     "t": "household bleach",
+     "s": "Store a bottle of unscented liquid household chlorine bleach"
+    },
+    {
+     "t": "old chemical jug",
+     "s": "Do not use containers that were previously used to hold liquid or solid toxic chemicals"
+    },
+    {
+     "t": "water for pets",
+     "s": "Consider storing more water than this for pregnant women, people who are sick, pets"
+    },
+    {
+     "t": "dirty water jug",
+     "s": "follow these steps to clean and sanitize water storage containers:"
+    },
+    {
+     "t": "hot climate",
+     "s": "or if you live in a hot climate."
+    },
+    {
+     "t": "water in sunlight",
+     "s": "Keep containers away from direct sunlight."
+    },
+    {
+     "t": "water near gasoline",
+     "s": "Keep containers away from toxic substances, such as gasoline or pesticides."
+    }
+   ],
+   "situations": [
+    {
+     "t": "how much water should we store for a family of four",
+     "s": "Store at least 1 gallon of water per person, per day for 3 days."
+    },
+    {
+     "t": "can i reuse an old bleach jug to store drinking water",
+     "s": "Do not use containers that were previously used to hold liquid or solid toxic chemicals"
+    },
+    {
+     "t": "getting ready for a disaster and need to stock up on water",
+     "s": "Prepare for an emergency by creating and storing a 3-day supply of water"
+    },
+    {
+     "t": "is the water i stored last year still good to drink",
+     "s": "replace the water every 6 months."
+    },
+    {
+     "t": "tap water isn't safe and we have no bottled water",
+     "s": "If you do not have bottled water, you can make your water safe to drink"
+    },
+    {
+     "t": "what kind of container is best for storing drinking water",
+     "s": "it is best to use FDA-approved food-grade water storage containers."
+    },
+    {
+     "t": "how do i clean a water jug before filling it",
+     "s": "follow these steps to clean and sanitize water storage containers:"
+    },
+    {
+     "t": "where should i keep the water we stored",
+     "s": "Keep containers in a place with a cool temperature"
+    },
+    {
+     "t": "our bottled water is past its expiration date",
+     "s": "Observe the expiration date for store-bought water."
+    }
+   ]
+  },
+  "cdc-niosh-insects-scorpions": {
+   "tags": [
+    {
+     "t": "bee sting",
+     "s": "If a worker is stung by a bee, wasp, or hornet:"
+    },
+    {
+     "t": "wasp sting",
+     "s": "If a worker is stung by a bee, wasp, or hornet:"
+    },
+    {
+     "t": "hornet sting",
+     "s": "If a worker is stung by a bee, wasp, or hornet:"
+    },
+    {
+     "t": "stinger in skin",
+     "s": "Never squeeze the stinger or use tweezers."
+    },
+    {
+     "t": "bee swarm",
+     "s": "If you are attacked by several stinging insects at once"
+    },
+    {
+     "t": "fire ant bites",
+     "s": "If a worker is stung or bitten by fire ants:"
+    },
+    {
+     "t": "ant mound",
+     "s": "Do not disturb or stand on or near ant mounds."
+    },
+    {
+     "t": "white pustules",
+     "s": "develop into white, fluid-filled pustules within a day or two."
+    },
+    {
+     "t": "burning sting",
+     "s": "Their stings inject venom that can cause a burning sensation."
+    },
+    {
+     "t": "scorpion in shoe",
+     "s": "Shake out clothing or shoes before putting them on."
+    },
+    {
+     "t": "bark scorpion",
+     "s": "stings from a bark scorpion can be life-threatening."
+    },
+    {
+     "t": "pain when tapped",
+     "s": "extreme pain when the sting site is tapped with a finger"
+    },
+    {
+     "t": "thick tongue",
+     "s": "Thick tongue sensation and/or slurred speech"
+    },
+    {
+     "t": "slurred speech",
+     "s": "Thick tongue sensation and/or slurred speech"
+    },
+    {
+     "t": "muscle twitching",
+     "s": "Drooling • Muscle twitches • Abdominal pain and cramps"
+    },
+    {
+     "t": "eyes darting around",
+     "s": "Restlessness • Convulsions • Roving eyes • Staggering gait"
+    },
+    {
+     "t": "can't walk straight",
+     "s": "Restlessness • Convulsions • Roving eyes • Staggering gait"
+    },
+    {
+     "t": "allergic to stings",
+     "s": "Workers with a history of severe allergic reactions to insect bites or stings"
+    },
+    {
+     "t": "bee in car",
+     "s": "If a bee comes inside your vehicle, stop the car slowly"
+    },
+    {
+     "t": "wasp nest",
+     "s": "Nests and hives may be found in trees, under roof eaves"
+    }
+   ],
+   "situations": [
+    {
+     "t": "got stung by a bee and the stinger is still in",
+     "s": "Never squeeze the stinger or use tweezers."
+    },
+    {
+     "t": "stepped on a fire ant mound and my legs are covered in bites",
+     "s": "Do not disturb or stand on or near ant mounds."
+    },
+    {
+     "t": "white blisters where the fire ants bit me",
+     "s": "develop into white, fluid-filled pustules within a day or two."
+    },
+    {
+     "t": "scorpion stung my hand, it burns but is barely swollen",
+     "s": "Stinging or burning at the sting site (very little swelling or inflammation)"
+    },
+    {
+     "t": "stung by a scorpion and now twitching and drooling",
+     "s": "Symptoms of a scorpion sting may include:"
+    },
+    {
+     "t": "a swarm of wasps is chasing us",
+     "s": "If you are attacked by several stinging insects at once"
+    },
+    {
+     "t": "a scorpion was hiding in my boot",
+     "s": "Shake out clothing or shoes before putting them on."
+    },
+    {
+     "t": "a bee flew into the car while i was driving",
+     "s": "If a bee comes inside your vehicle, stop the car slowly"
+    },
+    {
+     "t": "allergic to bee stings and just got stung",
+     "s": "People who are allergic to venom may experience anaphylaxis"
+    },
+    {
+     "t": "slurred speech and chest pain after fire ant bites",
+     "s": "Take them to an emergency medical facility immediately if they have:"
+    }
+   ]
+  },
+  "cdc-niosh-venomous-snakes": {
+   "tags": [
+    {
+     "t": "rattler",
+     "s": "May use their rattles as a warning if they are feeling threatened."
+    },
+    {
+     "t": "rattlesnake bite",
+     "s": "Among people bitten by rattlesnakes"
+    },
+    {
+     "t": "copperhead",
+     "s": "after copperhead snake envenomation."
+    },
+    {
+     "t": "cottonmouth",
+     "s": "cottonmouths (also called water moccasins), and coral snakes."
+    },
+    {
+     "t": "water moccasin",
+     "s": "cottonmouths (also called water moccasins), and coral snakes."
+    },
+    {
+     "t": "coral snake",
+     "s": "cottonmouths (also called water moccasins), and coral snakes."
+    },
+    {
+     "t": "king snake",
+     "s": "Sometimes confused with nonvenomous king snakes, which have similar colored bands."
+    },
+    {
+     "t": "poisonous snake",
+     "s": "Venomous snakes found in the United States include rattlesnakes, copperheads"
+    },
+    {
+     "t": "fang marks",
+     "s": "Around the wound, you may experience: • Puncture marks"
+    },
+    {
+     "t": "swelling and bruising",
+     "s": "Bleeding, redness, swelling, bruising, or blistering"
+    },
+    {
+     "t": "metallic taste",
+     "s": "Metallic, mint, or rubber taste in the mouth"
+    },
+    {
+     "t": "dizzy after bite",
+     "s": "the snakebite can make you dizzy or pass out."
+    },
+    {
+     "t": "twitching after bite",
+     "s": "Numbness or tingling around face and/or limbs • Muscle twitching"
+    },
+    {
+     "t": "snake in grass",
+     "s": "Stay away from tall grass and piles of leaves when possible."
+    },
+    {
+     "t": "snake under rocks",
+     "s": "Avoid climbing on rocks or piles of wood where a snake may be hiding."
+    },
+    {
+     "t": "no warning rattle",
+     "s": "Do not always rattle before biting."
+    },
+    {
+     "t": "bitten at work",
+     "s": "Venomous snakes can pose a serious risk to outdoor workers."
+    },
+    {
+     "t": "hourglass bands",
+     "s": "Colored bands on their bodies are typically hourglass-shaped."
+    }
+   ],
+   "situations": [
+    {
+     "t": "my buddy got bit by a rattler on the hike",
+     "s": "Among people bitten by rattlesnakes"
+    },
+    {
+     "t": "bit by a copperhead while clearing brush",
+     "s": "after copperhead snake envenomation."
+    },
+    {
+     "t": "a water moccasin bit me near the creek",
+     "s": "Found in the Southeastern United States in or around water."
+    },
+    {
+     "t": "snake bit my hand and there's a metal taste in my mouth",
+     "s": "Metallic, mint, or rubber taste in the mouth"
+    },
+    {
+     "t": "his hand is swelling and bruising after a snake bite",
+     "s": "Bleeding, redness, swelling, bruising, or blistering"
+    },
+    {
+     "t": "is this a coral snake or a king snake",
+     "s": "Sometimes confused with nonvenomous king snakes, which have similar colored bands."
+    },
+    {
+     "t": "snake bit me and i feel dizzy, can i drive myself",
+     "s": "Do not drive yourself to the hospital because the snakebite can make you dizzy"
+    },
+    {
+     "t": "a snake struck without rattling first",
+     "s": "Do not always rattle before biting."
+    },
+    {
+     "t": "got bitten by a snake at work in the tall grass",
+     "s": "Stay away from tall grass and piles of leaves when possible."
+    }
+   ]
+  },
+  "cdc-nuclear-blast-faq": {
+   "tags": [
+    {
+     "t": "nuke",
+     "s": "explosion of a nuclear bomb (sometimes called a nuclear detonation)"
+    },
+    {
+     "t": "atomic bomb",
+     "s": "The bombs dropped on Hiroshima and Nagasaki, Japan, at the end of World War II"
+    },
+    {
+     "t": "mushroom cloud",
+     "s": "This creates the mushroom cloud that we associate with a nuclear blast"
+    },
+    {
+     "t": "fireball",
+     "s": "When a nuclear device is exploded, a large fireball is created."
+    },
+    {
+     "t": "blinded by flash",
+     "s": "Looking directly at the blast could cause eye damage ranging from temporary blindness"
+    },
+    {
+     "t": "shock wave",
+     "s": "Remain flat until the heat and two shock waves have passed."
+    },
+    {
+     "t": "fallout dust",
+     "s": "it becomes condensed and forms particles, such as dust."
+    },
+    {
+     "t": "radiation sickness",
+     "s": "could develop symptoms of radiation sickness (called acute radiation syndrome, or ARS)"
+    },
+    {
+     "t": "skin burns",
+     "s": "You may experience moderate to severe skin burns"
+    },
+    {
+     "t": "suitcase bomb",
+     "s": "A suitcase bomb would produce a nuclear blast that is very destructive"
+    },
+    {
+     "t": "nuclear weapon",
+     "s": "not as great as a nuclear weapon developed for strategic military purposes."
+    },
+    {
+     "t": "dust on clothes",
+     "s": "Remove any dust from your clothes by brushing, shaking, and wiping"
+    },
+    {
+     "t": "fallout on food",
+     "s": "Fallout is radioactive and can cause contamination of anything"
+    },
+    {
+     "t": "fallout cloud",
+     "s": "until the fallout cloud has passed."
+    },
+    {
+     "t": "wind carrying fallout",
+     "s": "it can be carried long distances on wind currents"
+    },
+    {
+     "t": "power plant crash",
+     "s": "a plane crash into a nuclear power plant could result in a release"
+    },
+    {
+     "t": "told to evacuate",
+     "s": "about evacuation routes, temporary shelters, and procedures to follow."
+    }
+   ],
+   "situations": [
+    {
+     "t": "saw a huge flash and a mushroom cloud in the distance",
+     "s": "This creates the mushroom cloud that we associate with a nuclear blast"
+    },
+    {
+     "t": "a nuke just went off and we are outside",
+     "s": "If you are outside when the blast occurs"
+    },
+    {
+     "t": "looked at the flash and now i can't see",
+     "s": "Looking directly at the blast could cause eye damage ranging from temporary blindness"
+    },
+    {
+     "t": "dust is falling from the sky after the bomb",
+     "s": "The condensed radioactive material then falls back to the earth"
+    },
+    {
+     "t": "we're in the basement after a nuclear blast, when can we leave",
+     "s": "Stay inside until authorities say it is safe to come out."
+    },
+    {
+     "t": "burns on my skin after the blast",
+     "s": "You may experience moderate to severe skin burns"
+    },
+    {
+     "t": "is creek water safe to drink after a nuclear bomb",
+     "s": "Do not eat local fresh food or drink water from open water supplies."
+    },
+    {
+     "t": "we've been told to evacuate after a nuclear explosion",
+     "s": "about evacuation routes, temporary shelters, and procedures to follow."
+    },
+    {
+     "t": "a plane crashed into the nuclear power plant",
+     "s": "a plane crash into a nuclear power plant could result in a release"
+    }
+   ]
+  },
+  "cdc-potassium-iodide": {
+   "tags": [
+    {
+     "t": "iodine pills",
+     "s": "Potassium iodide (KI) is a type of iodine that is not radioactive."
+    },
+    {
+     "t": "iodine tablets",
+     "s": "Tablets in two strengths, 130 milligram (mg) and 65 mg."
+    },
+    {
+     "t": "radiation pills",
+     "s": "In a radiation emergency, some people may be told to take potassium iodide"
+    },
+    {
+     "t": "thyroid protection",
+     "s": "some people may be told to take potassium iodide (KI) to protect their thyroid."
+    },
+    {
+     "t": "radioactive iodine",
+     "s": "It can be used to help block one type of radioactive material, radioactive iodine"
+    },
+    {
+     "t": "thyroid cancer",
+     "s": "it can increase the risk of thyroid cancer many years after exposure"
+    },
+    {
+     "t": "nuclear plant accident",
+     "s": "Radioactive iodine is most common in nuclear power plant incidents."
+    },
+    {
+     "t": "table salt",
+     "s": "Do not use table salt or foods that contain iodine"
+    },
+    {
+     "t": "iodine supplements",
+     "s": "Dietary supplements that contain iodine may not work to protect the thyroid"
+    },
+    {
+     "t": "pregnant",
+     "s": "KI is recommended only for people under 40 and women who are pregnant or breastfeeding."
+    },
+    {
+     "t": "breastfeeding",
+     "s": "Radioactive iodine can be passed to infants through breast milk."
+    },
+    {
+     "t": "newborn",
+     "s": "Infants (under 1 month) have the highest risk of developing thyroid cancer"
+    },
+    {
+     "t": "iodine allergy",
+     "s": "including known iodine sensitivity, should not take KI"
+    },
+    {
+     "t": "rash after iodine",
+     "s": "Gastro-intestinal (stomach) upset, rashes, and inflammation of the salivary glands."
+    },
+    {
+     "t": "swollen salivary glands",
+     "s": "Gastro-intestinal (stomach) upset, rashes, and inflammation of the salivary glands."
+    },
+    {
+     "t": "too much iodine",
+     "s": "Severe illness or death in people who take more KI than recommended."
+    },
+    {
+     "t": "thyroid gland",
+     "s": "The thyroid is a gland in the neck"
+    }
+   ],
+   "situations": [
+    {
+     "t": "should i take iodine pills after the power plant accident",
+     "s": "Radioactive iodine is most common in nuclear power plant incidents."
+    },
+    {
+     "t": "a nuke went off, do i need potassium iodide",
+     "s": "There is a relatively small amount of radioactive iodine in fallout"
+    },
+    {
+     "t": "can i use iodized table salt instead of ki",
+     "s": "Do not use table salt or foods that contain iodine"
+    },
+    {
+     "t": "i'm breastfeeding, can radiation get to my baby",
+     "s": "Radioactive iodine can be passed to infants through breast milk."
+    },
+    {
+     "t": "how much potassium iodide for a toddler",
+     "s": "Children 1 month through 3 years"
+    },
+    {
+     "t": "should i leave the shelter to go find ki",
+     "s": "Leaving your shelter or home to seek KI could expose you"
+    },
+    {
+     "t": "got a rash after taking iodine tablets",
+     "s": "Gastro-intestinal (stomach) upset, rashes, and inflammation of the salivary glands."
+    },
+    {
+     "t": "i'm allergic to iodine, can i take ki",
+     "s": "including known iodine sensitivity, should not take KI"
+    },
+    {
+     "t": "i'm over 40, do i need ki",
+     "s": "Adults over 40 years old have a much lower risk"
+    }
+   ]
+  },
+  "cdc-preventing-hypothermia": {
+   "tags": [
+    {
+     "t": "shivering",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands"
+    },
+    {
+     "t": "fumbling hands",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands"
+    },
+    {
+     "t": "slurring words",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness."
+    },
+    {
+     "t": "memory loss",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness."
+    },
+    {
+     "t": "sleepy and cold",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness."
+    },
+    {
+     "t": "freezing cold",
+     "s": "a person is exposed to extremely cold temperatures."
+    },
+    {
+     "t": "soaked and chilled",
+     "s": "if a person is wet (from rain, sweat, or cold water) and becomes chilled."
+    },
+    {
+     "t": "fell in water",
+     "s": "if a person becomes chilled from rain, sweat, or submersion in cold water."
+    },
+    {
+     "t": "low body temperature",
+     "s": "Hypothermia (abnormally low body temperature) is a dangerous condition"
+    },
+    {
+     "t": "baby cold skin",
+     "s": "Infants: bright red, cold skin, and very low energy."
+    },
+    {
+     "t": "cold bedroom",
+     "s": "Babies sleeping in cold bedrooms"
+    },
+    {
+     "t": "unconscious in cold",
+     "s": "may be unconscious and may not seem to have a pulse"
+    },
+    {
+     "t": "appears dead",
+     "s": "hypothermia victims who appear to be dead can be successfully resuscitated."
+    },
+    {
+     "t": "elderly no heat",
+     "s": "Older adults with inadequate food, clothing, or heating"
+    },
+    {
+     "t": "drunk in cold",
+     "s": "People who drink alcohol or use illicit drugs."
+    },
+    {
+     "t": "wet clothes",
+     "s": "Remove any wet clothing the person is wearing."
+    },
+    {
+     "t": "can't think clearly",
+     "s": "making the victim unable to think clearly or move well."
+    },
+    {
+     "t": "chilly weather",
+     "s": "it can occur even at cool temperatures"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my friend is shivering hard and slurring his words",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness."
+    },
+    {
+     "t": "we got soaked in the rain and now she's confused and clumsy",
+     "s": "if a person is wet (from rain, sweat, or cold water) and becomes chilled."
+    },
+    {
+     "t": "he fell in the cold lake and can't stop shivering",
+     "s": "if a person becomes chilled from rain, sweat, or submersion in cold water."
+    },
+    {
+     "t": "baby's skin is bright red and cold and she has no energy",
+     "s": "Infants: bright red, cold skin, and very low energy."
+    },
+    {
+     "t": "found him unconscious in the cold and can't find a pulse",
+     "s": "may be unconscious and may not seem to have a pulse"
+    },
+    {
+     "t": "grandpa's house has no heat and he seems confused",
+     "s": "Older adults with inadequate food, clothing, or heating"
+    },
+    {
+     "t": "it's only cool out but she's wet and getting drowsy",
+     "s": "but can occur at cool temperatures (above 40 degrees Fahrenheit)"
+    },
+    {
+     "t": "his hands are fumbling and he can't zip his jacket",
+     "s": "Adults: shivering, exhaustion, confusion, fumbling hands"
+    },
+    {
+     "t": "his temperature is below 95 after a day in the cold",
+     "s": "If a person's temperature is below 95 degrees get medical attention immediately."
+    }
+   ]
+  },
+  "cdc-rabies-prevention": {
+   "tags": [
+    {
+     "t": "bat bite",
+     "s": "Common rabid animals in the United States include raccoons, skunks, bats, and foxes."
+    },
+    {
+     "t": "raccoon bite",
+     "s": "Common rabid animals in the United States include raccoons, skunks, bats, and foxes."
+    },
+    {
+     "t": "skunk",
+     "s": "Common rabid animals in the United States include raccoons, skunks, bats, and foxes."
+    },
+    {
+     "t": "fox bite",
+     "s": "Common rabid animals in the United States include raccoons, skunks, bats, and foxes."
+    },
+    {
+     "t": "rabid animal",
+     "s": "They may also be exposed through their pets encountering a rabid animal."
+    },
+    {
+     "t": "animal acting strange",
+     "s": "if you see any signs that the animal is not acting normally."
+    },
+    {
+     "t": "scratched by animal",
+     "s": "particularly if you've been bitten or scratched"
+    },
+    {
+     "t": "unfamiliar dog",
+     "s": "keep your distance from wild animals and unfamiliar dogs and cats."
+    },
+    {
+     "t": "dog bite overseas",
+     "s": "Rabies in dogs is still common in many countries outside the United States."
+    },
+    {
+     "t": "bitten abroad",
+     "s": "When traveling, keep your distance from wild animals and unfamiliar dogs and cats."
+    },
+    {
+     "t": "pet exposed",
+     "s": "exposed through their pets encountering a rabid animal"
+    },
+    {
+     "t": "raccoon in daytime",
+     "s": "if you see animals during the day who are usually active at night"
+    },
+    {
+     "t": "wildlife contact",
+     "s": "people are usually exposed to rabies by coming in contact with wild animals"
+    },
+    {
+     "t": "pet bit me",
+     "s": "If the animal that bit you is a pet, ask the owner for proof"
+    },
+    {
+     "t": "rabies exposure",
+     "s": "If you've been exposed to an animal that might have rabies"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a raccoon bit my hand at the campsite",
+     "s": "Common rabid animals in the United States include raccoons, skunks, bats, and foxes."
+    },
+    {
+     "t": "found a bat in the cabin, not sure if it touched us",
+     "s": "if you're unsure about whether or not you had any direct contact"
+    },
+    {
+     "t": "a fox was acting strange and bit my dog",
+     "s": "They may also be exposed through their pets encountering a rabid animal."
+    },
+    {
+     "t": "a stray dog bit me while traveling abroad",
+     "s": "Rabies in dogs is still common in many countries outside the United States."
+    },
+    {
+     "t": "a skunk walked right up to us in broad daylight",
+     "s": "if you see animals during the day who are usually active at night"
+    },
+    {
+     "t": "do i need rabies shots after a raccoon bite",
+     "s": "Your health department can determine if you should get vaccinated."
+    },
+    {
+     "t": "neighbor's dog bit my kid, not sure it's vaccinated",
+     "s": "If the animal that bit you is a pet, ask the owner for proof"
+    },
+    {
+     "t": "got scratched by a wild animal",
+     "s": "particularly if you've been bitten or scratched"
+    }
+   ]
+  },
+  "cdc-travel-high-altitudes": {
+   "tags": [
+    {
+     "t": "mountain sickness",
+     "s": "Acute mountain sickness (AMS) is the mildest form of altitude illness."
+    },
+    {
+     "t": "headache at altitude",
+     "s": "Symptoms include: • Headache • Tiredness • Lack of appetite"
+    },
+    {
+     "t": "no appetite",
+     "s": "Symptoms include: • Headache • Tiredness • Lack of appetite"
+    },
+    {
+     "t": "thin air",
+     "s": "caused by low oxygen levels in the air."
+    },
+    {
+     "t": "short of breath",
+     "s": "Shortness of breath • Weakness • Cough"
+    },
+    {
+     "t": "coughing at altitude",
+     "s": "Shortness of breath • Weakness • Cough"
+    },
+    {
+     "t": "fluid in lungs",
+     "s": "high-altitude pulmonary edema (HAPE). It can quickly become life-threatening."
+    },
+    {
+     "t": "brain swelling",
+     "s": "High-altitude cerebral edema (HACE) is a more serious form of AMS."
+    },
+    {
+     "t": "stumbling",
+     "s": "Drowsiness • Confusion • Loss of coordination"
+    },
+    {
+     "t": "confused at altitude",
+     "s": "Drowsiness • Confusion • Loss of coordination"
+    },
+    {
+     "t": "fussy toddler",
+     "s": "Children who cannot yet talk may just seem fussy"
+    },
+    {
+     "t": "nauseous up high",
+     "s": "Lack of appetite • Nausea • Vomiting"
+    },
+    {
+     "t": "climbed too fast",
+     "s": "Avoid traveling from a low elevation to an elevation higher than"
+    },
+    {
+     "t": "worse while resting",
+     "s": "A person whose symptoms get worse while resting"
+    },
+    {
+     "t": "mountain trip",
+     "s": "If you plan to travel to an elevation higher than 8,000 feet"
+    },
+    {
+     "t": "pregnant at altitude",
+     "s": "Pregnant women can make brief trips to high elevations"
+    },
+    {
+     "t": "lung disease",
+     "s": "People with heart or lung disease should talk to a doctor"
+    },
+    {
+     "t": "extremely tired",
+     "s": "Extreme fatigue • Drowsiness • Confusion"
+    }
+   ],
+   "situations": [
+    {
+     "t": "bad headache and nausea after driving up to the high pass",
+     "s": "Acute mountain sickness (AMS) is the mildest form of altitude illness."
+    },
+    {
+     "t": "my friend is confused and stumbling at high camp",
+     "s": "Drowsiness • Confusion • Loss of coordination"
+    },
+    {
+     "t": "coughing and can't catch my breath up in the mountains",
+     "s": "Shortness of breath • Weakness • Cough"
+    },
+    {
+     "t": "toddler is fussy and won't eat since we got to the mountains",
+     "s": "Children who cannot yet talk may just seem fussy"
+    },
+    {
+     "t": "headache keeps getting worse even while resting at altitude",
+     "s": "A person whose symptoms get worse while resting"
+    },
+    {
+     "t": "we flew into a high mountain town and feel awful",
+     "s": "Avoid traveling from a low elevation to an elevation higher than"
+    },
+    {
+     "t": "pregnant and planning a trip to the mountains",
+     "s": "Pregnant women can make brief trips to high elevations"
+    },
+    {
+     "t": "so tired and sleepy at altitude he can barely walk",
+     "s": "Extreme fatigue • Drowsiness • Confusion"
+    }
+   ]
+  },
+  "medlineplus-anaphylaxis": {
+   "tags": [
+    {
+     "t": "allergic reaction",
+     "s": "Anaphylaxis is a serious allergic reaction."
+    },
+    {
+     "t": "throat closing",
+     "s": "Throat - itching, tightness, trouble swallowing, swelling of the back of the throat"
+    },
+    {
+     "t": "throat tight",
+     "s": "Throat - itching, tightness, trouble swallowing"
+    },
+    {
+     "t": "can't swallow",
+     "s": "Throat - itching, tightness, trouble swallowing"
+    },
+    {
+     "t": "lips swelling",
+     "s": "Mouth - itching, swelling of the lips or tongue"
+    },
+    {
+     "t": "tongue swelling",
+     "s": "Mouth - itching, swelling of the lips or tongue"
+    },
+    {
+     "t": "hives",
+     "s": "Skin - itching, hives, redness, swelling"
+    },
+    {
+     "t": "itchy rash",
+     "s": "Skin - itching, hives, redness, swelling"
+    },
+    {
+     "t": "peanut allergy",
+     "s": "reactions to foods (especially peanuts), medications, and stinging insects."
+    },
+    {
+     "t": "food allergy",
+     "s": "reactions to foods (especially peanuts), medications, and stinging insects."
+    },
+    {
+     "t": "bee sting allergy",
+     "s": "reactions to foods (especially peanuts), medications, and stinging insects."
+    },
+    {
+     "t": "medicine reaction",
+     "s": "reactions to foods (especially peanuts), medications, and stinging insects."
+    },
+    {
+     "t": "latex allergy",
+     "s": "Other causes include exercise and exposure to latex."
+    },
+    {
+     "t": "wheezing",
+     "s": "Chest - shortness of breath, coughing, wheezing, chest pain or tightness"
+    },
+    {
+     "t": "fainting",
+     "s": "Nervous system - dizziness or fainting"
+    },
+    {
+     "t": "weak pulse",
+     "s": "Heart - weak pulse, passing out, shock"
+    },
+    {
+     "t": "anaphylactic shock",
+     "s": "Also called: Anaphylactic shock"
+    }
+   ],
+   "situations": [
+    {
+     "t": "ate something with peanuts and his lips are swelling",
+     "s": "Mouth - itching, swelling of the lips or tongue"
+    },
+    {
+     "t": "my throat feels tight after a bee sting",
+     "s": "Throat - itching, tightness, trouble swallowing"
+    },
+    {
+     "t": "broke out in hives and having trouble breathing",
+     "s": "Skin - itching, hives, redness, swelling"
+    },
+    {
+     "t": "wheezing and dizzy after taking a new medicine",
+     "s": "The most common causes are reactions to foods (especially peanuts), medications, and stinging insects."
+    },
+    {
+     "t": "her tongue is swelling and she can't swallow",
+     "s": "Mouth - itching, swelling of the lips or tongue"
+    },
+    {
+     "t": "passed out after eating something he is allergic to",
+     "s": "Heart - weak pulse, passing out, shock"
+    },
+    {
+     "t": "allergic reaction getting worse really fast",
+     "s": "It can begin very quickly, and symptoms may be life-threatening."
+    },
+    {
+     "t": "kid's face is swelling and he's throwing up after eating nuts",
+     "s": "Gastrointestinal tract - vomiting, diarrhea, cramps"
+    }
+   ]
+  },
+  "medlineplus-choking": {
+   "tags": [
+    {
+     "t": "stuck in throat",
+     "s": "if they get caught in your throat and block your airway."
+    },
+    {
+     "t": "choked on food",
+     "s": "Food or small objects can cause choking"
+    },
+    {
+     "t": "swallowed object",
+     "s": "Food or small objects can cause choking"
+    },
+    {
+     "t": "something stuck",
+     "s": "Food or small objects can cause choking if they get caught in your throat"
+    },
+    {
+     "t": "can't breathe",
+     "s": "This keeps oxygen from getting to your lungs and brain."
+    },
+    {
+     "t": "swallowed coin",
+     "s": "on small objects like toy pieces and coins."
+    },
+    {
+     "t": "toy pieces",
+     "s": "on small objects like toy pieces and coins."
+    },
+    {
+     "t": "grapes",
+     "s": "They can choke on foods like hot dogs, nuts and grapes"
+    },
+    {
+     "t": "hot dog",
+     "s": "They can choke on foods like hot dogs, nuts and grapes"
+    },
+    {
+     "t": "nuts",
+     "s": "They can choke on foods like hot dogs, nuts and grapes"
+    },
+    {
+     "t": "toddler choking",
+     "s": "Young children are at an especially high risk of choking."
+    },
+    {
+     "t": "child choking",
+     "s": "Young children are at an especially high risk of choking."
+    },
+    {
+     "t": "blocked airway",
+     "s": "caught in your throat and block your airway."
+    },
+    {
+     "t": "no oxygen",
+     "s": "If your brain goes without oxygen for more than four minutes"
+    }
+   ],
+   "situations": [
+    {
+     "t": "grandma is choking on a piece of food",
+     "s": "Food or small objects can cause choking if they get caught in your throat"
+    },
+    {
+     "t": "my toddler put a coin in his mouth and is choking",
+     "s": "on small objects like toy pieces and coins."
+    },
+    {
+     "t": "my kid is choking on a grape",
+     "s": "They can choke on foods like hot dogs, nuts and grapes"
+    },
+    {
+     "t": "something is stuck in his throat and he can't breathe",
+     "s": "if they get caught in your throat and block your airway."
+    },
+    {
+     "t": "how do i do the heimlich on someone who is choking",
+     "s": "Learn how to do back blows, the Heimlich maneuver (abdominal thrusts), and CPR."
+    },
+    {
+     "t": "little one choked on a piece of a toy",
+     "s": "on small objects like toy pieces and coins."
+    },
+    {
+     "t": "friend is choking on a hot dog at the campfire",
+     "s": "They can choke on foods like hot dogs, nuts and grapes"
+    }
+   ]
+  },
+  "medlineplus-cpr": {
+   "tags": [
+    {
+     "t": "not breathing",
+     "s": "or when a person has stopped breathing."
+    },
+    {
+     "t": "stopped breathing",
+     "s": "or when a person has stopped breathing."
+    },
+    {
+     "t": "heart stopped",
+     "s": "when a person's heart has stopped beating, called cardiac arrest"
+    },
+    {
+     "t": "cardiac arrest",
+     "s": "when a person's heart has stopped beating, called cardiac arrest"
+    },
+    {
+     "t": "no heartbeat",
+     "s": "when a person's heart has stopped beating, called cardiac arrest"
+    },
+    {
+     "t": "heart stopped suddenly",
+     "s": "when the heart stops unexpectedly due to an electrical problem."
+    },
+    {
+     "t": "not responding",
+     "s": "If they do not respond and are not breathing normally"
+    },
+    {
+     "t": "won't wake up",
+     "s": "If they do not respond and are not breathing normally"
+    },
+    {
+     "t": "unconscious not breathing",
+     "s": "If they do not respond and are not breathing normally"
+    },
+    {
+     "t": "gasping",
+     "s": "Gasping or gurgling is not normal breathing."
+    },
+    {
+     "t": "gurgling",
+     "s": "Gasping or gurgling is not normal breathing."
+    },
+    {
+     "t": "abnormal breathing",
+     "s": "Look to see if they are breathing normally."
+    },
+    {
+     "t": "child not breathing",
+     "s": "Children need both chest compressions and breaths."
+    }
+   ],
+   "situations": [
+    {
+     "t": "he collapsed and isn't breathing",
+     "s": "or when a person has stopped breathing."
+    },
+    {
+     "t": "i think my dad's heart stopped",
+     "s": "when a person's heart has stopped beating, called cardiac arrest"
+    },
+    {
+     "t": "she's not responding and only gasping",
+     "s": "Gasping or gurgling is not normal breathing."
+    },
+    {
+     "t": "how do i do chest compressions",
+     "s": "Place the heel of one hand on the center of the chest"
+    },
+    {
+     "t": "never had cpr training and someone isn't breathing",
+     "s": "If you haven't had any CPR training, you can do hands-only CPR"
+    },
+    {
+     "t": "a child stopped breathing, is cpr different for kids",
+     "s": "Children need both chest compressions and breaths."
+    },
+    {
+     "t": "someone brought an aed, how do i use it",
+     "s": "Turn the AED on and follow the voice instructions."
+    },
+    {
+     "t": "person won't wake up and isn't breathing normally",
+     "s": "If they do not respond and are not breathing normally"
+    }
+   ]
+  },
+  "medlineplus-dehydration": {
+   "tags": [
+    {
+     "t": "very thirsty",
+     "s": "Feeling very thirsty • Dry mouth"
+    },
+    {
+     "t": "dry mouth",
+     "s": "Feeling very thirsty • Dry mouth"
+    },
+    {
+     "t": "dark urine",
+     "s": "Urinating and sweating less than usual • Dark-colored urine"
+    },
+    {
+     "t": "not peeing",
+     "s": "Urinating and sweating less than usual"
+    },
+    {
+     "t": "no wet diapers",
+     "s": "No wet diapers for 3 hours or more"
+    },
+    {
+     "t": "crying no tears",
+     "s": "Dry mouth and tongue • Crying without tears"
+    },
+    {
+     "t": "sunken eyes",
+     "s": "Eyes that look sunken"
+    },
+    {
+     "t": "not drinking enough",
+     "s": "Not drinking enough water or other fluids"
+    },
+    {
+     "t": "vomiting and diarrhea",
+     "s": "Infants and young children, who are more likely to have diarrhea or vomiting"
+    },
+    {
+     "t": "sweating a lot",
+     "s": "Vomiting • Sweating too much"
+    },
+    {
+     "t": "can't keep down",
+     "s": "If you are having trouble keeping liquids down"
+    },
+    {
+     "t": "elderly not thirsty",
+     "s": "Some people lose their sense of thirst as they age"
+    },
+    {
+     "t": "fluid loss",
+     "s": "caused by the loss of too much fluid from the body."
+    },
+    {
+     "t": "lost electrolytes",
+     "s": "If you lost electrolytes, sports drinks may help."
+    },
+    {
+     "t": "baby very sleepy",
+     "s": "Being unusually sleepy or drowsy"
+    },
+    {
+     "t": "working in heat",
+     "s": "People who exercise or work outdoors during hot weather"
+    }
+   ],
+   "situations": [
+    {
+     "t": "haven't peed much all day and my pee is dark",
+     "s": "Urinating and sweating less than usual • Dark-colored urine"
+    },
+    {
+     "t": "baby has no wet diapers and cries without tears",
+     "s": "No wet diapers for 3 hours or more"
+    },
+    {
+     "t": "been throwing up all day and can't keep water down",
+     "s": "If you are having trouble keeping liquids down"
+    },
+    {
+     "t": "kid has diarrhea and his eyes look sunken",
+     "s": "Eyes that look sunken"
+    },
+    {
+     "t": "working in the heat all day, dizzy and really thirsty",
+     "s": "People who exercise or work outdoors during hot weather"
+    },
+    {
+     "t": "grandma isn't drinking enough and seems confused",
+     "s": "Some people lose their sense of thirst as they age"
+    },
+    {
+     "t": "ran out of water on the trail and feel dizzy",
+     "s": "Not drinking enough water or other fluids"
+    },
+    {
+     "t": "toddler is unusually sleepy and has a dry mouth",
+     "s": "Being unusually sleepy or drowsy"
+    }
+   ]
+  },
+  "medlineplus-eye-injuries": {
+   "tags": [
+    {
+     "t": "something in eye",
+     "s": "something irritates the outer surface of your eye."
+    },
+    {
+     "t": "eye irritated",
+     "s": "something irritates the outer surface of your eye."
+    },
+    {
+     "t": "chemical in eye",
+     "s": "Chemicals or heat can burn your eyes."
+    },
+    {
+     "t": "chemical burn",
+     "s": "Chemicals or heat can burn your eyes."
+    },
+    {
+     "t": "burned eye",
+     "s": "Chemicals or heat can burn your eyes."
+    },
+    {
+     "t": "heat burn eye",
+     "s": "Chemicals or heat can burn your eyes."
+    },
+    {
+     "t": "contact lenses",
+     "s": "more likely if you wear contact lenses."
+    },
+    {
+     "t": "eyes squeezed shut",
+     "s": "the pain may cause you to close your eyes."
+    },
+    {
+     "t": "eye pain",
+     "s": "the pain may cause you to close your eyes."
+    },
+    {
+     "t": "losing vision",
+     "s": "sometimes severely enough that you could lose your vision."
+    },
+    {
+     "t": "playing sports",
+     "s": "If you play sports or work in certain jobs, you may need protection."
+    },
+    {
+     "t": "industrial job",
+     "s": "Certain jobs such as industrial jobs or hobbies such as carpentry"
+    },
+    {
+     "t": "carpentry",
+     "s": "Certain jobs such as industrial jobs or hobbies such as carpentry"
+    },
+    {
+     "t": "irritant in eye",
+     "s": "This traps the irritant next to the eye and may cause more damage."
+    }
+   ],
+   "situations": [
+    {
+     "t": "got chemicals splashed in my eye",
+     "s": "Chemicals or heat can burn your eyes."
+    },
+    {
+     "t": "something is in my eye and it won't stop hurting",
+     "s": "something irritates the outer surface of your eye."
+    },
+    {
+     "t": "my eye hurts so much i can't keep it open",
+     "s": "the pain may cause you to close your eyes."
+    },
+    {
+     "t": "i wear contacts and my eye is really irritated",
+     "s": "more likely if you wear contact lenses."
+    },
+    {
+     "t": "worried she'll lose her sight after hurting her eye",
+     "s": "sometimes severely enough that you could lose your vision."
+    },
+    {
+     "t": "cleaner got in her eyes and she's squeezing them shut",
+     "s": "This traps the irritant next to the eye and may cause more damage."
+    },
+    {
+     "t": "hurt my eye while doing carpentry",
+     "s": "Certain jobs such as industrial jobs or hobbies such as carpentry"
+    }
+   ]
+  },
+  "medlineplus-head-injuries": {
+   "tags": [
+    {
+     "t": "hit head",
+     "s": "Chances are you've bumped your head before."
+    },
+    {
+     "t": "bumped head",
+     "s": "Chances are you've bumped your head before."
+    },
+    {
+     "t": "concussion",
+     "s": "such as a skull fracture, concussion, or traumatic brain injury."
+    },
+    {
+     "t": "brain trauma",
+     "s": "such as a skull fracture, concussion, or traumatic brain injury."
+    },
+    {
+     "t": "fell hit head",
+     "s": "Some common causes of head injuries are falls, motor vehicle accidents"
+    },
+    {
+     "t": "car crash",
+     "s": "Some common causes of head injuries are falls, motor vehicle accidents"
+    },
+    {
+     "t": "headache getting worse",
+     "s": "A headache that gets worse or does not go away"
+    },
+    {
+     "t": "keeps throwing up",
+     "s": "Repeated vomiting or nausea • Convulsions or seizures"
+    },
+    {
+     "t": "seizure",
+     "s": "Repeated vomiting or nausea • Convulsions or seizures"
+    },
+    {
+     "t": "won't wake up",
+     "s": "An inability to wake up"
+    },
+    {
+     "t": "one pupil bigger",
+     "s": "Dilated (enlarged) pupil in one or both eyes"
+    },
+    {
+     "t": "slurred speech",
+     "s": "Slurred speech • Weakness or numbness in the arms or legs"
+    },
+    {
+     "t": "numb arms",
+     "s": "Weakness or numbness in the arms or legs"
+    },
+    {
+     "t": "clumsy after fall",
+     "s": "Loss of coordination • Increased confusion, restlessness, or agitation"
+    },
+    {
+     "t": "confused after fall",
+     "s": "Loss of coordination • Increased confusion, restlessness, or agitation"
+    },
+    {
+     "t": "restless agitated",
+     "s": "Loss of coordination • Increased confusion, restlessness, or agitation"
+    },
+    {
+     "t": "object in head",
+     "s": "an object pierces the skull and enters the brain."
+    }
+   ],
+   "situations": [
+    {
+     "t": "fell off a rock and hit his head, now he keeps throwing up",
+     "s": "Repeated vomiting or nausea • Convulsions or seizures"
+    },
+    {
+     "t": "she hit her head and one pupil looks bigger",
+     "s": "Dilated (enlarged) pupil in one or both eyes"
+    },
+    {
+     "t": "bumped my head and the headache keeps getting worse",
+     "s": "A headache that gets worse or does not go away"
+    },
+    {
+     "t": "after the car crash he's confused and slurring",
+     "s": "Some common causes of head injuries are falls, motor vehicle accidents"
+    },
+    {
+     "t": "kid hit his head and we can't wake him up",
+     "s": "An inability to wake up"
+    },
+    {
+     "t": "had a seizure after falling and hitting his head",
+     "s": "Repeated vomiting or nausea • Convulsions or seizures"
+    },
+    {
+     "t": "i think i have a concussion from the fall",
+     "s": "such as a skull fracture, concussion, or traumatic brain injury."
+    },
+    {
+     "t": "hit my head and now my arm feels weak and numb",
+     "s": "Weakness or numbness in the arms or legs"
+    }
+   ]
+  },
+  "medlineplus-shock": {
+   "tags": [
+    {
+     "t": "pale skin",
+     "s": "Sweating • Pale skin • A weak pulse"
+    },
+    {
+     "t": "sweaty and pale",
+     "s": "Sweating • Pale skin • A weak pulse"
+    },
+    {
+     "t": "weak pulse",
+     "s": "Sweating • Pale skin • A weak pulse"
+    },
+    {
+     "t": "cold hands feet",
+     "s": "Decreased or no urine output • Cool hands and feet"
+    },
+    {
+     "t": "racing heart",
+     "s": "Sudden and ongoing rapid heartbeat"
+    },
+    {
+     "t": "fast breathing",
+     "s": "A weak pulse • Rapid breathing"
+    },
+    {
+     "t": "heavy blood loss",
+     "s": "Hypovolemic shock happens when you lose a lot of blood or fluids."
+    },
+    {
+     "t": "internal bleeding",
+     "s": "Causes include internal or external bleeding, dehydration, burns"
+    },
+    {
+     "t": "severe burns",
+     "s": "Causes include internal or external bleeding, dehydration, burns"
+    },
+    {
+     "t": "passing out",
+     "s": "Confusion or lack of alertness • Loss of consciousness"
+    },
+    {
+     "t": "not alert",
+     "s": "Confusion or lack of alertness • Loss of consciousness"
+    },
+    {
+     "t": "low blood pressure",
+     "s": "It causes very low blood pressure and may be life-threatening."
+    },
+    {
+     "t": "not peeing",
+     "s": "Decreased or no urine output"
+    },
+    {
+     "t": "after heart attack",
+     "s": "This may happen after a heart attack."
+    },
+    {
+     "t": "blood infection",
+     "s": "Septic shock is caused by infections in the bloodstream."
+    },
+    {
+     "t": "going into shock",
+     "s": "Symptoms of shock include:"
+    },
+    {
+     "t": "severe vomiting diarrhea",
+     "s": "burns, and severe vomiting and/or diarrhea."
+    }
+   ],
+   "situations": [
+    {
+     "t": "he lost a lot of blood and now he's pale and sweaty",
+     "s": "Hypovolemic shock happens when you lose a lot of blood or fluids."
+    },
+    {
+     "t": "after the crash she's confused with cold hands and a weak pulse",
+     "s": "Decreased or no urine output • Cool hands and feet"
+    },
+    {
+     "t": "i think my friend is going into shock",
+     "s": "Symptoms of shock include:"
+    },
+    {
+     "t": "badly burned and his heart is racing",
+     "s": "Causes include internal or external bleeding, dehydration, burns"
+    },
+    {
+     "t": "after a bee sting she got really weak and passed out",
+     "s": "An insect bite or sting might cause it."
+    },
+    {
+     "t": "breathing fast and getting confused after a bad fall",
+     "s": "It often happens along with a serious injury."
+    },
+    {
+     "t": "might be bleeding inside, getting pale and confused",
+     "s": "Causes include internal or external bleeding, dehydration, burns"
+    },
+    {
+     "t": "severe vomiting and diarrhea and now a weak pulse",
+     "s": "burns, and severe vomiting and/or diarrhea."
+    }
+   ]
+  },
+  "nps-bear-safety-storing-food": {
+   "tags": [
+    {
+     "t": "bear in camp",
+     "s": "Bears learn quickly and will return to areas where they find food."
+    },
+    {
+     "t": "bear approaching people",
+     "s": "these bears may begin approaching people in search of food."
+    },
+    {
+     "t": "bear canister",
+     "s": "Bear canisters should always be locked and stored properly when not being used."
+    },
+    {
+     "t": "hang food",
+     "s": "others allow visitors to hang food from a tree in a food bag."
+    },
+    {
+     "t": "food in tent",
+     "s": "Do NOT store food in your tent or backpack."
+    },
+    {
+     "t": "food in car",
+     "s": "food may be stored inside your car as long as it is out of sight"
+    },
+    {
+     "t": "truck bed",
+     "s": "never store food in a pickup truck bed"
+    },
+    {
+     "t": "toiletries",
+     "s": "cosmetics, toiletries, trash, ice chests, sunscreen, bug repellant"
+    },
+    {
+     "t": "cooler",
+     "s": "cosmetics, toiletries, trash, ice chests, sunscreen, bug repellant"
+    },
+    {
+     "t": "scented items",
+     "s": "Secure your food, garbage, and other scented items"
+    },
+    {
+     "t": "food scraps",
+     "s": "Never leave your food scraps behind."
+    },
+    {
+     "t": "garbage",
+     "s": "Bears looking for human food and garbage can damage property"
+    },
+    {
+     "t": "aggressive bear",
+     "s": "They can become aggressive, unpredictable, and dangerous."
+    },
+    {
+     "t": "bear breaking in",
+     "s": "Bears can easily break into cabins through an open door or window."
+    },
+    {
+     "t": "burning leftovers",
+     "s": "Do NOT attempt to burn excess food, tea bags, or coffee grounds in a fire."
+    },
+    {
+     "t": "critters in food",
+     "s": "Hanging food helps keep it away from not only bears, but all critters"
+    },
+    {
+     "t": "food locker",
+     "s": "Some parks require food lockers or bear-resistant food containers"
+    },
+    {
+     "t": "dirty dishes",
+     "s": "Wash dirty dishes immediately."
+    }
+   ],
+   "situations": [
+    {
+     "t": "a bear keeps coming into our campsite looking for food",
+     "s": "Bears learn quickly and will return to areas where they find food."
+    },
+    {
+     "t": "can i keep food in my tent overnight",
+     "s": "Do NOT store food in your tent or backpack."
+    },
+    {
+     "t": "is it ok to leave the cooler in the truck bed",
+     "s": "never store food in a pickup truck bed"
+    },
+    {
+     "t": "where do i put toothpaste and sunscreen in bear country",
+     "s": "cosmetics, toiletries, trash, ice chests, sunscreen, bug repellant"
+    },
+    {
+     "t": "can i burn our leftover food in the campfire",
+     "s": "Do NOT attempt to burn excess food, tea bags, or coffee grounds in a fire."
+    },
+    {
+     "t": "how do i hang our food from a tree",
+     "s": "others allow visitors to hang food from a tree in a food bag."
+    },
+    {
+     "t": "where should i put the bear canister at night",
+     "s": "Place containers on flat, level ground 100 feet or more from your campsite."
+    },
+    {
+     "t": "a bear broke into a cabin through the open window",
+     "s": "Bears can easily break into cabins through an open door or window."
+    },
+    {
+     "t": "staying in a cabin in bear country, where do we keep food",
+     "s": "Keep all food inside your room."
+    }
+   ]
+  },
+  "nps-grca-hiking-faq": {
+   "tags": [
+    {
+     "t": "hike back up",
+     "s": "it can take twice that amount of time to cover the same distance going out."
+    },
+    {
+     "t": "rim to river",
+     "s": "hiking from the rim to the river and back in one day."
+    },
+    {
+     "t": "alone in canyon",
+     "s": "Risks are greater for those who hike alone."
+    },
+    {
+     "t": "mountain lion",
+     "s": "Mountain lions do inhabit the Grand Canyon."
+    },
+    {
+     "t": "dark urine",
+     "s": "You are not drinking enough water if your urine is dark"
+    },
+    {
+     "t": "water per day",
+     "s": "each hiker should carry and drink about a gallon (4 liters) of water per day."
+    },
+    {
+     "t": "broken water pipeline",
+     "s": "all pipelines in the canyon are subject to breaks at any time of year"
+    },
+    {
+     "t": "drinking creek water",
+     "s": "water may be obtained directly from the Colorado River, creeks, and potholes"
+    },
+    {
+     "t": "scorpion sting",
+     "s": "Scorpions are common in the canyon and stings occur with regularity."
+    },
+    {
+     "t": "snakes in canyon",
+     "s": "The canyon is home to a variety of snakes and scorpions"
+    },
+    {
+     "t": "no cell signal",
+     "s": "It is nearly impossible to get and keep a signal at Grand Canyon"
+    },
+    {
+     "t": "ranger station phone",
+     "s": "There are emergency phones at the ranger stations"
+    },
+    {
+     "t": "rescue cost",
+     "s": "who pays for my rescue?"
+    },
+    {
+     "t": "no toilet",
+     "s": "Where toilets are not available you must carry out your used toilet paper"
+    },
+    {
+     "t": "reported overdue",
+     "s": "where you can be found in the event you are reported overdue."
+    },
+    {
+     "t": "worn out",
+     "s": "even people in excellent condition often emerge sore and fatigued."
+    },
+    {
+     "t": "canyon heat",
+     "s": "the lack of water, extreme heat and cold, and isolation"
+    },
+    {
+     "t": "already thirsty",
+     "s": "By the time you are thirsty, you are already dehydrated!"
+    },
+    {
+     "t": "backcountry permit",
+     "s": "A backcountry permit is required for all overnight use of the backcountry"
+    }
+   ],
+   "situations": [
+    {
+     "t": "how long will it take to hike back up out of the canyon",
+     "s": "it can take twice that amount of time to cover the same distance going out."
+    },
+    {
+     "t": "can we hike to the river and back in one day",
+     "s": "hiking from the rim to the river and back in one day."
+    },
+    {
+     "t": "my urine is dark and i'm halfway up the trail",
+     "s": "You are not drinking enough water if your urine is dark"
+    },
+    {
+     "t": "the water pipeline is broken, where else can we get water",
+     "s": "all pipelines in the canyon are subject to breaks at any time of year"
+    },
+    {
+     "t": "a scorpion stung my foot in camp",
+     "s": "While scorpion stings are painful, they rarely cause serious health problems."
+    },
+    {
+     "t": "bitten by a snake in the canyon, how do i get a ranger",
+     "s": "If bitten, contact a ranger by signaling or sending someone for help."
+    },
+    {
+     "t": "no phone signal down here, how do i call for help",
+     "s": "There are emergency phones at the ranger stations"
+    },
+    {
+     "t": "my friend hasn't come back from his canyon hike",
+     "s": "where you can be found in the event you are reported overdue."
+    },
+    {
+     "t": "where do i go to the bathroom with no toilet",
+     "s": "Where toilets are not available you must carry out your used toilet paper"
+    },
+    {
+     "t": "who pays if we need to be rescued",
+     "s": "If I get into trouble and need to be rescued, who pays for my rescue?"
+    }
+   ]
+  },
+  "nps-grsm-faqs": {
+   "tags": [
+    {
+     "t": "no cell service",
+     "s": "For the most part, cell service is non-existent."
+    },
+    {
+     "t": "offline map",
+     "s": "Plan ahead by downloading an offline map"
+    },
+    {
+     "t": "bear on trail",
+     "s": "come across a bear in the backcountry"
+    },
+    {
+     "t": "black bears",
+     "s": "around 1,900 black bears live in the park."
+    },
+    {
+     "t": "elk nearby",
+     "s": "at least 50 yards from bears and 25 yards from elk."
+    },
+    {
+     "t": "bear by road",
+     "s": "If you see wildlife such as a bear or elk from your vehicle, stay inside."
+    },
+    {
+     "t": "too close wildlife",
+     "s": "Approaching wildlife too closely is against federal law and is illegal."
+    },
+    {
+     "t": "drowning",
+     "s": "Drowning is a leading cause of death in the park."
+    },
+    {
+     "t": "swimming in park",
+     "s": "Swimming in the park is not recommended."
+    },
+    {
+     "t": "climbing waterfall",
+     "s": "Be aware that climbing waterfalls is extremely dangerous"
+    },
+    {
+     "t": "fell from waterfall",
+     "s": "many visitors have fallen from them park and sustained serious injuries."
+    },
+    {
+     "t": "food in car",
+     "s": "all food and scented items must be stored inside a locked hard-side vehicle or camper."
+    },
+    {
+     "t": "bear cables",
+     "s": "food and scented items can be stored on suspended bear cables"
+    },
+    {
+     "t": "cooler at camp",
+     "s": "Even coolers and items labeled"
+    },
+    {
+     "t": "motorcycle travel",
+     "s": "If you are traveling by motorcycle or in a convertible vehicle with a soft top"
+    },
+    {
+     "t": "food left out",
+     "s": "be sure to never leave food or trash unattended."
+    },
+    {
+     "t": "summit temperature",
+     "s": "from the base of the mountains to the summits."
+    },
+    {
+     "t": "dog on trail",
+     "s": "pets are not allowed on any other park trails."
+    },
+    {
+     "t": "mountain roads night",
+     "s": "drive on curvy mountain roads at night."
+    }
+   ],
+   "situations": [
+    {
+     "t": "there's a bear on the trail ahead of us",
+     "s": "come across a bear in the backcountry"
+    },
+    {
+     "t": "a bear is by the road, should we get out for a photo",
+     "s": "If you see wildlife such as a bear or elk from your vehicle, stay inside."
+    },
+    {
+     "t": "how close can i get to the elk",
+     "s": "at least 50 yards from bears and 25 yards from elk."
+    },
+    {
+     "t": "where do we keep our food and cooler at the campground",
+     "s": "all food and scented items must be stored inside a locked hard-side vehicle or camper."
+    },
+    {
+     "t": "my phone has no signal in the mountains",
+     "s": "For the most part, cell service is non-existent."
+    },
+    {
+     "t": "kids want to go swimming in the park",
+     "s": "Swimming in the park is not recommended."
+    },
+    {
+     "t": "friend slipped while climbing a waterfall",
+     "s": "Be aware that climbing waterfalls is extremely dangerous"
+    },
+    {
+     "t": "traveling by motorcycle, where do we store food",
+     "s": "you may place food and other scented items in a shared bear-proof locker."
+    },
+    {
+     "t": "backpacking in the backcountry, where do we hang food",
+     "s": "food and scented items can be stored on suspended bear cables"
+    }
+   ]
+  },
+  "nps-noca-faqs": {
+   "tags": [
+    {
+     "t": "no cell reception",
+     "s": "There is limited cell phone reception in the park"
+    },
+    {
+     "t": "phone no signal",
+     "s": "cell service should never be relied on."
+    },
+    {
+     "t": "offline map",
+     "s": "You can also download an offline map to use when you"
+    },
+    {
+     "t": "water refill",
+     "s": "Water bottle fill stations are located at the North Cascades Visitor Center"
+    },
+    {
+     "t": "campfire ban",
+     "s": "Each summer there will generally be a campfire ban during the summer months"
+    },
+    {
+     "t": "smoldering fire",
+     "s": "Do not leave a smoldering fire unattended."
+    },
+    {
+     "t": "gathering firewood",
+     "s": "You may not gather park vegetation, whether living or dead, to fuel your campfire."
+    },
+    {
+     "t": "food left out",
+     "s": "If you leave your food and trash out"
+    },
+    {
+     "t": "rodents in food",
+     "s": "rodents and other wildlife will likely get into it."
+    },
+    {
+     "t": "trash left out",
+     "s": "Can I leave my food and trash out for the day?"
+    },
+    {
+     "t": "food storage box",
+     "s": "storing them in a food storage box or a hard-sided vehicle."
+    },
+    {
+     "t": "highway closed snow",
+     "s": "typically closed from late November to early May due to snow"
+    },
+    {
+     "t": "low on gas",
+     "s": "Make sure to have sufficient food, water, and gas/electric charge before entering the park."
+    },
+    {
+     "t": "no gas stations",
+     "s": "There are no restaurants or gas stations along State Route 20 within the park."
+    },
+    {
+     "t": "sleeping in car",
+     "s": "You are welcome to sleep in your vehicle at a lawfully occupied, designated campsite."
+    }
+   ],
+   "situations": [
+    {
+     "t": "is there any cell service in the park",
+     "s": "There is limited cell phone reception in the park"
+    },
+    {
+     "t": "where can we fill up our water bottles",
+     "s": "Water bottle fill stations are located at the North Cascades Visitor Center"
+    },
+    {
+     "t": "can we have a campfire or is there a fire ban",
+     "s": "Each summer there will generally be a campfire ban during the summer months"
+    },
+    {
+     "t": "can i sleep in my car at the trailhead",
+     "s": "It is illegal to sleep in your vehicle outside of campgrounds"
+    },
+    {
+     "t": "left our food out and critters got into it",
+     "s": "rodents and other wildlife will likely get into it."
+    },
+    {
+     "t": "the highway through the park is closed by snow",
+     "s": "typically closed from late November to early May due to snow"
+    },
+    {
+     "t": "running low on gas before driving through the park",
+     "s": "There are no restaurants or gas stations along State Route 20 within the park."
+    },
+    {
+     "t": "campfire is still smoking and we're about to leave camp",
+     "s": "Do not leave a smoldering fire unattended."
+    }
+   ]
+  },
+  "nps-noca-food-storage-requirements": {
+   "tags": [
+    {
+     "t": "mice chewed tent",
+     "s": "have had mice or other rodents gnaw holes through their tent"
+    },
+    {
+     "t": "chipmunks stealing food",
+     "s": "have had food eaten by chipmunks, squirrels, marmots, or bears."
+    },
+    {
+     "t": "marmot chewed gear",
+     "s": "all of these organisms have chewed and/or ruined tents or other unattended gear."
+    },
+    {
+     "t": "ravens in cooler",
+     "s": "ravens have learned how to break into coolers and steal food."
+    },
+    {
+     "t": "bear at tent",
+     "s": "have been woken by bears that have been attempting to get into"
+    },
+    {
+     "t": "grizzly bear",
+     "s": "black bears, but including the occasional grizzly bear"
+    },
+    {
+     "t": "bear hang",
+     "s": "Hanging food is allowed where a proper bear hang is possible near camp"
+    },
+    {
+     "t": "low food bag",
+     "s": "it is not hung sufficiently high enough"
+    },
+    {
+     "t": "bear canister",
+     "s": "Bear canisters are required for camping at certain camps and zones"
+    },
+    {
+     "t": "dumping dishwater",
+     "s": "Pouring off excess cooking liquid or dish water onto the ground"
+    },
+    {
+     "t": "dirty dishes",
+     "s": "Dirty dishes left in camp."
+    },
+    {
+     "t": "food in tent",
+     "s": "Keeping food or toiletries in a tent"
+    },
+    {
+     "t": "bear smells cooler",
+     "s": "Black bears can pick up the scent that escapes from coolers"
+    },
+    {
+     "t": "toothpaste",
+     "s": "toiletries such as soap, toothpaste and cosmetics"
+    },
+    {
+     "t": "burning food scraps",
+     "s": "Attempting to burn excess food or tea bags or coffee grounds in a fire."
+    },
+    {
+     "t": "unattended food",
+     "s": "get into any unattended or improperly stored food."
+    },
+    {
+     "t": "animals stealing food",
+     "s": "wildlife have obtained food from campers in the past"
+    }
+   ],
+   "situations": [
+    {
+     "t": "mice chewed through our tent to get at the snacks",
+     "s": "have had mice or other rodents gnaw holes through their tent"
+    },
+    {
+     "t": "a bear tried to get into our tent last night",
+     "s": "have been woken by bears that have been attempting to get into"
+    },
+    {
+     "t": "ravens got into our cooler",
+     "s": "ravens have learned how to break into coolers and steal food."
+    },
+    {
+     "t": "how high do i hang my food bag from bears",
+     "s": "What is a proper bear hang?"
+    },
+    {
+     "t": "chipmunks keep stealing food around camp",
+     "s": "have had food eaten by chipmunks, squirrels, marmots, or bears."
+    },
+    {
+     "t": "can i leave food in the tent while we go fishing",
+     "s": "while gone on a day-hike or while fishing."
+    },
+    {
+     "t": "where do i dump dishwater at camp",
+     "s": "Pouring off excess cooking liquid or dish water onto the ground"
+    },
+    {
+     "t": "saw a grizzly near our backcountry camp",
+     "s": "black bears, but including the occasional grizzly bear"
+    },
+    {
+     "t": "where do i need a bear canister",
+     "s": "Where is a bear canister required for camping in the backcountry?"
+    }
+   ]
+  },
+  "nps-ozark-night-sky": {
+   "tags": [
+    {
+     "t": "big dipper",
+     "s": "First find the Big Dipper."
+    },
+    {
+     "t": "little dipper",
+     "s": "of the Little Dipper. Now, follow the arc"
+    },
+    {
+     "t": "north at night",
+     "s": "point to Polaris, the North Star."
+    },
+    {
+     "t": "find north",
+     "s": "point to Polaris, the North Star."
+    },
+    {
+     "t": "pointer stars",
+     "s": "To help you find your way around the night sky, there are some stars"
+    },
+    {
+     "t": "stargazing",
+     "s": "one of the best places to view the night sky"
+    },
+    {
+     "t": "constellations",
+     "s": "you should be able to locate many constellations."
+    },
+    {
+     "t": "milky way",
+     "s": "the Milky Way is easily visible with the naked eye"
+    },
+    {
+     "t": "dark skies",
+     "s": "one of the darkest places in this part of the Midwest"
+    },
+    {
+     "t": "light pollution",
+     "s": "is largely devoid of light pollution."
+    },
+    {
+     "t": "city glow",
+     "s": "The glow of city lights has robbed many people"
+    },
+    {
+     "t": "summer triangle",
+     "s": "They form the Summer Triangle and each star has its own constellation."
+    },
+    {
+     "t": "bright star",
+     "s": "If you see a really bright star that seems out of place"
+    },
+    {
+     "t": "planet",
+     "s": "it is probably a planet."
+    }
+   ],
+   "situations": [
+    {
+     "t": "how do i find the north star",
+     "s": "First find the Big Dipper."
+    },
+    {
+     "t": "which way is north at night",
+     "s": "point to Polaris, the North Star."
+    },
+    {
+     "t": "where is the best place to see the milky way",
+     "s": "the Milky Way is easily visible with the naked eye"
+    },
+    {
+     "t": "what is that really bright star",
+     "s": "If you see a really bright star that seems out of place"
+    },
+    {
+     "t": "want to go stargazing away from city lights",
+     "s": "The glow of city lights has robbed many people"
+    },
+    {
+     "t": "how do i find constellations in the sky",
+     "s": "you should be able to locate many constellations."
+    },
+    {
+     "t": "best time of year to see the stars",
+     "s": "Fall and winter are the best times to view the sky"
+    }
+   ]
+  },
+  "nps-safe-river-crossings": {
+   "tags": [
+    {
+     "t": "fording a stream",
+     "s": "Never underestimate the danger associated with stream crossings."
+    },
+    {
+     "t": "creek crossing",
+     "s": "Never underestimate the danger associated with stream crossings."
+    },
+    {
+     "t": "swift water",
+     "s": "in case the water is too high, cold, or swift to cross."
+    },
+    {
+     "t": "high water",
+     "s": "in case the water is too high, cold, or swift to cross."
+    },
+    {
+     "t": "glacial river",
+     "s": "Glacial streams are often easiest to cross in the cool, early mornings"
+    },
+    {
+     "t": "lost footing",
+     "s": "If you lose your footing, the current is likely to carry you"
+    },
+    {
+     "t": "swept downstream",
+     "s": "If you lose your footing, the current is likely to carry you"
+    },
+    {
+     "t": "water above knees",
+     "s": "Avoid crossing through water deeper than your knees if possible."
+    },
+    {
+     "t": "icy cold water",
+     "s": "Alaskan waters are extremely cold, even when the air temperature is warm."
+    },
+    {
+     "t": "pack pulling under",
+     "s": "fills up with water and drags you down"
+    },
+    {
+     "t": "wading",
+     "s": "The only time to wade through deeper water is when"
+    },
+    {
+     "t": "after heavy rain",
+     "s": "within a few hours on warm sunny days or after heavy rains"
+    },
+    {
+     "t": "rapids",
+     "s": "Never attempt to cross above rapids or falls."
+    },
+    {
+     "t": "crossing barefoot",
+     "s": "Crossing barefoot decreases traction and exposes your feet to submerged hazards"
+    },
+    {
+     "t": "group crossing",
+     "s": "Cross as a group when the water is especially swift or deep."
+    },
+    {
+     "t": "dizzy looking down",
+     "s": "You may become dizzy if you look down at the swirling water."
+    },
+    {
+     "t": "river too fast",
+     "s": "the current may be too swift to cross at that point."
+    }
+   ],
+   "situations": [
+    {
+     "t": "need to cross a fast creek to get back to the trailhead",
+     "s": "Never underestimate the danger associated with stream crossings."
+    },
+    {
+     "t": "the river is higher than this morning, should we cross",
+     "s": "within a few hours on warm sunny days or after heavy rains"
+    },
+    {
+     "t": "the water is above my knees and moving fast",
+     "s": "Avoid crossing through water deeper than your knees if possible."
+    },
+    {
+     "t": "where is the safest spot to ford the river",
+     "s": "the safest place to cross is generally the straight section"
+    },
+    {
+     "t": "slipped while crossing and my pack is pulling me under",
+     "s": "fills up with water and drags you down"
+    },
+    {
+     "t": "should we cross the stream barefoot or in boots",
+     "s": "Crossing barefoot decreases traction and exposes your feet to submerged hazards"
+    },
+    {
+     "t": "glacial river looks too swift to cross this afternoon",
+     "s": "Glacial streams are often easiest to cross in the cool, early mornings"
+    },
+    {
+     "t": "how do we cross a river as a group",
+     "s": "Cross as a group when the water is especially swift or deep."
+    }
+   ]
+  },
+  "nps-yell-backcountry-safety": {
+   "tags": [
+    {
+     "t": "grizzly bear",
+     "s": "when grizzly bears are most active."
+    },
+    {
+     "t": "charging bear",
+     "s": "If a bear charges, stand your ground"
+    },
+    {
+     "t": "bear attack",
+     "s": "people are more likely to be attacked by a bear when hiking off-trail."
+    },
+    {
+     "t": "bear following us",
+     "s": "a curious or predatory bear may slowly but persistently approach."
+    },
+    {
+     "t": "bear in camp",
+     "s": "If a bear enters your camp"
+    },
+    {
+     "t": "bear tracks",
+     "s": "evidence of bear activity such as digging, tracks, or scat."
+    },
+    {
+     "t": "bear scat",
+     "s": "evidence of bear activity such as digging, tracks, or scat."
+    },
+    {
+     "t": "animal carcass",
+     "s": "If you find a fresh carcass, leave the area immediately"
+    },
+    {
+     "t": "on my period",
+     "s": "known bear attacks have been related to menstruation"
+    },
+    {
+     "t": "giardia",
+     "s": "As a safeguard against Giardiasis, other parasites and bacteria"
+    },
+    {
+     "t": "untreated stream water",
+     "s": "Intestinal infections from drinking untreated water are increasingly common."
+    },
+    {
+     "t": "violent shivering",
+     "s": "Persistent or violent shivering is a clear warning"
+    },
+    {
+     "t": "deep fast river",
+     "s": "The water can be cold, fast, and more than thigh-deep"
+    },
+    {
+     "t": "hot spring burn",
+     "s": "Burns from thermal features are a common cause of serious injury"
+    },
+    {
+     "t": "geyser basin",
+     "s": "greater danger of stepping into a hot spring."
+    },
+    {
+     "t": "ticks",
+     "s": "are ideal tick habitat in Yellowstone."
+    },
+    {
+     "t": "mosquitoes",
+     "s": "mosquitoes may be widespread around lakes and streams"
+    },
+    {
+     "t": "lost the trail",
+     "s": "trails may be hard to follow due to infrequent use, missing markers"
+    },
+    {
+     "t": "lightning storm",
+     "s": "Thick forests of equal height offer better protection from lightning than meadows."
+    },
+    {
+     "t": "sudden storm",
+     "s": "Calm, sunny mornings can abruptly turn into fierce, stormy days."
+    }
+   ],
+   "situations": [
+    {
+     "t": "a grizzly is charging at us",
+     "s": "If a bear charges, stand your ground"
+    },
+    {
+     "t": "the bear knocked me down and is on top of me",
+     "s": "If the bear makes contact, drop to the ground on your stomach"
+    },
+    {
+     "t": "a bear keeps slowly following us on the trail",
+     "s": "a curious or predatory bear may slowly but persistently approach."
+    },
+    {
+     "t": "found a fresh dead animal right by the trail",
+     "s": "If you find a fresh carcass, leave the area immediately"
+    },
+    {
+     "t": "camping in grizzly country while on my period",
+     "s": "Are grizzly bears overly attracted to menstrual odors?"
+    },
+    {
+     "t": "a bear just walked into our camp",
+     "s": "If a bear enters your camp"
+    },
+    {
+     "t": "drank straight from the stream and now my stomach is upset",
+     "s": "Intestinal infections from drinking untreated water are increasingly common."
+    },
+    {
+     "t": "my friend stepped into a hot spring and burned his foot",
+     "s": "greater danger of stepping into a hot spring."
+    },
+    {
+     "t": "can't find the trail anymore, the markers are missing",
+     "s": "trails may be hard to follow due to infrequent use, missing markers"
+    },
+    {
+     "t": "thunderstorm rolling in while we're on an open ridge",
+     "s": "get off the water, ridges, and open places."
+    }
+   ]
+  },
+  "nws-heat-illness": {
+   "tags": [
+    {
+     "t": "heatstroke",
+     "s": "Heat stroke is a severe medical emergency."
+    },
+    {
+     "t": "leg cramps",
+     "s": "Painful muscle cramps and spasms usually in legs and abdomen."
+    },
+    {
+     "t": "muscle spasms",
+     "s": "Painful muscle cramps and spasms usually in legs and abdomen."
+    },
+    {
+     "t": "cool clammy skin",
+     "s": "cool, pale, clammy skin; fast, weak pulse"
+    },
+    {
+     "t": "heavy sweating",
+     "s": "Heavy sweating; weakness or tiredness"
+    },
+    {
+     "t": "hot red skin",
+     "s": "hot, red, dry or damp skin; rapid and strong pulse"
+    },
+    {
+     "t": "throbbing headache",
+     "s": "Throbbing headache; confusion; slurred speech"
+    },
+    {
+     "t": "confused in heat",
+     "s": "Throbbing headache; confusion; slurred speech"
+    },
+    {
+     "t": "slurring words",
+     "s": "Throbbing headache; confusion; slurred speech"
+    },
+    {
+     "t": "passed out",
+     "s": "fainting; loss of consciousness."
+    },
+    {
+     "t": "fast weak pulse",
+     "s": "cool, pale, clammy skin; fast, weak pulse"
+    },
+    {
+     "t": "strong racing pulse",
+     "s": "rapid and strong pulse; fainting; loss of consciousness."
+    },
+    {
+     "t": "very high temperature",
+     "s": "nausea; dizziness; body temperature above 103°F"
+    },
+    {
+     "t": "hot humid weather",
+     "s": "During extremely hot and humid weather"
+    },
+    {
+     "t": "overheated",
+     "s": "When the body heats too rapidly to cool itself properly"
+    },
+    {
+     "t": "dizzy and nauseous",
+     "s": "dizziness, nausea or vomiting; headache; fainting."
+    },
+    {
+     "t": "salt loss",
+     "s": "when too much fluid or salt is lost through dehydration or sweating"
+    }
+   ],
+   "situations": [
+    {
+     "t": "buddy is sweating buckets, pale and clammy after hiking in the heat",
+     "s": "Heavy sweating; weakness or tiredness; cool, pale, clammy skin"
+    },
+    {
+     "t": "she stopped making sense and her skin is hot and red",
+     "s": "hot, red, dry or damp skin; rapid and strong pulse"
+    },
+    {
+     "t": "painful leg cramps after working in the sun",
+     "s": "Painful muscle cramps and spasms usually in legs and abdomen."
+    },
+    {
+     "t": "he passed out in the heat and feels really hot",
+     "s": "fainting; loss of consciousness."
+    },
+    {
+     "t": "dizzy and throwing up after a long day in the heat",
+     "s": "dizziness, nausea or vomiting; headache; fainting."
+    },
+    {
+     "t": "is it heat exhaustion or heat stroke",
+     "s": "may lead to heat exhaustion or stroke."
+    },
+    {
+     "t": "should i use a fan on someone who is overheated",
+     "s": "A fan can make you hotter at higher temperatures."
+    },
+    {
+     "t": "temperature over 103 and confused after hiking in the heat",
+     "s": "nausea; dizziness; body temperature above 103°F"
+    },
+    {
+     "t": "can i give water to someone with heat stroke",
+     "s": "Do NOT give fluids."
+    }
+   ]
+  },
+  "nws-rip-current-faqs": {
+   "tags": [
+    {
+     "t": "rip tide",
+     "s": "Why do some people use terms like runouts and rip tides"
+    },
+    {
+     "t": "undertow",
+     "s": "Undertow is a term often and incorrectly used for rip currents."
+    },
+    {
+     "t": "pulled offshore",
+     "s": "moved so far offshore that they are unable to get back"
+    },
+    {
+     "t": "can't swim back",
+     "s": "moved so far offshore that they are unable to get back"
+    },
+    {
+     "t": "choppy water",
+     "s": "Channel of churning, choppy water"
+    },
+    {
+     "t": "foam line",
+     "s": "Line of foam, seaweed, or debris moving steadily seaward"
+    },
+    {
+     "t": "break in waves",
+     "s": "Break in the incoming wave pattern"
+    },
+    {
+     "t": "beach warning flags",
+     "s": "Look for posted signs and warning flags"
+    },
+    {
+     "t": "near pier",
+     "s": "near structures such as groins, jetties and piers."
+    },
+    {
+     "t": "jetty",
+     "s": "near structures such as groins, jetties and piers."
+    },
+    {
+     "t": "swimmer in trouble",
+     "s": "How can people assist others who are caught in a rip current?"
+    },
+    {
+     "t": "current pulling out",
+     "s": "Rip currents are currents of water flowing away from the shore at surf beaches."
+    },
+    {
+     "t": "exhausted swimmer",
+     "s": "because of fear, panic, exhaustion, or lack of swimming skills."
+    },
+    {
+     "t": "panic in water",
+     "s": "because of fear, panic, exhaustion, or lack of swimming skills."
+    },
+    {
+     "t": "great lakes beach",
+     "s": "including the Great Lakes and Gulf of America."
+    },
+    {
+     "t": "sandbar",
+     "s": "Rip currents most typically form at low spots or breaks in sandbars"
+    },
+    {
+     "t": "no lifeguard",
+     "s": "If no lifeguard is available, call 9-1-1."
+    },
+    {
+     "t": "pulled under",
+     "s": "there is no surf zone force that pulls people under the water."
+    }
+   ],
+   "situations": [
+    {
+     "t": "my kid is being pulled out away from the beach",
+     "s": "moved so far offshore that they are unable to get back"
+    },
+    {
+     "t": "someone is caught in a rip current and there's no lifeguard",
+     "s": "If no lifeguard is available, call 9-1-1."
+    },
+    {
+     "t": "should i swim out to save my friend in the rip",
+     "s": "Many would be rescuers have drowned trying to help others."
+    },
+    {
+     "t": "how do i spot a rip current before swimming",
+     "s": "Where should I look for rip currents?"
+    },
+    {
+     "t": "the undertow pulled me under the water",
+     "s": "there is no surf zone force that pulls people under the water."
+    },
+    {
+     "t": "water looks choppy with a line of foam going out",
+     "s": "Line of foam, seaweed, or debris moving steadily seaward"
+    },
+    {
+     "t": "what do the colored flags at the beach mean",
+     "s": "These colored flags refer to one of any number of surf zone hazards."
+    },
+    {
+     "t": "swimming near the pier and the current is pulling me out",
+     "s": "near structures such as groins, jetties and piers."
+    },
+    {
+     "t": "too tired to swim back to shore",
+     "s": "because of fear, panic, exhaustion, or lack of swimming skills."
+    }
+   ]
+  },
+  "ready-build-a-kit": {
+   "tags": [
+    {
+     "t": "go bag",
+     "s": "have it ready in case you have to leave your home quickly."
+    },
+    {
+     "t": "bug out bag",
+     "s": "have it ready in case you have to leave your home quickly."
+    },
+    {
+     "t": "survival kit",
+     "s": "you may need to survive on your own for several days."
+    },
+    {
+     "t": "supply checklist",
+     "s": "Make sure your emergency kit is stocked with the items on the checklist below."
+    },
+    {
+     "t": "car kit",
+     "s": "keep a kit of emergency supplies in your car."
+    },
+    {
+     "t": "stranded in car",
+     "s": "In case you are stranded, keep a kit of emergency supplies in your car."
+    },
+    {
+     "t": "work kit",
+     "s": "Be prepared to shelter at work for at least 24 hours."
+    },
+    {
+     "t": "prescription refills",
+     "s": "An emergency can make it difficult for them to refill their prescription"
+    },
+    {
+     "t": "baby formula diapers",
+     "s": "Infant formula, bottles, diapers, wipes and diaper rash cream"
+    },
+    {
+     "t": "pet food",
+     "s": "Pet food and extra water for your pet"
+    },
+    {
+     "t": "hand crank radio",
+     "s": "Battery-powered or hand crank radio and a NOAA Weather Radio"
+    },
+    {
+     "t": "flashlight batteries",
+     "s": "Flashlight • First aid kit • Extra batteries"
+    },
+    {
+     "t": "whistle",
+     "s": "Whistle (to signal for help)"
+    },
+    {
+     "t": "important documents",
+     "s": "Important family documents such as copies of insurance policies"
+    },
+    {
+     "t": "non-perishable food",
+     "s": "at least a several-day supply of non-perishable food"
+    },
+    {
+     "t": "expired supplies",
+     "s": "Replace expired items as needed."
+    },
+    {
+     "t": "prepping",
+     "s": "Being prepared means having your own food, water and other supplies"
+    }
+   ],
+   "situations": [
+    {
+     "t": "what should i pack in a go bag",
+     "s": "have it ready in case you have to leave your home quickly."
+    },
+    {
+     "t": "storm coming, what supplies do we need for a few days",
+     "s": "you may need to survive on your own for several days."
+    },
+    {
+     "t": "what to keep in the car in case we get stranded",
+     "s": "In case you are stranded, keep a kit of emergency supplies in your car."
+    },
+    {
+     "t": "packing emergency supplies for a baby",
+     "s": "Infant formula, bottles, diapers, wipes and diaper rash cream"
+    },
+    {
+     "t": "worried about running out of my prescriptions in a disaster",
+     "s": "An emergency can make it difficult for them to refill their prescription"
+    },
+    {
+     "t": "need an emergency kit for the dog too",
+     "s": "Pet food and extra water for your pet"
+    },
+    {
+     "t": "what to keep at work in case we have to shelter there",
+     "s": "Be prepared to shelter at work for at least 24 hours."
+    },
+    {
+     "t": "how often should i check my emergency kit",
+     "s": "Re-think your needs every year and update your kit"
+    }
+   ]
+  },
+  "ready-radiation": {
+   "tags": [
+    {
+     "t": "radiation leak",
+     "s": "an accident at a nuclear power plant"
+    },
+    {
+     "t": "nuclear plant accident",
+     "s": "an accident at a nuclear power plant"
+    },
+    {
+     "t": "radioactive spill",
+     "s": "a transportation accident involving a shipment of radioactive materials"
+    },
+    {
+     "t": "radiation warning",
+     "s": "If warned of the possibility of a radiation hazard"
+    },
+    {
+     "t": "fallout",
+     "s": "sand-like, radioactive particles called fallout."
+    },
+    {
+     "t": "radioactive dust",
+     "s": "if you think you have radioactive material on your body"
+    },
+    {
+     "t": "contaminated clothes",
+     "s": "Remove your outer layer of contaminated clothing"
+    },
+    {
+     "t": "garden food",
+     "s": "Do not consume food from your garden"
+    },
+    {
+     "t": "pets outside",
+     "s": "Clean any pets that were outside after the radioactive dust arrived."
+    },
+    {
+     "t": "outside during release",
+     "s": "If you were outside during a radiological release"
+    },
+    {
+     "t": "nuclear warning",
+     "s": "For a nuclear explosion, if you have warning, take cover from the blast"
+    },
+    {
+     "t": "how long shelter",
+     "s": "Sheltering usually lasts at least 24 hours."
+    },
+    {
+     "t": "alert messages",
+     "s": "Have several ways to receive emergency alerts."
+    },
+    {
+     "t": "stressed and upset",
+     "s": "The threat of a radiation or nuclear emergency can be stressful"
+    },
+    {
+     "t": "radiation on skin",
+     "s": "remove any radioactive particles from skin or hair that was not covered."
+    },
+    {
+     "t": "food left outside",
+     "s": "Unsealed foods from outside may be contaminated with radioactive material."
+    },
+    {
+     "t": "hand sanitizer",
+     "s": "Hand sanitizer does not protect against radioactive material."
+    }
+   ],
+   "situations": [
+    {
+     "t": "sirens say there's a radiation leak at the power plant",
+     "s": "an accident at a nuclear power plant"
+    },
+    {
+     "t": "a truck carrying radioactive material crashed near town",
+     "s": "a transportation accident involving a shipment of radioactive materials"
+    },
+    {
+     "t": "i was outside when the radiation was released, what now",
+     "s": "If you were outside during a radiological release"
+    },
+    {
+     "t": "got a nuclear warning on my phone, where do we go",
+     "s": "immediately get inside the nearest building and move away from windows."
+    },
+    {
+     "t": "how long do we stay inside after a nuclear blast",
+     "s": "Sheltering usually lasts at least 24 hours."
+    },
+    {
+     "t": "can we eat the vegetables from our garden after the fallout",
+     "s": "Do not consume food from your garden"
+    },
+    {
+     "t": "the dog was outside when the dust came down",
+     "s": "Clean any pets that were outside after the radioactive dust arrived."
+    },
+    {
+     "t": "can i use hand sanitizer to get radiation off",
+     "s": "Hand sanitizer does not protect against radioactive material."
+    },
+    {
+     "t": "really anxious and upset after the nuclear emergency",
+     "s": "The threat of a radiation or nuclear emergency can be stressful"
+    }
+   ]
+  },
+  "cdc-dirty-bombs-faq": {
+   "tags": [
+    {
+     "t": "radiological dispersal device",
+     "s": "also known as a radiological dispersal device"
+    },
+    {
+     "t": "radiation bomb",
+     "s": "a mix of explosives, such as dynamite, and radioactive powder or pellets"
+    },
+    {
+     "t": "dynamite",
+     "s": "A dirty bomb is a mix of explosives, such as dynamite"
+    },
+    {
+     "t": "radioactive dust",
+     "s": "scatter radioactive dust, smoke, or other material"
+    },
+    {
+     "t": "radioactive smoke",
+     "s": "the radioactive dust and smoke spread farther away could be dangerous"
+    },
+    {
+     "t": "radioactive powder",
+     "s": "and radioactive powder or pellets"
+    },
+    {
+     "t": "bomb went off",
+     "s": "When the explosives are set off, the blast carries radioactive material"
+    },
+    {
+     "t": "near the blast",
+     "s": "except to people who are very close to the blast site"
+    },
+    {
+     "t": "blast debris",
+     "s": "Don't touch objects thrown off by an explosion"
+    },
+    {
+     "t": "breathing in dust",
+     "s": "reduce the risk of breathing in radioactive dust or smoke"
+    },
+    {
+     "t": "radioactive contamination",
+     "s": "in order to cause radioactive contamination"
+    },
+    {
+     "t": "exposed to radiation",
+     "s": "you may not know whether you have been exposed"
+    },
+    {
+     "t": "nausea and vomiting",
+     "s": "Higher levels of radiation exposure may produce symptoms, such as • Nausea • Vomiting"
+    },
+    {
+     "t": "skin redness",
+     "s": "Swelling and redness of the skin"
+    },
+    {
+     "t": "in a car",
+     "s": "Stay in the car until you are told it is safe"
+    },
+    {
+     "t": "kids at school",
+     "s": "If your children are at school, they should stay there"
+    },
+    {
+     "t": "pets outside",
+     "s": "If you have pets outside, bring them inside if it can be done safely."
+    },
+    {
+     "t": "contaminated food",
+     "s": "any unpackaged food or water that was exposed and close to the incident"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a bomb went off nearby and they say it was radioactive",
+     "s": "the blast carries radioactive material into the surrounding area"
+    },
+    {
+     "t": "i was outside near the explosion and breathed in the dust",
+     "s": "reduce the risk of breathing in radioactive dust or smoke"
+    },
+    {
+     "t": "we are indoors and a dirty bomb exploded close by",
+     "s": "If the walls and windows of the building are not broken or damaged"
+    },
+    {
+     "t": "i was driving when the dirty bomb exploded",
+     "s": "If you cannot get to your home or another building safely, pull over"
+    },
+    {
+     "t": "my kids are at school and a bomb went off",
+     "s": "If your children are at school, they should stay there"
+    },
+    {
+     "t": "was it a nuke or a dirty bomb",
+     "s": "A dirty bomb works completely differently and cannot create an atomic blast."
+    },
+    {
+     "t": "is the canned food in the house safe after the blast",
+     "s": "The food inside of cans and other sealed containers will be safe to eat."
+    },
+    {
+     "t": "how do i know if i got radiation from the bomb",
+     "s": "you may not know whether you have been exposed"
+    },
+    {
+     "t": "should i take iodine pills after a dirty bomb",
+     "s": "Since there is no way to know at the time of the explosion"
+    },
+    {
+     "t": "my dog was outside during the radioactive blast",
+     "s": "Wash your pets with soap and water to remove any radioactive dust."
+    }
+   ]
+  },
+  "cdc-make-water-safe": {
+   "tags": [
+    {
+     "t": "tap water unsafe",
+     "s": "your tap water may not be available or safe to use"
+    },
+    {
+     "t": "no clean water",
+     "s": "After an emergency, your tap water may not be available"
+    },
+    {
+     "t": "contaminated water",
+     "s": "If you know or suspect your water is unsafe"
+    },
+    {
+     "t": "water main break",
+     "s": "such as a water main break, hurricane, or flood"
+    },
+    {
+     "t": "after a flood",
+     "s": "After an emergency or disaster—such as a water main break, hurricane, or flood"
+    },
+    {
+     "t": "boil water advisory",
+     "s": "Follow recommendations from your health department for boiling or treating your water."
+    },
+    {
+     "t": "cloudy water",
+     "s": "If the water is cloudy, first filter it through a clean cloth"
+    },
+    {
+     "t": "murky water",
+     "s": "If the water is cloudy, murky, colored, or very cold"
+    },
+    {
+     "t": "germs in water",
+     "s": "Boiling is the best way to kill germs in water."
+    },
+    {
+     "t": "giardia",
+     "s": "including the parasites Cryptosporidium and Giardia"
+    },
+    {
+     "t": "cryptosporidium",
+     "s": "will not kill Cryptosporidium germs"
+    },
+    {
+     "t": "chlorine bleach",
+     "s": "unscented household chlorine bleach, iodine, or chlorine dioxide tablets"
+    },
+    {
+     "t": "iodine tablets",
+     "s": "chlorine dioxide, chlorine, or iodine tablets or drops"
+    },
+    {
+     "t": "water filter",
+     "s": "Portable water filters do not remove all types of germs from water."
+    },
+    {
+     "t": "uv light",
+     "s": "Portable units that deliver ultraviolet (UV) light can kill germs"
+    },
+    {
+     "t": "solar disinfection",
+     "s": "Solar disinfection does not work well in cloudy water"
+    },
+    {
+     "t": "fuel in water",
+     "s": "If you know or suspect your water contains fuel or toxic chemicals"
+    }
+   ],
+   "situations": [
+    {
+     "t": "the water main broke, is the tap water ok to drink",
+     "s": "After an emergency, your tap water may not be available or safe to use."
+    },
+    {
+     "t": "after the flood our water looks brown and murky",
+     "s": "If the water is cloudy, murky, colored, or very cold"
+    },
+    {
+     "t": "how long do i boil water before drinking it",
+     "s": "Bring clear water to a rolling boil for 1 minute"
+    },
+    {
+     "t": "how many drops of bleach for a gallon of water",
+     "s": "If you have a dropper: Add 8 drops of bleach"
+    },
+    {
+     "t": "do water purification tablets kill giardia and crypto",
+     "s": "chlorine tablets kill most germs, but will not kill Cryptosporidium germs"
+    },
+    {
+     "t": "will my portable water filter make the water safe",
+     "s": "Portable water filters do not remove all types of germs from water."
+    },
+    {
+     "t": "can i boil water that has gasoline in it",
+     "s": "You cannot make water containing fuel, toxic chemicals, or radioactive materials safe"
+    },
+    {
+     "t": "can i leave water bottles in the sun to clean it",
+     "s": "Fill clean, clear plastic bottles with clear water."
+    },
+    {
+     "t": "i'm pregnant, is water treated with iodine ok",
+     "s": "If you are pregnant, have thyroid problems, or have a hypersensitivity to iodine"
+    }
+   ]
+  },
+  "cdc-niosh-heat-related-illnesses": {
+   "tags": [
+    {
+     "t": "overheated",
+     "s": "the body can no longer control its temperature"
+    },
+    {
+     "t": "stopped sweating",
+     "s": "the sweating mechanism fails, and the body is unable to cool down"
+    },
+    {
+     "t": "hot dry skin",
+     "s": "Hot, dry skin or profuse sweating"
+    },
+    {
+     "t": "slurred speech",
+     "s": "Confusion, altered mental status, slurred speech"
+    },
+    {
+     "t": "acting confused",
+     "s": "Confusion, altered mental status, slurred speech"
+    },
+    {
+     "t": "passed out",
+     "s": "Loss of consciousness (coma)"
+    },
+    {
+     "t": "high body temperature",
+     "s": "the body temperature can rise to 106°F or higher"
+    },
+    {
+     "t": "heavy sweating",
+     "s": "an excessive loss of water and salt, usually through excessive sweating"
+    },
+    {
+     "t": "headache and nausea",
+     "s": "Symptoms of heat exhaustion include: • Headache • Nausea"
+    },
+    {
+     "t": "dizzy",
+     "s": "Heat syncope is a fainting (syncope) episode or dizziness"
+    },
+    {
+     "t": "fainted",
+     "s": "a fainting (syncope) episode or dizziness"
+    },
+    {
+     "t": "standing too long",
+     "s": "usually occurs when standing for too long"
+    },
+    {
+     "t": "dark urine",
+     "s": "Abnormally dark (tea or cola-colored) urine"
+    },
+    {
+     "t": "muscle cramps",
+     "s": "Low salt levels in muscles cause painful cramps."
+    },
+    {
+     "t": "rhabdo",
+     "s": "Rhabdomyolysis (rhabdo) is a medical condition associated with heat stress"
+    },
+    {
+     "t": "heat rash",
+     "s": "Heat rash is a skin irritation caused by excessive sweating"
+    },
+    {
+     "t": "working in heat",
+     "s": "Outdoor and indoor workers exposed to extreme heat"
+    },
+    {
+     "t": "hot humid weather",
+     "s": "caused by excessive sweating during hot, humid weather"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my coworker stopped sweating and is talking nonsense in the heat",
+     "s": "Confusion, altered mental status, slurred speech"
+    },
+    {
+     "t": "guy on the crew passed out working in the heat",
+     "s": "Loss of consciousness (coma)"
+    },
+    {
+     "t": "i'm sweating a lot, dizzy and have a headache working outside",
+     "s": "Heat exhaustion is the body's response to an excessive loss of water and salt"
+    },
+    {
+     "t": "my pee is dark like cola after working hard in the heat",
+     "s": "Abnormally dark (tea or cola-colored) urine"
+    },
+    {
+     "t": "i got painful cramps sweating hard in the heat",
+     "s": "Heat cramps usually affect workers who sweat a lot during strenuous activity."
+    },
+    {
+     "t": "i got dizzy and fainted when i stood up in the heat",
+     "s": "suddenly standing up after sitting or lying"
+    },
+    {
+     "t": "small red bumps on my neck from sweating in humid weather",
+     "s": "Red clusters of pimples or small blisters"
+    },
+    {
+     "t": "his skin is hot and dry and he's having a seizure",
+     "s": "Hot, dry skin or profuse sweating • Seizures"
+    }
+   ]
+  },
+  "cdc-niosh-venomous-spiders": {
+   "tags": [
+    {
+     "t": "black widow",
+     "s": "Black widows and brown recluses are two types of venomous spiders"
+    },
+    {
+     "t": "brown recluse",
+     "s": "include the black widow and the brown recluse"
+    },
+    {
+     "t": "violin spider",
+     "s": "Also known as the violin spider."
+    },
+    {
+     "t": "red underside",
+     "s": "Have a pattern of red coloration on the underside of their abdomen."
+    },
+    {
+     "t": "two puncture marks",
+     "s": "Bites have two puncture marks."
+    },
+    {
+     "t": "white blister",
+     "s": "A small white blister usually develops at the site of the bite."
+    },
+    {
+     "t": "skin necrosis",
+     "s": "destroying skin tissue (skin necrosis)"
+    },
+    {
+     "t": "open sore",
+     "s": "The venom can cause a severe lesion by destroying skin tissue"
+    },
+    {
+     "t": "pain spreading",
+     "s": "then spreads to the chest, abdomen, or the entire body"
+    },
+    {
+     "t": "muscle cramping",
+     "s": "Pain radiating from the bite, muscle pain, or muscle cramping"
+    },
+    {
+     "t": "stinging bite",
+     "s": "Bites may cause a stinging sensation with localized pain."
+    },
+    {
+     "t": "fever and chills",
+     "s": "Sweating, fever, or chills"
+    },
+    {
+     "t": "trouble breathing",
+     "s": "Sweating, fever, or chills • Difficulty breathing"
+    },
+    {
+     "t": "woodpile",
+     "s": "undisturbed areas such as woodpiles, eaves, fences"
+    },
+    {
+     "t": "outhouse",
+     "s": "Living in outdoor toilets where there are lots of flies."
+    },
+    {
+     "t": "spider in shoe",
+     "s": "Indoors in dark closets, shoes, or attics."
+    },
+    {
+     "t": "outdoor workers",
+     "s": "These spiders can be dangerous to outdoor workers."
+    }
+   ],
+   "situations": [
+    {
+     "t": "a black widow bit me while stacking firewood",
+     "s": "In workplaces containing undisturbed areas such as woodpiles, eaves, fences"
+    },
+    {
+     "t": "something bit me in the outhouse, two little holes",
+     "s": "Bites have two puncture marks."
+    },
+    {
+     "t": "spider bite turning into an open sore",
+     "s": "The venom can cause a severe lesion by destroying skin tissue"
+    },
+    {
+     "t": "got bit by a brown spider with a violin shape",
+     "s": "Brown with a dark violin-shaped marking on its head."
+    },
+    {
+     "t": "a spider hiding in my shoe bit me",
+     "s": "Indoors in dark closets, shoes, or attics."
+    },
+    {
+     "t": "spider bite pain spreading to my chest and belly",
+     "s": "then spreads to the chest, abdomen, or the entire body"
+    },
+    {
+     "t": "small white blister where a spider bit me",
+     "s": "A small white blister usually develops at the site of the bite."
+    },
+    {
+     "t": "worker bit by a spider moving a pile of rocks",
+     "s": "in piles of rocks or leaves"
+    }
+   ]
+  },
+  "cdc-preventing-frostbite": {
+   "tags": [
+    {
+     "t": "lost feeling",
+     "s": "It leads to a loss of feeling and color in the areas it affects"
+    },
+    {
+     "t": "numb skin",
+     "s": "frozen tissue is numb"
+    },
+    {
+     "t": "frozen fingers",
+     "s": "use the heat of an armpit to warm frostbitten fingers"
+    },
+    {
+     "t": "frozen toes",
+     "s": "do not walk on feet or toes that show signs of frostbite"
+    },
+    {
+     "t": "frozen ears",
+     "s": "usually extremities such as the nose, ears, cheeks, chin, fingers, and toes"
+    },
+    {
+     "t": "frozen nose",
+     "s": "usually extremities such as the nose, ears, cheeks, chin, fingers, and toes"
+    },
+    {
+     "t": "white skin",
+     "s": "A white or grayish-yellow skin area"
+    },
+    {
+     "t": "grayish yellow skin",
+     "s": "a white or grayish-yellow skin area"
+    },
+    {
+     "t": "waxy skin",
+     "s": "Skin that feels unusually firm or waxy"
+    },
+    {
+     "t": "hard skin",
+     "s": "skin that feels unusually firm or waxy"
+    },
+    {
+     "t": "red painful skin",
+     "s": "If you notice redness or pain in any skin area"
+    },
+    {
+     "t": "extreme cold",
+     "s": "exposed to extremely cold temperatures"
+    },
+    {
+     "t": "amputation",
+     "s": "severe cases can lead to amputation"
+    },
+    {
+     "t": "poor circulation",
+     "s": "Have poor blood circulation"
+    },
+    {
+     "t": "not dressed warmly",
+     "s": "Are not properly dressed for extremely cold temperatures"
+    },
+    {
+     "t": "long cold exposure",
+     "s": "people who stay outdoors for long periods (homeless, hikers, hunters, etc.)"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my fingers are white and numb after being out in the snow",
+     "s": "A white or grayish-yellow skin area"
+    },
+    {
+     "t": "his toes feel hard and waxy after a day in the cold",
+     "s": "Skin that feels unusually firm or waxy"
+    },
+    {
+     "t": "my ears are red and hurting in the freezing wind",
+     "s": "If you notice redness or pain in any skin area"
+    },
+    {
+     "t": "my buddy can't feel his fingers and doesn't know it",
+     "s": "may not know they have it until someone else points it out"
+    },
+    {
+     "t": "should i rub his frostbitten feet with snow",
+     "s": "Do not rub the frostbitten area with snow or massage it at all."
+    },
+    {
+     "t": "can i warm his frozen hands on the stove",
+     "s": "Do not use a fireplace, heat lamp, radiator, or stove for warming."
+    },
+    {
+     "t": "no doctor nearby and his feet are frostbitten",
+     "s": "immediate medical care is not available"
+    },
+    {
+     "t": "will his frostbitten fingers have to be cut off",
+     "s": "severe cases can lead to amputation (removing the affected body part)"
+    }
+   ]
+  },
+  "cdc-radiation-faq": {
+   "tags": [
+    {
+     "t": "radiation sickness",
+     "s": "Symptoms of Acute Radiation Syndrome (ARS), or radiation sickness"
+    },
+    {
+     "t": "nausea and vomiting",
+     "s": "may include nausea, vomiting, headache and diarrhea"
+    },
+    {
+     "t": "skin burns",
+     "s": "If you have symptoms of ARS (skin burns, nausea, or vomiting)"
+    },
+    {
+     "t": "contaminated",
+     "s": "For you to be contaminated, the radioactive material must be in or on your body."
+    },
+    {
+     "t": "radioactive dust",
+     "s": "Radioactive material can fall from the air like dust or sand"
+    },
+    {
+     "t": "emp",
+     "s": "an electromagnetic pulse, or EMP is possible"
+    },
+    {
+     "t": "electronics dead",
+     "s": "This surge can damage electronic devices."
+    },
+    {
+     "t": "phones not working",
+     "s": "it may be difficult to complete a phone call"
+    },
+    {
+     "t": "nuclear detonation",
+     "s": "a nuclear detonation or the explosion of a dirty bomb"
+    },
+    {
+     "t": "terrorist attack",
+     "s": "Radiation emergencies may be intentional (e.g., caused by terrorists)"
+    },
+    {
+     "t": "drinking water safe",
+     "s": "bottled water is the only water source that is certain to be free of contamination"
+    },
+    {
+     "t": "breastfeeding",
+     "s": "nursing mothers who were near the affected area should temporarily stop breastfeeding"
+    },
+    {
+     "t": "pregnant",
+     "s": "A developing fetus is highly susceptible to health effects from radiation exposure"
+    },
+    {
+     "t": "kids exposed",
+     "s": "Children are more likely to develop health effects from radiation exposure."
+    },
+    {
+     "t": "cancer later",
+     "s": "a greater risk of developing cancer later in life"
+    },
+    {
+     "t": "when to evacuate",
+     "s": "Emergency officials will tell you if you need to leave your home (evacuate)."
+    },
+    {
+     "t": "in the car",
+     "s": "Cars do not provide good protection from radioactive material."
+    },
+    {
+     "t": "face mask",
+     "s": "covering your mouth and nose with a mask, cloth, or towel"
+    },
+    {
+     "t": "radiation screening",
+     "s": "get screened at a Community Reception Center (CRC)"
+    }
+   ],
+   "situations": [
+    {
+     "t": "i was outside after the nuke and now i'm throwing up",
+     "s": "may include nausea, vomiting, headache and diarrhea"
+    },
+    {
+     "t": "radioactive dust fell on us, how do i get it off",
+     "s": "Radioactive material can fall from the air like dust or sand"
+    },
+    {
+     "t": "can i boil tap water to get the radiation out",
+     "s": "Boiling tap water does not get rid of radioactive materials."
+    },
+    {
+     "t": "after the blast my phone and radio stopped working",
+     "s": "This surge can damage electronic devices."
+    },
+    {
+     "t": "i'm breastfeeding and we were near the radiation",
+     "s": "nursing mothers who were near the affected area should temporarily stop breastfeeding"
+    },
+    {
+     "t": "i'm pregnant and was exposed to radiation",
+     "s": "A developing fetus is highly susceptible to health effects from radiation exposure"
+    },
+    {
+     "t": "when is it safe to leave the house after radiation",
+     "s": "Stay inside where you are until an evacuation order is given."
+    },
+    {
+     "t": "will a face mask stop radiation",
+     "s": "covering your mouth and nose with a mask, cloth, or towel"
+    },
+    {
+     "t": "is food in the freezer safe after a radiation leak",
+     "s": "Unspoiled food in your refrigerator or freezer is also safe to eat."
+    },
+    {
+     "t": "will i get cancer later from the radiation",
+     "s": "a greater risk of developing cancer later in life"
+    }
+   ]
+  },
+  "cdc-radiation-get-inside": {
+   "tags": [
+    {
+     "t": "shelter in place",
+     "s": "Getting inside of a building and staying there is called"
+    },
+    {
+     "t": "power plant accident",
+     "s": "A nuclear power plant accident"
+    },
+    {
+     "t": "nuclear explosion",
+     "s": "A nuclear power plant accident • A nuclear explosion"
+    },
+    {
+     "t": "nuke went off",
+     "s": "A nuclear power plant accident • A nuclear explosion"
+    },
+    {
+     "t": "caught outside",
+     "s": "If you must be outside and cannot get inside immediately"
+    },
+    {
+     "t": "basement",
+     "s": "Go to the basement or the middle of the building."
+    },
+    {
+     "t": "radioactive dust",
+     "s": "Radioactive material can settle on your clothing and your body, like dust or mud."
+    },
+    {
+     "t": "exposed clothes",
+     "s": "Take off any clothes that were exposed to radiation"
+    },
+    {
+     "t": "loved ones elsewhere",
+     "s": "Going outside to get loved ones could expose you and them"
+    },
+    {
+     "t": "kids at daycare",
+     "s": "Schools, daycares, hospitals, nursing homes, and other places have emergency plans"
+    },
+    {
+     "t": "pets",
+     "s": "Bring pets inside with you, if you can."
+    },
+    {
+     "t": "pet food",
+     "s": "Pet food in sealed containers (cans, bottles, boxes) will be safe"
+    },
+    {
+     "t": "neighbor needs shelter",
+     "s": "Providing shelter to someone who was outside during a radiation emergency"
+    }
+   ],
+   "situations": [
+    {
+     "t": "the nuclear plant had an accident, where do we go",
+     "s": "A nuclear power plant accident"
+    },
+    {
+     "t": "a nuke went off and i'm outside",
+     "s": "If you must be outside and cannot get inside immediately"
+    },
+    {
+     "t": "should i go get my kids from school after the blast",
+     "s": "Going outside to get loved ones could expose you and them"
+    },
+    {
+     "t": "where in the house is safest from radiation",
+     "s": "Go to the basement or the middle of the building."
+    },
+    {
+     "t": "my neighbor was outside and wants to come in",
+     "s": "Providing shelter to someone who was outside during a radiation emergency"
+    },
+    {
+     "t": "is my dog's food safe after the radiation",
+     "s": "Pet food in sealed containers (cans, bottles, boxes) will be safe for animals to eat."
+    },
+    {
+     "t": "i was outside and radioactive dust is on my clothes",
+     "s": "Radioactive material can settle on your clothing and your body, like dust or mud."
+    }
+   ]
+  },
+  "cdc-treating-cholera": {
+   "tags": [
+    {
+     "t": "watery diarrhea",
+     "s": "Babies with watery diarrhea should continue to be fed breast milk"
+    },
+    {
+     "t": "vomiting and diarrhea",
+     "s": "replace fluids lost through diarrhea and vomiting"
+    },
+    {
+     "t": "dehydrated",
+     "s": "Cholera can cause dehydration, which can lead to death in just a few hours."
+    },
+    {
+     "t": "severe dehydration",
+     "s": "Some people who are severely dehydrated may require fluids through an IV."
+    },
+    {
+     "t": "losing fluids",
+     "s": "rehydration therapy to replace fluids lost through diarrhea and vomiting"
+    },
+    {
+     "t": "deadly diarrhea",
+     "s": "which can lead to death in just a few hours"
+    },
+    {
+     "t": "cholera outbreak",
+     "s": "During cholera outbreaks, governments and nongovernmental agencies often distribute ORS powder."
+    },
+    {
+     "t": "suspected cholera",
+     "s": "children ages 6 months to 5 years with suspected cholera"
+    },
+    {
+     "t": "rehydration salts",
+     "s": "a prepackaged powder of salts and minerals"
+    },
+    {
+     "t": "electrolytes",
+     "s": "Rehydration therapy can include ORS, intravenous fluids, and electrolytes."
+    },
+    {
+     "t": "baby with diarrhea",
+     "s": "Babies with watery diarrhea should continue to be fed breast milk or formula"
+    },
+    {
+     "t": "breast milk",
+     "s": "should continue to be fed breast milk or formula to help them stay hydrated"
+    },
+    {
+     "t": "young children",
+     "s": "children ages 6 months to 5 years with suspected cholera"
+    }
+   ],
+   "situations": [
+    {
+     "t": "there's a cholera outbreak and my son has watery diarrhea",
+     "s": "If you think you or a family member might have cholera"
+    },
+    {
+     "t": "i think i have cholera, vomiting and diarrhea nonstop",
+     "s": "replace fluids lost through diarrhea and vomiting"
+    },
+    {
+     "t": "my baby has watery diarrhea, should i keep breastfeeding",
+     "s": "Babies with watery diarrhea should continue to be fed breast milk or formula"
+    },
+    {
+     "t": "no rehydration salts, what else can i drink",
+     "s": "If you don't have ORS, you can drink safe water, broth, or other fluids."
+    },
+    {
+     "t": "can i give juice or sports drinks for cholera",
+     "s": "Sugary drinks can make diarrhea worse."
+    },
+    {
+     "t": "how fast can cholera kill someone",
+     "s": "which can lead to death in just a few hours"
+    },
+    {
+     "t": "my toddler might have cholera",
+     "s": "children ages 6 months to 5 years with suspected cholera"
+    },
+    {
+     "t": "someone is severely dehydrated from cholera",
+     "s": "Some people who are severely dehydrated may require fluids through an IV."
+    }
+   ]
+  },
+  "fda-ki-faq": {
+   "tags": [
+    {
+     "t": "iodine pills",
+     "s": "Nuclear Regulatory Commission (NRC) supplies KI tablets"
+    },
+    {
+     "t": "radioactive iodine",
+     "s": "in the event that radioactive iodine is released into the environment"
+    },
+    {
+     "t": "thyroid cancer",
+     "s": "KI is effective in reducing the risk of thyroid cancer"
+    },
+    {
+     "t": "radiation release",
+     "s": "Who really needs to take potassium iodide (KI) after a nuclear radiation release?"
+    },
+    {
+     "t": "near nuclear plant",
+     "s": "within the 10-mile emergency planning zone of a nuclear power plant"
+    },
+    {
+     "t": "iodine allergy",
+     "s": "Persons with known iodine sensitivity should avoid KI"
+    },
+    {
+     "t": "shellfish allergy",
+     "s": "A seafood or shellfish allergy does not necessarily mean"
+    },
+    {
+     "t": "side effects",
+     "s": "Side effects are unlikely when KI is used at the recommended dose"
+    },
+    {
+     "t": "metallic taste",
+     "s": "metallic taste, burning mouth and throat, sore teeth and gums"
+    },
+    {
+     "t": "swollen glands",
+     "s": "Swelling of the salivary glands"
+    },
+    {
+     "t": "skin rash",
+     "s": "The following are possible side effects: • Skin rashes"
+    },
+    {
+     "t": "allergic reaction",
+     "s": "An allergic reaction can have more serious symptoms."
+    },
+    {
+     "t": "pregnant women",
+     "s": "as well as pregnant and nursing females"
+    },
+    {
+     "t": "breastfeeding",
+     "s": "pregnant and nursing females because of the potential for KI to suppress thyroid function"
+    },
+    {
+     "t": "infants and children",
+     "s": "Those at highest risk are infants and children"
+    },
+    {
+     "t": "thyroid condition",
+     "s": "People with nodular thyroid with heart disease should not take KI."
+    },
+    {
+     "t": "goiter",
+     "s": "Individuals with multinodular goiter, Graves' disease, and autoimmune thyroiditis"
+    },
+    {
+     "t": "too much iodine",
+     "s": "Taking a higher dose of KI, or taking KI more often than recommended"
+    }
+   ],
+   "situations": [
+    {
+     "t": "should i take iodine pills before radiation hits",
+     "s": "KI should not be taken as a preventative before radiation exposure."
+    },
+    {
+     "t": "i'm allergic to shellfish, can i take iodine tablets",
+     "s": "A seafood or shellfish allergy does not necessarily mean that you are allergic"
+    },
+    {
+     "t": "my mouth tastes like metal after taking iodine pills",
+     "s": "metallic taste, burning mouth and throat, sore teeth and gums"
+    },
+    {
+     "t": "how do i give iodine to my baby after a nuclear leak",
+     "s": "Emergency Administration of Potassium Iodide to Infants and Small Children"
+    },
+    {
+     "t": "i'm pregnant, should i take iodine after the radiation release",
+     "s": "pregnant and nursing females because of the potential for KI to suppress thyroid function"
+    },
+    {
+     "t": "will iodine pills protect me from a dirty bomb",
+     "s": "It is not a general radioprotective agent."
+    },
+    {
+     "t": "i took a double dose of iodine tablets",
+     "s": "Taking a higher dose of KI, or taking KI more often than recommended"
+    },
+    {
+     "t": "we live near a nuclear power plant, should we keep iodine",
+     "s": "within the 10-mile emergency planning zone of a nuclear power plant"
+    },
+    {
+     "t": "face and lips swelling after iodine pills",
+     "s": "swelling of parts of the body (face, lips, tongue, throat, hands, or feet)"
+    },
+    {
+     "t": "i'm over 40, do i need iodine pills",
+     "s": "anyone over 40 years old should be treated with KI only if"
+    }
+   ]
+  },
+  "medlineplus-animal-bites": {
+   "tags": [
+    {
+     "t": "dog bite",
+     "s": "Also called: Cat bites, Dog bites"
+    },
+    {
+     "t": "cat bite",
+     "s": "Also called: Cat bites, Dog bites"
+    },
+    {
+     "t": "wild animal attack",
+     "s": "They might attack, however, if they feel threatened"
+    },
+    {
+     "t": "pet attack",
+     "s": "Attacks by pets are more common."
+    },
+    {
+     "t": "infected bite",
+     "s": "if they become infected, you can develop serious medical problems"
+    },
+    {
+     "t": "bite wound",
+     "s": "If an animal bites you, clean the wound with soap and water"
+    },
+    {
+     "t": "tetanus",
+     "s": "Get a tetanus booster if you have not had one recently"
+    },
+    {
+     "t": "stray animal",
+     "s": "Never pet, handle, or feed unknown animals"
+    },
+    {
+     "t": "child bitten",
+     "s": "Watch your children closely around animals"
+    },
+    {
+     "t": "animal protecting young",
+     "s": "are protecting their young or territory"
+    },
+    {
+     "t": "aggressive dog",
+     "s": "Spay or neuter your dog to make it less aggressive"
+    },
+    {
+     "t": "territorial animal",
+     "s": "are protecting their young or territory"
+    },
+    {
+     "t": "unknown animal",
+     "s": "Never pet, handle, or feed unknown animals"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a stray dog bit my hand",
+     "s": "Never pet, handle, or feed unknown animals"
+    },
+    {
+     "t": "my cat bite looks infected",
+     "s": "if they become infected, you can develop serious medical problems"
+    },
+    {
+     "t": "a wild animal attacked me on the trail",
+     "s": "Wild animals usually avoid people. They might attack, however"
+    },
+    {
+     "t": "my kid got bit by the neighbor's dog",
+     "s": "Watch your children closely around animals"
+    },
+    {
+     "t": "a wild animal that seemed sick bit me",
+     "s": "if they feel threatened, are sick, or are protecting their young"
+    },
+    {
+     "t": "do i need a tetanus shot after a dog bite",
+     "s": "Get a tetanus booster if you have not had one recently"
+    },
+    {
+     "t": "how do i clean an animal bite",
+     "s": "clean the wound with soap and water as soon as possible"
+    },
+    {
+     "t": "got bit by our own dog",
+     "s": "Attacks by pets are more common."
+    }
+   ]
+  },
+  "medlineplus-diarrhea": {
+   "tags": [
+    {
+     "t": "the runs",
+     "s": "Also called: Dysentery, The runs, The trots"
+    },
+    {
+     "t": "the trots",
+     "s": "Also called: Dysentery, The runs, The trots"
+    },
+    {
+     "t": "dysentery",
+     "s": "Also called: Dysentery, The runs, The trots"
+    },
+    {
+     "t": "loose stools",
+     "s": "Diarrhea is loose, watery stools (bowel movements)."
+    },
+    {
+     "t": "watery poop",
+     "s": "Diarrhea is loose, watery stools (bowel movements)."
+    },
+    {
+     "t": "bloody stool",
+     "s": "you may also have a fever, chills, and bloody stools"
+    },
+    {
+     "t": "black tarry stool",
+     "s": "Stools that are black and tarry"
+    },
+    {
+     "t": "pus in stool",
+     "s": "Stools containing blood or pus"
+    },
+    {
+     "t": "stomach cramps",
+     "s": "Cramps or pain in the abdomen"
+    },
+    {
+     "t": "urgent bathroom",
+     "s": "An urgent need to use the bathroom"
+    },
+    {
+     "t": "traveler's diarrhea",
+     "s": "People who visit developing countries are at risk for traveler's diarrhea."
+    },
+    {
+     "t": "contaminated food",
+     "s": "Bacteria from contaminated food or water"
+    },
+    {
+     "t": "drank bad water",
+     "s": "Parasites, which are tiny organisms found in contaminated food or water"
+    },
+    {
+     "t": "norovirus",
+     "s": "Viruses such as the flu, norovirus, or rotavirus"
+    },
+    {
+     "t": "dehydrated",
+     "s": "Diarrhea can cause dehydration, which means that your body does not have enough fluid"
+    },
+    {
+     "t": "baby diarrhea",
+     "s": "Diarrhea can be especially dangerous in newborns and infants."
+    },
+    {
+     "t": "from antibiotics",
+     "s": "Medicines such as antibiotics, cancer drugs, and antacids"
+    },
+    {
+     "t": "lasting weeks",
+     "s": "Chronic diarrhea -- diarrhea that lasts at least four weeks"
+    }
+   ],
+   "situations": [
+    {
+     "t": "i've had the runs for three days after drinking bad water",
+     "s": "Bacteria from contaminated food or water"
+    },
+    {
+     "t": "there's blood in my poop and i have a fever",
+     "s": "you may also have a fever, chills, and bloody stools"
+    },
+    {
+     "t": "my baby has watery diarrhea",
+     "s": "Diarrhea can be especially dangerous in newborns and infants."
+    },
+    {
+     "t": "got diarrhea traveling in another country",
+     "s": "People who visit developing countries are at risk for traveler's diarrhea."
+    },
+    {
+     "t": "my poop is black and tarry",
+     "s": "Stools that are black and tarry"
+    },
+    {
+     "t": "bad stomach cramps and i can't stop going to the bathroom",
+     "s": "Cramps or pain in the abdomen"
+    },
+    {
+     "t": "what can i drink when i have diarrhea",
+     "s": "Adults with diarrhea should drink water, fruit juices, sports drinks"
+    },
+    {
+     "t": "my diarrhea won't go away after weeks",
+     "s": "diarrhea that lasts at least four weeks"
+    },
+    {
+     "t": "my kid has had diarrhea since yesterday",
+     "s": "For children, contact the provider if it lasts more than 24 hours."
+    }
+   ]
+  },
+  "medlineplus-spider-bites": {
+   "tags": [
+    {
+     "t": "spider bit me",
+     "s": "If you are bitten by a spider, you may see a reaction"
+    },
+    {
+     "t": "black widow",
+     "s": "bites by the venomous black widow and brown recluse spiders"
+    },
+    {
+     "t": "brown recluse",
+     "s": "the venomous black widow and brown recluse spiders"
+    },
+    {
+     "t": "venomous spider",
+     "s": "bites by the venomous black widow and brown recluse spiders"
+    },
+    {
+     "t": "red bite",
+     "s": "including redness, pain and swelling at the site"
+    },
+    {
+     "t": "swollen bite",
+     "s": "including redness, pain and swelling at the site"
+    },
+    {
+     "t": "painful bite",
+     "s": "including redness, pain and swelling at the site"
+    },
+    {
+     "t": "severe swelling",
+     "s": "Consider using antihistamines for severe swelling"
+    },
+    {
+     "t": "allergic reaction",
+     "s": "Occasionally, spider bites can cause allergic reactions."
+    },
+    {
+     "t": "bee sting reaction",
+     "s": "a reaction similar to that of a bee sting"
+    },
+    {
+     "t": "harmless bite",
+     "s": "Most spider bites are harmless."
+    },
+    {
+     "t": "child bitten",
+     "s": "Seek medical treatment for small children and adults with severe symptoms"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a spider bit me and it's red and swollen",
+     "s": "including redness, pain and swelling at the site"
+    },
+    {
+     "t": "was it a black widow that bit me",
+     "s": "bites by the venomous black widow and brown recluse spiders can be very dangerous"
+    },
+    {
+     "t": "a spider bit my toddler",
+     "s": "Seek medical treatment for small children"
+    },
+    {
+     "t": "the spider bite is swelling up a lot",
+     "s": "Consider using antihistamines for severe swelling"
+    },
+    {
+     "t": "having an allergic reaction to a spider bite",
+     "s": "Occasionally, spider bites can cause allergic reactions."
+    },
+    {
+     "t": "this spider bite looks like a bee sting",
+     "s": "a reaction similar to that of a bee sting"
+    },
+    {
+     "t": "is a spider bite dangerous",
+     "s": "Most spider bites are harmless."
+    }
+   ]
+  },
+  "medlineplus-sprains-strains": {
+   "tags": [
+    {
+     "t": "twisted ankle",
+     "s": "Ankle and wrist sprains are common."
+    },
+    {
+     "t": "rolled ankle",
+     "s": "Ankle and wrist sprains are common."
+    },
+    {
+     "t": "twisted wrist",
+     "s": "Ankle and wrist sprains are common."
+    },
+    {
+     "t": "torn ligament",
+     "s": "A sprain is a stretched or torn ligament."
+    },
+    {
+     "t": "pulled muscle",
+     "s": "A strain is a stretched or torn muscle or tendon."
+    },
+    {
+     "t": "torn tendon",
+     "s": "A strain is a stretched or torn muscle or tendon."
+    },
+    {
+     "t": "pulled hamstring",
+     "s": "Back and hamstring muscle strains are common."
+    },
+    {
+     "t": "back strain",
+     "s": "Back and hamstring muscle strains are common."
+    },
+    {
+     "t": "heard a pop",
+     "s": "You might feel a pop or tear when the injury happens."
+    },
+    {
+     "t": "swollen joint",
+     "s": "Symptoms include pain, swelling, bruising, and being unable to move your joint."
+    },
+    {
+     "t": "bruising",
+     "s": "Symptoms include pain, swelling, bruising, and being unable to move your joint."
+    },
+    {
+     "t": "can't move joint",
+     "s": "being unable to move your joint"
+    },
+    {
+     "t": "muscle spasms",
+     "s": "Symptoms include pain, muscle spasms, swelling, and trouble moving the muscle."
+    },
+    {
+     "t": "fell and twisted",
+     "s": "Falling, twisting, or getting hit can all cause a sprain."
+    },
+    {
+     "t": "playing sports",
+     "s": "Many people get strains playing sports."
+    }
+   ],
+   "situations": [
+    {
+     "t": "i rolled my ankle on the trail and it's swelling",
+     "s": "Ankle and wrist sprains are common."
+    },
+    {
+     "t": "felt a pop when i twisted my ankle",
+     "s": "You might feel a pop or tear when the injury happens."
+    },
+    {
+     "t": "i pulled my hamstring running",
+     "s": "Back and hamstring muscle strains are common."
+    },
+    {
+     "t": "fell on my wrist and can't move it",
+     "s": "Falling, twisting, or getting hit can all cause a sprain."
+    },
+    {
+     "t": "my back muscle is spasming after pulling something",
+     "s": "Symptoms include pain, muscle spasms, swelling, and trouble moving the muscle."
+    },
+    {
+     "t": "my ankle is bruised and swollen after a fall",
+     "s": "Symptoms include pain, swelling, bruising, and being unable to move your joint."
+    },
+    {
+     "t": "is it a sprain or a strain",
+     "s": "A strain is a stretched or torn muscle or tendon."
+    }
+   ]
+  },
+  "noaa-rip-current-safety": {
+   "tags": [
+    {
+     "t": "rip tide",
+     "s": "are pulled out to sea by a rip current"
+    },
+    {
+     "t": "pulled to sea",
+     "s": "are pulled out to sea by a rip current"
+    },
+    {
+     "t": "dragged out",
+     "s": "A person standing waist deep in water can be dragged out into deeper waters"
+    },
+    {
+     "t": "caught in current",
+     "s": "You may be able to escape by swimming out of the current"
+    },
+    {
+     "t": "can't swim",
+     "s": "those who do not know how to swim"
+    },
+    {
+     "t": "surf zone",
+     "s": "Life threatening rip currents are likely in the surf zone."
+    },
+    {
+     "t": "near a pier",
+     "s": "Stay at least 100 feet (30 meters) away from piers and jetties."
+    },
+    {
+     "t": "jetty",
+     "s": "Permanent rip currents often exist alongside these structures."
+    },
+    {
+     "t": "swimmer in trouble",
+     "s": "throw the rip current victim something that floats"
+    },
+    {
+     "t": "rescuing a swimmer",
+     "s": "Many people have died trying to rescue rip current victims."
+    },
+    {
+     "t": "can't reach shore",
+     "s": "If you feel you will be unable to reach shore"
+    },
+    {
+     "t": "shallow water",
+     "s": "Just because you are in shallow water does not mean you are safe."
+    },
+    {
+     "t": "no lifeguard",
+     "s": "If a lifeguard is not present"
+    },
+    {
+     "t": "beach swimming",
+     "s": "swim at a lifeguard-protected beach"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my son is being pulled out to sea",
+     "s": "are pulled out to sea by a rip current"
+    },
+    {
+     "t": "i'm caught in a rip and can't get back to the beach",
+     "s": "If you feel you will be unable to reach shore"
+    },
+    {
+     "t": "someone is drowning in the ocean and there's no lifeguard",
+     "s": "If a lifeguard is not present"
+    },
+    {
+     "t": "should i swim out to save my friend in the rip current",
+     "s": "Many people have died trying to rescue rip current victims."
+    },
+    {
+     "t": "the current is dragging me out even though it's shallow",
+     "s": "Just because you are in shallow water does not mean you are safe."
+    },
+    {
+     "t": "is it safe to swim near the pier",
+     "s": "Permanent rip currents often exist alongside these structures."
+    },
+    {
+     "t": "will a rip current pull me under",
+     "s": "rip currents don’t pull you under"
+    },
+    {
+     "t": "my friend can't swim and got swept out",
+     "s": "those who do not know how to swim"
+    }
+   ]
+  },
+  "nps-7-ways-watch-wildlife": {
+   "tags": [
+    {
+     "t": "close to animals",
+     "s": "if animals react to your presence you are too close"
+    },
+    {
+     "t": "animal approaching me",
+     "s": "move back if wildlife approach you"
+    },
+    {
+     "t": "bears and wolves",
+     "s": "100 yards from predators like bears and wolves"
+    },
+    {
+     "t": "selfie with wildlife",
+     "s": "close enough for a selfie"
+    },
+    {
+     "t": "feeding animals",
+     "s": "Feeding wildlife in parks can make them come looking for more."
+    },
+    {
+     "t": "aggressive wildlife",
+     "s": "wildlife can become aggressive toward people"
+    },
+    {
+     "t": "touching wildlife",
+     "s": "feed, touch, tease, frighten, or intentionally disturb wildlife"
+    },
+    {
+     "t": "surprised animal",
+     "s": "can be unpredictable when they’re disturbed or surprised"
+    },
+    {
+     "t": "vehicle strike",
+     "s": "Vehicle strikes are one of the most deadly types of encounters"
+    },
+    {
+     "t": "animal in road",
+     "s": "watch for wildlife that may dart into the road"
+    },
+    {
+     "t": "dead animal",
+     "s": "if you see wildlife that are sick, dead, or acting strangely"
+    },
+    {
+     "t": "animal acting strange",
+     "s": "if you see wildlife that are sick, dead, or acting strangely"
+    },
+    {
+     "t": "dog off leash",
+     "s": "If dogs are allowed, keep them on-leash"
+    },
+    {
+     "t": "food attracts animals",
+     "s": "even crumbs left on picnic tables can attract them"
+    },
+    {
+     "t": "disease from wildlife",
+     "s": "can cause harm to both people and wildlife, including injury and disease"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a wild animal is walking toward me on the trail",
+     "s": "move back if wildlife approach you"
+    },
+    {
+     "t": "how close can i get to a bear for a photo",
+     "s": "100 yards from predators like bears and wolves"
+    },
+    {
+     "t": "an animal keeps coming into our campsite for food",
+     "s": "Feeding wildlife in parks can make them come looking for more."
+    },
+    {
+     "t": "found a dead animal by the trail",
+     "s": "if you see wildlife that are sick, dead, or acting strangely"
+    },
+    {
+     "t": "a wild animal is acting strange and walked right up to us",
+     "s": "including wildlife that approach you"
+    },
+    {
+     "t": "my kid touched a wild animal",
+     "s": "Tell a ranger if you come into physical contact with wildlife."
+    },
+    {
+     "t": "an animal ran out in front of my car",
+     "s": "watch for wildlife that may dart into the road"
+    },
+    {
+     "t": "is it ok to feed the animals in the park",
+     "s": "It’s illegal to feed, touch, tease, frighten, or intentionally disturb wildlife."
+    }
+   ]
+  },
+  "nps-campfires": {
+   "tags": [
+    {
+     "t": "burn ban",
+     "s": "find out if there is a burn ban or other weather-related rules"
+    },
+    {
+     "t": "windy and dry",
+     "s": "Has it been windy and dry lately?"
+    },
+    {
+     "t": "bonfire",
+     "s": "Don’t assume a bonfire is going to be ok"
+    },
+    {
+     "t": "fire spreading",
+     "s": "If your fire gets out of control, note your location"
+    },
+    {
+     "t": "clothes on fire",
+     "s": "if any of your clothes catch on fire"
+    },
+    {
+     "t": "gasoline",
+     "s": "Never use any other accelerants, like gasoline"
+    },
+    {
+     "t": "lighter fluid",
+     "s": "do not squirt lighter fluid onto embers or open flames"
+    },
+    {
+     "t": "flare up",
+     "s": "this may lead to a quick flare up and cause skin burns"
+    },
+    {
+     "t": "burned by sparks",
+     "s": "if someone is burned by sparks, hot cooking tools, or coals"
+    },
+    {
+     "t": "hot coals",
+     "s": "Whitish or gray coals can retain heat for hours and hours"
+    },
+    {
+     "t": "melted fleece",
+     "s": "synthetic clothing melts when it gets hot"
+    },
+    {
+     "t": "kids near fire",
+     "s": "Watch children and pets around campfires"
+    },
+    {
+     "t": "wet firewood",
+     "s": "Wet wood will smoke way more than dry wood."
+    },
+    {
+     "t": "burning plastic",
+     "s": "Burning anything but wood (especially plastics) can also lead to toxic gases."
+    },
+    {
+     "t": "toxic smoke",
+     "s": "can also lead to toxic gases"
+    },
+    {
+     "t": "moving firewood",
+     "s": "Bringing wood from far away might also bring along pests"
+    },
+    {
+     "t": "drinking by campfire",
+     "s": "allows alcoholic beverages, do not throw bottles or cans into the fire"
+    },
+    {
+     "t": "tent near fire",
+     "s": "your tent, gear, and any other flammable objects"
+    },
+    {
+     "t": "fire ring",
+     "s": "two logs quietly burning in a fire ring"
+    }
+   ],
+   "situations": [
+    {
+     "t": "our campfire is spreading and getting out of control",
+     "s": "If your fire gets out of control, note your location and call 911"
+    },
+    {
+     "t": "my kid's jacket caught fire from the campfire",
+     "s": "if any of your clothes catch on fire"
+    },
+    {
+     "t": "can i use gasoline to start the fire",
+     "s": "Never use any other accelerants, like gasoline"
+    },
+    {
+     "t": "burned my hand on hot coals from the fire",
+     "s": "if someone is burned by sparks, hot cooking tools, or coals"
+    },
+    {
+     "t": "no water to put out the campfire",
+     "s": "In a pinch, use sand and dirt."
+    },
+    {
+     "t": "is it safe to have a fire when it's windy and dry",
+     "s": "Has it been windy and dry lately?"
+    },
+    {
+     "t": "the coals look out, can i go to sleep",
+     "s": "Whitish or gray coals can retain heat for hours and hours"
+    },
+    {
+     "t": "lighter fluid flared up and burned me",
+     "s": "this may lead to a quick flare up and cause skin burns"
+    },
+    {
+     "t": "can i burn plastic trash in the fire",
+     "s": "Burning anything but wood (especially plastics) can also lead to toxic gases."
+    }
+   ]
+  },
+  "nps-deva-faqs": {
+   "tags": [
+    {
+     "t": "summer heat",
+     "s": "more if you are active in the heat"
+    },
+    {
+     "t": "record heat",
+     "s": "The world record, highest air temperature of 134°F (57°C) was recorded here"
+    },
+    {
+     "t": "car broke down",
+     "s": "if your car breaks down, stay with it until help arrives"
+    },
+    {
+     "t": "stranded with car",
+     "s": "if your car breaks down, stay with it until help arrives"
+    },
+    {
+     "t": "water in car",
+     "s": "Always bring plenty of water in your car in case of emergency"
+    },
+    {
+     "t": "air conditioned car",
+     "s": "With an air conditioned vehicle you can safely tour"
+    },
+    {
+     "t": "paved roads",
+     "s": "Stay on paved roads in summer"
+    },
+    {
+     "t": "dirt roads",
+     "s": "300 miles of improved dirt roads and several hundred miles of unmaintained 4x4 roads"
+    },
+    {
+     "t": "road conditions",
+     "s": "Conditions can change quickly with inclement weather"
+    },
+    {
+     "t": "driving off road",
+     "s": "driving off designated roads is prohibited"
+    },
+    {
+     "t": "coyotes",
+     "s": "avoid all contact with wild animals. Do not feed coyotes."
+    },
+    {
+     "t": "mountain lions",
+     "s": "bees, wasps, coyotes, and mountain lions"
+    },
+    {
+     "t": "bringing dog",
+     "s": "It may sound like a good idea to take your pet to a national park"
+    },
+    {
+     "t": "pets on leash",
+     "s": "Pets must always by on a leash or confined."
+    },
+    {
+     "t": "backcountry permit",
+     "s": "To get a free backcountry camping permit"
+    }
+   ],
+   "situations": [
+    {
+     "t": "our car broke down in death valley in the heat",
+     "s": "if your car breaks down, stay with it until help arrives"
+    },
+    {
+     "t": "is it safe to drive through death valley in summer",
+     "s": "With an air conditioned vehicle you can safely tour many of the main sites"
+    },
+    {
+     "t": "can i hike in death valley in july",
+     "s": "Summer hiking is not recommended except in the early morning hours"
+    },
+    {
+     "t": "how much water should we carry in the car",
+     "s": "Always bring plenty of water in your car in case of emergency"
+    },
+    {
+     "t": "are there rattlesnakes and scorpions in death valley",
+     "s": "Potentially dangerous animals include rattlesnakes, scorpions, black widow spiders"
+    },
+    {
+     "t": "a coyote keeps coming up to us for food",
+     "s": "avoid all contact with wild animals. Do not feed coyotes."
+    },
+    {
+     "t": "can i take my dog on the trails in death valley",
+     "s": "so no hiking with them on trails or cross country"
+    },
+    {
+     "t": "is the dirt road safe to drive after rain",
+     "s": "Conditions can change quickly with inclement weather"
+    }
+   ]
+  },
+  "nps-grca-summer-hike-smart": {
+   "tags": [
+    {
+     "t": "water intoxication",
+     "s": "HYPONATREMIA (water intoxication) — An illness that mimics"
+    },
+    {
+     "t": "too much water",
+     "s": "caused by drinking too much water and losing too much salt"
+    },
+    {
+     "t": "low sodium",
+     "s": "the result of low sodium in the blood"
+    },
+    {
+     "t": "salt stains",
+     "s": "Watch for salt stains or rings on your clothing"
+    },
+    {
+     "t": "cool moist skin",
+     "s": "fatigue, nausea, vomiting, cool and moist skin, headache, cramps"
+    },
+    {
+     "t": "flushed face",
+     "s": "flushed face, dry skin, weak and rapid pulse"
+    },
+    {
+     "t": "dry skin",
+     "s": "flushed face, dry skin, weak and rapid pulse"
+    },
+    {
+     "t": "seems drunk",
+     "s": "These individuals may appear intoxicated."
+    },
+    {
+     "t": "poor judgment",
+     "s": "confusion, poor judgment or inability to cope"
+    },
+    {
+     "t": "frequent urination",
+     "s": "altered mental states, confusion, frequent urination"
+    },
+    {
+     "t": "uphill in sun",
+     "s": "As you hike—especially uphill and in direct sunlight"
+    },
+    {
+     "t": "midday sun",
+     "s": "avoid hiking in direct sunlight during the hottest part of the day"
+    },
+    {
+     "t": "no shade",
+     "s": "intense heat, minimal shade, and no water sources"
+    },
+    {
+     "t": "no water sources",
+     "s": "intense heat, minimal shade, and no water sources"
+    },
+    {
+     "t": "desert heat",
+     "s": "Experienced desert hikers know that the timing of their hike"
+    },
+    {
+     "t": "inner canyon",
+     "s": "high inner canyon temperatures"
+    },
+    {
+     "t": "rescue delayed",
+     "s": "efforts to assist you may be delayed"
+    },
+    {
+     "t": "dehydrated",
+     "s": "a common sign of dehydration"
+    },
+    {
+     "t": "exhausted on trail",
+     "s": "Symptoms: fatigue, nausea, vomiting, cool and moist skin"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my friend drank tons of water and now he's confused and peeing a lot",
+     "s": "altered mental states, confusion, frequent urination"
+    },
+    {
+     "t": "hiking out of the canyon in the afternoon heat and i feel sick",
+     "s": "due to heat illness are hiking between 10 a.m. and 4 p.m."
+    },
+    {
+     "t": "his face is red, skin dry and he's not making sense",
+     "s": "flushed face, dry skin, weak and rapid pulse, high core body temperature, confusion"
+    },
+    {
+     "t": "i'm exhausted and nauseous with cool sweaty skin on the trail",
+     "s": "fatigue, nausea, vomiting, cool and moist skin, headache, cramps"
+    },
+    {
+     "t": "white salt rings on my shirt while hiking",
+     "s": "Watch for salt stains or rings on your clothing"
+    },
+    {
+     "t": "my hiking partner seems drunk in the heat",
+     "s": "These individuals may appear intoxicated."
+    },
+    {
+     "t": "how do i tell heat stroke from heat exhaustion",
+     "s": "DISTINGUISHED FROM HEAT EXHAUSTION BY ALTERED MENTAL STATUS"
+    },
+    {
+     "t": "can a rescue helicopter reach us in the canyon heat",
+     "s": "limited helicopter flying capability during periods of extreme heat"
+    },
+    {
+     "t": "i have a medical condition, is it safe to hike the canyon in summer",
+     "s": "Prexisting medical conditions can be significantly exacerbated by the canyon's extreme conditions."
+    }
+   ]
+  },
+  "nps-jotr-faqs": {
+   "tags": [
+    {
+     "t": "no cell service",
+     "s": "There is very limited cell phone reception in the park"
+    },
+    {
+     "t": "no drinking water",
+     "s": "The center of the park does not have potable water."
+    },
+    {
+     "t": "water refill",
+     "s": "Water bottle fill stations are located at the Black Rock Nature Center"
+    },
+    {
+     "t": "no gas station",
+     "s": "There are no hotels, restaurants, or gas stations."
+    },
+    {
+     "t": "rattlesnakes",
+     "s": "There are seven species of rattlesnakes in the park."
+    },
+    {
+     "t": "heard a rattle",
+     "s": "they will usually let you know with their rattle"
+    },
+    {
+     "t": "reaching into crevices",
+     "s": "do not place your limbs into holes, under vegetation, or rocky crevices"
+    },
+    {
+     "t": "flash flood",
+     "s": "Joshua Tree can be prone to strong winds and flash flooding"
+    },
+    {
+     "t": "strong winds",
+     "s": "Joshua Tree can be prone to strong winds and flash flooding"
+    },
+    {
+     "t": "freezing nights",
+     "s": "near or below freezing at night"
+    },
+    {
+     "t": "hot summer",
+     "s": "Summers are hot. The highs are typically over 100°F"
+    },
+    {
+     "t": "ravens in food",
+     "s": "rodents and ravens will likely get into it"
+    },
+    {
+     "t": "rodents in food",
+     "s": "rodents and ravens will likely get into it"
+    },
+    {
+     "t": "food left out",
+     "s": "If you leave your food and trash out"
+    },
+    {
+     "t": "campfire ban",
+     "s": "We have an annual campfire ban during the summer months"
+    },
+    {
+     "t": "smoldering fire",
+     "s": "Do not leave a smoldering fire unattended."
+    },
+    {
+     "t": "sleeping in car",
+     "s": "It is illegal to sleep in your vehicle outside of campgrounds"
+    },
+    {
+     "t": "dog on trail",
+     "s": "Pets are not allowed on hiking trails"
+    },
+    {
+     "t": "bighorn sheep",
+     "s": "If you see either species, give them plenty of distance"
+    }
+   ],
+   "situations": [
+    {
+     "t": "a rattlesnake is rattling at me on the trail",
+     "s": "they will usually let you know with their rattle"
+    },
+    {
+     "t": "are rattlesnakes in joshua tree dangerous",
+     "s": "snake bites and negative interactions with snakes are very rare"
+    },
+    {
+     "t": "no cell signal in the park, how do i find my way",
+     "s": "download an offline map to use when you don't have cell phone reception"
+    },
+    {
+     "t": "where can i fill up water inside the park",
+     "s": "The center of the park does not have potable water."
+    },
+    {
+     "t": "ravens got into our food at camp",
+     "s": "rodents and ravens will likely get into it"
+    },
+    {
+     "t": "can we have a campfire in the summer",
+     "s": "We have an annual campfire ban during the summer months"
+    },
+    {
+     "t": "storm coming, worried about flash floods in the park",
+     "s": "Joshua Tree can be prone to strong winds and flash flooding"
+    },
+    {
+     "t": "how cold does it get at night in winter",
+     "s": "near or below freezing at night"
+    },
+    {
+     "t": "can i sleep in my car at a trailhead",
+     "s": "It is illegal to sleep in your vehicle outside of campgrounds"
+    }
+   ]
+  },
+  "nps-lavo-faqs": {
+   "tags": [
+    {
+     "t": "hot springs",
+     "s": "Where can I go swimming or soak in hot springs?"
+    },
+    {
+     "t": "boiling pools",
+     "s": "a 16 acre bowl filled with mudpots, fumaroles, and boiling pools"
+    },
+    {
+     "t": "mud pots",
+     "s": "a 16 acre bowl filled with mudpots, fumaroles, and boiling pools"
+    },
+    {
+     "t": "steam vents",
+     "s": "a 16 acre bowl filled with mudpots, fumaroles, and boiling pools"
+    },
+    {
+     "t": "acidic water",
+     "s": "These waters are too hot and acidic."
+    },
+    {
+     "t": "kids near pools",
+     "s": "Visit Bumpass Hell or Sulphur Works hydrothermal areas (please watch your children carefully)."
+    },
+    {
+     "t": "avalanche",
+     "s": "there is always risk in venturing out into avalanche terrain"
+    },
+    {
+     "t": "hazards under snow",
+     "s": "This trail is closed every winter, due to hazards under the snow."
+    },
+    {
+     "t": "snow any time",
+     "s": "Snow can fall anytime of the year"
+    },
+    {
+     "t": "crampons",
+     "s": "Crampons, as well as other mountaineering equipment is essential"
+    },
+    {
+     "t": "bears seeking food",
+     "s": "have been known to seek out human food from backpackers and even day hikers"
+    },
+    {
+     "t": "bear canister",
+     "s": "out of bears' reach in an approved canister"
+    },
+    {
+     "t": "bear locker",
+     "s": "fire rings, and bear-proof storage lockers"
+    },
+    {
+     "t": "mosquitoes",
+     "s": "Mosquitoes are numerous as the snow melts"
+    },
+    {
+     "t": "no cell service",
+     "s": "Developed campgrounds have no reception."
+    },
+    {
+     "t": "no pay phones",
+     "s": "No, there are no pay phones in the park."
+    },
+    {
+     "t": "dog in car",
+     "s": "Dogs can be left in vehicles as long as it is safe to do so"
+    },
+    {
+     "t": "feeding animals",
+     "s": "feeding wildlife in Lassen is strictly prohibited"
+    },
+    {
+     "t": "no shade",
+     "s": "The trail is very exposed with limited shade."
+    },
+    {
+     "t": "no guard rails",
+     "s": "Why are there no guard rails on the park highway?"
+    }
+   ],
+   "situations": [
+    {
+     "t": "can we swim in the hot springs at lassen",
+     "s": "All park waters are available for swimming except hydrothermal waters."
+    },
+    {
+     "t": "taking the kids to see the boiling mud pots",
+     "s": "Visit Bumpass Hell or Sulphur Works hydrothermal areas (please watch your children carefully)."
+    },
+    {
+     "t": "is it safe to ski where avalanches happen",
+     "s": "there is always risk in venturing out into avalanche terrain"
+    },
+    {
+     "t": "a bear got into our food while backpacking",
+     "s": "Bears and other wildlife can be and have been known to seek out human food"
+    },
+    {
+     "t": "mosquitoes are eating us alive at summit lake",
+     "s": "Mosquitoes are numerous as the snow melts and the marshy areas around Summit Lake fill"
+    },
+    {
+     "t": "no cell signal at the campground, how do i call for help",
+     "s": "Developed campgrounds have no reception."
+    },
+    {
+     "t": "do i need crampons to climb lassen peak in spring",
+     "s": "Do we need crampons to ascend Lassen Peak in winter and spring?"
+    },
+    {
+     "t": "is the snowy trail to bumpass hell safe",
+     "s": "This trail is closed every winter, due to hazards under the snow."
+    },
+    {
+     "t": "can i leave my dog in the car while we hike",
+     "s": "Dogs can be left in vehicles as long as it is safe to do so"
+    }
+   ]
+  },
+  "nps-olympic-wilderness-sanitation": {
+   "tags": [
+    {
+     "t": "stream water",
+     "s": "Water from coastal streams typically has a harmless"
+    },
+    {
+     "t": "tea colored water",
+     "s": "a harmless “tea” stain from root tannins"
+    },
+    {
+     "t": "invisible germs",
+     "s": "contains invisible microorganisms that can cause illness"
+    },
+    {
+     "t": "giardia",
+     "s": "Giardia could exist in any water source in the Olympics."
+    },
+    {
+     "t": "cryptosporidium",
+     "s": "Cryptosporidium is another protozoan found in some coastal water sources."
+    },
+    {
+     "t": "diarrhea from water",
+     "s": "can cause mild to severe diarrhea or severe intestinal distress"
+    },
+    {
+     "t": "iodine tablets",
+     "s": "Iodine and chlorine are ineffective water treatment methods for cryptosporidium!"
+    },
+    {
+     "t": "water filter",
+     "s": "Boiling (one full minute at a rolling boil) or proper filtering"
+    },
+    {
+     "t": "scarce water",
+     "s": "water may be hard to find during late summer"
+    },
+    {
+     "t": "poop in woods",
+     "s": "If no toilet is available, bury your waste"
+    },
+    {
+     "t": "human waste",
+     "s": "Human waste can affect water quality and wilderness aesthetics."
+    },
+    {
+     "t": "toilet paper",
+     "s": "Use toilet paper sparingly and please pack it out."
+    },
+    {
+     "t": "tampons",
+     "s": "Remove diapers, tampons, and sanitary napkins to the frontcountry"
+    },
+    {
+     "t": "diapers",
+     "s": "Other materials, such as hygiene products and disposable diapers"
+    },
+    {
+     "t": "where to pee",
+     "s": "You are encouraged to urinate on rocks or on the trail"
+    },
+    {
+     "t": "soap in stream",
+     "s": "Never put any kind of soap in streams or lakes."
+    },
+    {
+     "t": "washing dishes",
+     "s": "When washing pots and dishes, strain and pack out food particles"
+    },
+    {
+     "t": "pooping in snow",
+     "s": "When traveling over extensive snow fields, or in the winter"
+    },
+    {
+     "t": "outhouse",
+     "s": "Pit, composting, and vault toilets are available in many popular areas"
+    }
+   ],
+   "situations": [
+    {
+     "t": "can i drink straight from the stream if it looks clean",
+     "s": "contains invisible microorganisms that can cause illness"
+    },
+    {
+     "t": "the creek water is brown like tea, is it safe",
+     "s": "a harmless “tea” stain from root tannins"
+    },
+    {
+     "t": "got diarrhea after drinking stream water on the trip",
+     "s": "Giardia lambia is a protozoan that can cause mild to severe diarrhea"
+    },
+    {
+     "t": "do iodine tablets kill crypto",
+     "s": "Iodine and chlorine are ineffective water treatment methods for cryptosporidium!"
+    },
+    {
+     "t": "where do i poop when there's no toilet",
+     "s": "In areas where there is no toilet, dig a cathole"
+    },
+    {
+     "t": "what do i do with used toilet paper",
+     "s": "Always carry a plastic zipper bag to carry your used toilet paper"
+    },
+    {
+     "t": "how do i go to the bathroom on snow",
+     "s": "When traveling over extensive snow fields, or in the winter"
+    },
+    {
+     "t": "can i wash dishes in the lake",
+     "s": "Never put any kind of soap in streams or lakes."
+    },
+    {
+     "t": "what do i do with a used tampon in the backcountry",
+     "s": "Remove diapers, tampons, and sanitary napkins to the frontcountry for disposal."
+    }
+   ]
+  },
+  "nps-romo-acute-mountain-sickness": {
+   "tags": [
+    {
+     "t": "thin air",
+     "s": "every breath contains fewer and fewer molecules of oxygen"
+    },
+    {
+     "t": "headache up high",
+     "s": "Symptoms of mild AMS include mild headaches, increased breathing"
+    },
+    {
+     "t": "bad headache",
+     "s": "a headache that doesn’t respond to typical pain relievers"
+    },
+    {
+     "t": "high elevation",
+     "s": "High elevation travelers with preexisting medical conditions"
+    },
+    {
+     "t": "short of breath",
+     "s": "increased shortness of breath and a headache"
+    },
+    {
+     "t": "rapid pulse",
+     "s": "mild headaches, increased breathing, rapid pulse, nausea"
+    },
+    {
+     "t": "vomiting",
+     "s": "A person suffering from moderate AMS may begin vomiting"
+    },
+    {
+     "t": "loss of appetite",
+     "s": "nausea, loss of appetite, lack of energy"
+    },
+    {
+     "t": "no energy",
+     "s": "loss of appetite, lack of energy, and general malaise"
+    },
+    {
+     "t": "dizzy",
+     "s": "visitors with headaches, nausea, dizziness, and a host of other ailments"
+    },
+    {
+     "t": "stumbling",
+     "s": "a lack of balance or coordination"
+    },
+    {
+     "t": "slurring words",
+     "s": "slurring of words, altered mental state"
+    },
+    {
+     "t": "acting confused",
+     "s": "slurring of words, altered mental state"
+    },
+    {
+     "t": "wet cough",
+     "s": "a wet or rasping cough, or blue skin"
+    },
+    {
+     "t": "blue skin",
+     "s": "a wet or rasping cough, or blue skin"
+    },
+    {
+     "t": "driving up mountains",
+     "s": "leisurely drive through the park with their family or friends"
+    },
+    {
+     "t": "high blood pressure",
+     "s": "Conditions such as high blood pressure, diabetes"
+    },
+    {
+     "t": "diabetes",
+     "s": "Conditions such as high blood pressure, diabetes"
+    }
+   ],
+   "situations": [
+    {
+     "t": "i have a pounding headache and feel sick after driving up the mountain",
+     "s": "Many of them are simply enjoying an easy hike or leisurely drive"
+    },
+    {
+     "t": "my wife is throwing up and short of breath at high elevation",
+     "s": "A person suffering from moderate AMS may begin vomiting"
+    },
+    {
+     "t": "he's stumbling and slurring his words up on the mountain",
+     "s": "a lack of balance or coordination, slurring of words"
+    },
+    {
+     "t": "my friend has a wet rattling cough and blue skin up high",
+     "s": "a wet or rasping cough, or blue skin"
+    },
+    {
+     "t": "my headache won't go away with pain pills at altitude",
+     "s": "a headache that doesn’t respond to typical pain relievers"
+    },
+    {
+     "t": "i have high blood pressure, is it safe to go up high",
+     "s": "Conditions such as high blood pressure, diabetes, and conditions affecting the brain"
+    },
+    {
+     "t": "no appetite, tired and nauseous after arriving in the mountains",
+     "s": "nausea, loss of appetite, lack of energy, and general malaise"
+    },
+    {
+     "t": "should we go down if my kid feels sick at altitude",
+     "s": "it is important to descend to lower elevations immediately"
+    }
+   ]
+  },
+  "nps-seki-faqs": {
+   "tags": [
+    {
+     "t": "no cell service",
+     "s": "there is no cell service throughout the parks"
+    },
+    {
+     "t": "bad air quality",
+     "s": "some of the worst air quality in the National Park system"
+    },
+    {
+     "t": "ozone",
+     "s": "Ozone levels are highest from May to October"
+    },
+    {
+     "t": "smoggy air",
+     "s": "bring valley ozone and other particulates up the canyons"
+    },
+    {
+     "t": "brakes overheating",
+     "s": "watch for signs of engine and brake overheating on steep switchbacks"
+    },
+    {
+     "t": "engine overheating",
+     "s": "watch for signs of engine and brake overheating on steep switchbacks"
+    },
+    {
+     "t": "steep curvy roads",
+     "s": "narrow, steep, and very curvy roads"
+    },
+    {
+     "t": "parking on grass",
+     "s": "Avoid grass fires by parking cars only on paved turnouts."
+    },
+    {
+     "t": "no gas stations",
+     "s": "There are no gas stations or repair shops inside the park boundaries"
+    },
+    {
+     "t": "black bears",
+     "s": "The parks are home to several hundred black bears, but no grizzly bears."
+    },
+    {
+     "t": "bear damaging car",
+     "s": "bears have been known to damage vehicles to get to food"
+    },
+    {
+     "t": "bear spray",
+     "s": "Bear Spray and other compressed gas irritant devices"
+    },
+    {
+     "t": "swift river",
+     "s": "All rivers in the parks are extremely hazardous"
+    },
+    {
+     "t": "icy cold river",
+     "s": "melting snow makes waters swift and icy cold"
+    },
+    {
+     "t": "slippery rocks",
+     "s": "rocks around rivers are very slippery"
+    },
+    {
+     "t": "fire restrictions",
+     "s": "Fire restrictions begin when fire danger increases in the parks."
+    },
+    {
+     "t": "snowing up high",
+     "s": "It can be warm in the Foothills while it is snowing at higher elevations."
+    },
+    {
+     "t": "exploring caves",
+     "s": "Because caves are delicate and dangerous places"
+    }
+   ],
+   "situations": [
+    {
+     "t": "my phone has no signal in sequoia, how will people reach me",
+     "s": "designate a contact person at home to check in periodically with"
+    },
+    {
+     "t": "the air is smoggy in the park and bothering my lungs",
+     "s": "can affect respiratory systems"
+    },
+    {
+     "t": "my brakes smell hot going down the mountain road",
+     "s": "watch for signs of engine and brake overheating on steep switchbacks"
+    },
+    {
+     "t": "a bear broke into our car for food",
+     "s": "bears have been known to damage vehicles to get to food"
+    },
+    {
+     "t": "can i bring bear spray into sequoia",
+     "s": "Bear Spray and other compressed gas irritant devices"
+    },
+    {
+     "t": "is it safe to swim in the river in spring",
+     "s": "melting snow makes waters swift and icy cold"
+    },
+    {
+     "t": "are there grizzly bears in sequoia",
+     "s": "but no grizzly bears"
+    },
+    {
+     "t": "where can i get gas or a repair in the park",
+     "s": "There are no gas stations or repair shops inside the park boundaries"
+    },
+    {
+     "t": "can we have a campfire during fire season",
+     "s": "Restrictions include limits on campfires, barbeques and smoking."
+    }
+   ]
+  },
+  "nws-cold-faqs": {
+   "tags": [
+    {
+     "t": "windy and cold",
+     "s": "heat loss from exposed skin caused by wind and cold"
+    },
+    {
+     "t": "feels much colder",
+     "s": "the wind makes it FEEL much colder"
+    },
+    {
+     "t": "skin freezing",
+     "s": "exposed skin can freeze in 30 minutes"
+    },
+    {
+     "t": "uncontrollable shivering",
+     "s": "Warning signs include uncontrollable shivering, memory loss, disorientation"
+    },
+    {
+     "t": "memory loss",
+     "s": "uncontrollable shivering, memory loss, disorientation"
+    },
+    {
+     "t": "disoriented",
+     "s": "uncontrollable shivering, memory loss, disorientation"
+    },
+    {
+     "t": "slurred speech",
+     "s": "incoherence, slurred speech, drowsiness and exhaustion"
+    },
+    {
+     "t": "very sleepy",
+     "s": "incoherence, slurred speech, drowsiness and exhaustion"
+    },
+    {
+     "t": "low body temperature",
+     "s": "Hypothermia occurs when body temperature falls below 95°F."
+    },
+    {
+     "t": "numb fingers",
+     "s": "The most susceptible parts of the body are fingers, toes, ear lobes"
+    },
+    {
+     "t": "white pale skin",
+     "s": "a loss of feeling in the extremity and a white or pale appearance"
+    },
+    {
+     "t": "frozen ear lobes",
+     "s": "fingers, toes, ear lobes, and the tip of the nose"
+    },
+    {
+     "t": "alcohol in cold",
+     "s": "Avoid alcohol because it will LOWER your body temperature."
+    },
+    {
+     "t": "cold house",
+     "s": "About 20% of cold related deaths occur in the home."
+    },
+    {
+     "t": "elderly in cold",
+     "s": "Young children under the age of two and the elderly"
+    },
+    {
+     "t": "kids in cold",
+     "s": "be even more cautious with children, seniors and persons with compromised health"
+    },
+    {
+     "t": "cold weather warning",
+     "s": "Criteria for issuing official NWS wind chill warnings and advisories are set locally."
+    },
+    {
+     "t": "frostbite above freezing",
+     "s": "The air temperature has to be BELOW freezing for frostbite to develop on exposed skin."
+    }
+   ],
+   "situations": [
+    {
+     "t": "grandpa is shivering nonstop and can't remember things",
+     "s": "uncontrollable shivering, memory loss, disorientation"
+    },
+    {
+     "t": "my friend is slurring and sleepy after hours in the cold wind",
+     "s": "incoherence, slurred speech, drowsiness and exhaustion"
+    },
+    {
+     "t": "can i get frostbite if it's above freezing but windy",
+     "s": "The air temperature has to be BELOW freezing for frostbite"
+    },
+    {
+     "t": "how fast can skin freeze in this wind",
+     "s": "exposed skin can freeze in 30 minutes"
+    },
+    {
+     "t": "can i give someone who is freezing a shot of whiskey",
+     "s": "Do not give the person alcohol, drugs, coffee, or any HOT beverage or food."
+    },
+    {
+     "t": "should i warm his hands and feet first",
+     "s": "Warm the body core first, NOT the extremities."
+    },
+    {
+     "t": "our heat went out and my toddler is cold",
+     "s": "Young children under the age of two and the elderly"
+    },
+    {
+     "t": "my fingertips went white and numb in the wind",
+     "s": "a loss of feeling in the extremity and a white or pale appearance"
+    },
+    {
+     "t": "will the wind chill freeze my car radiator",
+     "s": "your car's radiator will not drop lower than -5°F"
+    }
+   ]
+  },
+  "nws-lightning-outdoors": {
+   "tags": [
+    {
+     "t": "heard thunder",
+     "s": "you hear distant rumbles of thunder"
+    },
+    {
+     "t": "dark skies",
+     "s": "you see threatening skies in the distance"
+    },
+    {
+     "t": "flashes in sky",
+     "s": "you see bright flashes in the sky"
+    },
+    {
+     "t": "caught outside",
+     "s": "if you are outside in a thunderstorm"
+    },
+    {
+     "t": "being struck",
+     "s": "slightly lessen the threat of being struck"
+    },
+    {
+     "t": "in a tent",
+     "s": "Remember, a tent offers NO protection from lighting."
+    },
+    {
+     "t": "picnic shelter",
+     "s": "Do NOT seek shelter under the beach picnic shelters."
+    },
+    {
+     "t": "kids ball game",
+     "s": "Your little league team has an evening game"
+    },
+    {
+     "t": "at the beach",
+     "s": "Your family plans to go to the beach today."
+    },
+    {
+     "t": "small boat",
+     "s": "on boats occur on small boats with NO cabin"
+    },
+    {
+     "t": "open field",
+     "s": "Avoid open fields, the top of a hill or a ridge top."
+    },
+    {
+     "t": "ridge top",
+     "s": "Avoid open fields, the top of a hill or a ridge top."
+    },
+    {
+     "t": "under a tree",
+     "s": "Stay away from tall, isolated trees or other tall objects."
+    },
+    {
+     "t": "on a mountain",
+     "s": "in mountainous areas, thunderstorms typically develop in the early afternoon"
+    },
+    {
+     "t": "in a group",
+     "s": "If you are in a group, spread out"
+    },
+    {
+     "t": "metal fence",
+     "s": "metal objects, such as fences and poles"
+    },
+    {
+     "t": "on a motorcycle",
+     "s": "when on a bicycle, motorcycle or dirt bike"
+    },
+    {
+     "t": "on a bicycle",
+     "s": "when on a bicycle, motorcycle or dirt bike"
+    },
+    {
+     "t": "in a cave",
+     "s": "Cave entrances are dangerous during thunderstorms."
+    },
+    {
+     "t": "scuba diving",
+     "s": "you are safer diving deep into the water"
+    }
+   ],
+   "situations": [
+    {
+     "t": "we hear thunder and we're camping in a tent",
+     "s": "Remember, a tent offers NO protection from lighting."
+    },
+    {
+     "t": "storm rolling in during the kids' baseball game, is the dugout safe",
+     "s": "Do NOT stay in the dugouts; they are not safe during lightning activity."
+    },
+    {
+     "t": "thunder at the beach, can we hide under the picnic shelter",
+     "s": "Do NOT seek shelter under the beach picnic shelters."
+    },
+    {
+     "t": "caught on a ridge with lightning all around",
+     "s": "Avoid open fields, the top of a hill or a ridge top."
+    },
+    {
+     "t": "out on a small boat and a storm is coming",
+     "s": "If you are out and cannot get back to land and safety"
+    },
+    {
+     "t": "should i hide under a tree from lightning",
+     "s": "Stay away from tall, isolated trees or other tall objects."
+    },
+    {
+     "t": "how long to wait after thunder before going back out",
+     "s": "wait 30 minutes after the last rumble of thunder"
+    },
+    {
+     "t": "riding my motorcycle and i see a storm ahead",
+     "s": "If you see threatening skies in the distance and you are near a safe building"
+    },
+    {
+     "t": "hiding in a cave entrance during a thunderstorm",
+     "s": "Cave entrances are dangerous during thunderstorms."
+    },
+    {
+     "t": "our group is stuck in the open during lightning",
+     "s": "spread out to avoid the current traveling between group members"
+    }
+   ]
+  },
+  "ready-food": {
+   "tags": [
+    {
+     "t": "power outage",
+     "s": "there may be power outages that could last for several days"
+    },
+    {
+     "t": "fridge without power",
+     "s": "Without electricity or a cold source food stored in refrigerators and freezers can become unsafe."
+    },
+    {
+     "t": "thawed food",
+     "s": "Thawed food usually can be eaten if it is still"
+    },
+    {
+     "t": "food smells bad",
+     "s": "Throw away any food that has an unusual odor, color or texture."
+    },
+    {
+     "t": "swollen can",
+     "s": "Eat foods from cans that are swollen, dented or corroded"
+    },
+    {
+     "t": "dented cans",
+     "s": "Eat foods from cans that are swollen, dented or corroded"
+    },
+    {
+     "t": "flooded food",
+     "s": "any food that has come into contact with contaminated flood water"
+    },
+    {
+     "t": "food left out",
+     "s": "any food that has been at room temperature for two hours or more"
+    },
+    {
+     "t": "warm meat",
+     "s": "perishable food such as meat, poultry, fish, eggs or leftovers"
+    },
+    {
+     "t": "food poisoning",
+     "s": "if these foods are consumed you can become very sick"
+    },
+    {
+     "t": "dry ice",
+     "s": "Use care when handling dry ice."
+    },
+    {
+     "t": "canned food",
+     "s": "Stock canned foods, dry mixes and other staples"
+    },
+    {
+     "t": "can opener",
+     "s": "Be sure to include a manual can opener"
+    },
+    {
+     "t": "infant formula",
+     "s": "If you must mix infant formula use bottled water"
+    },
+    {
+     "t": "cooking without power",
+     "s": "Alternative cooking sources can be used in times of emergency"
+    },
+    {
+     "t": "grill indoors",
+     "s": "Charcoal grills and camp stoves are for outdoor use only."
+    },
+    {
+     "t": "non perishable food",
+     "s": "Store at least a several-day supply of non-perishable food."
+    },
+    {
+     "t": "special diet",
+     "s": "Remember any special dietary needs."
+    }
+   ],
+   "situations": [
+    {
+     "t": "power's been out two days, is the food in the fridge still good",
+     "s": "Refrigerated food should be safe as long as the power was out"
+    },
+    {
+     "t": "the freezer thawed, can i refreeze the meat",
+     "s": "It can be re-frozen if it still contains ice crystals."
+    },
+    {
+     "t": "this can is bulging, is the food ok",
+     "s": "Eat foods from cans that are swollen, dented or corroded"
+    },
+    {
+     "t": "our pantry got flooded, is the food safe",
+     "s": "Throw away any food that has come into contact with contaminated flood water."
+    },
+    {
+     "t": "can i use the charcoal grill inside during the outage",
+     "s": "Charcoal grills and camp stoves are for outdoor use only."
+    },
+    {
+     "t": "what food should we stock for a disaster",
+     "s": "Stock canned foods, dry mixes and other staples that do not require refrigeration"
+    },
+    {
+     "t": "how do i keep food cold with dry ice",
+     "s": "If you use dry ice to keep your food cold"
+    },
+    {
+     "t": "need to mix baby formula and have no clean water",
+     "s": "If you must mix infant formula use bottled water or boiled water"
+    },
+    {
+     "t": "can i eat canned food cold without heating it",
+     "s": "Commercially canned food may be eaten out of the can without warming."
+    }
+   ]
+  },
+  "ready-water": {
+   "tags": [
+    {
+     "t": "no clean water",
+     "s": "Following a disaster clean drinking water may not be available."
+    },
+    {
+     "t": "water cut off",
+     "s": "Your regular water source could be cut-off or compromised"
+    },
+    {
+     "t": "out of water",
+     "s": "If you have used all of your stored water"
+    },
+    {
+     "t": "rationing water",
+     "s": "Never ration drinking water unless ordered to do so by authorities."
+    },
+    {
+     "t": "pond water",
+     "s": "water from streams or ponds, can be used after it has been treated"
+    },
+    {
+     "t": "stream water",
+     "s": "water from streams or ponds, can be used after it has been treated"
+    },
+    {
+     "t": "cloudy tap water",
+     "s": "cloudy water from regular faucets"
+    },
+    {
+     "t": "water smells bad",
+     "s": "In addition to having a bad odor and taste, contaminated water"
+    },
+    {
+     "t": "distilled water",
+     "s": "Distillation involves boiling water and then collection of only the vapor"
+    },
+    {
+     "t": "salty water",
+     "s": "The condensed vapor will not include salt or most other impurities."
+    },
+    {
+     "t": "heavy metals",
+     "s": "as well as heavy metals, salts and most other chemicals"
+    },
+    {
+     "t": "water per person",
+     "s": "Store at least one gallon of water per person per day"
+    },
+    {
+     "t": "storage containers",
+     "s": "purchase food-grade water storage containers"
+    },
+    {
+     "t": "hot climate",
+     "s": "If you live in a warm weather climate more water may be necessary."
+    },
+    {
+     "t": "nursing mother",
+     "s": "Children, nursing mothers and sick people may need more water."
+    },
+    {
+     "t": "waterborne disease",
+     "s": "cause diseases such as dysentery, cholera, typhoid and hepatitis"
+    },
+    {
+     "t": "scented bleach",
+     "s": "Do not use scented bleaches, color safe bleaches"
+    },
+    {
+     "t": "old stored water",
+     "s": "Water that has not been commercially bottled should be replaced every six months."
+    }
+   ],
+   "situations": [
+    {
+     "t": "we're running low on water, should we ration it",
+     "s": "Never ration drinking water unless ordered to do so by authorities."
+    },
+    {
+     "t": "can we drink the pond water after the storm",
+     "s": "water from streams or ponds, can be used after it has been treated"
+    },
+    {
+     "t": "how much water do we need for a family of four",
+     "s": "Store at least one gallon of water per person per day"
+    },
+    {
+     "t": "the tap water is cloudy after the hurricane",
+     "s": "cloudy water from regular faucets"
+    },
+    {
+     "t": "how do i distill water with a pot and a cup",
+     "s": "Distillation involves boiling water and then collection of only the vapor that condenses."
+    },
+    {
+     "t": "i added bleach but the water doesn't smell of chlorine",
+     "s": "If it still does not smell of chlorine, discard it"
+    },
+    {
+     "t": "can i use scented bleach to treat water",
+     "s": "Do not use scented bleaches, color safe bleaches or bleaches with added cleaners."
+    },
+    {
+     "t": "our stored water jugs are a year old",
+     "s": "Water that has not been commercially bottled should be replaced every six months."
+    },
+    {
+     "t": "can i drink soda instead of water",
+     "s": "Do not drink carbonated or caffeinated beverages instead of drinking water."
+    }
+   ]
+  },
+  "usfs-if-you-get-lost": {
+   "tags": [
+    {
+     "t": "turned around",
+     "s": "As soon as you realize you may be lost"
+    },
+    {
+     "t": "lost in woods",
+     "s": "in the event you get lost outdoors"
+    },
+    {
+     "t": "panicking",
+     "s": "Panic is your greatest enemy."
+    },
+    {
+     "t": "no cell signal",
+     "s": "Cell phones also likely will not work because of a lack of signal."
+    },
+    {
+     "t": "gps not working",
+     "s": "those sometimes do not receive a signal or the battery fails"
+    },
+    {
+     "t": "battery died",
+     "s": "those sometimes do not receive a signal or the battery fails"
+    },
+    {
+     "t": "getting dark",
+     "s": "If it’s nightfall, you are injured or you are near exhaustion"
+    },
+    {
+     "t": "near exhaustion",
+     "s": "you are injured or you are near exhaustion, stay in place"
+    },
+    {
+     "t": "injured and lost",
+     "s": "you are injured or you are near exhaustion, stay in place"
+    },
+    {
+     "t": "compass",
+     "s": "Get out your compass and determine the directions"
+    },
+    {
+     "t": "trail markers",
+     "s": "All trails are marked with signs (where intersections meet)"
+    },
+    {
+     "t": "missing signpost",
+     "s": "signs are sometimes vandalized or stolen"
+    },
+    {
+     "t": "wandering aimlessly",
+     "s": "Do not walk aimlessly."
+    },
+    {
+     "t": "stuck overnight",
+     "s": "other items that will help you survive overnight if necessary"
+    },
+    {
+     "t": "dry mouth",
+     "s": "Symptoms of dehydration could include thirst; dry/sticky mouth"
+    },
+    {
+     "t": "dark yellow urine",
+     "s": "not urinating very much or dark yellow urine"
+    },
+    {
+     "t": "hot afternoon",
+     "s": "Avoid hiking between 10 a.m. and 4 p.m. on hot days."
+    },
+    {
+     "t": "going alone",
+     "s": "how many people will go with you – do not go alone"
+    }
+   ],
+   "situations": [
+    {
+     "t": "i think i'm lost in the woods and it's getting dark",
+     "s": "If it’s nightfall, you are injured or you are near exhaustion, stay in place."
+    },
+    {
+     "t": "i can't find the trail back and i'm panicking",
+     "s": "As soon as you realize you may be lost: stop, stay calm, stay put."
+    },
+    {
+     "t": "no cell signal and my gps died",
+     "s": "those sometimes do not receive a signal or the battery fails"
+    },
+    {
+     "t": "should i follow the creek downhill to get out",
+     "s": "As a very last resort, follow a drainage or stream downhill."
+    },
+    {
+     "t": "i'm lost and hurt, should i keep walking",
+     "s": "you are injured or you are near exhaustion, stay in place"
+    },
+    {
+     "t": "the trail sign is missing at the junction",
+     "s": "signs are sometimes vandalized or stolen"
+    },
+    {
+     "t": "we're lost, out of water, and our pee is dark yellow",
+     "s": "not urinating very much or dark yellow urine"
+    },
+    {
+     "t": "should i try to walk out on my own or wait",
+     "s": "If you are not very, very confident in the route"
+    }
+   ]
+  }
+ }
+}
