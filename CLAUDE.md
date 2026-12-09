@@ -434,9 +434,12 @@ Do not use `gradlew connectedDebugAndroidTest` on an emulator that holds a set-u
   - At most 15 of 100 clean holds per round: this is a safety limit.
   - Natural defects are measured too: a blind holdout of real draft defects, plus a capture-recapture estimate of what
     the independent reviews both missed. Report both apart from the planted results.
-  - **A clinician audits every approved, phone-rendered card,** blind to the gate results, with about 10% seeded test
-    defects in the queue. The highest-severity cards get two clinicians. Without a clinician, no medical card ships.
-  - Simulated-use tests with about 15 lay users (IEC 62366-1) cover the highest-harm scenarios and the card layout.
+  - ~~A clinician audit of every card; simulated-use tests with about 15 lay users~~: **dropped 12-09** (owner: "NO ONE
+    will provide help to you. There will no people writing questions, there will be no asking people questions you will
+    do it all. Period."; build-sheet decision 22). No step waits on a person other than the owner: Claude writes and
+    runs every test set, audit and check, with blind Claude agents and local models (another family = a local model;
+    Gemini/GPT only when the owner asks). Without a clinician no medical card ships, so no medical text of ours ships:
+    Guides and source cards show official pages unchanged.
   - Each card has a signed validity manifest. Revocations travel by kit or phone share, and an old card shows an age
     banner; there is no expiry.
   - Any gate change, and each release, runs a 120-plant drift check.

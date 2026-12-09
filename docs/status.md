@@ -127,8 +127,8 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
   - Emulator: 1,040 of 1,040 golden cases identical to the PC (`GuideMeaningParityTest`); median 177 ms to embed a
     question plus 4 ms to rank; "grandma swallowed some meat and her lips are turning blue" lists Choking first (the
     names-only search listed nothing).
-  - Not yet: GPT blind check of the tags (after the 12-10 reset), a sealed test with human-written situations, the
-    S24+, a release (R8) build.
+  - Not yet (no people, decision 22): a blind tag check and a sealed test (guide-challenge-2), both by local
+    Qwen2.5-14B on the PC's GPU; the S24+; a release (R8) build.
 - **Guides meaning search on the phone (12-08; parity tested on emulator; replaced 12-09 by the tag search above).** The frozen hybrid (Snowball words +
   EmbeddingGemma 2 over page names) now runs in the app: `guide/GuideHybrid`, `guide/GuideMeaning`. Phone vs PC: 578 of
   578 golden cases identical, question vectors cosine 1.000000 (`GuideMeaningParityTest`, emulator; median 320 ms per
@@ -2776,8 +2776,8 @@ rules in CLAUDE.md. Next, in order:
 1. Lane D `checklist-v3-1`: located findings, forced severity, blind control labels, Codex runner and scorer.
 2. Claude runs the unsealed pilot: v1, v2 and v3 with Gemini (agy) and GPT (Codex) on the 68-card released trial,
    then all five gates on about 60 plants plus 20 to 30 clean cards.
-3. Owner: recruit a clinician (paramedic, EMT or wilderness-medicine instructor) for the release census, about 10 to
-   14 hours for today's 55 cards. Until then no medical card ships.
+3. **Dropped 12-09 (decision 22: no people).** Owner: recruit a clinician (paramedic, EMT or wilderness-medicine
+   instructor) for the release census, about 10 to 14 hours for today's 55 cards. Until then no medical card ships.
 4. After the pilot: plant validation, then two sealed rounds (720 plants plus 100 clean controls each). Round three
    is scored under the frozen version.
 5. App, later (Lane A): signed card validity manifest, revocation through the kit or phone share, and an age banner.
@@ -2785,7 +2785,7 @@ rules in CLAUDE.md. Next, in order:
    - Lane D builds `hazard-register-1` (a per-card ISO 14971 register) and `natural-defects-1` (a holdout of real
      defects plus capture-recapture).
    - The scorer gains: the relaxed major rule, a stop at the first critical miss, and cluster-aware bounds.
-   - Owner: recruit **two** clinicians, so the highest-severity cards get a second review. The audit runs blind to the
-     gate results, with about 10% seeded test defects.
-   - Owner: arrange simulated-use tests (IEC 62366-1) with about 15 lay users on the highest-harm scenarios. Claude
-     drafts the protocol when the first cards near release.
+   - **Dropped 12-09 (decision 22).** Owner: recruit **two** clinicians, so the highest-severity cards get a second
+     review. The audit runs blind to the gate results, with about 10% seeded test defects.
+   - **Dropped 12-09 (decision 22).** Owner: arrange simulated-use tests (IEC 62366-1) with about 15 lay users on the
+     highest-harm scenarios. Claude drafts the protocol when the first cards near release.

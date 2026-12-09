@@ -266,7 +266,8 @@ with Meshtastic and ATAK").
     - only located catches count; at most 15 of 100 clean holds;
     - natural-defect holdout plus capture-recapture estimate;
     - a clinician census, blind and seeded, with two clinicians on the highest-severity cards (owner to recruit);
-    - simulated-use tests with about 15 lay users;
+      **dropped 12-09 (decision 22: no people)**;
+    - simulated-use tests with about 15 lay users; **dropped 12-09 (decision 22)**;
     - signed validity manifest, revocation by kit or phone share, an age banner;
     - a 120-plant drift check.
 15. **Chest-strap heart rate for pacing** (owner 2026-12-06, "I like the pacing part"; later, after the phone MVP;
@@ -347,7 +348,7 @@ with Meshtastic and ATAK").
     - **Open:**
       - Severe bleeding has no guide yet: its pages are PDFs, not yet cut.
       - Official aliases (MeSH, MedlinePlus "also called") are untested.
-      - People test: undecided.
+      - People test: none (decision 22, 12-09).
 21. **Tags per page: the owner's design, being built** (owner 2026-12-03, then 2026-12-09).
     - The owner's words:
       - 12-03: "I want to use AI for understanding the context of a question and determine tag categories of the
@@ -393,6 +394,22 @@ with Meshtastic and ATAK").
     - **Rule from this (trinity 12-09, Claude):** no owner idea is narrowed or dropped without a line here in the
       owner's own words, marking each part adopted, changed or dropped, with the evidence. A part dropped without a
       measurement is "untested", not "rejected".
+    - **Still to measure (decision 22: no people):**
+      - A blind tag check by a family that wrote no tags: local Qwen2.5-14B on the PC's GPU, itself tested with
+        planted errors.
+      - A sealed test (guide-challenge-2) written by local Qwen2.5-14B, a family that wrote no tags, no dev set and
+        no ranker, with a fresh blind Claude auditor; Claude reads counts only.
+22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there
+    will be no asking people questions you will do it all. Period. This is you working and me telling you what to do
+    unless I want trinity assistance.").
+    - Claude writes and runs every test set, audit and check, with fresh blind Claude agents and local models on the
+      PC. Where another family is needed (a firewall), it is a local model. Gemini and GPT are used only when the
+      owner asks.
+    - No step may wait on a person other than the owner: no human-written test sets, clinicians, lay users, volunteers
+      or reviewers.
+    - This drops decision 14's clinician census and lay-user tests, and settles decision 20's "people test" (none).
+      "Without a clinician, no medical card ships" stays true, because no medical text of ours ships (decision 17):
+      Guides and source cards show official pages unchanged.
 
 ## Owner decisions, 2026-12-01
 
