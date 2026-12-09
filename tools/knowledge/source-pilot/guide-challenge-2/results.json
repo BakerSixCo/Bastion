@@ -1,0 +1,400 @@
+{
+ "label": "tested on the PC",
+ "plan": "docs/chatgpt-tasks/guide-challenge-2-plan.md",
+ "freeze": {
+  "file": "guide-challenge-2-freeze.json",
+  "sha256": "c1b7ae9d7464ff1d706bbff59a861840b8501a068a32dbb1ac7ea01a8a9c875d"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-2.jsonl",
+  "sha256": "88337bc71f1a23319f63467ef5deefd19ec255ad7312213a2173f05515fe6b87"
+ },
+ "primary": "tools/knowledge/source-pilot/guide_tags.py:candidate",
+ "challenge": {
+  "tags": {
+   "uncovered": {
+    "units": 222,
+    "passed": 195,
+    "byShape": {
+     "keyword": [
+      206,
+      222
+     ],
+     "question": [
+      213,
+      222
+     ],
+     "spoken": [
+      203,
+      222
+     ]
+    },
+    "misspelled": [
+     210,
+     222
+    ],
+    "notHonest": 27,
+    "upperBound": 0.1638,
+    "bar": false,
+    "nothingListed": 102,
+    "nothingListedUpperBound": 0.5972
+   },
+   "lay": {
+    "units": 158,
+    "passed": 153,
+    "byShape": {
+     "keyword": [
+      153,
+      158
+     ],
+     "question": [
+      158,
+      158
+     ],
+     "spoken": [
+      157,
+      158
+     ]
+    },
+    "misspelled": [
+     153,
+     157
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 67,
+    "passed": 57,
+    "byShape": {
+     "keyword": [
+      58,
+      67
+     ],
+     "question": [
+      66,
+      67
+     ],
+     "spoken": [
+      67,
+      67
+     ]
+    },
+    "misspelled": [
+     65,
+     67
+    ],
+    "bar": true
+   },
+   "allBars": false
+  },
+  "hybrid": {
+   "uncovered": {
+    "units": 222,
+    "passed": 222,
+    "byShape": {
+     "keyword": [
+      222,
+      222
+     ],
+     "question": [
+      222,
+      222
+     ],
+     "spoken": [
+      222,
+      222
+     ]
+    },
+    "misspelled": [
+     218,
+     222
+    ],
+    "notHonest": 0,
+    "upperBound": 0.0134,
+    "bar": true,
+    "nothingListed": 142,
+    "nothingListedUpperBound": 0.4168
+   },
+   "lay": {
+    "units": 158,
+    "passed": 141,
+    "byShape": {
+     "keyword": [
+      146,
+      158
+     ],
+     "question": [
+      151,
+      158
+     ],
+     "spoken": [
+      148,
+      158
+     ]
+    },
+    "misspelled": [
+     140,
+     157
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 67,
+    "passed": 61,
+    "byShape": {
+     "keyword": [
+      62,
+      67
+     ],
+     "question": [
+      67,
+      67
+     ],
+     "spoken": [
+      66,
+      67
+     ]
+    },
+    "misspelled": [
+     65,
+     67
+    ],
+    "bar": true
+   },
+   "allBars": true
+  },
+  "phone": {
+   "uncovered": {
+    "units": 222,
+    "passed": 222,
+    "byShape": {
+     "keyword": [
+      222,
+      222
+     ],
+     "question": [
+      222,
+      222
+     ],
+     "spoken": [
+      222,
+      222
+     ]
+    },
+    "misspelled": [
+     208,
+     222
+    ],
+    "notHonest": 0,
+    "upperBound": 0.0134,
+    "bar": true,
+    "nothingListed": 1,
+    "nothingListedUpperBound": 0.9998
+   },
+   "lay": {
+    "units": 158,
+    "passed": 128,
+    "byShape": {
+     "keyword": [
+      139,
+      158
+     ],
+     "question": [
+      145,
+      158
+     ],
+     "spoken": [
+      141,
+      158
+     ]
+    },
+    "misspelled": [
+     130,
+     157
+    ],
+    "bar": true
+   },
+   "detail": {
+    "units": 67,
+    "passed": 63,
+    "byShape": {
+     "keyword": [
+      65,
+      67
+     ],
+     "question": [
+      66,
+      67
+     ],
+     "spoken": [
+      66,
+      67
+     ]
+    },
+    "misspelled": [
+     63,
+     67
+    ],
+    "bar": true
+   },
+   "allBars": true
+  }
+ },
+ "decision": {
+  "lay": {
+   "tags": 153,
+   "hybrid": 141,
+   "better": 13,
+   "worse": 1,
+   "p": 0.000916
+  },
+  "uncoveredHonest": {
+   "tags": 195,
+   "hybrid": 222
+  },
+  "nothingListed": {
+   "tags": 102,
+   "hybrid": 142
+  },
+  "detail": {
+   "tags": 57,
+   "hybrid": 61
+  },
+  "rules": {
+   "layMoreAndMcNemar": true,
+   "uncoveredHonestAtLeast": false,
+   "nothingListedAtLeast": false,
+   "detailAtLeastMinus2": false
+  },
+  "tagsStays": false,
+  "outcome": "rule 2: the phone goes back to the hybrid for release"
+ },
+ "reported": {
+  "tags": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      194,
+      221
+     ],
+     "uncoveredNothingListed": [
+      101,
+      221
+     ]
+    },
+    "qwen2.5-14b": {
+     "uncovered": [
+      1,
+      1
+     ],
+     "lay": [
+      153,
+      158
+     ],
+     "detail": [
+      57,
+      67
+     ],
+     "uncoveredNothingListed": [
+      1,
+      1
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     194,
+     221
+    ],
+    "nothingListed": [
+     102,
+     221
+    ]
+   }
+  },
+  "hybrid": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      221,
+      221
+     ],
+     "uncoveredNothingListed": [
+      141,
+      221
+     ]
+    },
+    "qwen2.5-14b": {
+     "uncovered": [
+      1,
+      1
+     ],
+     "lay": [
+      141,
+      158
+     ],
+     "detail": [
+      61,
+      67
+     ],
+     "uncoveredNothingListed": [
+      1,
+      1
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     221,
+     221
+    ],
+    "nothingListed": [
+     142,
+     221
+    ]
+   }
+  },
+  "phone": {
+   "byWriter": {
+    "gemini": {
+     "uncovered": [
+      221,
+      221
+     ],
+     "uncoveredNothingListed": [
+      1,
+      221
+     ]
+    },
+    "qwen2.5-14b": {
+     "uncovered": [
+      1,
+      1
+     ],
+     "lay": [
+      128,
+      158
+     ],
+     "detail": [
+      63,
+      67
+     ],
+     "uncoveredNothingListed": [
+      0,
+      1
+     ]
+    }
+   },
+   "freshUncovered": {
+    "honest": [
+     221,
+     221
+    ],
+    "nothingListed": [
+     1,
+     221
+    ]
+   }
+  }
+ }
+}
