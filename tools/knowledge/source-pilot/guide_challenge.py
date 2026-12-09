@@ -68,6 +68,11 @@ SETS = {
                           "freeze": "guide-challenge-3-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-3-plan.md",
                           "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2"], "freshSlots": True,
                           "decoys": True},
+    "guide-challenge-4": {"seed": "guide-challenge-4 2026-12-09", "set": ".sealed/guide-challenge-4.jsonl",
+                          "raw": ".sealed/raw-4", "manifest": "guide-challenge-4-manifest.json",
+                          "freeze": "guide-challenge-4-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-4-plan.md",
+                          "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2", ".sealed/raw-3"],
+                          "freshSlots": True, "decoys": True, "layPerPage": 5},
 }
 SET_NAME = "guide-challenge-1"
 
@@ -656,6 +661,32 @@ TAGGED = {
         "outcomes": ("rule 1: revised replaces the hybrid on the phone (after a JVM golden test and an emulator "
                      "parity check)", "rule 2: the phone keeps the hybrid"),
         "results": "guide-challenge-3/results.json",
+    },
+    "guide-challenge-4": {
+        "primary": "revised", "baseline": "hybrid", "golden": "hybrid", "goldenFile": HYBRID_GOLDEN,
+        "primaryText": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate (Search(keep=False).half()"
+                       ".revised(\"tags\"): the hybrid's threshold lists, the tags (guide_tags.FINAL) order; float16 "
+                       "vectors as the phone stores them; EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU)",
+        "candidates": {"revised": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate",
+                       "hybrid": HYBRID_SPEC + " (names-only meaning search, the phone's search now; high 0.73, "
+                                               "low 0.62)",
+                       "tags": TAGS_SPEC + " (the 12-09 tag search; reported)",
+                       "phone": PHONE_SPEC + " (the word search the phone uses without the model; reported)"},
+        "decision": [
+            "1. revised replaces the hybrid on the phone if, against the hybrid on this set, paired by unit, all four "
+            "hold: more lay units pass, with an exact one-sided McNemar p < 0.05; uncovered honest is at least the "
+            "hybrid's; uncovered nothing listed is at least the hybrid's; detail is at least the hybrid's minus 2 "
+            "units. It then needs a JVM golden test and an emulator parity check of the same frozen code before "
+            "release.",
+            "2. Otherwise the phone keeps the hybrid.",
+            "3. Either way: nothing is retuned on this set, and it is spent once opened; every candidate's bars are "
+            "reported.",
+            "4. Reported, with no bar: results by writer, the fresh subset (decoyTopic false), and per shape and "
+            "misspelled.",
+        ],
+        "outcomes": ("rule 1: revised replaces the hybrid on the phone (after a JVM golden test and an emulator "
+                     "parity check)", "rule 2: the phone keeps the hybrid"),
+        "results": "guide-challenge-4/results.json",
     },
 }
 

@@ -440,6 +440,8 @@ def main():
     global SET_NAME
     SET_NAME = a.set_name
     cfg = gc.use_set(SET_NAME)
+    if cfg.get("layPerPage"):               # a set's own part B target (guide-challenge-4: 5); others keep PLAN's
+        PLAN["B"] = dict(PLAN["B"], target=cfg["layPerPage"])
     a.out = a.out or str(PILOT / cfg["raw"])
     a.log = a.log or str(OUT_DIR / f"{SET_NAME}-writer.log")
     if a.dry_run:
