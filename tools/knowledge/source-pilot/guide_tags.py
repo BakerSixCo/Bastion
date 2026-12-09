@@ -260,6 +260,28 @@ class Search:
     def shipped(self):
         return lambda question: self.hybrid(question)
 
+    def revised(self, order="tags"):
+        """After guide-challenge-2 (12-09): the tags rank, the names-only hybrid's threshold lists. Nothing is listed
+        unless the hybrid lists something, so uncovered results equal the hybrid's on any set. Then the pages are
+        ordered by the tag ranking (FINAL) followed by the hybrid's own pages ("tags"), or by reciprocal rank fusion of
+        the two orders, k = 5 ("fuse"); first 5. Unknown words are the hybrid's (page names and headings)."""
+        tags, hyb = self.final(), self.shipped()
+
+        def f(question):
+            listed, unknown = hyb(question)
+            if not listed:
+                return [], unknown
+            ranked, _ = tags(question)
+            if order == "tags":
+                return (ranked + [p for p in listed if p not in ranked])[:gt.LIMIT], unknown
+            score = collections.defaultdict(float)
+            for lst in (ranked, listed):
+                for r, p in enumerate(lst):
+                    score[p] += 1 / (5 + r)
+            first = {p: i for i, p in enumerate(ranked + [p for p in listed if p not in ranked])}
+            return sorted(score, key=lambda p: (-score[p], first[p]))[:gt.LIMIT], unknown
+        return f
+
 
 def candidate():
     """guide-challenge-2's primary (frozen): FINAL on the vectors rounded to float16, as the phone runs it. Questions
@@ -322,6 +344,11 @@ def cmd_measure(dev_path):
 
     row("shipped hybrid (names only)", s.shipped())
     only = os.environ.get("GUIDE_TAGS_ONLY")
+    if only == "revised":
+        row("final (tags gate)", s.final())
+        row("revised: hybrid lists, tags order", s.revised("tags"))
+        row("revised: hybrid lists, fused order", s.revised("fuse"))
+        return 0
     if only == "half":
         row("final, float32", s.final())
         s.half()
