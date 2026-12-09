@@ -1,0 +1,97 @@
+BRIEF: how to fix lay-situation search in BASTION's Guides, using flagship models (2026-12-08)
+
+You are one of three independent reviewers from three model families. Answer on your own; you will not see the
+others' answers. Be blunt. Follow known best practice, name it, and say plainly when an idea departs from it.
+
+## What BASTION is
+
+An offline Android app for backcountry and emergency use. It never connects to the internet. One screen, Guides, holds
+57 official pages (CDC, NIOSH, National Park Service, National Weather Service, MedlinePlus, FEMA/Ready.gov, FDA, US
+Army field manuals). They are shown word for word, grouped under 41 topic names such as "Choking adult: clearing a
+blocked airway", "Snakebite: what to do", "Heat stroke: signs and what to do", "Hypothermia: what to do", "Animal bite:
+first aid and rabies", "Carbon monoxide poisoning: signs and what to do". A search box takes typed or spoken words
+and lists up to 5 pages to open.
+
+## Hard rules (owner decisions)
+
+1. No chat or generative model on the phone in release builds. Blind reviews found every on-phone model (2-4 GB)
+   49-61% wrong among the answers it showed.
+2. Nothing AI-written is ever shown as an answer. Pages are shown verbatim, with source and date.
+3. Decision 20: search matches page NAMES only (page title, topic names, the publisher's own headings), never page
+   text, and never shows an answer. Only the owner can change this; you may recommend changing it.
+4. On-phone AI is allowed for speech recognition, and for meaning-based ranking (an embedding model) if it beats
+   plain search without more near misses. It did, so it ships (below).
+5. At build time on a PC anything may run, provided its output is checked: flagship models through subscriptions
+   (Claude, Gemini, GPT), a local GPU and NPU, large open models (e.g. Qwen3-Embedding-8B). The phone gets only
+   data files and the small model. No paid human reviewers (the owner will not pay anyone).
+6. Honest states: if the guides do not cover something, the screen must say so (list nothing, or name the typed word
+   as "in no guide"), never list a wrong page as if it fit.
+
+## What ships today (phone output equals the PC's on 578 of 578 test cases)
+
+- Word part: Snowball stemmer; the Elasticsearch common-terms rule (a page must hold a rare query word).
+- Meaning part: EmbeddingGemma 2 (740M, Apache-2.0) on LiteRT-LM, CPU, about 320 ms per question (emulator; the
+  real phone is untested). Each of the 867 page names is embedded once on the PC as "title: {page title} | text:
+  {name}"; the question as "task: search result | query: {words}".
+- A page is listed if its best name cosine is >= 0.73, or if it holds a rare query word and its cosine is >= 0.62.
+  Best first, at most 5. Words in no page name are shown as "Words not in any guide: ...".
+
+## Results on a sealed test, opened once and now spent (never to be tuned on)
+
+Written by Claude Sonnet writers, each item checked by a blind auditor (not told the target) who named the fitting
+pages. Each unit has keyword, question and spoken shapes; a unit passes only if all three pass.
+
+| Set | Bar | Word search on the phone before today | Words, Snowball | Hybrid (ships) |
+|---|---|---|---|---|
+| 166 lay situations for covered pages: a right page (target, or one sharing a topic name) in the first 5 | 133 (80%) | 70 | 69 | 80 |
+| 188 uncovered topics handled honestly | 95% upper bound <= 5% | 182 (bound 6.2%) | 182 | 182 |
+| ... of which nothing listed | | 34 | 33 | 105 |
+| 83 covered subjects with an uncovered detail ("heat exhaustion in someone on blood thinners"): the subject's page in the first 5 | 67 | 80 | 80 | 78 |
+
+Hybrid vs words on lay: 14 units better, 3 worse (exact McNemar p = 0.006). A second sealed holdout of publisher-style
+questions and Gemini paraphrases of them passed easily for all (hybrid 195/199 lay groups, 296/334 covered subjects,
+25/25 uncovered honest). Paraphrases of questions are easy; descriptions of situations are the gap.
+
+## The gap: lay situations (80 of 166, 48%)
+
+People describe what happened, not the topic: "grandma swallowed some meat and her lips are turning blue" (choking),
+"my buddy got bit by a rattler" (snakebite). Page names hold no such words, and meaning scores over names do not
+separate the right page: for the rattler the best scores are 0.693 (animals after a disaster) and 0.673 (animal bites);
+the snakebite page is lower, and nothing reaches 0.73. The six uncovered-topic failures are topics whose words all
+appear in some page name.
+
+Already tried, little or no gain:
+- Snowball vs a light stemmer: no difference on fresh data.
+- Official synonyms: 55 MedlinePlus "also called" entry terms for 22 topics, almost no change on tuning (lay
+  phrasings are rare in them).
+- A subject gate (a page must match the question's subject): lay fell to 19 of 87 on tuning.
+- A flagship embedder on the PC (Qwen3-Embedding-8B, 4-bit): the same ceiling as the 300M EmbeddingGemma on the tuning
+  set; it kept uncovered topics quiet only by losing covered pages.
+- The tuning lay sets are paraphrases of publisher questions (over 90% pass). No tuning set of situation-style
+  descriptions exists outside the spent sealed set.
+
+## The question
+
+The owner asks: how do we fix this, using flagship models? Answer these:
+
+1. Rank up to four approaches by expected gain and risk under the rules. Candidates we see (reject any, add others):
+   a. Build-time lay aliases: flagship models write, for each page, many situations a person would type or say
+      (doc2query-style index expansion). They are hidden, used only for matching, never shown.
+   b. Fine-tune or distil the small on-phone embedding model on flagship-made (situation -> page) pairs, plus hard
+      negatives for uncovered topics.
+   c. Let meaning search also read each section's opening text, still showing only page and section names (changes
+      decision 20).
+   d. A guided menu instead of free text (official triage questions, e.g. "Is the person breathing?").
+   e. A larger on-phone embedding model, or a cross-encoder reranker small enough for the phone.
+2. For a and b: is an AI-written alias, never shown, in conflict with "no AI writes answers"? How do we stop an alias
+   from sending someone to the wrong page, and how do we check thousands of aliases without paid reviewers (e.g.
+   several model families must agree, a blind auditor, the measured planted-error approach)?
+3. Measurement: both sealed sets are spent. How should the next sealed test be built so that a fix made with model
+   family X is not graded on text written by family X? How large must it be for the 80% lay bar and the 5% uncovered
+   bound to be shown with 95% confidence?
+4. Is 80% of lay situations (right page in the first 5, in all three shapes) a realistic target under these rules? If
+   not, what should the target be?
+5. What would you not do?
+
+Format: one-line verdict first, then numbered answers, at most 900 words. Name the methods or papers you rely on.
+Give numbers where you can, and show any arithmetic.
