@@ -1,0 +1,61 @@
+{
+ "about": "Frozen before guide-challenge-3 is opened, once (docs/chatgpt-tasks/guide-challenge-3-plan.md). guide_challenge.py --set-name guide-challenge-3 measure --open reads it only while this file is committed and unmodified and every pin holds. No holdout is opened with this set.",
+ "frozenOn": "2026-12-09",
+ "primary": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate (Search(keep=False).half().revised(\"tags\"): the hybrid's threshold lists, the tags (guide_tags.FINAL) order; float16 vectors as the phone stores them; EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU)",
+ "final": {
+  "low": 0.63,
+  "high": 0.72,
+  "common": 0.2,
+  "min_score": 0.0,
+  "margin": -0.02,
+  "tau": null,
+  "fuse": 5
+ },
+ "goldenParity": "578/578 cases of guides-hybrid-golden.json listed identically by the hybrid candidate at freeze",
+ "candidates": {
+  "revised": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate",
+  "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (names-only meaning search, the phone's search now; high 0.73, low 0.62)",
+  "tags": "tools/knowledge/source-pilot/guide_tags.py:candidate (the 12-09 tag search; reported)",
+  "phone": "guide_test.py Filter mode common (the word search the phone uses without the model; reported)"
+ },
+ "decision": [
+  "1. revised replaces the hybrid on the phone if, against the hybrid on this set, paired by unit, all four hold: more lay units pass, with an exact one-sided McNemar p < 0.05; uncovered honest is at least the hybrid's; uncovered nothing listed is at least the hybrid's; detail is at least the hybrid's minus 2 units. It then needs a JVM golden test and an emulator parity check of the same frozen code before release.",
+  "2. Otherwise the phone keeps the hybrid.",
+  "3. Either way: nothing is retuned on this set, and it is spent once opened; every candidate's bars are reported.",
+  "4. Reported, with no bar: results by writer, the fresh subset (decoyTopic false), and per shape and misspelled."
+ ],
+ "pins": {
+  "guide_tags.py": "234494f99a96a50364cc937c5e7d21f7315386c4ad234c6a261e38f0b76acbdc",
+  "guide_hybrid.py": "4f8dd7ffcf03d096c56d71d6dd5e10a36d631c7ad204d63764bc62004436f7e6",
+  "guide_v2.py": "d491460e727185ead2cf70a0eb619df1ec87c447768964e34539c482afdd063d",
+  "guide_test.py": "45cc4edbfad91d8c7b4c6ae40ba525cbfa722cd128d488e994b0d409244a092f",
+  "guide_honest.py": "edf81441e45e806b6619da594a04e10833e9d70f0e619d34d42dbea38bba977f",
+  "guide_challenge.py": "3830284eb9137c620866a7e0192f33c9751884a2ecc7ad330f12facfa7da1796",
+  "questions.py": "5ba1144e683386c431fc58d3f1d716715812ffb5cbafaa52be0b8a7e54bc16c1",
+  "matcher.py": "419b147ca211d25f8f183e8d85906c6e67d863f9f27c673e5a37a14e059b8237",
+  "measure.py": "0b109636102bf4eeecf0949250dfce62d2460f76f7c0a5c908dad4afb46ed310",
+  "register.json": "7139f79679b2436859d8dd40d4dd36742093ded7f060f4df2137dbc33a163a26",
+  "guide-tags/tags.json": "c69c1ac14c870622687c17a3515a4975d344096b5e703ea396c60ae454443296",
+  "guide-tags/decoys.json": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb",
+  "guides-vectors.bin": "99045504f1f002a7ded338d5c162b9cf89728ca016151a7cbdef38f14733d2b2",
+  "snowballstemmer": "3.0.1",
+  "litert-lm": "0.19.1",
+  "lxml": "6.2.1",
+  "html5lib": "1.1",
+  "numpy": "2.5.5",
+  "embeddinggemma-2-740m.litertlm": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
+  "library-html": "ac861af5f48a7d87ac9f4af591f2b1c5b66929669d335fc84b006b1a9a0a4dc4"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-3.jsonl",
+  "sha256": "a334f75f3be1b9e091be846346a5d98e75b5af6da7b5d60c1ec8b7d656b6d85d"
+ },
+ "bars": {
+  "uncovered": "honest (nothing listed, or a word of the topic's key terms named as in no guide) on every written shape, for units with a one-sided 95% Clopper-Pearson upper bound on not-honest units of at most 5%; nothing listed reported beside it",
+  "lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every written shape, for at least 80% of units",
+  "detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
+  "misspelled": "reported, no bar"
+ },
+ "results": "tools/knowledge/source-pilot/guide-challenge-3/results.json",
+ "label": "tested on the PC"
+}
