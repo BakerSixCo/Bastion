@@ -119,6 +119,20 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     page.
   - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
     next device-owner test.
+- **Official entry terms and a subject gate (guide-entry-1, 12-08, owner "Yes, build them"; PC, tuning set;
+  `docs/chatgpt-tasks/guide-entry-1-report.md`).**
+  - 55 MedlinePlus "also called" and "see" names for 22 topics (`tools/knowledge/entry-terms/`) changed almost
+    nothing: 75/87 lay, 13/27 uncovered, 87/95 covered.
+  - Gating listings on subject names dropped lay recall to 19/87.
+  - Found instead:
+    - lay already meets the bar (80/87) when a page sharing the answer's topic counts, as the challenge set rules;
+    - the stemmer splits "dehydrated" from "dehydration";
+    - half of the uncovered topics still listed get there only through general words (set, make, bad, start, dig,
+      system, plant).
+  - Next lever: a standard stemmer and a published stop list.
+  - Disk freed 12-08 (owner "Yes"): the seven state packs' Overpass caches (`tools/maps/state-*-roads.osm`, about
+    10 GB), pip's cache and the flagship files. The packs stay; a rebuild downloads the caches again. The page file
+    has grown to 28 GB and shrinks only on a restart.
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);

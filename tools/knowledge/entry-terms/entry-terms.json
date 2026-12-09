@@ -1,0 +1,331 @@
+{
+ "about": "Official other names for the register's plain topic names (Guides topic filter entry terms). Built by tools/knowledge/entry-terms/build.py; the mapping rule is in its docstring.",
+ "source": {
+  "url": "https://medlineplus.gov/xml/mplus_topics_2026-12-08.xml",
+  "sha256": "88da979b1ca2c110011dbd9978bea890fded5f069f129368ac41d1f95e3019d5",
+  "dateGenerated": "12/08/2026 02:30:04",
+  "publisher": "U.S. National Library of Medicine (MedlinePlus health topics XML)",
+  "licence": "US government work (public domain)"
+ },
+ "topics": {
+  "Animal bite: first aid and rabies": [
+   {
+    "name": "Animal Bites",
+    "from": "MedlinePlus Animal Bites (161), title",
+    "url": "https://medlineplus.gov/animalbites.html"
+   },
+   {
+    "name": "Cat bites",
+    "from": "MedlinePlus Animal Bites (161), also-called",
+    "url": "https://medlineplus.gov/animalbites.html"
+   },
+   {
+    "name": "Dog bites",
+    "from": "MedlinePlus Animal Bites (161), also-called",
+    "url": "https://medlineplus.gov/animalbites.html"
+   },
+   {
+    "name": "Rabies",
+    "from": "MedlinePlus Rabies (523), title",
+    "url": "https://medlineplus.gov/rabies.html"
+   },
+   {
+    "name": "Hydrophobia",
+    "from": "MedlinePlus Rabies (523), also-called",
+    "url": "https://medlineplus.gov/rabies.html"
+   }
+  ],
+  "CPR for an adult": [
+   {
+    "name": "CPR",
+    "from": "MedlinePlus CPR (3639), title",
+    "url": "https://medlineplus.gov/cpr.html"
+   },
+   {
+    "name": "Cardiopulmonary resuscitation",
+    "from": "MedlinePlus CPR (3639), also-called",
+    "url": "https://medlineplus.gov/cpr.html"
+   }
+  ],
+  "Carbon monoxide poisoning: signs and what to do": [
+   {
+    "name": "Carbon Monoxide Poisoning",
+    "from": "MedlinePlus Carbon Monoxide Poisoning (177), title",
+    "url": "https://medlineplus.gov/carbonmonoxidepoisoning.html"
+   },
+   {
+    "name": "CO poisoning",
+    "from": "MedlinePlus Carbon Monoxide Poisoning (177), also-called",
+    "url": "https://medlineplus.gov/carbonmonoxidepoisoning.html"
+   }
+  ],
+  "Care for a sprain or strain (RICE)": [
+   {
+    "name": "Sprains and Strains",
+    "from": "MedlinePlus Sprains and Strains (417), title",
+    "url": "https://medlineplus.gov/sprainsandstrains.html"
+   },
+   {
+    "name": "Ligament Injuries",
+    "from": "MedlinePlus Sprains and Strains (417), see-reference",
+    "url": "https://medlineplus.gov/sprainsandstrains.html"
+   },
+   {
+    "name": "Muscle Strain",
+    "from": "MedlinePlus Sprains and Strains (417), see-reference",
+    "url": "https://medlineplus.gov/sprainsandstrains.html"
+   }
+  ],
+  "Choking adult: clearing a blocked airway": [
+   {
+    "name": "Choking",
+    "from": "MedlinePlus Choking (1544), title",
+    "url": "https://medlineplus.gov/choking.html"
+   },
+   {
+    "name": "Heimlich Maneuver",
+    "from": "MedlinePlus Choking (1544), see-reference",
+    "url": "https://medlineplus.gov/choking.html"
+   }
+  ],
+  "Diarrhea in the field: what to do": [
+   {
+    "name": "Diarrhea",
+    "from": "MedlinePlus Diarrhea (211), title",
+    "url": "https://medlineplus.gov/diarrhea.html"
+   },
+   {
+    "name": "Dysentery",
+    "from": "MedlinePlus Diarrhea (211), also-called",
+    "url": "https://medlineplus.gov/diarrhea.html"
+   },
+   {
+    "name": "The runs",
+    "from": "MedlinePlus Diarrhea (211), also-called",
+    "url": "https://medlineplus.gov/diarrhea.html"
+   },
+   {
+    "name": "The trots",
+    "from": "MedlinePlus Diarrhea (211), also-called",
+    "url": "https://medlineplus.gov/diarrhea.html"
+   },
+   {
+    "name": "Cholera",
+    "from": "MedlinePlus Cholera (5709), title",
+    "url": "https://medlineplus.gov/cholera.html"
+   }
+  ],
+  "Drowning: rescue and first care": [
+   {
+    "name": "Drowning",
+    "from": "MedlinePlus Drowning (218), title",
+    "url": "https://medlineplus.gov/drowning.html"
+   }
+  ],
+  "First aid for an eye injury": [
+   {
+    "name": "Eye Injuries",
+    "from": "MedlinePlus Eye Injuries (492), title",
+    "url": "https://medlineplus.gov/eyeinjuries.html"
+   }
+  ],
+  "Frostbite: what to do and what not to do": [
+   {
+    "name": "Frostbite",
+    "from": "MedlinePlus Frostbite (5829), title",
+    "url": "https://medlineplus.gov/frostbite.html"
+   },
+   {
+    "name": "Chilblains",
+    "from": "MedlinePlus Frostbite (5829), see-reference",
+    "url": "https://medlineplus.gov/frostbite.html"
+   },
+   {
+    "name": "Frostnip",
+    "from": "MedlinePlus Frostbite (5829), see-reference",
+    "url": "https://medlineplus.gov/frostbite.html"
+   }
+  ],
+  "Head injury: warning signs of a serious problem": [
+   {
+    "name": "Head Injuries",
+    "from": "MedlinePlus Head Injuries (5825), title",
+    "url": "https://medlineplus.gov/headinjuries.html"
+   },
+   {
+    "name": "Cranial injuries",
+    "from": "MedlinePlus Head Injuries (5825), also-called",
+    "url": "https://medlineplus.gov/headinjuries.html"
+   },
+   {
+    "name": "Skull fractures",
+    "from": "MedlinePlus Head Injuries (5825), also-called",
+    "url": "https://medlineplus.gov/headinjuries.html"
+   },
+   {
+    "name": "Skull injuries",
+    "from": "MedlinePlus Head Injuries (5825), also-called",
+    "url": "https://medlineplus.gov/headinjuries.html"
+   },
+   {
+    "name": "Concussion",
+    "from": "MedlinePlus Concussion (4867), title",
+    "url": "https://medlineplus.gov/concussion.html"
+   },
+   {
+    "name": "Brain concussion",
+    "from": "MedlinePlus Concussion (4867), also-called",
+    "url": "https://medlineplus.gov/concussion.html"
+   },
+   {
+    "name": "Brain Injury",
+    "from": "MedlinePlus Concussion (4867), see-reference",
+    "url": "https://medlineplus.gov/concussion.html"
+   }
+  ],
+  "Heat exhaustion: signs and first aid": [
+   {
+    "name": "Heat Illness",
+    "from": "MedlinePlus Heat Illness (280), title",
+    "url": "https://medlineplus.gov/heatillness.html"
+   },
+   {
+    "name": "Heat exhaustion",
+    "from": "MedlinePlus Heat Illness (280), also-called",
+    "url": "https://medlineplus.gov/heatillness.html"
+   }
+  ],
+  "Heat stroke: signs and what to do": [
+   {
+    "name": "Heat Illness",
+    "from": "MedlinePlus Heat Illness (280), title",
+    "url": "https://medlineplus.gov/heatillness.html"
+   },
+   {
+    "name": "Heat stroke",
+    "from": "MedlinePlus Heat Illness (280), also-called",
+    "url": "https://medlineplus.gov/heatillness.html"
+   },
+   {
+    "name": "Sunstroke",
+    "from": "MedlinePlus Heat Illness (280), also-called",
+    "url": "https://medlineplus.gov/heatillness.html"
+   }
+  ],
+  "Hypothermia: signs to look for": [
+   {
+    "name": "Hypothermia",
+    "from": "MedlinePlus Hypothermia (291), title",
+    "url": "https://medlineplus.gov/hypothermia.html"
+   },
+   {
+    "name": "Cold-related illness",
+    "from": "MedlinePlus Hypothermia (291), also-called",
+    "url": "https://medlineplus.gov/hypothermia.html"
+   }
+  ],
+  "Hypothermia: what to do": [
+   {
+    "name": "Hypothermia",
+    "from": "MedlinePlus Hypothermia (291), title",
+    "url": "https://medlineplus.gov/hypothermia.html"
+   },
+   {
+    "name": "Cold-related illness",
+    "from": "MedlinePlus Hypothermia (291), also-called",
+    "url": "https://medlineplus.gov/hypothermia.html"
+   }
+  ],
+  "Insect stings and bites: first aid": [
+   {
+    "name": "Insect Bites and Stings",
+    "from": "MedlinePlus Insect Bites and Stings (526), title",
+    "url": "https://medlineplus.gov/insectbitesandstings.html"
+   },
+   {
+    "name": "Bug bites",
+    "from": "MedlinePlus Insect Bites and Stings (526), also-called",
+    "url": "https://medlineplus.gov/insectbitesandstings.html"
+   },
+   {
+    "name": "Bee Stings",
+    "from": "MedlinePlus Insect Bites and Stings (526), see-reference",
+    "url": "https://medlineplus.gov/insectbitesandstings.html"
+   },
+   {
+    "name": "Flea Bites",
+    "from": "MedlinePlus Insect Bites and Stings (526), see-reference",
+    "url": "https://medlineplus.gov/insectbitesandstings.html"
+   }
+  ],
+  "Lightning and thunderstorms: what to do": [
+   {
+    "name": "Lightning Strikes",
+    "from": "MedlinePlus Electrical Injuries (6280), see-reference",
+    "url": "https://medlineplus.gov/electricalinjuries.html"
+   }
+  ],
+  "Severe allergic reaction (anaphylaxis): signs and what to do": [
+   {
+    "name": "Anaphylaxis",
+    "from": "MedlinePlus Anaphylaxis (6257), title",
+    "url": "https://medlineplus.gov/anaphylaxis.html"
+   },
+   {
+    "name": "Anaphylactic shock",
+    "from": "MedlinePlus Anaphylaxis (6257), also-called",
+    "url": "https://medlineplus.gov/anaphylaxis.html"
+   }
+  ],
+  "Shock: how to recognize it and what to do": [
+   {
+    "name": "Shock",
+    "from": "MedlinePlus Shock (5717), title",
+    "url": "https://medlineplus.gov/shock.html"
+   }
+  ],
+  "Signs of dehydration": [
+   {
+    "name": "Dehydration",
+    "from": "MedlinePlus Dehydration (6051), title",
+    "url": "https://medlineplus.gov/dehydration.html"
+   },
+   {
+    "name": "Thirst",
+    "from": "MedlinePlus Dehydration (6051), see-reference",
+    "url": "https://medlineplus.gov/dehydration.html"
+   }
+  ],
+  "Snakebite: what NOT to do": [
+   {
+    "name": "Snake Bites",
+    "from": "MedlinePlus Animal Bites (161), see-reference",
+    "url": "https://medlineplus.gov/animalbites.html"
+   }
+  ],
+  "Snakebite: what to do": [
+   {
+    "name": "Snake Bites",
+    "from": "MedlinePlus Animal Bites (161), see-reference",
+    "url": "https://medlineplus.gov/animalbites.html"
+   }
+  ],
+  "Spider bites and scorpion stings: what to do": [
+   {
+    "name": "Spider Bites",
+    "from": "MedlinePlus Spider Bites (5249), title",
+    "url": "https://medlineplus.gov/spiderbites.html"
+   },
+   {
+    "name": "Black Widow Spider Bites",
+    "from": "MedlinePlus Spider Bites (5249), see-reference",
+    "url": "https://medlineplus.gov/spiderbites.html"
+   },
+   {
+    "name": "Brown Recluse Spider Bites",
+    "from": "MedlinePlus Spider Bites (5249), see-reference",
+    "url": "https://medlineplus.gov/spiderbites.html"
+   }
+  ]
+ }
+}
