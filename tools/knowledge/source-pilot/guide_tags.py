@@ -274,6 +274,10 @@ class Search:
             ranked, _ = tags(question)
             if order == "tags":
                 return (ranked + [p for p in listed if p not in ranked])[:gt.LIMIT], unknown
+            if order == "protect":       # tags-fix trinity 12-09 (2/3): every hybrid page stays; tag pages fill spare slots
+                extra = [p for p in ranked if p not in listed][:gt.LIMIT - len(listed)]
+                pos = {p: i for i, p in enumerate(ranked + [p for p in listed if p not in ranked])}
+                return sorted(listed + extra, key=lambda p: pos[p]), unknown
             score = collections.defaultdict(float)
             for lst in (ranked, listed):
                 for r, p in enumerate(lst):
@@ -354,6 +358,16 @@ def cmd_measure(dev_path):
         row("final (tags gate)", s.final())
         row("revised: hybrid lists, tags order", s.revised("tags"))
         row("revised: hybrid lists, fused order", s.revised("fuse"))
+        row("revised: hybrid pages kept, tags fill", s.revised("protect"))
+        base = s.shipped()
+        for name in ("tags", "protect"):
+            f, better, worse = s.revised(name), 0, 0
+            for it in dev:
+                if it["page"] == "NONE":
+                    continue
+                hit = [any(p == it["page"] or topics[p] & topics[it["page"]] for p in g(it["q"])[0]) for g in (base, f)]
+                better, worse = better + (hit[1] and not hit[0]), worse + (hit[0] and not hit[1])
+            print(f"  dev covered lines vs hybrid, revised {name}: {better} better, {worse} worse")
         return 0
     if only == "half":
         row("final, float32", s.final())

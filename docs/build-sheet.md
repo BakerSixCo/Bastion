@@ -408,6 +408,15 @@ with Meshtastic and ATAK").
     - **Next (Claude's call):** keep the tags for ranking, and use the hybrid's certified threshold to decide whether
       anything is listed at all. Measure it on the unsealed sets, then on a fresh sealed set (guide-challenge-3, same
       writers). The blind tag check by local Qwen2.5-14B is still to do.
+    - **How to fix the threshold (owner 12-09: "How do we fix it? Ask trinity flagship";
+      `docs/kb-research/tags-fix-trinity-2026-12-09/`):**
+      - **3/3 on the causes.** Tags inflate each page's best cosine. The tag-word door lowers the bar on shared symptom
+        words. Tag words silenced "Words not in any guide". The decoys do not cover fresh topics.
+      - **3/3 on the method.** Decide listing and order separately. The warning words come only from the official pages.
+        Any new threshold is set by risk control on held-out writers.
+      - **guide-challenge-3 tests "revised" as planned.** On dev it is 54 lines better than the hybrid and 0 worse.
+      - **Then a second door, for questions the hybrid leaves empty (2/3).** It must pass its own sealed set
+        (guide-challenge-4).
 22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there
     will be no asking people questions you will do it all. Period. This is you working and me telling you what to do
     unless I want trinity assistance.").
