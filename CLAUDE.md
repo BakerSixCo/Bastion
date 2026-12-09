@@ -20,16 +20,16 @@ the 2–4 GB chat model had no measured safe role, so release builds never impor
 spoken words only find topic names and headings, never an answer. The user's own documents and ZIMs are found by
 library search, shown verbatim. No AI writes answers from either. On-phone AI is
 speech in/out; meaning-based ranking (an embedding model) only if it beats plain search on the PC without more near
-misses. It did (guide-challenge-1, 12-08). Since 12-09 Guides use **the owner's tags design** (build-sheet decision 21,
-`guide/GuideTags`): each page has hidden tags and situations written from its own text (each with a verbatim snippet
-checked by code; never shown), ranked by matched tag words (rarer weigh more) fused with EmbeddingGemma 2 (Apache-2.0,
-LiteRT-LM, CPU) meaning over names, tags and situations; a page is listed only if the question is closer to it than to
-hidden "not covered" entries. `guide/GuideMeaning` is the only file that creates an embedding engine
-(`ChatModelGateTest`). The model is a managed asset like the speech model (`Android/media/com.bastion.terminal/embedding/`,
-copied by `provision.ps1`, SHA-256 checked, never downloaded); without it Guides use word search and say so. Tags live in
-`tools/knowledge/guide-tags/`; the vectors are built on the PC (`tools/knowledge/source-pilot/guide_tags_build.py`, setting
-`guide_tags.FINAL`); the phone must list exactly what the PC lists (`GuideTagsTest` on the JVM, `GuideMeaningParityTest` on
-a device).
+misses. It did (guide-challenge-1, 12-08): Guides rank page names (never page text) with EmbeddingGemma 2 (Apache-2.0)
+on LiteRT-LM, CPU (`guide/GuideHybrid`; `guide/GuideMeaning` is the only file that creates an embedding engine,
+`ChatModelGateTest`). The model is a managed asset like the speech model (`Android/media/com.bastion.terminal/embedding/`,
+copied by `provision.ps1`, SHA-256 checked, never downloaded); without it Guides use word search and say so. Page
+vectors are built on the PC (`tools/knowledge/source-pilot/guide_hybrid_build.py`); the phone must list exactly what the
+PC lists (`GuideHybridTest` on the JVM, `GuideMeaningParityTest` on a device). **The owner's tags design** (build-sheet
+decision 21; tags in `tools/knowledge/guide-tags/`, PC code `guide_tags.py`) ran on the phone 12-09 and went back out by
+its pre-registered rule (guide-challenge-2, 12-09): it found the right page more often (lay 153 vs 141 of 158, p = 0.0009)
+but listed a page for more uncovered topics (nothing listed 102 vs 142 of 222) and lost 4 details. Its listing gate is
+being revised; it returns only by passing a fresh sealed set. The phone code is in commit 5ac015e3.
 
 **Out of scope:** home automation (no Home Assistant, no home server, no
 home-control agent), cloud AI fallback in field mode, custom ROMs/rooting

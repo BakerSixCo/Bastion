@@ -19,9 +19,9 @@ import java.math.BigInteger
  */
 class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val stemmer: Stemmer = Stemmer.LIGHT) {
     /**
-     * LIGHT: matcher.py's light stemmer, the phone's plain filter. SNOWBALL: the Snowball English stemmer, the terms of
-     * the tag search ([GuideTags], guide_v2.py's terms_of; `docs/chatgpt-tasks/guide-challenge-1-report.md`: on its own
-     * it did not beat LIGHT on the sealed set, so the plain filter keeps LIGHT).
+     * LIGHT: matcher.py's light stemmer, the phone's plain filter. SNOWBALL: the Snowball English stemmer, the word part
+     * of the meaning hybrid (guide_v2.py, frozen in guide-challenge-1; `docs/chatgpt-tasks/guide-challenge-1-report.md`:
+     * on its own it did not beat LIGHT on the sealed set, so the plain filter keeps LIGHT).
      */
     enum class Stemmer { LIGHT, SNOWBALL }
 
@@ -31,18 +31,8 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
     /** A listed page: the query's terms (stems) it holds, and the user's own words for them. */
     data class Hit(val id: String, val terms: List<String>, val words: List<String>)
 
-    /**
-     * [terms] are the query's content terms; [unknown] the ones no page holds, [unknownWords] as the user typed them.
-     * [meaning]: listed by the tag search ([GuideTags]), where every page is close in meaning and words may match
-     * hidden tags, not only names.
-     */
-    data class Result(
-        val terms: List<String>,
-        val hits: List<Hit>,
-        val unknown: List<String>,
-        val unknownWords: List<String>,
-        val meaning: Boolean = false,
-    )
+    /** [terms] are the query's content terms; [unknown] the ones no page holds, [unknownWords] as the user typed them. */
+    data class Result(val terms: List<String>, val hits: List<Hit>, val unknown: List<String>, val unknownWords: List<String>)
 
     private val docs = docs.toList()
 
@@ -63,7 +53,9 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
      */
     fun filter(query: String): Result {
         val terms = termsOf(query, stemmer)
-        val typed = said(query, stemmer)
+        // The user's word for each term (the last one typed, as the prototype shows it).
+        val said = HashMap<String, String>()
+        for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) said[stem(w, stemmer)] = w
         val unknown = terms.filter { it !in df }
         // Common: held by at least a fifth of the pages, tested in integers as guide_test.py does (5·df ≥ n).
         val rare = terms.filter { 5L * (df[it] ?: 0) < docs.size }.toSet()
@@ -76,8 +68,8 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
                 den = hit.fold(BigInteger.ONE) { p, t -> p * BigInteger.valueOf(2L * df.getValue(t) + 1) },
             )
         }.sortedWith { a, b -> (b.num * a.den).compareTo(a.num * b.den).takeIf { it != 0 } ?: (a.order - b.order) }
-        val hits = scored.take(limit).map { s -> Hit(s.id, s.hit, s.hit.map { typed[it] ?: it }) }
-        return Result(terms, hits, unknown, unknown.map { typed[it] ?: it })
+        val hits = scored.take(limit).map { s -> Hit(s.id, s.hit, s.hit.map { said[it] ?: it }) }
+        return Result(terms, hits, unknown, unknown.map { said[it] ?: it })
     }
 
     /** A listed page's summed IDF as exp(sum) = [num] / [den]. */
@@ -121,13 +113,6 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
                 val t = stem(w, stemmer)
                 if (t !in out) out += t
             }
-            return out
-        }
-
-        /** The user's word for each term of [query] (the last one typed, as the prototype shows it). */
-        fun said(query: String, stemmer: Stemmer = Stemmer.LIGHT): Map<String, String> {
-            val out = HashMap<String, String>()
-            for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) out[stem(w, stemmer)] = w
             return out
         }
 

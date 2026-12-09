@@ -394,11 +394,20 @@ with Meshtastic and ATAK").
     - **Rule from this (trinity 12-09, Claude):** no owner idea is narrowed or dropped without a line here in the
       owner's own words, marking each part adopted, changed or dropped, with the evidence. A part dropped without a
       measurement is "untested", not "rejected".
-    - **Still to measure (decision 22: no people):**
-      - A blind tag check by a family that wrote no tags: local Qwen2.5-14B on the PC's GPU, itself tested with
-        planted errors.
-      - A sealed test (guide-challenge-2) written by local Qwen2.5-14B, a family that wrote no tags, no dev set and
-        no ranker, with a fresh blind Claude auditor; Claude reads counts only.
+    - **Sealed test, 12-09 (guide-challenge-2, `docs/chatgpt-tasks/guide-challenge-2-report.md`; tested on the PC).**
+      Uncovered topics were written by Gemini; lay situations and details by local Qwen2.5-14B; two blind Sonnet
+      auditors checked them; no people. Each part of the owner's design:
+      - Tags, and "5/5 before 4/5": **confirmed.** The right page came first-5 for more lay situations: 153 vs 141
+        of 158 (13 better, 1 worse, p = 0.0009).
+      - "Down to a threshold": **failed the near-miss rule.**
+        - For topics no page covers, a page was listed more often. Nothing was listed for 102 of 222 topics (the
+          hybrid: 142). Honest results: 195 vs 222.
+        - 4 fewer details passed: 57 vs 61 of 67.
+      - So by the pre-registered rule, the phone went back to the names-only hybrid. The tag code is kept (phone:
+        5ac015e3).
+    - **Next (Claude's call):** keep the tags for ranking, and use the hybrid's certified threshold to decide whether
+      anything is listed at all. Measure it on the unsealed sets, then on a fresh sealed set (guide-challenge-3, same
+      writers). The blind tag check by local Qwen2.5-14B is still to do.
 22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there
     will be no asking people questions you will do it all. Period. This is you working and me telling you what to do
     unless I want trinity assistance.").

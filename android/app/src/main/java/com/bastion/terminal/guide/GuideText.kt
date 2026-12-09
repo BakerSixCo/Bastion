@@ -12,20 +12,14 @@ object GuideText {
     const val HEADER = "Official first-aid and survival pages, word for word. Works offline."
     const val PLACEHOLDER = "Type a topic: snake, burn, bleeding…"
     const val HINT = "Finds topic names and page headings. It does not answer questions."
-
-    /** The hint while the tag search is on (decision 21): pages are also found by hidden tags and by meaning. */
-    const val HINT_TAGS = "Finds pages by topic, heading and meaning. It does not answer questions."
     const val EMERGENCIES = "Emergencies"
     const val ALL_TOPICS = "All topics"
     const val RESULTS = "Pages with these words"
     /** The results heading when some typed words are in no guide: the pages hold only the others (guide-challenge-1). */
     const val RESULTS_PARTIAL = "Pages with only your other words"
 
-    /**
-     * The results heading of the tag search ([GuideTags]): every listed page is close in meaning, and some also match
-     * the user's words (in their names or hidden tags, which are never shown).
-     */
-    const val RESULTS_MEANING = "Pages matching your words or close in meaning"
+    /** Some page is listed by meaning alone (no typed word in its names). */
+    const val RESULTS_MEANING = "Pages with your words or close in meaning"
     const val NO_MATCH = "No matching guide. Individual questions are not covered."
     const val SHOW_ALL = "Show all topics"
     const val SEARCH_LIBRARY = "Search the library"
@@ -50,10 +44,7 @@ object GuideText {
 
     fun unknown(words: List<String>): String = "Words not in any guide: ${words.joinToString(", ")}"
 
-    /** A page the tag search listed for the user's own words (never the hidden tag text). */
-    fun wordsMatched(page: GuidePage, words: List<String>): String = "${page.publisher} · matches your words: ${words.joinToString(", ")}"
-
-    /** A page listed by meaning alone (no typed word matched). */
+    /** A page listed by meaning alone (no typed word is in its names). */
     fun meaningFound(page: GuidePage): String = "${page.publisher} · close in meaning to your words"
 
     /** Which search the screen is using, when it is not the full one; null when meaning search is on. */

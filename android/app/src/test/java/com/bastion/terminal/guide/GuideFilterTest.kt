@@ -41,18 +41,16 @@ class GuideFilterTest {
         assertEquals("cases that differ from the PC filter", emptyList<String>(), wrong)
     }
 
-    /** The Snowball filter (the tag search's terms) lists what guide_v2.py lists (guide-challenge-1's frozen code). */
+    /** The meaning hybrid's word part (Stemmer.SNOWBALL) lists what guide_v2.py lists (guide-challenge-1's frozen code). */
     @Test
     fun everyWordsGoldenCaseListsWhatGuideV2Lists() {
         val cases = goldenWords.getJSONArray("cases")
         assertTrue("the golden file has its cases", cases.length() > 500)
-        val s = GuideFilter.Stemmer.SNOWBALL
-        val snowballFilter = GuideFilter(guides.pages.map { GuideFilter.Doc(it.id, it.filterWords(s)) }, stemmer = s)
         val wrong = ArrayList<String>()
         for (i in 0 until cases.length()) {
             val c = cases.getJSONObject(i)
             val q = c.getString("q")
-            val r = snowballFilter.filter(q)
+            val r = guides.snowballFilter.filter(q)
             val want = Triple(strings(c.getJSONArray("terms")), strings(c.getJSONArray("pages")), strings(c.getJSONArray("unknown")))
             val got = Triple(r.terms, r.hits.map { it.id }, r.unknown)
             if (got != want) wrong += "\"$q\": want $want, got $got"
