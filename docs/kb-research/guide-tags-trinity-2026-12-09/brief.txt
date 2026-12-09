@@ -1,0 +1,81 @@
+BRIEF: the owner's "tags" design for BASTION's Guides search, and whether Claude was wrong to push back (2026-12-09)
+
+You are one of three independent reviewers from three model families. Answer on your own; you will not see the
+others' answers. Be blunt and fair to both sides. Follow known best practice, name it, and say plainly who was right.
+
+## Background
+
+BASTION is an offline Android app for backcountry and emergency use; it never connects to the internet. Its Guides
+screen holds 57 official pages (CDC, NIOSH, National Park Service, National Weather Service, MedlinePlus, FEMA, FDA,
+US Army manuals), shown word for word under 41 topic names ("Choking adult: clearing a blocked airway", "Snakebite:
+what to do", ...). A search box takes typed or spoken words and lists up to 5 pages.
+
+Owner rules now in force:
+1. No chat or generative model on the phone in release builds (2-4 GB on-phone models were 49-61% wrong among the
+   answers they showed in blind reviews). Speech recognition and an embedding model for ranking are allowed.
+2. Nothing AI-written is ever shown as an answer; official pages are shown verbatim.
+3. Decision 20 (12-07): search matches page NAMES only (title, topic names, headings), never page text.
+
+Today's search: a word filter plus EmbeddingGemma 2 (740M, on the phone) comparing the question with each page
+name. On a sealed test it found the right page in the first 5 for 80 of 166 lay situations ("my buddy got bit by a
+rattler", "grandma swallowed some meat and her lips are turning blue"); the bar is 80%. A flagship 8B embedder
+scored the same, because page names hold none of those words.
+
+## The owner's proposal, 2026-12-03 (verbatim)
+
+"I want to use AI for understanding the context of a question and determine tag categories of the question. I want an
+"index" that live on the device not in the model memory or anything since our parameter model is so small it would
+have a hard time maintain the index or table of contents. We should be using extracted answers and use them like
+"flash card" so to speak that would move on topics, categories, sub categories etc with tags to match the context the
+AI derive. Then instead of giving an "ai" answer we produce the flash card with the actually information for them to
+read that way we are not changing the information and preventing hallucinations and the user gets back what they ask
+for for them to read. Use AI on the phone as a smart search agent for our table of contents. If a user adds their own
+shit then ai would give back the best answer it could unless there is a way to do this indexing on phone which I don't
+think is possible. Would this solution mitigate our issues?"
+
+## Claude's reply, 2026-12-03 (summary, with the key lines verbatim)
+
+"Mostly yes." The index already lives on the phone and the phone shows stored content, never AI text. Three changes:
+1. "Don't let the AI's tags decide which cards get considered. If a tiny model gets the top category wrong, the right
+   card is never looked at, and the error carries down every sub-category. The standard way to match a question to
+   known answers is search over each card's many stored question wordings (keyword search plus meaning-based
+   search), then a final pick from the shortlist. Tags help with ranking and browsing, but shouldn't filter."
+2. Use a small embedding model to understand the question, not the chat model.
+3. The user's own documents get the matching passage shown word for word, not an AI answer (on-phone indexing
+   already exists).
+Plus: add a browsable table of contents with categories assigned on the PC. "What it doesn't fix": 0 approved cards.
+
+What happened next: on 12-07 the cards were replaced by Guides (official pages, verbatim), and search was limited to
+page names (decision 20). Claude proposed that design after an earlier three-family round (Claude, Gemini, GPT) agreed
+3/3 that no trusted offline first-aid product answers free-text questions; the owner said "Proceed". The "many stored
+question wordings" per item were not carried over to Guides. On tuning, names-only search found the right page for 86%
+of lay question groups (paraphrases of publisher questions), which hid the gap that situation descriptions later showed.
+
+## Today (12-08) the trinity recommended
+
+Build-time hidden situation aliases per page: flagship models on the PC write, from each page's text, the situations a
+person would type or say ("bit by a rattler" for Snakebite). They are never shown; the phone's embedding model compares
+the question with them. Each alias is kept only if a different model family, blind, picks the same page; the checker
+is tested with planted errors. No bigger phone model; no home-made triage menu. A new family-firewalled sealed test
+with human-written situations measures it. This changes decision 20.
+
+The owner now says: "you mean like tags that are catch words based on the content? And then AI extracts the context of
+the question into key words and those words match various content? I said this like a week ago and you told me it was
+a bad idea."
+
+## Questions
+
+1. Is the owner's 12-03 design the same idea as today's alias recommendation? Map each part of it (AI understands the
+   question; tags and categories from content; on-device index; show the stored real information, never AI text;
+   a smart search agent over the table of contents) to what is or is not in today's recommendation.
+2. Was Claude's 12-03 pushback right, wrong, or partly right? Judge each of its three changes against best practice
+   (name it). Was anything valuable in the owner's design lost or wrongly dismissed, then or on 12-07?
+3. What is the best version of the owner's design now, under the rules above? In particular:
+   a. tags as hard filters versus as ranking signals (and a hierarchy of topic, category, sub-category);
+   b. "AI extracts the context of the question into keywords" on the phone: can the embedding model do this job, or
+      is query-side keyword extraction worth a small generative model that only outputs tags from a fixed list and
+      never writes text shown to anyone? Would that be a reasonable change to rule 1?
+4. What process failure let an owner idea be narrowed and then rediscovered a week later, and what one rule would
+   stop it happening again?
+
+Format: one-line verdict first, then numbered answers, at most 700 words.
