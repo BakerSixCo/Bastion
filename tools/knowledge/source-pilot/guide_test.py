@@ -22,6 +22,12 @@ LIMIT = 5
 
 def pages(register=questions.REGISTER, files=questions.FILES):
     """Each page: id, title, topics, and the set of stemmed words in its title, topic names and headings."""
+    return [{"id": p["id"], "title": p["title"], "topics": p["topics"], "words": set(matcher.words_of(" ".join(p["names"])))}
+            for p in pages_with_names(register, files)]
+
+
+def pages_with_names(register=questions.REGISTER, files=questions.FILES):
+    """Each page the prototype shows: id, title, topics, and its names (title, topic names, headings) as text."""
     entries = json.loads(Path(register).read_text(encoding="utf-8"))["entries"]
     heads = collections.defaultdict(set)
     for s in questions.section_universe(register, files):
@@ -30,9 +36,8 @@ def pages(register=questions.REGISTER, files=questions.FILES):
     for e in entries:
         if questions.withheld(e) or e["id"] not in heads:      # the same pages the prototype shows
             continue
-        names = [e["title"], *e["topics"], *sorted(heads[e["id"]])]
         out.append({"id": e["id"], "title": e["title"], "topics": e["topics"],
-                    "words": set(matcher.words_of(" ".join(names)))})
+                    "names": [e["title"], *e["topics"], *sorted(heads[e["id"]])]})
     return out
 
 

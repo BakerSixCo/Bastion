@@ -1,0 +1,53 @@
+{
+ "about": "Frozen before guide-challenge-1 and the source-questions holdout are opened, once (docs/chatgpt-tasks/guide-challenge-1-plan.md). guide_challenge.py measure --open reads them only while this file is committed and unmodified and every pin holds.",
+ "frozenOn": "2026-12-08",
+ "primary": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU; high 0.73, low 0.62)",
+ "candidates": {
+  "phone": "guide_test.py Filter mode common (the phone's filter now, light stemmer)",
+  "words": "tools/knowledge/source-pilot/guide_v2.py:candidate (common, Snowball stemmer)",
+  "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate"
+ },
+ "decision": [
+  "1. Every candidate's bars are reported; a candidate passing all three challenge bars is certified.",
+  "2. words replaces the phone's filter if on guide-challenge-1 it passes at least as many units as the phone's filter in lay, detail, uncovered honest and uncovered nothing listed.",
+  "3. hybrid then replaces words (only after the phone-vs-PC parity check, trinity step 4) if, against words on guide-challenge-1: more lay units pass, exact one-sided McNemar p < 0.05; uncovered honest and uncovered nothing listed are each at least words'; detail is at least words' minus 2 units (owner rule: meaning-based ranking only if it beats plain search without more near misses).",
+  "4. Otherwise the phone keeps what rule 2 leaves it. Nothing is retuned on these sets; they are spent."
+ ],
+ "pins": {
+  "guide_hybrid.py": "4f8dd7ffcf03d096c56d71d6dd5e10a36d631c7ad204d63764bc62004436f7e6",
+  "guide_v2.py": "d491460e727185ead2cf70a0eb619df1ec87c447768964e34539c482afdd063d",
+  "guide_test.py": "45cc4edbfad91d8c7b4c6ae40ba525cbfa722cd128d488e994b0d409244a092f",
+  "matcher.py": "419b147ca211d25f8f183e8d85906c6e67d863f9f27c673e5a37a14e059b8237",
+  "questions.py": "5ba1144e683386c431fc58d3f1d716715812ffb5cbafaa52be0b8a7e54bc16c1",
+  "guide_honest.py": "edf81441e45e806b6619da594a04e10833e9d70f0e619d34d42dbea38bba977f",
+  "guide_challenge.py": "ef370ef8013baf407a4119e626b6a089a8fc633c8cd3e06cbd92419c221cb85e",
+  "guide_tuned.py": "0e4147dde7fcbe046e5a5625f5e5d3ffcd9cff24c0ede71b04609cb0e23edbb3",
+  "measure.py": "0b109636102bf4eeecf0949250dfce62d2460f76f7c0a5c908dad4afb46ed310",
+  "register.json": "7139f79679b2436859d8dd40d4dd36742093ded7f060f4df2137dbc33a163a26",
+  "snowballstemmer": "3.0.1",
+  "litert-lm": "0.19.1",
+  "lxml": "6.2.1",
+  "html5lib": "1.1",
+  "embeddinggemma-2-740m.litertlm": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
+  "library-html": "ac861af5f48a7d87ac9f4af591f2b1c5b66929669d335fc84b006b1a9a0a4dc4"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-1.jsonl",
+  "sha256": "207668bb342a279be534accbfa8ca870d73c4256df43093e017edc51bfd1f81b"
+ },
+ "holdout": {
+  "file": ".sealed/holdout.jsonl",
+  "sha256": "dd3e26642f146846a26224f98ba0fed089355f085c1032f1021b2f91da55be5d",
+  "paraphrases": ".sealed/paraphrases-holdout.jsonl",
+  "paraphrasesSha256": "b39bcd707163ec76695733eeff66d1bf2b6fa87caa77019282f6c3aac0362ef2"
+ },
+ "bars": {
+  "challenge.uncovered": "honest (nothing listed, or a word of the topic's key terms named as in no guide) on every written shape, for units with a one-sided 95% Clopper-Pearson upper bound on not-honest units of at most 5%; nothing listed reported, no bar",
+  "challenge.lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every written shape, for at least 80% of units",
+  "challenge.detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
+  "holdout.lay": "paraphrase groups: a right page (the answer's page, or one sharing a register topic) in the first 5 for every paraphrase, for at least 80% of groups; exact page reported",
+  "holdout.covered": "covered subject with a qualifier: a heldBy page in the first 5, at least 80% of groups",
+  "holdout.uncovered": "reported, no bar (too few units for a 5% bound): honest and nothing listed",
+  "misspelled": "reported, no bar"
+ }
+}

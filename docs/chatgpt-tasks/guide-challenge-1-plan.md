@@ -114,3 +114,39 @@ Each bar is also reported per shape, and per domain for part 1.
 
 Every result is labelled "tested on the PC", "tested on emulator" or "tested on the S24+". The set measures listing
 behaviour only. It does not test whether a listed page is a safe answer, because pages are shown whole, as published.
+
+## Changed before opening (12-08, second set of changes)
+
+These were decided on the tuning set and the unsealed pilot only, before any sealed question was read. They were
+committed with `guide-challenge-freeze.json`.
+
+- **The uncovered bar is now "honest", not "nothing listed".**
+  - A unit passes when nothing is listed, or when the screen names a word of the topic's key terms as in no guide
+    (`GuideText.unknown`, "Words not in any guide: …"). This is the practice of web search's "Missing: …" line.
+  - Reason: the flagship ceiling (`guide-tuned-1-report.md` section 4) shows that no tested method lists nothing for
+    95% of uncovered topics without dropping covered subjects. A covered subject with an unknown detail looks the same
+    as an uncovered topic.
+  - Nothing listed is still reported with its bound, without a bar. The test is `guide_honest.py`.
+- **Three candidates are measured; one rule set decides what ships.** The rules are in the freeze file's
+  `decision`.
+  - `phone`: the filter on the phone now.
+  - `words`: the same filter with the Snowball English stemmer.
+  - `hybrid` (primary): words plus EmbeddingGemma 2 meaning scores, on LiteRT-LM 0.19.1, the app's runtime.
+  - **words** replaces the phone's filter if it is no worse in any part.
+  - **hybrid** replaces words only if all of these hold:
+    - it passes more lay units (exact one-sided McNemar p < 0.05);
+    - it has no fewer honest or nothing-listed uncovered units;
+    - it is at most 2 detail units behind.
+
+    This is the owner's rule for meaning-based ranking: "only if it beats plain search without more near misses".
+    The hybrid also needs the phone-vs-PC parity check first.
+  - Reason: the phone's current filter shipped on tuning evidence alone. Any candidate at least as good on the sealed
+    set is an improvement, even where an absolute bar fails.
+- **The holdout is scored the same way** (`evaluate_holdout`).
+  - Bars: lay paraphrase groups (same-topic pages count) at 80% or more, and covered subjects at 80% or more.
+  - Uncovered topics are reported only, because there are too few units for a 5% bound.
+- **Order: the sealed result comes before the phone spike (trinity step 4).** The result decides whether the phone's
+  embedding port is worth building. Parity is still required before anything ships.
+- **The pilot already warns about lay:** the words filter passed 2 of 6 situations and the hybrid 3 of 6. Situations
+  like "grandma swallowed some meat and her lips are turning blue" share no word with the choking page's names, and
+  their meaning scores do not separate it from other pages.

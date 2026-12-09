@@ -413,11 +413,18 @@ def load_set(path, freeze=None):
 
 def evaluate(f, items):
     """Aggregates only (never a question): per part, units passing over the written shapes, per shape, and the
-    misspelled line."""
+    misspelled line. Uncovered (bar set before opening, 12-08): honest, i.e. nothing listed or a word of the topic's
+    key terms named on screen as in no guide (guide_honest.py); nothing listed is reported beside it with its bound."""
+    import guide_honest
     unit_ok = collections.defaultdict(dict)          # (part, unit) -> {shape: passed}
+    quiet = collections.defaultdict(dict)
     for it in items:
         listed, _ = f(it["question"])
-        ok = not listed if it["part"] == "uncovered" else bool(set(listed) & set(it["right"]))
+        if it["part"] == "uncovered":
+            ok = guide_honest.honest(f, it["question"], it["check"]["terms"])[0]
+            quiet[it["unit"]][it["shape"]] = not listed
+        else:
+            ok = bool(set(listed) & set(it["right"]))
         unit_ok[(it["part"], it["unit"])][it["shape"]] = ok
     out = {}
     for part in PARTS:
@@ -428,37 +435,215 @@ def evaluate(f, items):
         r = {"units": len(units), "passed": passed, "byShape": per_shape, TYPO: (sum(typo), len(typo))}
         if part == "uncovered":
             k = len(units) - passed
-            r["listed"] = k
+            r["notHonest"] = k
             r["upperBound"] = round(clopper_pearson_upper(k, len(units)), 4)
             r["bar"] = bool(units) and r["upperBound"] <= 0.05
+            q = sum(all(s.get(x, False) for x in SHAPES) for s in quiet.values())
+            r["nothingListed"] = q
+            r["nothingListedUpperBound"] = round(clopper_pearson_upper(len(quiet) - q, len(quiet)), 4)
         else:
             r["bar"] = bool(units) and passed >= 0.8 * len(units)
         out[part] = r
     out["allBars"] = all(out[p]["bar"] for p in PARTS)
-    return out
+    units = {(p, u): all(s.get(x, False) for x in SHAPES) for (p, u), s in unit_ok.items()}
+    units.update({("quiet", u): all(s.get(x, False) for x in SHAPES) for u, s in quiet.items()})
+    return out, units
+
+
+def mcnemar_one_sided(better, worse):
+    """Exact one-sided McNemar p: P(X >= better) for X ~ Binomial(better + worse, 1/2)."""
+    import math
+    n = better + worse
+    return sum(math.comb(n, k) for k in range(better, n + 1)) / 2 ** n if n else 1.0
+
+
+def decide(units, baseline, words, hybrid):
+    """The pre-registered ship rules (freeze file "decision"), from paired unit results."""
+    def count(name, part):
+        return sum(ok for (p, _), ok in units[name].items() if p == part)
+    def worse_none(a, b):          # a no worse than b on every part
+        return (count(a, "lay") >= count(b, "lay") and count(a, "detail") >= count(b, "detail")
+                and count(a, "uncovered") >= count(b, "uncovered") and count(a, "quiet") >= count(b, "quiet"))
+    lay = [k for k in units[hybrid] if k[0] == "lay"]
+    better = sum(units[hybrid][k] and not units[words][k] for k in lay)
+    worse = sum(units[words][k] and not units[hybrid][k] for k in lay)
+    p = mcnemar_one_sided(better, worse)
+    rule3 = (p < 0.05 and count(hybrid, "uncovered") >= count(words, "uncovered")
+             and count(hybrid, "quiet") >= count(words, "quiet") and count(hybrid, "detail") >= count(words, "detail") - 2)
+    return {"wordsReplacesPhone": worse_none(words, baseline),
+            "hybridLay": {"better": better, "worse": worse, "p": round(p, 6)},
+            "hybridReplacesWords": rule3}
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Freeze and the one opening (plan: "When it is opened")
+
+FREEZE = HERE / "guide-challenge-freeze.json"
+HOLDOUT = HERE / ".sealed" / "holdout.jsonl"
+HOLDOUT_PARAPHRASES = HERE / ".sealed" / "paraphrases-holdout.jsonl"
+PRIMARY = "tools/knowledge/source-pilot/guide_hybrid.py:candidate"
+PINNED_CODE = ("guide_hybrid.py", "guide_v2.py", "guide_test.py", "matcher.py", "questions.py", "guide_honest.py", "guide_challenge.py",
+               "guide_tuned.py", "measure.py", "register.json")
+QUALIFIED = ("neg-age", "neg-negation", "neg-population", "neg-contraindication", "neg-subsymptom", "neg-adjacent")
+
+
+def code_pins():
+    import importlib.metadata
+    pins = {name: sha256_file(HERE / name) for name in PINNED_CODE}
+    for package in ("snowballstemmer", "litert-lm", "lxml", "html5lib"):
+        pins[package] = importlib.metadata.version(package)
+    pins["embeddinggemma-2-740m.litertlm"] = "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c"
+    pins["library-html"] = sha256_tree(questions.FILES)
+    return pins
+
+
+def sha256_tree(folder):
+    """One SHA-256 over every file under a folder (relative path and bytes), in path order."""
+    h = hashlib.sha256()
+    for f in sorted(Path(folder).rglob("*")):
+        if f.is_file():
+            h.update(f.relative_to(folder).as_posix().encode() + b"\0" + hashlib.sha256(f.read_bytes()).digest())
+    return h.hexdigest()
+
+
+def cmd_freeze(args):
+    q = json.loads((HERE / "questions-manifest.json").read_text(encoding="utf-8"))["holdout"]
+    para = json.loads((HERE / "paraphrases-manifest.json").read_text(encoding="utf-8"))["holdout"]
+    challenge = json.loads((HERE / MANIFEST).read_text(encoding="utf-8"))["set"]
+    doc = {
+        "about": "Frozen before guide-challenge-1 and the source-questions holdout are opened, once "
+                 "(docs/chatgpt-tasks/guide-challenge-1-plan.md). guide_challenge.py measure --open reads them only "
+                 "while this file is committed and unmodified and every pin holds.",
+        "frozenOn": args.date,
+        "primary": PRIMARY + " (EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU; high 0.73, low 0.62)",
+        "candidates": {"phone": "guide_test.py Filter mode common (the phone's filter now, light stemmer)",
+                       "words": "tools/knowledge/source-pilot/guide_v2.py:candidate (common, Snowball stemmer)",
+                       "hybrid": PRIMARY},
+        "decision": [
+            "1. Every candidate's bars are reported; a candidate passing all three challenge bars is certified.",
+            "2. words replaces the phone's filter if on guide-challenge-1 it passes at least as many units as the "
+            "phone's filter in lay, detail, uncovered honest and uncovered nothing listed.",
+            "3. hybrid then replaces words (only after the phone-vs-PC parity check, trinity step 4) if, against "
+            "words on guide-challenge-1: more lay units pass, exact one-sided McNemar p < 0.05; uncovered honest "
+            "and uncovered nothing listed are each at least words'; detail is at least words' minus 2 units "
+            "(owner rule: meaning-based ranking only if it beats plain search without more near misses).",
+            "4. Otherwise the phone keeps what rule 2 leaves it. Nothing is retuned on these sets; they are spent.",
+        ],
+        "pins": code_pins(),
+        "set": {"file": challenge["file"], "sha256": challenge["sha256"]},
+        "holdout": {"file": ".sealed/holdout.jsonl", "sha256": q["sha256"],
+                    "paraphrases": ".sealed/paraphrases-holdout.jsonl", "paraphrasesSha256": para["sha256"]},
+        "bars": {
+            "challenge.uncovered": "honest (nothing listed, or a word of the topic's key terms named as in no guide) "
+                                   "on every written shape, for units with a one-sided 95% Clopper-Pearson upper "
+                                   "bound on not-honest units of at most 5%; nothing listed reported, no bar",
+            "challenge.lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every "
+                             "written shape, for at least 80% of units",
+            "challenge.detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
+            "holdout.lay": "paraphrase groups: a right page (the answer's page, or one sharing a register topic) in "
+                           "the first 5 for every paraphrase, for at least 80% of groups; exact page reported",
+            "holdout.covered": "covered subject with a qualifier: a heldBy page in the first 5, at least 80% of groups",
+            "holdout.uncovered": "reported, no bar (too few units for a 5% bound): honest and nothing listed",
+            "misspelled": "reported, no bar",
+        },
+    }
+    FREEZE.write_text(json.dumps(doc, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote {FREEZE.name}: commit it, then measure --open once")
+    return 0
+
+
+def open_guard():
+    """The freeze file is committed and unmodified, and every pin still holds."""
+    rel = FREEZE.relative_to(ROOT).as_posix()
+    tracked = subprocess.run(["git", "ls-files", "--error-unmatch", rel], cwd=ROOT, capture_output=True).returncode
+    clean = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", rel], cwd=ROOT).returncode
+    if tracked or clean:
+        raise PermissionError(f"{rel} must be committed and unmodified before the sealed sets are opened")
+    frozen = json.loads(FREEZE.read_text(encoding="utf-8"))
+    changed = [k for k, v in code_pins().items() if frozen["pins"].get(k) != v]
+    if changed:
+        raise PermissionError(f"pins changed since the freeze: {', '.join(changed)}")
+    for path, sha in ((HERE / frozen["set"]["file"], frozen["set"]["sha256"]),
+                      (HOLDOUT, frozen["holdout"]["sha256"]), (HOLDOUT_PARAPHRASES, frozen["holdout"]["paraphrasesSha256"])):
+        if sha256_file(path) != sha:
+            raise PermissionError(f"{path.name} is not the frozen file")
+    return frozen
+
+
+def evaluate_holdout(f, items, paraphrases, page_topics):
+    import guide_honest
+    import measure
+    lay_exact, lay_topic = collections.defaultdict(list), collections.defaultdict(list)
+    for it in paraphrases:
+        listed, _ = f(it["question"])
+        want = it["answer"][0]["id"]
+        lay_exact[measure.unit_of(it)].append(want in listed)
+        lay_topic[measure.unit_of(it)].append(any(p == want or page_topics.get(p, set()) & page_topics.get(want, set())
+                                                  for p in listed))
+    covered, honest, quiet = (collections.defaultdict(list) for _ in range(3))
+    for it in items:
+        if it["kind"] in QUALIFIED:
+            listed, _ = f(it["question"])
+            covered[measure.unit_of(it)].append(bool(set(listed) & set(it["check"].get("heldBy", []))))
+        elif it["kind"] == "neg-topic":
+            ok, listed = guide_honest.honest(f, it["question"], it["check"]["terms"])
+            honest[measure.unit_of(it)].append(ok)
+            quiet[measure.unit_of(it)].append(not listed)
+    count = lambda g: (sum(all(v) for v in g.values()), len(g))
+    r = {"layExact": count(lay_exact), "lay": count(lay_topic), "covered": count(covered),
+         "uncoveredHonest": count(honest), "uncoveredNothingListed": count(quiet)}
+    r["bars"] = {"lay": r["lay"][0] >= 0.8 * r["lay"][1], "covered": r["covered"][0] >= 0.8 * r["covered"][1]}
+    return r
 
 
 def cmd_measure(args):
     import guide_test as gt
-    items = load_set(args.set, args.freeze)
-    candidates = {m: gt.Filter(gt.PAGES, m) for m in ("any", "all", "common")}
-    if args.candidate:
+    if args.open:
+        frozen = open_guard()
+        items = [json.loads(x) for x in (HERE / frozen["set"]["file"]).read_text(encoding="utf-8").splitlines() if x.strip()]
+    else:
+        items = load_set(args.set, args.freeze)
+    import guide_v2
+    candidates = {"phone": gt.Filter(gt.PAGES, "common"), "words": guide_v2.candidate()}
+    spec = PRIMARY if args.open else args.candidate
+    if spec:
         import measure
-        module, name, _ = measure.load_module(args.candidate)
-        candidates[args.candidate] = getattr(module, name)()
-    results = {name: evaluate(f, items) for name, f in candidates.items()}
+        module, name, _ = measure.load_module(str(ROOT / spec.rpartition(":")[0]) + ":" + name_of(spec))
+        candidates["hybrid" if args.open else spec] = getattr(module, name)()
+    results, units = {}, {}
+    for name, f in candidates.items():
+        results[name], units[name] = evaluate(f, items)
     for name, r in results.items():
         u, l, d = r["uncovered"], r["lay"], r["detail"]
-        print(f"{name}: uncovered nothing listed {u['passed']}/{u['units']} (upper bound {u['upperBound']:.1%}; "
-              f"bar <= 5%) | lay {l['passed']}/{l['units']} (bar 80%) | detail {d['passed']}/{d['units']} (bar 80%)"
-              f" | all bars: {'yes' if r['allBars'] else 'no'}")
+        print(f"{name}: uncovered honest {u['passed']}/{u['units']} (not-honest upper bound {u['upperBound']:.1%}; "
+              f"bar <= 5%), nothing listed {u['nothingListed']}/{u['units']} | lay {l['passed']}/{l['units']} "
+              f"(bar 80%) | detail {d['passed']}/{d['units']} (bar 80%) | all bars: {'yes' if r['allBars'] else 'no'}")
         for part in PARTS:
             shapes = ", ".join(f"{x} {a}/{b}" for x, (a, b) in r[part]["byShape"].items())
             a, b = r[part][TYPO]
             print(f"   {part}: {shapes}; misspelled {a}/{b} (no bar)")
+    out = {"challenge": results}
+    if args.open or set(candidates) == {"phone", "words", spec}:
+        hybrid = "hybrid" if args.open else spec
+        out["decision"] = decide(units, "phone", "words", hybrid) if hybrid in units else None
+        print("decision:", json.dumps(out["decision"]))
+    if args.open:
+        hold = [json.loads(x) for x in HOLDOUT.read_text(encoding="utf-8").splitlines() if x.strip()]
+        para = [json.loads(x) for x in HOLDOUT_PARAPHRASES.read_text(encoding="utf-8").splitlines() if x.strip()]
+        topics = {p["id"]: set(p["topics"]) for p in gt.PAGES}
+        out["holdout"] = {name: evaluate_holdout(f, hold, para, topics) for name, f in candidates.items()}
+        for name, r in out["holdout"].items():
+            print(f"holdout, {name}: lay {r['lay'][0]}/{r['lay'][1]} (exact page {r['layExact'][0]}) | covered "
+                  f"{r['covered'][0]}/{r['covered'][1]} | uncovered honest {r['uncoveredHonest'][0]}/"
+                  f"{r['uncoveredHonest'][1]}, nothing listed {r['uncoveredNothingListed'][0]} | bars "
+                  f"{'yes' if all(r['bars'].values()) else 'no'}")
     if args.json:
-        Path(args.json).write_text(json.dumps(results, indent=1), encoding="utf-8")
+        Path(args.json).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     return 0
+
+
+def name_of(spec):
+    return spec.rpartition(":")[2]
 
 
 def main(argv=None):
@@ -473,14 +658,17 @@ def main(argv=None):
     p.add_argument("--raw", required=True)
     p.add_argument("--pilot", action="store_true")
     p.add_argument("--exclude-raw")
+    p = sub.add_parser("freeze")
+    p.add_argument("--date", required=True)
     p = sub.add_parser("measure")
-    p.add_argument("--set", required=True)
+    p.add_argument("--set")
+    p.add_argument("--open", action="store_true", help="the one opening: the frozen primary on the sealed sets")
     p.add_argument("--freeze")
     p.add_argument("--candidate")
     p.add_argument("--json")
     args = parser.parse_args(argv)
     return {"inputs": cmd_inputs, "audit-input": cmd_audit_input, "build": cmd_build,
-            "measure": cmd_measure}[args.cmd](args)
+            "measure": cmd_measure, "freeze": cmd_freeze}[args.cmd](args)
 
 
 if __name__ == "__main__":
