@@ -120,8 +120,14 @@ def well_formed(row):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--limit", type=int, default=0, help="batches (a smoke run); 0 = all")
+    ap.add_argument("--set-name", default="guide-challenge-2", choices=[s for s in gc.SETS if s != "guide-challenge-1"])
     a = ap.parse_args()
-    gc.use_set(qw.SET_NAME)
+    global WORK, OUT, LOG                    # the set's work folder, raw folder and counts-only log
+    qw.SET_NAME = a.set_name
+    cfg = gc.use_set(a.set_name)
+    WORK = WORK.parent / a.set_name
+    OUT = qw.PILOT / cfg["raw"]
+    LOG = LOG.with_name(f"{a.set_name}-gemini.log")
     if not AGY.exists():
         log("stopped: agy not found")
         return 1

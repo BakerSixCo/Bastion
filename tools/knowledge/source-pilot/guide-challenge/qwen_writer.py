@@ -37,10 +37,10 @@ sys.path.insert(0, str(PILOT))
 import guide_challenge as gc  # noqa: E402
 import questions  # noqa: E402
 
-SET_NAME = "guide-challenge-2"
+SET_NAME = "guide-challenge-2"   # --set-name (guide-challenge-3 since 12-09)
 BRIEF = HERE / "writer-brief.md"
 DEV = ROOT / "tools" / "knowledge" / "guide-tags" / "dev-gemini.jsonl"
-LOG = ROOT / "tools" / "gpu" / "out" / "guide-challenge-2-writer.log"
+OUT_DIR = ROOT / "tools" / "gpu" / "out"            # counts-only logs: <set>-writer.log
 TEMPERATURE, TOP_P = 0.8, 0.95
 # target kept per group, objects asked per request, rounds per group, response token cap
 PLAN = {"A": {"target": 6, "ask": 8, "rounds": 5, "max_tokens": 3000},
@@ -401,15 +401,20 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--endpoint", default="http://127.0.0.1:8080/v1/chat/completions")
     ap.add_argument("--model", default="qwen2.5-14b")
-    ap.add_argument("--out", default=str(PILOT / ".sealed" / "raw-2"))
-    ap.add_argument("--log", default=str(LOG))
+    ap.add_argument("--set-name", default="guide-challenge-2", choices=[s for s in gc.SETS if s != "guide-challenge-1"])
+    ap.add_argument("--out", help="default: the set's raw folder")
+    ap.add_argument("--log", help="default: tools/gpu/out/<set>-writer.log")
     ap.add_argument("--parts", default="ABC")
     ap.add_argument("--limit", type=int, default=0, help="groups per part (a smoke run); 0 = all")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if not a.endpoint.startswith("http://127.0.0.1:"):
         ap.error("the endpoint must be the local server on 127.0.0.1")
-    gc.use_set(SET_NAME)
+    global SET_NAME
+    SET_NAME = a.set_name
+    cfg = gc.use_set(SET_NAME)
+    a.out = a.out or str(PILOT / cfg["raw"])
+    a.log = a.log or str(OUT_DIR / f"{SET_NAME}-writer.log")
     if a.dry_run:
         dry_run()
         return 0

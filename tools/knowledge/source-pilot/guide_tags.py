@@ -289,6 +289,12 @@ def candidate():
     return Search(keep=False).half().final()
 
 
+def revised_candidate():
+    """guide-challenge-3's primary (frozen): the hybrid's threshold lists, the tags order (Search.revised("tags")), on
+    float16 vectors as the phone stores them; sealed questions embedded in memory only."""
+    return Search(keep=False).half().revised("tags")
+
+
 def score_dev(f, dev, topics):
     """Covered items: a right page (target, or one sharing a topic name) in the first 5. Uncovered: nothing listed."""
     cov, unc = collections.Counter(), collections.Counter()

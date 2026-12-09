@@ -63,6 +63,11 @@ SETS = {
                           "raw": ".sealed/raw-2", "manifest": "guide-challenge-2-manifest.json",
                           "freeze": "guide-challenge-2-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-2-plan.md",
                           "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw"], "freshSlots": True, "decoys": True},
+    "guide-challenge-3": {"seed": "guide-challenge-3 2026-12-09", "set": ".sealed/guide-challenge-3.jsonl",
+                          "raw": ".sealed/raw-3", "manifest": "guide-challenge-3-manifest.json",
+                          "freeze": "guide-challenge-3-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-3-plan.md",
+                          "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2"], "freshSlots": True,
+                          "decoys": True},
 }
 SET_NAME = "guide-challenge-1"
 
@@ -591,26 +596,85 @@ def only_set_1(what):
         raise SystemExit(f"{what} is guide-challenge-1's; {SET_NAME}'s is defined with its plan ({PLAN})")
 
 
-# guide-challenge-2 (docs/chatgpt-tasks/guide-challenge-2-plan.md): the owner's tag search against the names-only hybrid.
-PRIMARY_2 = "tools/knowledge/source-pilot/guide_tags.py:candidate"
+# Sets 2 and 3: a meaning-search primary against the names-only hybrid; freeze, pins and the one opening come from the
+# set's entry in TAGGED below (plans: docs/chatgpt-tasks/guide-challenge-2-plan.md, guide-challenge-3-plan.md).
 # The plan's pins, plus guide_v2.py (the Snowball terms both meaning candidates import).
 PINNED_CODE_2 = ("guide_tags.py", "guide_hybrid.py", "guide_v2.py", "guide_test.py", "guide_honest.py",
                  "guide_challenge.py", "questions.py", "matcher.py", "measure.py", "register.json")
 TAG_FILES = (ROOT / "tools" / "knowledge" / "guide-tags" / "tags.json", DECOYS)
 ASSET = ROOT / "android" / "app" / "src" / "main" / "assets" / "knowledge" / "guides-vectors.bin"
-GOLDEN = ROOT / "android" / "app" / "src" / "androidTest" / "assets" / "guides-tags-golden.json"
-RESULTS_2 = HERE / "guide-challenge-2" / "results.json"
-DECISION_2 = [
-    "1. tags stays the phone's search if, against hybrid on this set, paired by unit: more lay units pass, exact "
-    "one-sided McNemar p < 0.05; uncovered honest is at least hybrid's; uncovered nothing listed is at least "
-    "hybrid's; detail is at least hybrid's minus 2 units.",
-    "2. Otherwise the phone goes back to the hybrid for release, until a revised tag search passes a fresh sealed set. "
-    "The tag code stays in the repository for that.",
-    "3. Either way: nothing is retuned on this set; it is spent once opened. Every candidate's bars are reported; a "
-    "candidate passing all three is certified for this set.",
-    "4. Reported, no bar: results by writer (Gemini, Qwen); uncovered results on the fresh subset (decoyTopic false); "
-    "per shape and misspelled.",
-]
+GOLDEN = ROOT / "android" / "app" / "src" / "androidTest" / "assets" / "guides-tags-golden.json"   # removed in a8d46f8d
+HYBRID_GOLDEN = ROOT / "android" / "app" / "src" / "androidTest" / "assets" / "guides-hybrid-golden.json"
+TAGS_SPEC = "tools/knowledge/source-pilot/guide_tags.py:candidate"
+HYBRID_SPEC = "tools/knowledge/source-pilot/guide_hybrid.py:candidate"
+PHONE_SPEC = "guide_test.py Filter mode common"
+TAGGED = {
+    "guide-challenge-2": {
+        "primary": "tags", "baseline": "hybrid", "golden": "tags", "goldenFile": GOLDEN,
+        "primaryText": TAGS_SPEC + " (guide_tags.FINAL on float16 vectors as the phone stores them; EmbeddingGemma 2 on "
+                                   "LiteRT-LM 0.19.1, CPU; the search in the app since 5ac015e3)",
+        "candidates": {"tags": TAGS_SPEC,
+                       "hybrid": HYBRID_SPEC + " (names-only meaning search, the phone's 12-08 to 12-09; high 0.73, "
+                                               "low 0.62)",
+                       "phone": PHONE_SPEC + " (the word search the phone uses without the model; reported)"},
+        "decision": [
+            "1. tags stays the phone's search if, against hybrid on this set, paired by unit: more lay units pass, exact "
+            "one-sided McNemar p < 0.05; uncovered honest is at least hybrid's; uncovered nothing listed is at least "
+            "hybrid's; detail is at least hybrid's minus 2 units.",
+            "2. Otherwise the phone goes back to the hybrid for release, until a revised tag search passes a fresh "
+            "sealed set. The tag code stays in the repository for that.",
+            "3. Either way: nothing is retuned on this set; it is spent once opened. Every candidate's bars are "
+            "reported; a candidate passing all three is certified for this set.",
+            "4. Reported, no bar: results by writer (Gemini, Qwen); uncovered results on the fresh subset (decoyTopic "
+            "false); per shape and misspelled.",
+        ],
+        "outcomes": ("rule 1: tags stays the phone's search", "rule 2: the phone goes back to the hybrid for release"),
+        "results": "guide-challenge-2/results.json",
+    },
+    "guide-challenge-3": {
+        "primary": "revised", "baseline": "hybrid", "golden": "hybrid", "goldenFile": HYBRID_GOLDEN,
+        "primaryText": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate (Search(keep=False).half()"
+                       ".revised(\"tags\"): the hybrid's threshold lists, the tags (guide_tags.FINAL) order; float16 "
+                       "vectors as the phone stores them; EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU)",
+        "candidates": {"revised": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate",
+                       "hybrid": HYBRID_SPEC + " (names-only meaning search, the phone's search now; high 0.73, "
+                                               "low 0.62)",
+                       "tags": TAGS_SPEC + " (the 12-09 tag search; reported)",
+                       "phone": PHONE_SPEC + " (the word search the phone uses without the model; reported)"},
+        "decision": [
+            "1. revised replaces the hybrid on the phone if, against the hybrid on this set, paired by unit, all four "
+            "hold: more lay units pass, with an exact one-sided McNemar p < 0.05; uncovered honest is at least the "
+            "hybrid's; uncovered nothing listed is at least the hybrid's; detail is at least the hybrid's minus 2 "
+            "units. It then needs a JVM golden test and an emulator parity check of the same frozen code before "
+            "release.",
+            "2. Otherwise the phone keeps the hybrid.",
+            "3. Either way: nothing is retuned on this set, and it is spent once opened; every candidate's bars are "
+            "reported.",
+            "4. Reported, with no bar: results by writer, the fresh subset (decoyTopic false), and per shape and "
+            "misspelled.",
+        ],
+        "outcomes": ("rule 1: revised replaces the hybrid on the phone (after a JVM golden test and an emulator "
+                     "parity check)", "rule 2: the phone keeps the hybrid"),
+        "results": "guide-challenge-3/results.json",
+    },
+}
+
+
+def tagged():
+    if SET_NAME not in TAGGED:
+        raise SystemExit(f"{SET_NAME} has no tagged freeze or opening")
+    return TAGGED[SET_NAME]
+
+
+def make_candidate(name):
+    """A candidate of sets 2 and 3 by name (the factories named in the freeze file)."""
+    import guide_test as gt
+    if name == "phone":
+        return gt.Filter(gt.PAGES, "common")
+    import guide_hybrid
+    import guide_tags
+    return {"tags": guide_tags.candidate, "revised": guide_tags.revised_candidate,
+            "hybrid": guide_hybrid.candidate}[name]()
 
 
 def code_pins_2():
@@ -626,10 +690,10 @@ def code_pins_2():
     return pins
 
 
-def golden_parity(f):
-    """(same, cases): the phone's golden cases (guide_tags_build.py) on which f lists the same pages in the same order
-    and names the same unknown words."""
-    cases = json.loads(GOLDEN.read_text(encoding="utf-8"))["cases"]
+def golden_parity(f, path=GOLDEN):
+    """(same, cases): the phone's golden cases (guide_tags_build.py, guide_hybrid_build.py) on which f lists the same
+    pages in the same order and names the same unknown words."""
+    cases = json.loads(Path(path).read_text(encoding="utf-8"))["cases"]
     same = 0
     for c in cases:
         listed, unknown = f(c["q"])
@@ -637,32 +701,41 @@ def golden_parity(f):
     return same, len(cases)
 
 
-def cmd_freeze_2(args):
+def golden_matches(t):
+    """The set's golden file describes the phone's search on the phone's vector asset (its setting and the asset's
+    SHA-256)."""
+    import guide_hybrid
     import guide_tags
+    gold = json.loads(t["goldenFile"].read_text(encoding="utf-8"))
+    setting = (gold.get("final") == guide_tags.FINAL if t["golden"] == "tags" else
+               (gold.get("high"), gold.get("low")) == (guide_hybrid.HIGH, guide_hybrid.LOW))
+    return setting and gold["vectors"]["sha256"] == sha256_file(ASSET)
+
+
+def freeze_doc_2(date, golden=None, check=True):
+    """Set 2's or 3's freeze document. golden: (same, cases) of the set's golden candidate (run when None); check=False
+    skips the set-file and golden-file checks (to compare a spent set's document)."""
+    import guide_tags
+    t = tagged()
     challenge = json.loads(MANIFEST.read_text(encoding="utf-8"))["set"]
-    if sha256_file(HERE / challenge["file"]) != challenge["sha256"]:
+    if check and sha256_file(HERE / challenge["file"]) != challenge["sha256"]:
         raise SystemExit(f"{challenge['file']} is not the set its manifest names")
-    golden = json.loads(GOLDEN.read_text(encoding="utf-8"))
-    if golden["final"] != guide_tags.FINAL or golden["vectors"]["sha256"] != sha256_file(ASSET):
-        raise SystemExit("the golden cases are not FINAL on the phone's vector asset")
-    same, cases = golden_parity(guide_tags.candidate())
+    if check and not golden_matches(t):
+        raise SystemExit(f"{t['goldenFile'].name} is not the {t['golden']} search on the phone's vector asset")
+    same, cases = golden or golden_parity(make_candidate(t["golden"]), t["goldenFile"])
     if same != cases:
-        raise SystemExit(f"the tags candidate differs from the phone's golden cases on {cases - same} of {cases}")
-    doc = {
-        "about": "Frozen before guide-challenge-2 is opened, once (docs/chatgpt-tasks/guide-challenge-2-plan.md). "
-                 "guide_challenge.py --set-name guide-challenge-2 measure --open reads it only while this file is "
-                 "committed and unmodified and every pin holds. No holdout is opened with this set.",
-        "frozenOn": args.date,
-        "primary": PRIMARY_2 + " (guide_tags.FINAL on float16 vectors as the phone stores them; EmbeddingGemma 2 on "
-                               "LiteRT-LM 0.19.1, CPU; the search in the app since 5ac015e3)",
+        raise SystemExit(f"the {t['golden']} candidate differs from the phone's golden cases on {cases - same} of {cases}")
+    who = "the primary" if t["golden"] == t["primary"] else f"the {t['golden']} candidate"
+    return {
+        "about": f"Frozen before {SET_NAME} is opened, once ({PLAN}). guide_challenge.py --set-name {SET_NAME} "
+                 "measure --open reads it only while this file is committed and unmodified and every pin holds. No "
+                 "holdout is opened with this set.",
+        "frozenOn": date,
+        "primary": t["primaryText"],
         "final": guide_tags.FINAL,
-        "goldenParity": f"{same}/{cases} cases of {GOLDEN.name} listed identically by the primary at freeze",
-        "candidates": {"tags": PRIMARY_2,
-                       "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (names-only meaning search, "
-                                 "the phone's 12-08 to 12-09; high 0.73, low 0.62)",
-                       "phone": "guide_test.py Filter mode common (the word search the phone uses without the model; "
-                                "reported)"},
-        "decision": DECISION_2,
+        "goldenParity": f"{same}/{cases} cases of {t['goldenFile'].name} listed identically by {who} at freeze",
+        "candidates": t["candidates"],
+        "decision": t["decision"],
         "pins": code_pins_2(),
         "set": {"file": challenge["file"], "sha256": challenge["sha256"]},
         "bars": {
@@ -674,35 +747,39 @@ def cmd_freeze_2(args):
             "detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
             "misspelled": "reported, no bar",
         },
-        "results": RESULTS_2.relative_to(ROOT).as_posix(),
+        "results": (HERE / t["results"]).relative_to(ROOT).as_posix(),
         "label": "tested on the PC",
     }
+
+
+def cmd_freeze_2(args):
+    doc = freeze_doc_2(args.date)
     FREEZE.write_text(json.dumps(doc, indent=1) + "\n", encoding="utf-8")
-    print(f"golden parity {same}/{cases}; wrote {FREEZE.name}: commit it, then measure --open once")
+    print(f"{doc['goldenParity']}; wrote {FREEZE.name}: commit it, then measure --open once")
     return 0
 
 
-def decide_2(units):
-    """The plan's rule 1 (rule 2 otherwise), from paired unit results of tags and hybrid."""
+def decide_2(units, primary="tags", baseline="hybrid", outcomes=TAGGED["guide-challenge-2"]["outcomes"]):
+    """The plans' rule 1 (rule 2 otherwise), from paired unit results of the primary and the baseline."""
     def count(name, part):
         return sum(ok for (p, _), ok in units[name].items() if p == part)
-    lay = [k for k in units["tags"] if k[0] == "lay"]
-    better = sum(units["tags"][k] and not units["hybrid"][k] for k in lay)
-    worse = sum(units["hybrid"][k] and not units["tags"][k] for k in lay)
+    pair = (primary, baseline)
+    lay = [k for k in units[primary] if k[0] == "lay"]
+    better = sum(units[primary][k] and not units[baseline][k] for k in lay)
+    worse = sum(units[baseline][k] and not units[primary][k] for k in lay)
     p = mcnemar_one_sided(better, worse)
-    rules = {"layMoreAndMcNemar": count("tags", "lay") > count("hybrid", "lay") and p < 0.05,
-             "uncoveredHonestAtLeast": count("tags", "uncovered") >= count("hybrid", "uncovered"),
-             "nothingListedAtLeast": count("tags", "quiet") >= count("hybrid", "quiet"),
-             "detailAtLeastMinus2": count("tags", "detail") >= count("hybrid", "detail") - 2}
+    rules = {"layMoreAndMcNemar": count(primary, "lay") > count(baseline, "lay") and p < 0.05,
+             "uncoveredHonestAtLeast": count(primary, "uncovered") >= count(baseline, "uncovered"),
+             "nothingListedAtLeast": count(primary, "quiet") >= count(baseline, "quiet"),
+             "detailAtLeastMinus2": count(primary, "detail") >= count(baseline, "detail") - 2}
     keep = all(rules.values())
-    return {"lay": {"tags": count("tags", "lay"), "hybrid": count("hybrid", "lay"), "better": better, "worse": worse,
-                    "p": round(p, 6)},
-            "uncoveredHonest": {n: count(n, "uncovered") for n in ("tags", "hybrid")},
-            "nothingListed": {n: count(n, "quiet") for n in ("tags", "hybrid")},
-            "detail": {n: count(n, "detail") for n in ("tags", "hybrid")},
-            "rules": rules, "tagsStays": keep,
-            "outcome": "rule 1: tags stays the phone's search" if keep else
-                       "rule 2: the phone goes back to the hybrid for release"}
+    return {"lay": {primary: count(primary, "lay"), baseline: count(baseline, "lay"), "better": better,
+                    "worse": worse, "p": round(p, 6)},
+            "uncoveredHonest": {n: count(n, "uncovered") for n in pair},
+            "nothingListed": {n: count(n, "quiet") for n in pair},
+            "detail": {n: count(n, "detail") for n in pair},
+            "rules": rules, ("tagsStays" if primary == "tags" else "primaryWins"): keep,
+            "outcome": outcomes[0] if keep else outcomes[1]}
 
 
 def reported_2(units, items):
@@ -724,13 +801,12 @@ def reported_2(units, items):
 
 
 def open_set_2(frozen, items, args):
-    import guide_hybrid
-    import guide_tags
-    import guide_test as gt
-    if RESULTS_2.exists():
-        raise PermissionError(f"{RESULTS_2.name} exists: guide-challenge-2 was opened once and is spent")
-    candidates = {"tags": guide_tags.candidate(), "hybrid": guide_hybrid.candidate(),
-                  "phone": gt.Filter(gt.PAGES, "common")}
+    """The one opening of set 2 or 3: every candidate of the freeze file, the plan's decision, aggregates only."""
+    t = tagged()
+    results_path = HERE / t["results"]
+    if results_path.exists():
+        raise PermissionError(f"{results_path.name} exists: {SET_NAME} was opened once and is spent")
+    candidates = {name: make_candidate(name) for name in frozen["candidates"]}
     results, units, reported = {}, {}, {}
     for name, f in candidates.items():
         results[name], units[name] = evaluate(f, items)
@@ -741,22 +817,22 @@ def open_set_2(frozen, items, args):
               f"bar <= 5%), nothing listed {u['nothingListed']}/{u['units']} | lay {l['passed']}/{l['units']} "
               f"(bar 80%) | detail {d['passed']}/{d['units']} (bar 80%) | all bars: {'yes' if r['allBars'] else 'no'}",
               flush=True)
-    decision = decide_2(units)
+    decision = decide_2(units, t["primary"], t["baseline"], t["outcomes"])
     print("decision:", json.dumps(decision), flush=True)
     print("reported:", json.dumps(reported), flush=True)
     out = {"label": "tested on the PC", "plan": PLAN, "freeze": {"file": FREEZE.name, "sha256": sha256_file(FREEZE)},
-           "set": frozen["set"], "primary": PRIMARY_2, "challenge": results, "decision": decision,
-           "reported": reported}
-    RESULTS_2.parent.mkdir(parents=True, exist_ok=True)
-    RESULTS_2.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+           "set": frozen["set"], "primary": frozen["primary"].split(" ")[0], "challenge": results,
+           "decision": decision, "reported": reported}
+    results_path.parent.mkdir(parents=True, exist_ok=True)
+    results_path.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     if args.json:
         Path(args.json).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {RESULTS_2.relative_to(ROOT).as_posix()}")
+    print(f"wrote {results_path.relative_to(ROOT).as_posix()}")
     return 0
 
 
 def cmd_freeze(args):
-    if SET_NAME == "guide-challenge-2":
+    if SET_NAME in TAGGED:
         return cmd_freeze_2(args)
     only_set_1("freeze")
     q = json.loads((HERE / "questions-manifest.json").read_text(encoding="utf-8"))["holdout"]
@@ -817,7 +893,7 @@ def open_guard():
     if changed:
         raise PermissionError(f"pins changed since the freeze: {', '.join(changed)}")
     files = [(HERE / frozen["set"]["file"], frozen["set"]["sha256"])]
-    if SET_NAME == "guide-challenge-1":          # set 2 opens no holdout
+    if SET_NAME == "guide-challenge-1":          # sets 2 and 3 open no holdout
         files += [(HOLDOUT, frozen["holdout"]["sha256"]), (HOLDOUT_PARAPHRASES, frozen["holdout"]["paraphrasesSha256"])]
     for path, sha in files:
         if sha256_file(path) != sha:
@@ -856,7 +932,7 @@ def cmd_measure(args):
     if args.open:
         frozen = open_guard()
         items = [json.loads(x) for x in (HERE / frozen["set"]["file"]).read_text(encoding="utf-8").splitlines() if x.strip()]
-        if SET_NAME == "guide-challenge-2":
+        if SET_NAME in TAGGED:
             return open_set_2(frozen, items, args)
         only_set_1("measure --open")
     else:
