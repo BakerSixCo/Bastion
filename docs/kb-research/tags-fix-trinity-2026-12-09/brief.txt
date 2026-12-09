@@ -1,0 +1,80 @@
+You are one of three independent expert reviewers (different model families) answering the same question blind. Answer
+on your own judgement, from known best practice in information retrieval, selective prediction and evaluation. Be
+concrete: name the standard method each recommendation follows and the evidence for it.
+
+THE PRODUCT
+An Android app for people off-grid (no internet, ever). One screen, "Guides", lets a person type or speak a few words and
+get back up to 5 official guide pages (government first-aid, survival, weather, radio pages), shown word for word. No AI
+writes any answer: the only model on the phone for this is an embedding model (EmbeddingGemma 2, ~740M parameters, CPU,
+LiteRT-LM) used to rank page NAMES and hidden per-page tags, never to generate text. There is no chat model in release
+builds. Below the list, the screen names any typed words that no page holds ("Words not in any guide: malaria").
+The library is small: 57 guide pages. Each page has names (title, topic names, headings).
+
+THE OWNER'S DESIGN (his words, 12-09)
+"Each article could have a dozen or so tags based on key words that would be used. AI extracts context from a user into
+keywords that then match the tags with the best results first meaning if something match 5/5 and something else is 4/5
+then 5/5 would be displayed first but others would be displayed all the way down to a threshold."
+
+HOW IT WAS BUILT (the "tags" search)
+- Tags: about 17 short tags (1-3 words) and 8.5 short "situations" per page, written by a model on the PC from each
+  page's own text; each kept only if it comes with a verbatim snippet from the page (checked by code). Never shown.
+- Ranking: the question's words (stemmed) are matched to each page's tag and name words; a page's score is the sum of
+  matched words' IDF weights (a word on more than 20% of pages counts 0). Ties by whole-question meaning. The tag
+  ranking and the meaning ranking (cosine of the whole question vs. each page's best name/tag/situation vector) are fused
+  by reciprocal rank fusion (k = 5).
+- Listing gate ("down to a threshold"): a page is listed if (it has a tag-word match AND its best cosine >= 0.63) OR its
+  best cosine >= 0.72, AND its cosine is at least (best cosine against 199 hidden "not covered" decoy entries, each a
+  topic name + 4 everyday examples, e.g. a disease or activity the guides do not cover) - 0.02.
+- "Words not in any guide" uses the tag+name vocabulary (so with tags, fewer words count as unknown).
+- These settings were tuned on a dev set written by Gemini (342 covered lines, 60 uncovered lines) and a small tuning set.
+
+THE BASELINE ("hybrid", certified twice)
+- Names only (no tags): the whole question's cosine with each page's name vectors; a page is listed if its best cosine
+  >= 0.73, or the page holds a rare query word and its cosine >= 0.62. Unknown words come from page names and text.
+
+THE SEALED TEST (guide-challenge-2, opened once, pre-registered rules; questions written by models, audited blind)
+Units: each unit is written in 4 shapes (keyword, question, spoken, misspelled); a unit passes if keyword, question and
+spoken shapes all pass.
+- Lay situations (158 units, plain-language descriptions of a covered situation; pass = right page in the first 5):
+  tags 153, hybrid 141 (13 better, 1 worse, exact one-sided McNemar p = 0.0009).
+- Uncovered topics (222 units, topics no page covers): "honest" = nothing listed, or a topic word named as in no guide.
+  tags 195/222 honest (upper 95% bound on not-honest 16.4%, bar is 5%), hybrid 222/222 (1.3%).
+  Nothing listed at all: tags 102/222, hybrid 142/222.
+- Covered subject, uncovered detail (67 units; e.g. a covered condition plus a medicine or gear the page does not
+  mention; pass = the subject's page in the first 5): tags 57, hybrid 61.
+- Pre-registered rule: tags replace hybrid only if more lay (p < 0.05) AND uncovered honest >= hybrid AND nothing listed
+  >= hybrid AND detail >= hybrid - 2. Tags failed 3 of 4, so the phone went back to the hybrid.
+- Notes: Gemini wrote both the dev set the tag gate was tuned on and the sealed uncovered part; a local Qwen2.5-14B wrote
+  the lay and detail parts. On the Gemini dev set, the tag gate had looked better than the hybrid on uncovered (86 vs 81
+  of 120 lines left empty); on fresh sealed topics it was worse.
+
+WHAT IS BEING TRIED NOW (guide-challenge-3, being written, same writers, fresh topics, same rule)
+"revised": the hybrid's certified gate decides whether anything is listed (so uncovered results equal the hybrid's on any
+set by construction); if it lists anything, the tag ranking orders the pages (tag-ranked pages first, then the hybrid's
+own). Unsealed dev set: covered right page in first 5, 229/342 lines (hybrid 175, tags 295). Uncovered identical to the
+hybrid. Detail on the tuning set 88 vs 86.
+
+CONSTRAINTS
+- Offline, on-phone CPU, one embedding model already on the phone; no chat model; no cloud; no people (no human test
+  writers, labellers, clinicians or users: models write and audit every test set).
+- A wrong page shown for an uncovered topic is the failure that matters most (a near miss: someone with a condition the
+  guides do not cover is shown a page that looks relevant). Showing nothing, or naming the word as not in any guide, is
+  the safe outcome.
+- Any change must pass a fresh sealed set under a rule fixed before the set is written. Tuning on the sealed set is not
+  allowed; each sealed set is opened once.
+
+QUESTION: How do we fix it? That is: how should the owner's tags design be changed so it keeps most of the lay gain
+(people describing a situation in their own words find the right page) without listing pages for uncovered topics or
+losing covered-subject-with-uncovered-detail pages?
+
+Answer in this structure:
+1. Diagnosis: why the tag search leaked on uncovered topics and lost details, ranked by likely contribution.
+2. The fix: your recommended design, specific enough to build (what decides listing, what decides order, what feeds
+   "Words not in any guide"), and the established method it follows (name it).
+3. The current "revised" plan (hybrid gate, tags order): right next step, wrong, or partial? What does it leave on the
+   table, and is it worth the sealed set it spends?
+4. Tuning without overfitting: how to set any threshold so it holds on fresh topics from a different writer (data, split,
+   method), given no people and models as the only writers.
+5. Risks: what could make your fix fail the next sealed set, and how to detect it before opening it.
+6. One-line verdict.
+Keep it under 900 words.
