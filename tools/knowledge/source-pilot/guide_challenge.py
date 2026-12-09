@@ -9,7 +9,9 @@ Three parts, each unit with four wordings (keyword, question, spoken, misspelled
              in the first 5
 
 guide-challenge-1's writer and auditor were fresh Claude Sonnet agents (briefs in guide-challenge/); guide-challenge-2's
-writer is local Qwen2.5-14B (guide-challenge/qwen_writer.py, same brief), its auditor a fresh blind Claude agent. The
+parts B and C are written by local Qwen2.5-14B (guide-challenge/qwen_writer.py), part A by Gemini through agy
+(guide-challenge/gemini_topics.py), both from the same brief, each raw object naming its writer; its auditor is a fresh
+blind Claude agent. The
 person tuning the filter never reads a sealed set: build and measure print counts only, and measure refuses a sealed
 set without a committed freeze file whose SHA-256 matches. --set-name picks the set (seed, sealed file, raw folder,
 manifest, freeze file); the default is guide-challenge-1, unchanged.
