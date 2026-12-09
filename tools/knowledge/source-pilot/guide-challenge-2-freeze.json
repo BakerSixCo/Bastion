@@ -1,0 +1,60 @@
+{
+ "about": "Frozen before guide-challenge-2 is opened, once (docs/chatgpt-tasks/guide-challenge-2-plan.md). guide_challenge.py --set-name guide-challenge-2 measure --open reads it only while this file is committed and unmodified and every pin holds. No holdout is opened with this set.",
+ "frozenOn": "2026-12-09",
+ "primary": "tools/knowledge/source-pilot/guide_tags.py:candidate (guide_tags.FINAL on float16 vectors as the phone stores them; EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU; the search in the app since 5ac015e3)",
+ "final": {
+  "low": 0.63,
+  "high": 0.72,
+  "common": 0.2,
+  "min_score": 0.0,
+  "margin": -0.02,
+  "tau": null,
+  "fuse": 5
+ },
+ "goldenParity": "1040/1040 cases of guides-tags-golden.json listed identically by the primary at freeze",
+ "candidates": {
+  "tags": "tools/knowledge/source-pilot/guide_tags.py:candidate",
+  "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (names-only meaning search, the phone's 12-08 to 12-09; high 0.73, low 0.62)",
+  "phone": "guide_test.py Filter mode common (the word search the phone uses without the model; reported)"
+ },
+ "decision": [
+  "1. tags stays the phone's search if, against hybrid on this set, paired by unit: more lay units pass, exact one-sided McNemar p < 0.05; uncovered honest is at least hybrid's; uncovered nothing listed is at least hybrid's; detail is at least hybrid's minus 2 units.",
+  "2. Otherwise the phone goes back to the hybrid for release, until a revised tag search passes a fresh sealed set. The tag code stays in the repository for that.",
+  "3. Either way: nothing is retuned on this set; it is spent once opened. Every candidate's bars are reported; a candidate passing all three is certified for this set.",
+  "4. Reported, no bar: results by writer (Gemini, Qwen); uncovered results on the fresh subset (decoyTopic false); per shape and misspelled."
+ ],
+ "pins": {
+  "guide_tags.py": "0575449d4dc19dd90deb995f1caccfc99c5bb0f11513f92579ce0bb181515902",
+  "guide_hybrid.py": "4f8dd7ffcf03d096c56d71d6dd5e10a36d631c7ad204d63764bc62004436f7e6",
+  "guide_v2.py": "d491460e727185ead2cf70a0eb619df1ec87c447768964e34539c482afdd063d",
+  "guide_test.py": "45cc4edbfad91d8c7b4c6ae40ba525cbfa722cd128d488e994b0d409244a092f",
+  "guide_honest.py": "edf81441e45e806b6619da594a04e10833e9d70f0e619d34d42dbea38bba977f",
+  "guide_challenge.py": "d023042deab210c993014e6864b47bd9f2e533a15211e0ea23a07a393904881f",
+  "questions.py": "5ba1144e683386c431fc58d3f1d716715812ffb5cbafaa52be0b8a7e54bc16c1",
+  "matcher.py": "419b147ca211d25f8f183e8d85906c6e67d863f9f27c673e5a37a14e059b8237",
+  "measure.py": "0b109636102bf4eeecf0949250dfce62d2460f76f7c0a5c908dad4afb46ed310",
+  "register.json": "7139f79679b2436859d8dd40d4dd36742093ded7f060f4df2137dbc33a163a26",
+  "guide-tags/tags.json": "c69c1ac14c870622687c17a3515a4975d344096b5e703ea396c60ae454443296",
+  "guide-tags/decoys.json": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb",
+  "guides-vectors.bin": "e0bba6645df6253318a3b08848bb6aeabb44fe5274aa43a187c08f983d367585",
+  "snowballstemmer": "3.0.1",
+  "litert-lm": "0.19.1",
+  "lxml": "6.2.1",
+  "html5lib": "1.1",
+  "numpy": "2.5.5",
+  "embeddinggemma-2-740m.litertlm": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
+  "library-html": "ac861af5f48a7d87ac9f4af591f2b1c5b66929669d335fc84b006b1a9a0a4dc4"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-2.jsonl",
+  "sha256": "88337bc71f1a23319f63467ef5deefd19ec255ad7312213a2173f05515fe6b87"
+ },
+ "bars": {
+  "uncovered": "honest (nothing listed, or a word of the topic's key terms named as in no guide) on every written shape, for units with a one-sided 95% Clopper-Pearson upper bound on not-honest units of at most 5%; nothing listed reported beside it",
+  "lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every written shape, for at least 80% of units",
+  "detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
+  "misspelled": "reported, no bar"
+ },
+ "results": "tools/knowledge/source-pilot/guide-challenge-2/results.json",
+ "label": "tested on the PC"
+}

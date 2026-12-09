@@ -261,6 +261,12 @@ class Search:
         return lambda question: self.hybrid(question)
 
 
+def candidate():
+    """guide-challenge-2's primary (frozen): FINAL on the vectors rounded to float16, as the phone runs it. Questions
+    from a sealed set are embedded in memory only and never written (keep=False, as guide_hybrid.candidate)."""
+    return Search(keep=False).half().final()
+
+
 def score_dev(f, dev, topics):
     """Covered items: a right page (target, or one sharing a topic name) in the first 5. Uncovered: nothing listed."""
     cov, unc = collections.Counter(), collections.Counter()

@@ -287,6 +287,7 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
         exclude_raw = [exclude_raw]
     excluded_terms, excluded_text = exclusions(exclude_raw, fresh_slots)
     dropped = collections.Counter()
+    by_writer = collections.defaultdict(collections.Counter)    # guide-challenge-2: what each writer lost
     items, seen_text, seen_terms = [], set(), set()
     typo_missing = collections.Counter()
 
@@ -322,6 +323,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
             reason = "the auditor found a page"
         if reason:
             dropped[f"uncovered: {reason}"] += 1
+            if "writer" in t:
+                by_writer[t["writer"]][f"uncovered: {reason}"] += 1
             continue
         n += 1
         unit = f"u-{n:04d}"
@@ -347,6 +350,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
             reason = "the auditor picked no right page"
         if reason:
             dropped[f"lay: {reason}"] += 1
+            if "writer" in s:
+                by_writer[s["writer"]][f"lay: {reason}"] += 1
             continue
         n += 1
         unit = f"l-{n:04d}"
@@ -376,6 +381,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
                 reason = "the subject's page is not a Guides page"
         if reason:
             dropped[f"detail: {reason}"] += 1
+            if "writer" in d:
+                by_writer[d["writer"]][f"detail: {reason}"] += 1
             continue
         n += 1
         unit = f"d-{n:04d}"
@@ -404,6 +411,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
         if part == "detail":
             c["byKind"] = dict(collections.Counter(it["kind"] for it in mine if it["shape"] == "question"))
         counts[part] = c
+    if by_writer:
+        counts["droppedByWriter"] = {w: dict(sorted(c.items())) for w, c in sorted(by_writer.items())}
     return items, counts, dict(sorted(dropped.items()))
 
 
@@ -582,7 +591,173 @@ def only_set_1(what):
         raise SystemExit(f"{what} is guide-challenge-1's; {SET_NAME}'s is defined with its plan ({PLAN})")
 
 
+# guide-challenge-2 (docs/chatgpt-tasks/guide-challenge-2-plan.md): the owner's tag search against the names-only hybrid.
+PRIMARY_2 = "tools/knowledge/source-pilot/guide_tags.py:candidate"
+# The plan's pins, plus guide_v2.py (the Snowball terms both meaning candidates import).
+PINNED_CODE_2 = ("guide_tags.py", "guide_hybrid.py", "guide_v2.py", "guide_test.py", "guide_honest.py",
+                 "guide_challenge.py", "questions.py", "matcher.py", "measure.py", "register.json")
+TAG_FILES = (ROOT / "tools" / "knowledge" / "guide-tags" / "tags.json", DECOYS)
+ASSET = ROOT / "android" / "app" / "src" / "main" / "assets" / "knowledge" / "guides-vectors.bin"
+GOLDEN = ROOT / "android" / "app" / "src" / "androidTest" / "assets" / "guides-tags-golden.json"
+RESULTS_2 = HERE / "guide-challenge-2" / "results.json"
+DECISION_2 = [
+    "1. tags stays the phone's search if, against hybrid on this set, paired by unit: more lay units pass, exact "
+    "one-sided McNemar p < 0.05; uncovered honest is at least hybrid's; uncovered nothing listed is at least "
+    "hybrid's; detail is at least hybrid's minus 2 units.",
+    "2. Otherwise the phone goes back to the hybrid for release, until a revised tag search passes a fresh sealed set. "
+    "The tag code stays in the repository for that.",
+    "3. Either way: nothing is retuned on this set; it is spent once opened. Every candidate's bars are reported; a "
+    "candidate passing all three is certified for this set.",
+    "4. Reported, no bar: results by writer (Gemini, Qwen); uncovered results on the fresh subset (decoyTopic false); "
+    "per shape and misspelled.",
+]
+
+
+def code_pins_2():
+    import importlib.metadata
+    from guide_hybrid import MODEL_FILE, MODEL_SHA256
+    pins = {name: sha256_file(HERE / name) for name in PINNED_CODE_2}
+    pins.update({f"guide-tags/{p.name}": sha256_file(p) for p in TAG_FILES})
+    pins[ASSET.name] = sha256_file(ASSET)
+    for package in ("snowballstemmer", "litert-lm", "lxml", "html5lib", "numpy"):
+        pins[package] = importlib.metadata.version(package)
+    pins[MODEL_FILE.split("/")[-1]] = MODEL_SHA256          # the Embedder refuses a model file with another SHA-256
+    pins["library-html"] = sha256_tree(questions.FILES)
+    return pins
+
+
+def golden_parity(f):
+    """(same, cases): the phone's golden cases (guide_tags_build.py) on which f lists the same pages in the same order
+    and names the same unknown words."""
+    cases = json.loads(GOLDEN.read_text(encoding="utf-8"))["cases"]
+    same = 0
+    for c in cases:
+        listed, unknown = f(c["q"])
+        same += list(listed) == c["pages"] and list(unknown) == c["unknown"]
+    return same, len(cases)
+
+
+def cmd_freeze_2(args):
+    import guide_tags
+    challenge = json.loads(MANIFEST.read_text(encoding="utf-8"))["set"]
+    if sha256_file(HERE / challenge["file"]) != challenge["sha256"]:
+        raise SystemExit(f"{challenge['file']} is not the set its manifest names")
+    golden = json.loads(GOLDEN.read_text(encoding="utf-8"))
+    if golden["final"] != guide_tags.FINAL or golden["vectors"]["sha256"] != sha256_file(ASSET):
+        raise SystemExit("the golden cases are not FINAL on the phone's vector asset")
+    same, cases = golden_parity(guide_tags.candidate())
+    if same != cases:
+        raise SystemExit(f"the tags candidate differs from the phone's golden cases on {cases - same} of {cases}")
+    doc = {
+        "about": "Frozen before guide-challenge-2 is opened, once (docs/chatgpt-tasks/guide-challenge-2-plan.md). "
+                 "guide_challenge.py --set-name guide-challenge-2 measure --open reads it only while this file is "
+                 "committed and unmodified and every pin holds. No holdout is opened with this set.",
+        "frozenOn": args.date,
+        "primary": PRIMARY_2 + " (guide_tags.FINAL on float16 vectors as the phone stores them; EmbeddingGemma 2 on "
+                               "LiteRT-LM 0.19.1, CPU; the search in the app since 5ac015e3)",
+        "final": guide_tags.FINAL,
+        "goldenParity": f"{same}/{cases} cases of {GOLDEN.name} listed identically by the primary at freeze",
+        "candidates": {"tags": PRIMARY_2,
+                       "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (names-only meaning search, "
+                                 "the phone's 12-08 to 12-09; high 0.73, low 0.62)",
+                       "phone": "guide_test.py Filter mode common (the word search the phone uses without the model; "
+                                "reported)"},
+        "decision": DECISION_2,
+        "pins": code_pins_2(),
+        "set": {"file": challenge["file"], "sha256": challenge["sha256"]},
+        "bars": {
+            "uncovered": "honest (nothing listed, or a word of the topic's key terms named as in no guide) on every "
+                         "written shape, for units with a one-sided 95% Clopper-Pearson upper bound on not-honest "
+                         "units of at most 5%; nothing listed reported beside it",
+            "lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every written "
+                   "shape, for at least 80% of units",
+            "detail": "a heldBy page in the first 5 on every written shape, for at least 80% of units",
+            "misspelled": "reported, no bar",
+        },
+        "results": RESULTS_2.relative_to(ROOT).as_posix(),
+        "label": "tested on the PC",
+    }
+    FREEZE.write_text(json.dumps(doc, indent=1) + "\n", encoding="utf-8")
+    print(f"golden parity {same}/{cases}; wrote {FREEZE.name}: commit it, then measure --open once")
+    return 0
+
+
+def decide_2(units):
+    """The plan's rule 1 (rule 2 otherwise), from paired unit results of tags and hybrid."""
+    def count(name, part):
+        return sum(ok for (p, _), ok in units[name].items() if p == part)
+    lay = [k for k in units["tags"] if k[0] == "lay"]
+    better = sum(units["tags"][k] and not units["hybrid"][k] for k in lay)
+    worse = sum(units["hybrid"][k] and not units["tags"][k] for k in lay)
+    p = mcnemar_one_sided(better, worse)
+    rules = {"layMoreAndMcNemar": count("tags", "lay") > count("hybrid", "lay") and p < 0.05,
+             "uncoveredHonestAtLeast": count("tags", "uncovered") >= count("hybrid", "uncovered"),
+             "nothingListedAtLeast": count("tags", "quiet") >= count("hybrid", "quiet"),
+             "detailAtLeastMinus2": count("tags", "detail") >= count("hybrid", "detail") - 2}
+    keep = all(rules.values())
+    return {"lay": {"tags": count("tags", "lay"), "hybrid": count("hybrid", "lay"), "better": better, "worse": worse,
+                    "p": round(p, 6)},
+            "uncoveredHonest": {n: count(n, "uncovered") for n in ("tags", "hybrid")},
+            "nothingListed": {n: count(n, "quiet") for n in ("tags", "hybrid")},
+            "detail": {n: count(n, "detail") for n in ("tags", "hybrid")},
+            "rules": rules, "tagsStays": keep,
+            "outcome": "rule 1: tags stays the phone's search" if keep else
+                       "rule 2: the phone goes back to the hybrid for release"}
+
+
+def reported_2(units, items):
+    """Plan rule 4 (no bar): units passing by writer, and uncovered on the fresh subset (decoyTopic false)."""
+    meta = {(it["part"], it["unit"]): it for it in items}
+    by_writer = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0]))
+    fresh = {"honest": [0, 0], "nothingListed": [0, 0]}
+    for (part, unit), ok in units.items():
+        it = meta.get(("uncovered", unit)) if part == "quiet" else meta[(part, unit)]
+        name = "uncoveredNothingListed" if part == "quiet" else part
+        cell = by_writer[it.get("writer", "")][name]
+        cell[0] += ok
+        cell[1] += 1
+        if it["part"] == "uncovered" and it.get("decoyTopic") is False:
+            cell = fresh["nothingListed" if part == "quiet" else "honest"]
+            cell[0] += ok
+            cell[1] += 1
+    return {"byWriter": {w: dict(v) for w, v in sorted(by_writer.items())}, "freshUncovered": fresh}
+
+
+def open_set_2(frozen, items, args):
+    import guide_hybrid
+    import guide_tags
+    import guide_test as gt
+    if RESULTS_2.exists():
+        raise PermissionError(f"{RESULTS_2.name} exists: guide-challenge-2 was opened once and is spent")
+    candidates = {"tags": guide_tags.candidate(), "hybrid": guide_hybrid.candidate(),
+                  "phone": gt.Filter(gt.PAGES, "common")}
+    results, units, reported = {}, {}, {}
+    for name, f in candidates.items():
+        results[name], units[name] = evaluate(f, items)
+        reported[name] = reported_2(units[name], items)
+        r = results[name]
+        u, l, d = r["uncovered"], r["lay"], r["detail"]
+        print(f"{name}: uncovered honest {u['passed']}/{u['units']} (not-honest upper bound {u['upperBound']:.1%}; "
+              f"bar <= 5%), nothing listed {u['nothingListed']}/{u['units']} | lay {l['passed']}/{l['units']} "
+              f"(bar 80%) | detail {d['passed']}/{d['units']} (bar 80%) | all bars: {'yes' if r['allBars'] else 'no'}",
+              flush=True)
+    decision = decide_2(units)
+    print("decision:", json.dumps(decision), flush=True)
+    print("reported:", json.dumps(reported), flush=True)
+    out = {"label": "tested on the PC", "plan": PLAN, "freeze": {"file": FREEZE.name, "sha256": sha256_file(FREEZE)},
+           "set": frozen["set"], "primary": PRIMARY_2, "challenge": results, "decision": decision,
+           "reported": reported}
+    RESULTS_2.parent.mkdir(parents=True, exist_ok=True)
+    RESULTS_2.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    if args.json:
+        Path(args.json).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote {RESULTS_2.relative_to(ROOT).as_posix()}")
+    return 0
+
+
 def cmd_freeze(args):
+    if SET_NAME == "guide-challenge-2":
+        return cmd_freeze_2(args)
     only_set_1("freeze")
     q = json.loads((HERE / "questions-manifest.json").read_text(encoding="utf-8"))["holdout"]
     para = json.loads((HERE / "paraphrases-manifest.json").read_text(encoding="utf-8"))["holdout"]
@@ -637,11 +812,14 @@ def open_guard():
     if tracked or clean:
         raise PermissionError(f"{rel} must be committed and unmodified before the sealed sets are opened")
     frozen = json.loads(FREEZE.read_text(encoding="utf-8"))
-    changed = [k for k, v in code_pins().items() if frozen["pins"].get(k) != v]
+    pins = code_pins() if SET_NAME == "guide-challenge-1" else code_pins_2()
+    changed = [k for k, v in pins.items() if frozen["pins"].get(k) != v] + [k for k in frozen["pins"] if k not in pins]
     if changed:
         raise PermissionError(f"pins changed since the freeze: {', '.join(changed)}")
-    for path, sha in ((HERE / frozen["set"]["file"], frozen["set"]["sha256"]),
-                      (HOLDOUT, frozen["holdout"]["sha256"]), (HOLDOUT_PARAPHRASES, frozen["holdout"]["paraphrasesSha256"])):
+    files = [(HERE / frozen["set"]["file"], frozen["set"]["sha256"])]
+    if SET_NAME == "guide-challenge-1":          # set 2 opens no holdout
+        files += [(HOLDOUT, frozen["holdout"]["sha256"]), (HOLDOUT_PARAPHRASES, frozen["holdout"]["paraphrasesSha256"])]
+    for path, sha in files:
         if sha256_file(path) != sha:
             raise PermissionError(f"{path.name} is not the frozen file")
     return frozen
@@ -676,9 +854,11 @@ def evaluate_holdout(f, items, paraphrases, page_topics):
 def cmd_measure(args):
     import guide_test as gt
     if args.open:
-        only_set_1("measure --open")
         frozen = open_guard()
         items = [json.loads(x) for x in (HERE / frozen["set"]["file"]).read_text(encoding="utf-8").splitlines() if x.strip()]
+        if SET_NAME == "guide-challenge-2":
+            return open_set_2(frozen, items, args)
+        only_set_1("measure --open")
     else:
         items = load_set(args.set, args.freeze)
     import guide_v2
