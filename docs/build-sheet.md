@@ -348,6 +348,33 @@ with Meshtastic and ATAK").
       - Severe bleeding has no guide yet: its pages are PDFs, not yet cut.
       - Official aliases (MeSH, MedlinePlus "also called") are untested.
       - People test: undecided.
+21. **Tags per page: the owner's design, being built** (owner 2026-12-03, then 2026-12-09).
+    - The owner's words:
+      - 12-03: "I want to use AI for understanding the context of a question and determine tag categories of the
+        question. I want an "index" that live on the device … instead of giving an "ai" answer we produce the flash
+        card with the actually information for them to read".
+      - 12-09: "Each article could have a dozen or so tags based on key words that would be used. AI extracts context
+        from a user into keywords that then match the tags with the best results first meaning if something match 5/5
+        and something else is 4/5 then 5/5 would be displayed first but others would be displayed all the way down
+        to a threshold."
+    - **What went wrong.** Claude's 12-03 reply narrowed this, saying tags must not filter, but the design ranks and
+      never filtered. Decision 20 (names only) then dropped per-page wordings without saying so. The sealed test of
+      12-08 showed the cost: 80 of 166 lay situations.
+    - **The trinity agreed 3/3** on build-time situation aliases (`docs/kb-research/guide-lay-fix-trinity-2026-12-08/`),
+      which are the same idea.
+    - **How it is built:**
+      - On the PC, each page gets tags written from its own text by flagship models. A different family checks each
+        tag blind, and that checker is tested with planted errors.
+      - On the phone, the meaning model (EmbeddingGemma 2, already shipped) maps the user's words to tags. This is
+        not a chat model.
+      - Pages are ranked by how many tags match, rarer tags weighing more, and listed down to a cutoff.
+      - Tags are never shown, and the page opens word for word.
+    - **Measurement:** compared with today's search on situation descriptions written by a model family that wrote no
+      tags. It ships if it is better with no more near misses.
+    - **This replaces "names only" in decision 20, for tags.**
+    - **Rule from this (trinity 12-09, Claude):** no owner idea is narrowed or dropped without a line here in the
+      owner's own words, marking each part adopted, changed or dropped, with the evidence. A part dropped without a
+      measurement is "untested", not "rejected".
 
 ## Owner decisions, 2026-12-01
 
