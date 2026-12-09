@@ -371,6 +371,24 @@ with Meshtastic and ATAK").
       - Tags are never shown, and the page opens word for word.
     - **Measurement:** compared with today's search on situation descriptions written by a model family that wrote no
       tags. It ships if it is better with no more near misses.
+    - **Measured on the PC (12-09, `tools/knowledge/guide-tags/`, phone's model and runtime).** Tuned on a Gemini dev
+      set (342 everyday situations, 120 uncovered), so optimistic until a sealed test. Today's names-only search found
+      the right page in the first 5 for 175 of 342 situations and left 81 of 120 uncovered ones empty. The setting
+      being ported found 295 and left 86 empty, with no loss on the older tuning sets (exact page 85 = 85, same topic
+      86 = 86, uncovered 18 vs 17, covered subject 86 = 86). Each part of the owner's design:
+      - "a dozen or so tags" per page: **adopted** (966 tags, 12–20 per page, plus 487 situations; each has a verbatim
+        snippet checked by code).
+      - "5/5 before 4/5 … down to a threshold": **adopted**. Pages are ranked by matched tag words, rarer words
+        weighing more; the ranking is fused with the meaning ranking (reciprocal rank fusion), because tag count alone
+        pushed the right page out of the first 5 on 9 older questions.
+      - "AI extracts context … into keywords that then match the tags": **changed, measured**. Matching each keyword
+        to tags with the meaning model scored the same as plain word matching on the tags (293 vs 295 of 342) and needs
+        about 10 more model runs per question on the phone, so the tags are matched by plain words. The meaning model
+        still reads the whole question: it ranks pages alongside the tags and decides whether a page is close enough.
+        That keyword path stays in `guide_tags.py` for re-testing.
+      - Added: about 200 hidden "not covered" entries (CLINC150-style out-of-scope class). A page is listed only if the
+        question is closer to it than to the nearest of them; without it, an uncovered question listed a page 111
+        times out of 120.
     - **This replaces "names only" in decision 20, for tags.**
     - **Rule from this (trinity 12-09, Claude):** no owner idea is narrowed or dropped without a line here in the
       owner's own words, marking each part adopted, changed or dropped, with the evidence. A part dropped without a

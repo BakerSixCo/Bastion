@@ -40,7 +40,11 @@ import measure  # noqa: E402
 from guide_hybrid import DOC, QUERY, Embedder, Hybrid  # noqa: E402
 
 TAGS = HERE.parent / "guide-tags" / "tags.json"
+DECOYS = HERE.parent / "guide-tags" / "decoys.json"     # hidden "not covered" entries (name + everyday examples)
 WORD = re.compile(r"[a-z]+(?:'[a-z]+)?")
+SIM = "task: sentence similarity | query: "   # EmbeddingGemma's prompt for comparing two short texts
+# The setting ported to the phone (tuned on the Gemini dev set 12-09; measure-dev-1.md). Frozen for the sealed test.
+FINAL = dict(low=0.63, high=0.72, common=0.2, min_score=0.0, margin=-0.02, tau=None, fuse=5)
 GENERIC = set("""help emergency first aid safety injury hurt sick ill signs sign symptoms symptom treatment care outdoors
 camping hiking prevention danger""".split())
 
@@ -96,21 +100,31 @@ class Search:
         self.hybrid = Hybrid(self.embed, keep=keep)
         tags = json.loads(TAGS.read_text(encoding="utf-8"))["pages"]
         self.ids = self.hybrid.ids
-        rows, kinds, page = [], [], []
+        rows, kinds, page, texts, self.row_text = [], [], [], [], []
         for i, p in enumerate(gt.pages_with_names()):
             items = [("name", n) for n in sorted(set(p["names"]))]
             items += [("tag", t["t"]) for t in tags.get(p["id"], {}).get("tags", [])]
             items += [("situation", t["t"]) for t in tags.get(p["id"], {}).get("situations", [])]
             for kind, text in items:
+                if kind != "situation":
+                    texts.append(text)
                 rows.append(self.embed(DOC.format(title=p["title"], text=text)))
+                self.row_text.append(text)
                 kinds.append(kind)
                 page.append(i)
         self.embed.save()
         self.M = np.array(rows, dtype=np.float32)
+        self.S = np.array([self.embed(SIM + t) for t in texts], dtype=np.float32)   # names and tags, symmetric
+        self.embed.save()
         self.kind = np.array(kinds)
         self.page = np.array(page)
         self.n = len(self.ids)
         self.cache = {}
+        decoys = json.loads(DECOYS.read_text(encoding="utf-8")) if DECOYS.exists() else []
+        self.decoy_text = [t for d in decoys for t in [d["name"]] + d["examples"]]
+        drows = [self.embed(DOC.format(title=d["name"], text=t)) for d in decoys for t in [d["name"]] + d["examples"]]
+        self.embed.save()
+        self.D = np.array(drows, dtype=np.float32).reshape(len(drows), -1) if drows else None
 
     def _best(self, sims, mask):
         """Best similarity per page over the rows in mask: (pages,) or (pages, k)."""
@@ -125,7 +139,8 @@ class Search:
         if question not in self.cache:
             q = np.array(self.embed(QUERY + question, keep=self.keep), dtype=np.float32)
             keys = keywords(question)
-            K = np.array([self.embed(QUERY + k, keep=self.keep) for k in keys], dtype=np.float32).reshape(len(keys), -1)
+            K = np.array([self.embed(QUERY + k, keep=self.keep) for k in keys], dtype=np.float32).reshape(len(keys), len(q))
+            Ks = np.array([self.embed(SIM + k, keep=self.keep) for k in keys], dtype=np.float32).reshape(len(keys), len(q))
             whole = self.M @ q
             name_tag = (self.kind == "name") | (self.kind == "tag")
             feats = {
@@ -134,21 +149,29 @@ class Search:
                 "all": self._best(whole, np.ones(len(self.kind), dtype=bool)),
                 "kw": self._best(self.M @ K.T, name_tag) if len(keys) else np.zeros((self.n, 0), dtype=np.float32),
             }
+            feats["decoy"] = float((self.D @ q).max()) if self.D is not None else -1.0
+            sym_page = self.page[(self.kind == "name") | (self.kind == "tag")]
+            if len(keys):
+                sims = self.S @ Ks.T
+                feats["kw_sym"] = np.stack([sims[sym_page == i].max(axis=0) for i in range(self.n)])
+            else:
+                feats["kw_sym"] = np.zeros((self.n, 0), dtype=np.float32)
             best, rare, unknown = self.hybrid.scores(question)
             feats["rare"], feats["unknown"] = rare, unknown
             self.cache[question] = feats
         return self.cache[question]
 
-    def owner(self, tau=0.8, floor=1.0, weighted=True, common=0.2):
+    def owner(self, tau=0.8, floor=1.0, weighted=True, common=0.2, sym=False, margin=None):
         def f(question):
             x = self.features(question)
-            hit = x["kw"] >= tau                                     # (pages, keywords)
+            hit = (x["kw_sym"] if sym else x["kw"]) >= tau           # (pages, keywords)
             n_k = hit.sum(axis=0)
             w = np.where((n_k == 0) | (n_k > common * self.n), 0.0,
                          np.log((self.n + 1) / (n_k + 0.5)) if weighted else 1.0)
             score = (hit * w).sum(axis=1)
             order = sorted(range(self.n), key=lambda i: (-score[i], -x["all"][i], i))
-            listed = [self.ids[i] for i in order if score[i] >= floor and score[i] > 0][:gt.LIMIT]
+            listed = [self.ids[i] for i in order if score[i] >= floor and score[i] > 0
+                      and (margin is None or x["all"][i] >= x["decoy"] + margin)][:gt.LIMIT]
             unknown = [k for k, n in zip(x["keys"], n_k) if n == 0 and " " not in k]
             return listed, unknown
         return f
@@ -186,7 +209,7 @@ class Search:
             return listed[:gt.LIMIT], unknown
         return f
 
-    def gated(self, low=0.62, high=0.73, common=0.2, min_score=0.0):
+    def gated(self, low=0.62, high=0.73, common=0.2, min_score=0.0, margin=None, tau=None, fuse=None):
         """The owner's tag ranking, listed only where meaning agrees: a page with a tag-word match (score above
         `min_score`) is listed if the whole question's best cosine with its names, tags or situations is at least
         `low`; any page at `high` or more is listed too. Ranked by tag score, then meaning."""
@@ -196,10 +219,20 @@ class Search:
             x = self.features(question)
             terms = set(guide_v2.terms_of(question))
             w = {t: (math.log((self.n + 1) / (df[t] + 0.5)) if 0 < df[t] <= common * self.n else 0.0) for t in terms}
-            score = [sum(w[t] for t in terms & per[i]) for i in range(self.n)]
+            score = [sum(w[t] for t in sorted(terms & per[i])) for i in range(self.n)]   # sorted: same sum as the phone
+            if tau is not None:                                   # keywords matched to tags by meaning instead
+                hit = x["kw_sym"] >= tau
+                n_k = hit.sum(axis=0)
+                wk = np.where((n_k == 0) | (n_k > common * self.n), 0.0, np.log((self.n + 1) / (n_k + 0.5)))
+                score = list((hit * wk).sum(axis=1))
             keep = [i for i in range(self.n)
-                    if (score[i] > min_score and x["all"][i] >= low) or x["all"][i] >= high]
+                    if ((score[i] > min_score and x["all"][i] >= low) or x["all"][i] >= high)
+                    and (margin is None or x["all"][i] >= x["decoy"] + margin)]
             order = sorted(keep, key=lambda i: (-score[i], -x["all"][i], i))
+            if fuse is not None:      # reciprocal rank fusion of the tag ranking and the meaning ranking (k = fuse)
+                by_tag = {i: r for r, i in enumerate(order)}
+                by_meaning = {i: r for r, i in enumerate(sorted(keep, key=lambda i: (-x["all"][i], i)))}
+                order = sorted(keep, key=lambda i: (-(1 / (fuse + by_tag[i]) + 1 / (fuse + by_meaning[i])), i))
             unknown = sorted(t for t in terms if df[t] == 0)
             return [self.ids[i] for i in order][:gt.LIMIT], unknown
         return f
@@ -212,6 +245,17 @@ class Search:
                       if x["all"][i] >= high or (self.ids[i] in x["rare"] and x["all"][i] >= low)][:gt.LIMIT]
             return listed, x["unknown"]
         return f
+
+    def half(self):
+        """Round the stored vectors to float16, as the phone's asset stores them."""
+        self.M = self.M.astype(np.float16).astype(np.float32)
+        if self.D is not None:
+            self.D = self.D.astype(np.float16).astype(np.float32)
+        self.cache = {}
+        return self
+
+    def final(self):
+        return self.gated(**FINAL)
 
     def shipped(self):
         return lambda question: self.hybrid(question)
@@ -272,6 +316,39 @@ def cmd_measure(dev_path):
 
     row("shipped hybrid (names only)", s.shipped())
     only = os.environ.get("GUIDE_TAGS_ONLY")
+    if only == "half":
+        row("final, float32", s.final())
+        s.half()
+        row("final, float16 vectors", s.final())
+        return 0
+    if only == "fuse":
+        for tau in (None, 0.90):
+            for margin in (-0.04, -0.02):
+                for fuse in (None, 1, 5, 60):
+                    row(f"gated {'exact' if tau is None else 'meaning-kw ' + str(tau)} m {margin} fuse {fuse}",
+                        s.gated(0.63, 0.72, 0.2, 0.0, margin, tau, fuse))
+        return 0
+    if only == "mix":
+        row("gated 0.63/0.72 decoy margin -0.02", s.gated(0.63, 0.72, 0.2, 0.0, -0.02))
+        for tau in (0.86, 0.88, 0.90, 0.92):
+            for margin in (-0.04, -0.02):
+                row(f"gated meaning-keywords tau {tau} margin {margin}", s.gated(0.63, 0.72, 0.2, 0.0, margin, tau))
+        return 0
+    if only == "sym":
+        for tau in (0.80, 0.84, 0.88, 0.92):
+            for weighted in (False, True):
+                for floor in ((1.0, 2.0) if not weighted else (1.0, 3.0)):
+                    for margin in (None, -0.02):
+                        row(f"owner sym tau {tau} {'idf' if weighted else 'count'} floor {floor} margin {margin}",
+                            s.owner(tau, floor, weighted, 0.2, True, margin))
+        row("gated 0.63/0.72 decoy margin -0.02", s.gated(0.63, 0.72, 0.2, 0.0, -0.02))
+        return 0
+    if only == "decoys":
+        for low, high in ((0.63, 0.72), (0.66, 0.72), (0.69, 0.72)):
+            row(f"gated low {low} high {high}", s.gated(low, high))
+            for margin in (-0.04, -0.02, 0.0, 0.02):
+                row(f"gated {low}/{high} decoy margin {margin}", s.gated(low, high, 0.2, 0.0, margin))
+        return 0
     if only == "gated":
         for low in (0.60, 0.63, 0.66, 0.69):
             for high in (0.72, 0.75, 0.78):

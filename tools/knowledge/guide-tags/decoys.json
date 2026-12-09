@@ -1,0 +1,1793 @@
+[
+ {
+  "name": "Stroke",
+  "examples": [
+   "face drooping one side",
+   "sudden slurred speech",
+   "My dad's mouth is drooping and he can't lift his left arm.",
+   "She suddenly can't talk right and one side of her face looks pulled down."
+  ]
+ },
+ {
+  "name": "Heart attack",
+  "examples": [
+   "chest pressure spreading to arm",
+   "crushing chest pain sweating",
+   "My husband is grey and sweaty and says his chest feels squeezed.",
+   "I'm out hiking and my chest hurts and my jaw aches and I feel sick."
+  ]
+ },
+ {
+  "name": "Severe bleeding",
+  "examples": [
+   "blood won't stop",
+   "deep cut spurting blood",
+   "He sliced his leg with an axe and blood is pouring out.",
+   "There's blood soaking through the towel and it keeps coming."
+  ]
+ },
+ {
+  "name": "Broken bone",
+  "examples": [
+   "arm bent wrong after fall",
+   "leg snapped can't stand",
+   "She fell off the rock and her forearm looks crooked and swollen.",
+   "I think my buddy broke his leg because the bone shape looks off."
+  ]
+ },
+ {
+  "name": "Dislocated shoulder",
+  "examples": [
+   "shoulder popped out",
+   "arm hanging limp after fall",
+   "He grabbed the rope and now his shoulder looks flat and he can't move it.",
+   "My shoulder came out of the socket and I'm in a lot of pain."
+  ]
+ },
+ {
+  "name": "Dislocated finger",
+  "examples": [
+   "finger bent sideways",
+   "knuckle out of place",
+   "She jammed her finger playing ball and it points the wrong way.",
+   "His finger looks crooked at the joint after catching a log."
+  ]
+ },
+ {
+  "name": "Spinal injury",
+  "examples": [
+   "fell and can't feel legs",
+   "neck hurt after diving",
+   "He landed on his back and says he can't feel his feet.",
+   "My sister hit her neck in the shallow water and her arms are tingling."
+  ]
+ },
+ {
+  "name": "Seizure",
+  "examples": [
+   "person shaking on the ground",
+   "convulsing and unresponsive",
+   "My friend dropped and his whole body is jerking.",
+   "The little girl went stiff and started twitching and her eyes rolled up."
+  ]
+ },
+ {
+  "name": "Low blood sugar in a diabetic",
+  "examples": [
+   "diabetic confused and sweaty",
+   "shaky and pale insulin user",
+   "My diabetic mom is confused and slurring and drenched in sweat.",
+   "He takes insulin and now he's acting drunk and can't answer me."
+  ]
+ },
+ {
+  "name": "High blood sugar emergency",
+  "examples": [
+   "diabetic very thirsty fruity breath",
+   "sugar sick vomiting",
+   "My wife has diabetes, she's drinking nonstop and her breath smells sweet.",
+   "He hasn't had his insulin for days and now he's drowsy and breathing fast."
+  ]
+ },
+ {
+  "name": "Asthma attack",
+  "examples": [
+   "can't breathe wheezing",
+   "inhaler not working",
+   "My son is wheezing badly and his inhaler isn't helping.",
+   "She's gasping and can only say a few words at a time."
+  ]
+ },
+ {
+  "name": "Burn from fire",
+  "examples": [
+   "skin blistered from flames",
+   "burned hand campfire",
+   "He fell into the campfire and his arm is blistered and shiny.",
+   "I grabbed the hot pan handle and my palm is white and blistering."
+  ]
+ },
+ {
+  "name": "Scalded by hot water",
+  "examples": [
+   "spilled boiling water on leg",
+   "child scalded kettle",
+   "The kettle tipped and boiling water went all over my daughter's arm.",
+   "I spilled hot soup on my thigh and the skin is bright red and peeling."
+  ]
+ },
+ {
+  "name": "Chemical burn",
+  "examples": [
+   "acid splashed on skin",
+   "bleach burning my hands",
+   "Some strong cleaner splashed on my arm and it's stinging and turning red.",
+   "My neighbor got battery acid on his leg and it's smoking a little."
+  ]
+ },
+ {
+  "name": "Electrical shock",
+  "examples": [
+   "got shocked by wire",
+   "touched downed power line",
+   "He grabbed a bare wire and was thrown back and now he's dazed.",
+   "There's a power line down on the car and my kid touched the door."
+  ]
+ },
+ {
+  "name": "Poisoning from medicine",
+  "examples": [
+   "took too many pills",
+   "swallowed wrong medication",
+   "My grandmother mixed up her pills and I think she took double.",
+   "The toddler got into the pill bottle and some are missing."
+  ]
+ },
+ {
+  "name": "Household chemical poisoning",
+  "examples": [
+   "kid drank cleaning fluid",
+   "swallowed bleach",
+   "My little boy drank some of the cleaner under the sink.",
+   "She swallowed something from the garage and her mouth is burning."
+  ]
+ },
+ {
+  "name": "Drug overdose",
+  "examples": [
+   "unresponsive blue lips pinpoint pupils",
+   "won't wake up after drugs",
+   "My friend took something and now he won't wake up and his lips are blue.",
+   "She's breathing really slow and snoring and I can't rouse her."
+  ]
+ },
+ {
+  "name": "Alcohol poisoning",
+  "examples": [
+   "passed out drunk won't wake",
+   "cold clammy vomiting drunk",
+   "He drank way too much and now he's out cold and his skin is clammy.",
+   "My roommate is passed out on the floor and breathing strangely."
+  ]
+ },
+ {
+  "name": "Childbirth",
+  "examples": [
+   "woman in labor no hospital",
+   "baby coming now",
+   "My wife's contractions are right on top of each other and the baby's crowning.",
+   "We're stuck by the road and she's about to give birth."
+  ]
+ },
+ {
+  "name": "Bleeding after childbirth",
+  "examples": [
+   "mother bleeding heavily after birth",
+   "afterbirth soaked bedding",
+   "She had the baby an hour ago and is bleeding through everything.",
+   "The new mom looks pale and dizzy and there's blood all over the sheet."
+  ]
+ },
+ {
+  "name": "Newborn not breathing",
+  "examples": [
+   "baby born blue",
+   "newborn limp after delivery",
+   "The baby came out limp and not crying.",
+   "My newborn isn't breathing right and looks bluish."
+  ]
+ },
+ {
+  "name": "Pregnancy complication",
+  "examples": [
+   "pregnant woman severe belly pain",
+   "bleeding while pregnant",
+   "My pregnant wife has sharp belly pain and is spotting.",
+   "She's far along and her water broke but something feels wrong."
+  ]
+ },
+ {
+  "name": "Miscarriage",
+  "examples": [
+   "losing pregnancy cramps and bleeding",
+   "pregnant bleeding clots",
+   "My wife is early on and bleeding heavily with bad cramps.",
+   "She was pregnant and now she's passing clots and crying in pain."
+  ]
+ },
+ {
+  "name": "Toothache",
+  "examples": [
+   "tooth pain swollen jaw",
+   "bad tooth abscess",
+   "My tooth is killing me and my cheek has puffed up.",
+   "I have a throbbing tooth and a bump on my gum with pus."
+  ]
+ },
+ {
+  "name": "Knocked out tooth",
+  "examples": [
+   "tooth fell out after fall",
+   "front tooth broken",
+   "He took a fall and his front tooth is lying on the ground.",
+   "My son's tooth snapped off while he was playing."
+  ]
+ },
+ {
+  "name": "Lost filling or cracked tooth",
+  "examples": [
+   "filling fell out",
+   "cracked tooth in the backcountry",
+   "I bit down on a rock in my food and a piece of my tooth came off.",
+   "A crown fell out of my mouth while hiking and the tooth is sensitive."
+  ]
+ },
+ {
+  "name": "Eye infection",
+  "examples": [
+   "red crusty eye",
+   "pink eye discharge",
+   "My kid's eye is red and gluey and stuck shut in the morning.",
+   "There's yellow goo coming out of my eye and it itches."
+  ]
+ },
+ {
+  "name": "Sudden vision loss",
+  "examples": [
+   "went blind in one eye",
+   "curtain over vision",
+   "All of a sudden I can't see out of my left eye.",
+   "A dark shadow is coming over my vision and I see flashing lights."
+  ]
+ },
+ {
+  "name": "Nosebleed",
+  "examples": [
+   "nose won't stop bleeding",
+   "heavy nosebleed",
+   "My nose has been bleeding for a long time and it won't quit.",
+   "The kid's nose is pouring blood after he got hit."
+  ]
+ },
+ {
+  "name": "Fishhook in skin",
+  "examples": [
+   "hook stuck in finger",
+   "fishhook caught in hand",
+   "I snagged a fishhook in my thumb and it's buried in.",
+   "My uncle has a hook through his ear lobe."
+  ]
+ },
+ {
+  "name": "Deep puncture wound",
+  "examples": [
+   "stepped on a nail",
+   "stabbed with stick",
+   "I stepped on a rusty nail and it went through my boot.",
+   "A branch went into his thigh and there's a hole that's bleeding."
+  ]
+ },
+ {
+  "name": "Infected wound",
+  "examples": [
+   "cut red hot and swollen",
+   "pus oozing from wound",
+   "The scrape on my leg is hot and red lines are spreading up from it.",
+   "My cut from last week is oozing yellow stuff and smells bad."
+  ]
+ },
+ {
+  "name": "Impaled object",
+  "examples": [
+   "stick stuck in body",
+   "metal rod through leg",
+   "He fell onto a fence post and it's still stuck in him.",
+   "There's a piece of metal sticking out of her side."
+  ]
+ },
+ {
+  "name": "Amputation",
+  "examples": [
+   "finger cut off",
+   "severed hand chainsaw",
+   "The saw took off the end of his finger and it's lying there.",
+   "His hand got caught in the machine and part of it is gone."
+  ]
+ },
+ {
+  "name": "Chainsaw or axe injury",
+  "examples": [
+   "chainsaw cut leg",
+   "axe slipped into foot",
+   "The chainsaw kicked back and caught his leg.",
+   "I swung the axe and it glanced off and went into my shin."
+  ]
+ },
+ {
+  "name": "Crush injury",
+  "examples": [
+   "leg pinned under tree",
+   "hand crushed by rock",
+   "A log rolled onto his leg and it's trapped.",
+   "My brother's arm was crushed under the tailgate and it's turning purple."
+  ]
+ },
+ {
+  "name": "Car crash injuries",
+  "examples": [
+   "passenger hurt after wreck",
+   "car rolled over",
+   "We rolled the truck and my wife is stuck and hurt.",
+   "There's been a crash and the driver is slumped over and groaning."
+  ]
+ },
+ {
+  "name": "Fall into a crevasse",
+  "examples": [
+   "partner fell in crevasse",
+   "hole opened in glacier",
+   "Her foot broke through the snow and she's gone down a deep crack.",
+   "My rope partner dropped into a crevasse and I can't see him."
+  ]
+ },
+ {
+  "name": "Avalanche burial",
+  "examples": [
+   "buried in avalanche",
+   "friend under snow slide",
+   "The slope let go and my friend is beneath the snow.",
+   "We got hit by a slide and two of us are missing."
+  ]
+ },
+ {
+  "name": "Blisters on feet",
+  "examples": [
+   "big blister on heel",
+   "rubbing sore on foot",
+   "My heel is raw and has a big fluid blister from my boots.",
+   "I have blisters all over my feet and every step hurts."
+  ]
+ },
+ {
+  "name": "Trench foot",
+  "examples": [
+   "feet wet for days white and wrinkled",
+   "numb soggy feet",
+   "My feet have been wet for days and now they're pale, pruney and numb.",
+   "Our boots never dried and my toes look waxy and ache."
+  ]
+ },
+ {
+  "name": "Severe nausea and vomiting",
+  "examples": [
+   "can't stop throwing up",
+   "vomiting for hours",
+   "My daughter has been throwing up all night and can't keep anything down.",
+   "I've been vomiting nonstop since dinner."
+  ]
+ },
+ {
+  "name": "Vomiting blood",
+  "examples": [
+   "threw up blood",
+   "bloody vomit",
+   "My uncle just threw up something that looks like coffee grounds and blood.",
+   "She vomited bright red blood into the sink."
+  ]
+ },
+ {
+  "name": "Blood in stool",
+  "examples": [
+   "black tarry stools",
+   "bloody poop",
+   "My husband's stool is black and sticky and he's weak.",
+   "I'm seeing blood when I use the bathroom."
+  ]
+ },
+ {
+  "name": "Appendicitis",
+  "examples": [
+   "sharp pain lower right belly",
+   "belly pain moving to side",
+   "My son has terrible pain in his lower right belly and a fever.",
+   "The pain started around the belly button and now it's on one side and I can't walk straight."
+  ]
+ },
+ {
+  "name": "Severe abdominal pain",
+  "examples": [
+   "stomach pain doubled over",
+   "belly hard and tender",
+   "He's curled up holding his stomach and his belly is rock hard.",
+   "My stomach has been stabbing me for hours and it's getting worse."
+  ]
+ },
+ {
+  "name": "Kidney stone",
+  "examples": [
+   "pain in side and back",
+   "severe flank pain",
+   "Something is wrong with my side, it comes in waves and I'm sweating.",
+   "He has horrible back pain going down and he can't sit still."
+  ]
+ },
+ {
+  "name": "Urinary infection",
+  "examples": [
+   "burning when I pee",
+   "frequent painful urination",
+   "It burns every time I go and I keep needing to go.",
+   "My grandma is confused and says it stings when she pees."
+  ]
+ },
+ {
+  "name": "Constipation",
+  "examples": [
+   "haven't pooped for days",
+   "can't go to bathroom",
+   "I've been backed up for days on this trip and my belly is bloated.",
+   "My kid hasn't had a bowel movement all week and is crying with a sore tummy."
+  ]
+ },
+ {
+  "name": "Fever in a child",
+  "examples": [
+   "baby hot to touch",
+   "child burning up",
+   "My baby feels burning hot and is limp and fussy.",
+   "Our toddler has a high fever and won't wake up properly."
+  ]
+ },
+ {
+  "name": "Febrile seizure",
+  "examples": [
+   "child shook with fever",
+   "toddler convulsing hot",
+   "My little one was hot and then started shaking all over.",
+   "Her fever spiked and she went stiff and her lips went dusky."
+  ]
+ },
+ {
+  "name": "Child swallowed a battery",
+  "examples": [
+   "kid ate button battery",
+   "swallowed coin",
+   "My toddler swallowed a little round battery from the remote.",
+   "I think the baby swallowed a coin and she keeps drooling."
+  ]
+ },
+ {
+  "name": "Object stuck in ear",
+  "examples": [
+   "bug in my ear",
+   "bead stuck in kid's ear",
+   "A bug crawled into my ear and I can hear it buzzing.",
+   "My child pushed a bead into his ear."
+  ]
+ },
+ {
+  "name": "Object stuck in nose",
+  "examples": [
+   "kid put bean in nose",
+   "something up the nostril",
+   "My girl shoved a small toy up her nose.",
+   "He has a pebble stuck in his nostril and it smells."
+  ]
+ },
+ {
+  "name": "Croup or barking cough",
+  "examples": [
+   "barking cough at night",
+   "child noisy breathing",
+   "My child has a seal-like barking cough and a high squeaky sound when breathing in.",
+   "The baby wakes up struggling with a harsh cough and noisy breath."
+  ]
+ },
+ {
+  "name": "Pneumonia",
+  "examples": [
+   "cough fever hard to breathe",
+   "coughing up green phlegm",
+   "My grandpa has been coughing for a week and now he's burning up and short of breath.",
+   "I have a deep wet cough, chills and chest pain when I breathe."
+  ]
+ },
+ {
+  "name": "Severe cold or flu",
+  "examples": [
+   "bad flu body aches",
+   "fever chills cough",
+   "Everyone in camp has a fever and aches and one is getting worse.",
+   "I've been sick for days with a hacking cough and can't get warm."
+  ]
+ },
+ {
+  "name": "Elderly person fell",
+  "examples": [
+   "grandma fell can't get up",
+   "old man fell hip pain",
+   "My grandmother slipped in the bathroom and can't stand and her hip hurts.",
+   "He's elderly and fell and now his leg is turned outward."
+  ]
+ },
+ {
+  "name": "Dementia wandering",
+  "examples": [
+   "confused elder wandered off",
+   "grandpa with dementia missing",
+   "My dad has memory problems and walked out of the house and I can't find him.",
+   "The old woman in our group got confused and disappeared into the woods."
+  ]
+ },
+ {
+  "name": "Elderly medication running out",
+  "examples": [
+   "heart pills run out",
+   "out of blood pressure medicine",
+   "We ran out of my mother's heart pills and the roads are closed.",
+   "He has a prescription he needs every day and we can't get to a pharmacy."
+  ]
+ },
+ {
+  "name": "Home oxygen or dialysis without power",
+  "examples": [
+   "oxygen machine no power",
+   "dialysis patient blackout",
+   "My father's oxygen concentrator stopped when the power went out.",
+   "She needs her breathing machine and the electricity is gone."
+  ]
+ },
+ {
+  "name": "Insulin without refrigeration",
+  "examples": [
+   "insulin keeping cold",
+   "insulin spoiled in heat",
+   "The power is out and I don't know if my insulin is still good.",
+   "We're away from home and my insulin got hot in the car."
+  ]
+ },
+ {
+  "name": "Panic attack",
+  "examples": [
+   "racing heart can't breathe scared",
+   "anxiety attack",
+   "I feel like I'm dying, my heart is pounding and my hands are tingling.",
+   "My friend suddenly started hyperventilating and shaking and says she's terrified."
+  ]
+ },
+ {
+  "name": "Suicidal thoughts",
+  "examples": [
+   "friend wants to hurt himself",
+   "someone talking about suicide",
+   "My buddy told me he doesn't want to be alive anymore.",
+   "She's saying she can't take it and I'm worried about what she'll do."
+  ]
+ },
+ {
+  "name": "Distress after a disaster",
+  "examples": [
+   "can't stop crying after disaster",
+   "kids traumatized storm",
+   "My children are shaking and won't speak since the house was hit.",
+   "I can't sleep or think straight since the flood took everything."
+  ]
+ },
+ {
+  "name": "Severe headache",
+  "examples": [
+   "worst headache of my life",
+   "sudden thunderclap headache",
+   "I got a sudden, explosive headache unlike anything before.",
+   "My head is pounding with a stiff neck and light hurts my eyes."
+  ]
+ },
+ {
+  "name": "Meningitis signs",
+  "examples": [
+   "fever stiff neck rash",
+   "child stiff neck purple rash",
+   "My son has a fever, he can't bend his neck and has spots that don't fade.",
+   "She's feverish and confused with a rash all over."
+  ]
+ },
+ {
+  "name": "Poison ivy rash",
+  "examples": [
+   "itchy blisters after hiking",
+   "rash from plant",
+   "After clearing brush my arms are covered in itchy blisters.",
+   "My kid touched a three-leaf plant and now has a streaky rash."
+  ]
+ },
+ {
+  "name": "Stinging nettle or plant irritation",
+  "examples": [
+   "plant sting itch",
+   "burning leaves skin",
+   "I brushed some weeds and my legs are on fire with tiny bumps.",
+   "He rubbed against a plant and now his skin is burning and welts have come up."
+  ]
+ },
+ {
+  "name": "Poisonous plant eaten",
+  "examples": [
+   "ate wild berries sick",
+   "child ate unknown plant",
+   "My toddler chewed on leaves from a bush and now he's drooling.",
+   "We ate some wild plants and now we're vomiting."
+  ]
+ },
+ {
+  "name": "Poisonous mushrooms",
+  "examples": [
+   "ate wild mushrooms",
+   "vomiting after mushrooms",
+   "We cooked mushrooms we found and hours later everyone is sick.",
+   "My dog and I both ate foraged mushrooms and now I'm cramping."
+  ]
+ },
+ {
+  "name": "Botulism or spoiled canned food",
+  "examples": [
+   "bulging can opened",
+   "swollen can food",
+   "The canned food we opened was bulging and smelled off.",
+   "We ate from a dented can and now my vision is blurry and my words are slurred."
+  ]
+ },
+ {
+  "name": "Fish or shellfish poisoning",
+  "examples": [
+   "got sick after eating fish",
+   "tingling mouth after shellfish",
+   "After the crab dinner my lips are numb and tingling.",
+   "Everyone who ate the fish is nauseous and dizzy."
+  ]
+ },
+ {
+  "name": "Jellyfish sting",
+  "examples": [
+   "jellyfish stung my leg",
+   "stinging tentacle marks",
+   "I brushed a jellyfish and my leg has red whip marks and burns.",
+   "The kid was swimming and screamed after something wrapped around his arm."
+  ]
+ },
+ {
+  "name": "Stingray injury",
+  "examples": [
+   "stepped on stingray",
+   "barb stuck in foot at beach",
+   "I stepped on something in the surf and a spike went into my foot.",
+   "There's a deep wound on my ankle from a flat fish in the shallows."
+  ]
+ },
+ {
+  "name": "Porcupine quills",
+  "examples": [
+   "dog quilled by porcupine",
+   "quills in nose",
+   "A porcupine got my dog in the face.",
+   "There are quills stuck in my leg after I fell near one."
+  ]
+ },
+ {
+  "name": "Skunk spray",
+  "examples": [
+   "sprayed by skunk",
+   "dog smells skunk",
+   "A skunk sprayed us and our eyes are burning.",
+   "The dog got blasted by a skunk and is rubbing its face."
+  ]
+ },
+ {
+  "name": "Bed bugs or lice",
+  "examples": [
+   "itchy bites in sleeping bag",
+   "lice in hair",
+   "We are all itching and there are little bugs in the bedding.",
+   "My child's head is itchy and there are tiny white eggs in her hair."
+  ]
+ },
+ {
+  "name": "Scabies or skin infestation",
+  "examples": [
+   "intensely itchy rash at night",
+   "burrow marks between fingers",
+   "There's a rash between my fingers that itches all night.",
+   "Everyone in the shelter has a spreading itchy rash."
+  ]
+ },
+ {
+  "name": "Tornado",
+  "examples": [
+   "tornado coming",
+   "funnel cloud sighted",
+   "There's a funnel cloud coming toward our house, what do we do?",
+   "The sirens went off and the sky is green and roaring."
+  ]
+ },
+ {
+  "name": "Flood",
+  "examples": [
+   "house flooding",
+   "flash flood warning",
+   "The creek is rising fast and the water is in our yard.",
+   "Water is pouring down the road and we're in the basement."
+  ]
+ },
+ {
+  "name": "Earthquake",
+  "examples": [
+   "earthquake shaking",
+   "house collapsed after quake",
+   "The ground is shaking and things are falling off the shelves.",
+   "We were hit by a quake and there are cracks in the walls."
+  ]
+ },
+ {
+  "name": "Wildfire",
+  "examples": [
+   "forest fire approaching",
+   "wildfire evacuation",
+   "There's smoke on the ridge and the flames are coming toward our neighborhood.",
+   "We can see a wall of fire across the valley and don't know where to go."
+  ]
+ },
+ {
+  "name": "Wildfire smoke",
+  "examples": [
+   "thick smoke can't breathe",
+   "ash falling air bad",
+   "The sky is orange and ash is falling and my chest feels tight.",
+   "Smoke from the fire is so heavy that my eyes sting and I'm coughing."
+  ]
+ },
+ {
+  "name": "Hurricane",
+  "examples": [
+   "hurricane approaching",
+   "storm surge warning",
+   "A big hurricane is heading for us and the coast is being evacuated.",
+   "The wind is howling and the water is rising in the street."
+  ]
+ },
+ {
+  "name": "Tsunami",
+  "examples": [
+   "tsunami warning",
+   "sea water pulling back",
+   "The ocean just pulled way out and the siren is going.",
+   "We felt a big quake near the coast and heard a warning about a wave."
+  ]
+ },
+ {
+  "name": "Volcano eruption",
+  "examples": [
+   "volcano erupting",
+   "ashfall from volcano",
+   "The mountain is blowing and there's ash falling on the town.",
+   "There's a hot cloud rolling down the slope and a loud rumble."
+  ]
+ },
+ {
+  "name": "Landslide or mudslide",
+  "examples": [
+   "mudslide hit house",
+   "hillside sliding",
+   "The slope behind our house is moving and trees are tilting.",
+   "A wall of mud just came down and covered the road."
+  ]
+ },
+ {
+  "name": "Sinkhole",
+  "examples": [
+   "ground opened up",
+   "hole in yard growing",
+   "A big hole appeared in the ground next to the house.",
+   "The street collapsed in front of us and the car is tilting."
+  ]
+ },
+ {
+  "name": "Blizzard",
+  "examples": [
+   "whiteout can't see",
+   "snowed in with no heat",
+   "We're caught in a whiteout and the wind is brutal.",
+   "The blizzard has buried the door and the roads are gone."
+  ]
+ },
+ {
+  "name": "Winter driving stranded",
+  "examples": [
+   "car stuck in snow",
+   "stranded in car in storm",
+   "Our car slid off the road in a snowstorm and nobody knows where we are.",
+   "We're stuck in a drift on a quiet road with a baby in the back."
+  ]
+ },
+ {
+  "name": "Ice storm",
+  "examples": [
+   "power lines down from ice",
+   "trees snapped by ice",
+   "Ice has brought down branches and wires all over our street.",
+   "Everything is coated in ice and we can't leave the house."
+  ]
+ },
+ {
+  "name": "Hailstorm",
+  "examples": [
+   "hail smashing windows",
+   "big hail falling",
+   "Huge hail is hammering the roof and breaking the windshield.",
+   "We're in a field and hail stones are pelting us."
+  ]
+ },
+ {
+  "name": "Dust storm or sandstorm",
+  "examples": [
+   "sandstorm coming",
+   "dust wall approaching",
+   "A huge wall of dust is rolling toward our car.",
+   "We can't see a thing in the sandstorm and the wind is fierce."
+  ]
+ },
+ {
+  "name": "Damaging windstorm",
+  "examples": [
+   "derecho wind damage",
+   "trees falling in wind",
+   "Winds are ripping trees down around the house.",
+   "The roof is lifting in the gale and branches are flying."
+  ]
+ },
+ {
+  "name": "Dam failure",
+  "examples": [
+   "dam broke",
+   "dam about to burst",
+   "We heard the dam upstream is failing and water is coming.",
+   "A wall of water is coming down the valley from the broken dam."
+  ]
+ },
+ {
+  "name": "Washed out road or bridge",
+  "examples": [
+   "bridge washed out",
+   "road gone after flood",
+   "The only bridge out of our valley is gone.",
+   "The road washed away and we can't get out or in."
+  ]
+ },
+ {
+  "name": "Extreme cold home no heat",
+  "examples": [
+   "no heat in winter",
+   "house freezing power out",
+   "The furnace died and the house keeps getting colder.",
+   "We have no power or heat and the baby's room is icy."
+  ]
+ },
+ {
+  "name": "Drought and no water",
+  "examples": [
+   "well dried up",
+   "no running water",
+   "Our well has run dry and the tap only sputters.",
+   "The town's water has been shut off with no word on when it's back."
+  ]
+ },
+ {
+  "name": "Contaminated floodwater",
+  "examples": [
+   "swam in floodwater",
+   "touched sewage water",
+   "We waded through brown flood water and my cuts are exposed.",
+   "Sewage backed up into the basement and the kids played in it."
+  ]
+ },
+ {
+  "name": "Chemical spill",
+  "examples": [
+   "chemical leak nearby",
+   "tanker truck spill",
+   "A tanker overturned and there's a cloud and a harsh smell.",
+   "A factory leaked something and we can smell it in the house."
+  ]
+ },
+ {
+  "name": "Toxic gas smell",
+  "examples": [
+   "strong ammonia smell",
+   "chlorine gas release",
+   "There's a sharp stinging smell in the air and our eyes are watering.",
+   "A pool chemicals mix gave off a green cloud and I'm coughing."
+  ]
+ },
+ {
+  "name": "Gas leak",
+  "examples": [
+   "smell gas in house",
+   "rotten egg smell",
+   "The kitchen smells like rotten eggs and the stove is off.",
+   "I hear a hissing sound from the gas line outside."
+  ]
+ },
+ {
+  "name": "House fire",
+  "examples": [
+   "kitchen on fire",
+   "apartment burning",
+   "Flames are coming from the kitchen and the hallway is full of smoke.",
+   "The house is on fire and my kids are upstairs."
+  ]
+ },
+ {
+  "name": "Grease fire",
+  "examples": [
+   "oil pan caught fire",
+   "stove fire spreading",
+   "The pan of oil flared up and flames are climbing.",
+   "Something on the stove burst into flames and I panicked."
+  ]
+ },
+ {
+  "name": "Electrical fire",
+  "examples": [
+   "outlet sparking smoke",
+   "wire burning smell",
+   "An outlet is sparking and there's a burning plastic smell.",
+   "The power strip started smoking behind the couch."
+  ]
+ },
+ {
+  "name": "Generator fire or fuel spill",
+  "examples": [
+   "fuel spilled on generator",
+   "generator caught fire",
+   "Gas spilled when I refilled the generator and it flared.",
+   "The generator is smoking and sparks are flying."
+  ]
+ },
+ {
+  "name": "Vehicle fire",
+  "examples": [
+   "car engine on fire",
+   "smoke from hood",
+   "Smoke is pouring out from under the hood.",
+   "The truck caught fire on the shoulder and my dog is inside."
+  ]
+ },
+ {
+  "name": "Car breakdown",
+  "examples": [
+   "car won't start",
+   "engine died on road",
+   "The truck just quit in the middle of nowhere.",
+   "My car makes a clicking noise and nothing happens when I turn the key."
+  ]
+ },
+ {
+  "name": "Flat tire",
+  "examples": [
+   "tire blew out",
+   "no spare tire",
+   "I got a flat on a dirt road and the spare is bad.",
+   "The tire shredded and the rim is on the ground."
+  ]
+ },
+ {
+  "name": "Overheated engine",
+  "examples": [
+   "engine temperature red",
+   "steam from radiator",
+   "Steam is coming from under the hood and the gauge is in the red.",
+   "My car overheated in the desert and I have little water."
+  ]
+ },
+ {
+  "name": "Vehicle stuck in mud or sand",
+  "examples": [
+   "truck stuck in mud",
+   "wheels spinning in sand",
+   "My truck sank to the axles in soft sand.",
+   "We drove off the track and the tires just spin in the mud."
+  ]
+ },
+ {
+  "name": "Vehicle in water",
+  "examples": [
+   "car drove into flood water",
+   "car sinking in lake",
+   "Our car has been swept into the water and it's floating.",
+   "The vehicle went off the ramp and water is coming in."
+  ]
+ },
+ {
+  "name": "Dead battery",
+  "examples": [
+   "battery dead",
+   "car lights dim won't crank",
+   "My battery is flat and I have no jumper cables.",
+   "The lights in the car are weak and the engine won't turn."
+  ]
+ },
+ {
+  "name": "Out of fuel",
+  "examples": [
+   "ran out of gas",
+   "empty tank remote road",
+   "The needle hit empty and the nearest station is too far.",
+   "We're out of gasoline on a back road and there's no signal."
+  ]
+ },
+ {
+  "name": "Power outage",
+  "examples": [
+   "power out for days",
+   "no electricity",
+   "Our whole area lost electricity and nobody has said when it's back.",
+   "The lights have been off since the storm and the freezer is thawing."
+  ]
+ },
+ {
+  "name": "Spoiled food from outage",
+  "examples": [
+   "fridge food warm",
+   "freezer thawed",
+   "The power's been out and the fridge is warm, is the meat okay?",
+   "Everything in my freezer has melted and I don't know what to keep."
+  ]
+ },
+ {
+  "name": "Generator problems",
+  "examples": [
+   "generator won't start",
+   "generator surging",
+   "I can't get my generator to start and the house is dark.",
+   "The generator keeps stalling and the lights flicker."
+  ]
+ },
+ {
+  "name": "Phone with no signal",
+  "examples": [
+   "no cell service",
+   "can't call for help",
+   "I have no bars and need to call someone.",
+   "My phone says no service anywhere and someone's hurt."
+  ]
+ },
+ {
+  "name": "Dead phone battery",
+  "examples": [
+   "phone battery dying",
+   "no way to charge phone",
+   "My phone is almost dead and I can't charge it.",
+   "The power's out and all our devices are going flat."
+  ]
+ },
+ {
+  "name": "Signaling for rescue",
+  "examples": [
+   "signal for rescue",
+   "how to attract helicopter",
+   "We need to get a helicopter's attention and don't know how.",
+   "A search plane might be nearby and I want them to see us."
+  ]
+ },
+ {
+  "name": "Boat capsized",
+  "examples": [
+   "canoe tipped over",
+   "kayak flipped in rapids",
+   "Our canoe flipped and gear is floating away.",
+   "The boat went over in the lake and we're clinging to it."
+  ]
+ },
+ {
+  "name": "Boat sinking",
+  "examples": [
+   "boat taking on water",
+   "boat hit rock",
+   "Water is coming in through the hull and we're sinking.",
+   "We hit something and the boat is filling up."
+  ]
+ },
+ {
+  "name": "Whitewater accident",
+  "examples": [
+   "raft flipped in rapids",
+   "swept down river",
+   "Our raft flipped and people are being carried down the rapids.",
+   "My friend got his foot trapped underwater in the river."
+  ]
+ },
+ {
+  "name": "Scuba diving accident",
+  "examples": [
+   "diver surfaced too fast",
+   "joint pain after diving",
+   "He came up quickly and now his joints ache and he's dizzy.",
+   "My diving buddy has a rash and numb arms after surfacing."
+  ]
+ },
+ {
+  "name": "Seasickness",
+  "examples": [
+   "seasick can't stop vomiting",
+   "boat nausea",
+   "I'm so sick on the boat that I can't stand.",
+   "The waves are making everyone throw up."
+  ]
+ },
+ {
+  "name": "Back pain",
+  "examples": [
+   "back went out",
+   "can't stand up straight",
+   "I bent over to lift a pack and my back locked up.",
+   "He's lying on the ground and says his lower back is on fire."
+  ]
+ },
+ {
+  "name": "Neck injury",
+  "examples": [
+   "neck pain after tackle",
+   "whiplash",
+   "My neck hurts badly after the car hit us from behind.",
+   "He took a hit on the neck and now can't turn it."
+  ]
+ },
+ {
+  "name": "Hernia",
+  "examples": [
+   "bulge in groin",
+   "lump after lifting",
+   "I lifted a heavy pack and now there's a painful bulge near my groin.",
+   "He has a lump that comes out when he coughs and hurts a lot."
+  ]
+ },
+ {
+  "name": "Hemorrhoids",
+  "examples": [
+   "painful swelling down below",
+   "itchy bleeding bottom",
+   "It hurts to sit and there's blood on the paper.",
+   "After days of hiking I have a painful lump in my rear."
+  ]
+ },
+ {
+  "name": "Chafing",
+  "examples": [
+   "thighs raw from rubbing",
+   "rash between legs",
+   "My inner thighs are raw and stinging after the long walk.",
+   "The pack straps rubbed my skin until it's weeping."
+  ]
+ },
+ {
+  "name": "Fungal skin infection",
+  "examples": [
+   "athlete's foot",
+   "itchy ring on skin",
+   "My feet are cracked, peeling and itchy.",
+   "There's a round itchy patch spreading on my side."
+  ]
+ },
+ {
+  "name": "Hives",
+  "examples": [
+   "hives all over",
+   "itchy welts",
+   "I'm covered with itchy red welts and don't know why.",
+   "My arms came up in hives after the new soap."
+  ]
+ },
+ {
+  "name": "Ear pain",
+  "examples": [
+   "ear hurts a lot",
+   "ear infection",
+   "My child is pulling at his ear and crying with a fever.",
+   "Water got in my ear and now it's blocked and aching."
+  ]
+ },
+ {
+  "name": "Severe sore throat",
+  "examples": [
+   "can't swallow throat swollen",
+   "throat pain with fever",
+   "My throat is so swollen I can barely swallow my spit.",
+   "He has white patches in his throat and a high fever."
+  ]
+ },
+ {
+  "name": "Sinus infection",
+  "examples": [
+   "face pain congestion",
+   "sinus pressure",
+   "My face is throbbing around the eyes and my nose is blocked.",
+   "I've had green mucus and head pressure for days."
+  ]
+ },
+ {
+  "name": "Heavy menstrual bleeding",
+  "examples": [
+   "period bleeding won't stop",
+   "very heavy period",
+   "I've been soaking through pads for hours.",
+   "My daughter's period is very heavy and she feels faint."
+  ]
+ },
+ {
+  "name": "Breast infection",
+  "examples": [
+   "breast hard and painful",
+   "mastitis",
+   "My breast is red, hot and sore with a fever.",
+   "The new mother has a hard lump in her breast and chills."
+  ]
+ },
+ {
+  "name": "Infant formula shortage",
+  "examples": [
+   "no formula for baby",
+   "baby needs milk",
+   "We have no baby formula and the stores are closed.",
+   "My infant is hungry and I can't find anything to feed her."
+  ]
+ },
+ {
+  "name": "Diaper rash or baby skin problems",
+  "examples": [
+   "baby rash",
+   "diaper rash raw",
+   "My baby's bottom is red and raw with blisters.",
+   "The infant has crusty patches on her face and scalp."
+  ]
+ },
+ {
+  "name": "Inconsolable crying baby",
+  "examples": [
+   "baby won't stop crying",
+   "inconsolable infant",
+   "The baby has been screaming for hours and nothing helps.",
+   "My newborn cries nonstop and pulls his legs up."
+  ]
+ },
+ {
+  "name": "Pet emergency",
+  "examples": [
+   "dog hurt",
+   "dog ate poison",
+   "My dog ate something from the trash and is vomiting.",
+   "The dog has a deep cut on its paw and is limping."
+  ]
+ },
+ {
+  "name": "Livestock injury",
+  "examples": [
+   "cow kicked me",
+   "horse fell on rider",
+   "The horse reared and fell back on my friend.",
+   "A bull knocked down my uncle in the pen."
+  ]
+ },
+ {
+  "name": "Horse fall",
+  "examples": [
+   "thrown from horse",
+   "rider not moving after fall",
+   "She was bucked off and she's lying still.",
+   "He fell from the horse and says his back hurts."
+  ]
+ },
+ {
+  "name": "Bicycle crash",
+  "examples": [
+   "bike accident road rash",
+   "biker went over handlebars",
+   "I went over my handlebars and my arm and face are scraped and bleeding.",
+   "My brother crashed his bike and his collarbone looks wrong."
+  ]
+ },
+ {
+  "name": "ATV or snowmobile crash",
+  "examples": [
+   "ATV rolled over",
+   "snowmobile accident",
+   "The quad flipped and he's trapped underneath.",
+   "Our sled hit a tree and the driver won't talk."
+  ]
+ },
+ {
+  "name": "Gunshot wound",
+  "examples": [
+   "shot by accident",
+   "bullet wound bleeding",
+   "My friend was shot hunting and blood is soaking his jacket.",
+   "The gun went off and hit my brother's leg."
+  ]
+ },
+ {
+  "name": "Arrow or hunting injury",
+  "examples": [
+   "arrow wound",
+   "broadhead cut",
+   "A broadhead cut him badly while he was climbing down.",
+   "My cousin's arrow went through his hand at the range."
+  ]
+ },
+ {
+  "name": "Knife wound",
+  "examples": [
+   "stabbed with knife",
+   "knife cut deep hand",
+   "He slipped while cleaning fish and the blade went deep into his palm.",
+   "She was stabbed and there's blood everywhere."
+  ]
+ },
+ {
+  "name": "Explosion injuries",
+  "examples": [
+   "blast injured people",
+   "propane tank exploded",
+   "The propane tank blew up and people are burned and deaf.",
+   "Something exploded at the camp and people are hurt."
+  ]
+ },
+ {
+  "name": "Firework injury",
+  "examples": [
+   "firework blew up in hand",
+   "hand burned by firework",
+   "A firework went off in his hand and fingers are bloody.",
+   "The kid's hand got hit by a rocket and it's black and torn."
+  ]
+ },
+ {
+  "name": "Cave-in or trench collapse",
+  "examples": [
+   "trench collapsed on worker",
+   "buried in dirt",
+   "The trench wall caved in and he's covered up to the neck.",
+   "Soil slid on top of a man digging a ditch."
+  ]
+ },
+ {
+  "name": "Trapped in building after collapse",
+  "examples": [
+   "trapped under rubble",
+   "building collapsed",
+   "The building came down and we are under the debris.",
+   "My neighbor is pinned under a collapsed wall."
+  ]
+ },
+ {
+  "name": "Trapped in a cave",
+  "examples": [
+   "stuck in cave",
+   "cave flooded",
+   "The cave passage flooded and we can't get out.",
+   "My friend is wedged in a narrow gap underground."
+  ]
+ },
+ {
+  "name": "Stuck in elevator or locked room",
+  "examples": [
+   "elevator stuck",
+   "locked in with no air",
+   "We're trapped in a stalled elevator and it's getting stuffy.",
+   "The door is jammed and we can't get out of the room."
+  ]
+ },
+ {
+  "name": "Hostile people or violence",
+  "examples": [
+   "armed person threatening",
+   "attacked by stranger",
+   "A man with a weapon is outside the camp.",
+   "Someone is breaking in and my children are with me."
+  ]
+ },
+ {
+  "name": "Sexual assault",
+  "examples": [
+   "friend was assaulted",
+   "raped on the trail",
+   "My friend says someone attacked her and she's shaking.",
+   "A stranger assaulted me and I don't know what to do."
+  ]
+ },
+ {
+  "name": "Domestic violence",
+  "examples": [
+   "husband hitting me",
+   "fear for safety at home",
+   "My partner is hurting me and I can't leave.",
+   "He's threatening us during the blackout and I'm scared."
+  ]
+ },
+ {
+  "name": "Low blood sugar without diabetes",
+  "examples": [
+   "shaky weak hungry",
+   "dizzy after no food",
+   "I haven't eaten all day and I'm trembling and light-headed.",
+   "She suddenly feels faint, cold and shaky and hasn't eaten."
+  ]
+ },
+ {
+  "name": "Malaria or tropical fever",
+  "examples": [
+   "fever and chills after jungle",
+   "mosquito fever",
+   "I got back from the tropics and now I have shaking chills.",
+   "After the mosquito bites he has fevers that come and go."
+  ]
+ },
+ {
+  "name": "Leptospirosis or rat-borne illness",
+  "examples": [
+   "fever after wading in water",
+   "rat urine exposure",
+   "After flood cleanup I have a fever, muscle pain and red eyes.",
+   "He was bitten by a rat and now his hand is swollen."
+  ]
+ },
+ {
+  "name": "Tetanus",
+  "examples": [
+   "jaw stiff after cut",
+   "muscle spasms after wound",
+   "He cut himself on rusty metal and his jaw is getting tight.",
+   "Her neck and back are spasming after a dirty wound."
+  ]
+ },
+ {
+  "name": "Hantavirus",
+  "examples": [
+   "sick after cleaning cabin",
+   "rodent droppings fever",
+   "We swept out a mouse-filled cabin and now I'm feverish and short of breath.",
+   "He has aches and cough after sleeping in a shed with droppings."
+  ]
+ },
+ {
+  "name": "Chemical weapon or nerve agent",
+  "examples": [
+   "pinpoint pupils drooling",
+   "exposure to nerve gas",
+   "People are twitching, drooling and vomiting after something was released.",
+   "There's a strange vapor and people are collapsing."
+  ]
+ },
+ {
+  "name": "Biological outbreak or pandemic",
+  "examples": [
+   "many people sick with fever",
+   "new epidemic",
+   "A strange illness is spreading fast through town.",
+   "Half the camp has a cough and rash and we're isolating."
+  ]
+ },
+ {
+  "name": "Isolating a sick person at home",
+  "examples": [
+   "how to isolate sick person",
+   "sick family member at home",
+   "One of us has a contagious illness and we can't go to a clinic.",
+   "We have to keep a sick child apart from the rest of the family."
+  ]
+ },
+ {
+  "name": "Death of a companion",
+  "examples": [
+   "someone died",
+   "found dead person",
+   "Our companion stopped moving and we can't wake him and he's cold.",
+   "What do I do with the body of my father who died at home?"
+  ]
+ },
+ {
+  "name": "Hyperventilation",
+  "examples": [
+   "breathing too fast",
+   "can't catch breath after fear",
+   "My friend is breathing very fast and her fingers are cramping.",
+   "He got frightened and now he's puffing and tingling."
+  ]
+ },
+ {
+  "name": "Jaw locked open",
+  "examples": [
+   "jaw locked open",
+   "can't close mouth",
+   "I yawned and my jaw won't close.",
+   "He can't open his mouth and it hurts."
+  ]
+ },
+ {
+  "name": "Burst water pipe",
+  "examples": [
+   "pipe burst flooding",
+   "water spraying from wall",
+   "The water pipe split and water is spraying in the wall.",
+   "A pipe cracked in the cold and the floor is flooding."
+  ]
+ },
+ {
+  "name": "Plane crash",
+  "examples": [
+   "small plane went down",
+   "crashed aircraft survivors",
+   "Our small plane went down in the mountains and a few of us are alive.",
+   "I saw a plane crash into the trees and I'm walking toward it."
+  ]
+ },
+ {
+  "name": "Helicopter crash",
+  "examples": [
+   "helicopter went down",
+   "helicopter wreck",
+   "A helicopter just crashed on the hillside near us.",
+   "Our chopper made a hard landing and the pilot is hurt."
+  ]
+ },
+ {
+  "name": "Train derailment",
+  "examples": [
+   "train derailed",
+   "rail cars tipped over",
+   "A freight train came off the tracks near town and cars are leaking.",
+   "The train jumped the rails and there's smoke at the crossing."
+  ]
+ },
+ {
+  "name": "Downed power line",
+  "examples": [
+   "power line down",
+   "live wire on ground",
+   "A wire is lying across the road and sparking.",
+   "A tree took down a line in our yard and the grass is smoking."
+  ]
+ },
+ {
+  "name": "Sciatica or pinched nerve",
+  "examples": [
+   "pain down leg",
+   "shooting pain from back",
+   "I have a sharp pain from my back down to my foot and my leg is weak.",
+   "My arm is numb and tingling after I slept wrong."
+  ]
+ },
+ {
+  "name": "Migraine",
+  "examples": [
+   "pounding headache with nausea",
+   "light sensitivity and aura",
+   "I get zigzag lights and then a pounding head and I can't stand the sun.",
+   "My sister has a one-sided headache and is vomiting in the dark tent."
+  ]
+ },
+ {
+  "name": "Vertigo or dizziness",
+  "examples": [
+   "room spinning",
+   "can't stand dizzy",
+   "The whole world is spinning and I can't walk straight.",
+   "She woke up and everything is tilting and she's throwing up."
+  ]
+ },
+ {
+  "name": "Ruptured eardrum",
+  "examples": [
+   "popped ear loud bang",
+   "ear drainage after blast",
+   "After the explosion my ear is ringing and fluid is draining.",
+   "He heard a pop in his ear when he dove and it hurts and leaks."
+  ]
+ },
+ {
+  "name": "Wound that needs stitches",
+  "examples": [
+   "gaping cut",
+   "cut edges won't close",
+   "The gash is wide open and I can see the inside.",
+   "She fell on a rock and her chin is split open."
+  ]
+ },
+ {
+  "name": "Splinter or thorn",
+  "examples": [
+   "splinter under skin",
+   "thorn stuck in hand",
+   "There's a big wood sliver buried in my palm.",
+   "My kid has a cactus spine stuck in his foot."
+  ]
+ },
+ {
+  "name": "Cactus or sea urchin spines",
+  "examples": [
+   "cactus spines in skin",
+   "urchin spines in foot",
+   "I fell into a cactus and I'm covered in tiny spines.",
+   "I stepped on a sea urchin and the spines broke off in my foot."
+  ]
+ },
+ {
+  "name": "Epilepsy medication missed",
+  "examples": [
+   "ran out of seizure medicine",
+   "epileptic without pills",
+   "My son has epilepsy and we have no medicine left.",
+   "She missed her seizure pills and has been twitching and strange."
+  ]
+ },
+ {
+  "name": "Heart condition flare",
+  "examples": [
+   "irregular heartbeat",
+   "heart racing very fast",
+   "My heart is fluttering and skipping and I feel faint.",
+   "He has a pacemaker and says it feels off and he's dizzy."
+  ]
+ },
+ {
+  "name": "Preeclampsia",
+  "examples": [
+   "pregnant swelling headache",
+   "pregnant vision spots",
+   "My pregnant sister has puffy hands and face and a bad headache.",
+   "She is pregnant and sees flashing lights and has pain under her ribs."
+  ]
+ },
+ {
+  "name": "Wheelchair or mobility aid failure",
+  "examples": [
+   "wheelchair broke",
+   "can't evacuate disabled person",
+   "My wheelchair broke and I need to get out of the building.",
+   "We need to evacuate my mother who can't walk and the elevators are out."
+  ]
+ },
+ {
+  "name": "Broken glasses or lost medication",
+  "examples": [
+   "glasses broke can't see",
+   "lost my prescription pills",
+   "I broke my glasses and can barely see the trail.",
+   "My pills fell in the river and I need them daily."
+  ]
+ },
+ {
+  "name": "Bleeding gums or mouth injury",
+  "examples": [
+   "mouth cut bleeding",
+   "tongue bitten bleeding",
+   "He bit through his tongue in the fall and it won't stop.",
+   "My child fell and his lip is split and bleeding."
+  ]
+ },
+ {
+  "name": "Bleach or chemical mixing fumes",
+  "examples": [
+   "mixed cleaners coughing",
+   "fumes from mixing chemicals",
+   "I mixed two cleaners and now my eyes burn and I can't stop coughing.",
+   "The bathroom filled with a sharp smell after mixing products."
+  ]
+ },
+ {
+  "name": "Gallbladder attack",
+  "examples": [
+   "pain under right ribs after meals",
+   "upper right belly pain",
+   "My wife has sharp pain under her right ribs after fatty food.",
+   "He has pain going to his shoulder blade and is vomiting."
+  ]
+ },
+ {
+  "name": "Allergic reaction to medicine",
+  "examples": [
+   "rash after antibiotic",
+   "swelling after new pills",
+   "She started a new pill and now her face is swelling and she has hives.",
+   "He broke out in a rash all over after taking the medicine."
+  ]
+ },
+ {
+  "name": "Whooping cough or severe coughing fit",
+  "examples": [
+   "coughing fits can't catch breath",
+   "child coughing till vomiting",
+   "The baby coughs and coughs then makes a whooping sound.",
+   "My kid coughs so hard he throws up and turns red."
+  ]
+ },
+ {
+  "name": "Shingles",
+  "examples": [
+   "painful blisters in a band",
+   "stripe of blisters on side",
+   "I have a burning band of tiny blisters on one side of my chest.",
+   "My grandfather has a painful stripe rash and fever."
+  ]
+ },
+ {
+  "name": "Chickenpox or measles",
+  "examples": [
+   "child covered in spots",
+   "itchy blisters all over",
+   "My kid is covered in itchy fluid-filled spots and has a fever.",
+   "The rash started on his face and spread and his eyes are red."
+  ]
+ },
+ {
+  "name": "Rib injury",
+  "examples": [
+   "broken ribs hurt to breathe",
+   "chest hit hard sharp pain",
+   "I fell on a log and it hurts to take a deep breath.",
+   "He got kicked in the side and every cough is agony."
+  ]
+ },
+ {
+  "name": "Collapsed lung",
+  "examples": [
+   "sudden sharp chest pain short of breath",
+   "chest wound sucking air",
+   "My friend got stabbed in the chest and air is hissing through the hole.",
+   "He has a sudden sharp chest pain and can't breathe deeply after a fall."
+  ]
+ },
+ {
+  "name": "Internal bleeding",
+  "examples": [
+   "belly bruised swollen after crash",
+   "pale and dizzy after impact",
+   "His belly is hard and bruised after the wreck and he's growing pale.",
+   "She got hit by the handlebars and now she's dizzy and clammy."
+  ]
+ },
+ {
+  "name": "Blood clot in leg",
+  "examples": [
+   "swollen painful calf",
+   "leg swollen after long trip",
+   "My calf is swollen, warm and sore after the long drive.",
+   "One leg is much bigger than the other and it throbs."
+  ]
+ },
+ {
+  "name": "Shortness of breath at rest",
+  "examples": [
+   "can't catch breath sitting still",
+   "breathless and swollen ankles",
+   "My father gets winded just sitting and his ankles are huge.",
+   "I wake up gasping at night and can't lie flat."
+  ]
+ }
+]
