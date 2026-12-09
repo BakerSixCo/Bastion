@@ -1,0 +1,425 @@
+"""guide-challenge-2 writer: local Qwen2.5-14B-Instruct writes the raw set from writer-brief.md (parts A, B, C).
+
+Decision 22 (no people; another family means a local model): the writer is a family that wrote no tags (Claude), no
+dev set (Gemini) and is not the ranker (EmbeddingGemma). It runs behind tools/gpu/with_llama_server.py (llama.cpp
+Vulkan on the PC's GPU, 127.0.0.1 only; this script makes no other network use):
+
+    python -I tools/gpu/with_llama_server.py --model tools/kit/pc-eval/models/Qwen2.5-14B-Instruct-Q4_K_M.gguf \
+        --alias qwen2.5-14b --ctx 12288 -- tools/.venv-docling/Scripts/python.exe -I \
+        tools/knowledge/source-pilot/guide-challenge/qwen_writer.py
+
+One request per domain (part A) or per page (parts B, C), with a JSON schema, a fixed seed per request and
+temperature 0.8. Each returned object is checked by code the way guide_challenge.py build checks it (wordings present
+and holding their terms, keyword length, spoken numbers as words, no repeated wording, a topic no register page holds
+and no earlier set, question set or hidden "not covered" entry names, a detail no page beside the subject mentions);
+objects that fail are dropped and counted, never edited, and the request is repeated with the used topics or questions
+listed until the target is met or the rounds run out. Each kept topic is marked decoyTopic by code
+(guide_challenge.near_decoy). The build re-checks everything, and the blind auditor runs after this.
+
+The seal: this script prints and logs counts only. Questions, prompts and responses are written only under .sealed/
+(raw-2/: topics.json, lay.json, detail.json; raw-2/writer/: state, requests). It resumes from its state file.
+"""
+import argparse
+import collections
+import hashlib
+import json
+import re
+import sys
+import time
+import traceback
+from pathlib import Path
+from urllib.request import ProxyHandler, Request, build_opener
+
+HERE = Path(__file__).resolve().parent
+PILOT = HERE.parent
+ROOT = PILOT.parents[2]
+sys.path.insert(0, str(PILOT))
+import guide_challenge as gc  # noqa: E402
+import questions  # noqa: E402
+
+SET_NAME = "guide-challenge-2"
+BRIEF = HERE / "writer-brief.md"
+DEV = ROOT / "tools" / "knowledge" / "guide-tags" / "dev-gemini.jsonl"
+LOG = ROOT / "tools" / "gpu" / "out" / "guide-challenge-2-writer.log"
+TEMPERATURE, TOP_P = 0.8, 0.95
+# target kept per group, objects asked per request, rounds per group, response token cap
+PLAN = {"A": {"target": 6, "ask": 8, "rounds": 5, "max_tokens": 3000},
+        "B": {"target": 3, "ask": 3, "rounds": 4, "max_tokens": 1200},
+        "C": {"target": 2, "ask": 4, "rounds": 5, "max_tokens": 2000}}
+KEYWORD_WORDS = {"A": 3, "B": 3, "C": 5}
+FILES = {"A": "topics.json", "B": "lay.json", "C": "detail.json"}
+ATTEMPTS = 3                       # per round, for a failed request or unparseable reply
+DRY_ROUNDS = 2                     # stop a group after this many rounds in a row keep nothing (about 2 min a round)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Brief and prompts
+
+def brief_prompt(part):
+    """The system prompt: writer-brief.md's opening (without the file-handling sentences, which are for agents), its
+    three-wordings paragraph and the part's section, then how to reply."""
+    text = BRIEF.read_text(encoding="utf-8")
+    head, *sections = re.split(r"\n(?=## )", text)
+    paras = [p.strip() for p in head.split("\n\n") if p.strip() and not p.startswith("# ")]
+    opening = " ".join(paras[0].split())
+    opening = " ".join(s for s in re.split(r"(?<=\.)\s+", opening) if "file" not in s.lower())
+    wordings = next(p for p in paras if p.startswith("Every object"))
+    section = next(s for s in sections if s.startswith(f"## Part {part}")).strip()
+    return (f"{opening}\n\n{wordings}\n\n{section}\n\nThe user message is your task. Reply with one JSON object "
+            "only, in the form it asks for.")
+
+
+def schema(part, key, n):
+    string = {"type": "string", "minLength": 1}
+    terms = {"type": "array", "items": string, "minItems": 1, "maxItems": 12}
+    if part == "A":
+        fields = {"domain": {"type": "string", "enum": [key]}, "topic": string, "terms": terms}
+    elif part == "B":
+        fields = {"page": {"type": "string", "enum": [key]}}
+    else:
+        fields = {"page": {"type": "string", "enum": [key]}, "kind": {"type": "string", "enum": list(gc.DETAIL_KINDS)},
+                  "subjectTerms": terms, "detailTerms": terms}
+    fields.update({"keyword": string, "question": string, "spoken": string})
+    item = {"type": "object", "properties": fields, "required": list(fields), "additionalProperties": False}
+    name = {"A": "topics", "B": "situations", "C": "details"}[part]
+    return name, {"type": "object", "properties": {name: {"type": "array", "items": item, "minItems": n, "maxItems": n}},
+                  "required": [name], "additionalProperties": False}
+
+
+def user_prompt(part, group, n, static_names, used):
+    name, _ = schema(part, "", n)
+    fields = ", ".join(schema(part, "", n)[1]["properties"][name]["items"]["properties"])
+    if part == "A":
+        out = ("Topics that already exist elsewhere. Do not write these, or anything close to them:\n"
+               + "; ".join(static_names) + "\n\n")
+        if used:
+            out += "Topics already written for this test. Do not repeat them, or anything close to them:\n" + \
+                   "; ".join(used) + "\n\n"
+        out += (f"Domain from domains.json: {json.dumps(group, ensure_ascii=False)}\n"
+                f"Write {n} topics for this domain, spread over its subjects.")
+    else:
+        page = {k: group[k] for k in ("id", "title", "topics")}
+        out = f"Page from pages.json: {json.dumps(page, ensure_ascii=False)}\n"
+        if part == "B":
+            out += f"Write {n} situations for this page."
+            if used:
+                out += ("\nSituations already written for this page (write different ones: a different person, "
+                        "symptom or moment):\n" + "\n".join(f"- {u}" for u in used))
+        else:
+            out += f"Write {n} questions for this page, each with one added detail."
+            if used:
+                out += ("\nQuestions already written or tried for this page (write different ones, with other "
+                        "details, of other kinds where possible):\n" + "\n".join(f"- {u}" for u in used))
+    return out + f'\n\nReply as {{"{name}": [...]}} with exactly {n} objects, each with the fields {fields}.'
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The endpoint
+
+def seed_of(*parts):
+    return int.from_bytes(hashlib.sha256("|".join(map(str, (gc.SEED, "writer") + parts)).encode()).digest()[:4],
+                          "big") % 2 ** 31
+
+
+def ask(endpoint, model, system, user, part, key, n, seed, max_tokens):
+    """(rows, record): the parsed objects (or None on failure) and what to keep in the sealed request log."""
+    name, sch = schema(part, key, n)
+    body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            "temperature": TEMPERATURE, "top_p": TOP_P, "seed": seed, "max_tokens": max_tokens,
+            "response_format": {"type": "json_schema", "json_schema": {"name": name, "schema": sch, "strict": True}}}
+    record = {"part": part, "key": key, "n": n, "seed": seed, "user": user}
+    t = time.time()
+    try:
+        req = Request(endpoint, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        with build_opener(ProxyHandler({})).open(req, timeout=1800) as r:
+            reply = json.loads(r.read().decode("utf-8"))
+    except Exception as e:  # noqa: BLE001  counted, the round retries
+        record.update(error=type(e).__name__, seconds=round(time.time() - t, 1))
+        return None, record
+    choice = reply.get("choices", [{}])[0]
+    content = (choice.get("message") or {}).get("content") or ""
+    record.update(content=content, finish=choice.get("finish_reason"), usage=reply.get("usage"),
+                  seconds=round(time.time() - t, 1))
+    try:
+        rows = json.loads(content)[name]
+        if not isinstance(rows, list) or not all(isinstance(r, dict) for r in rows):
+            raise ValueError
+    except (ValueError, KeyError, TypeError):
+        record["error"] = "unparseable"
+        return None, record
+    return rows, record
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Checks (guide_challenge.build's, run here so the auditor gets usable questions; build runs them again)
+
+class Checks:
+    def __init__(self):
+        cfg = gc.SETS[SET_NAME]
+        self.excluded_terms, self.excluded_text = gc.exclusions([PILOT / x for x in cfg["excludeRaw"]], True)
+        # Also never repeat a tuning wording word for word: the dev set's and the hidden entries' examples.
+        self.hidden = gc.decoys()
+        self.excluded_text |= {questions.fold(x) for _, examples in self.hidden for x in examples}
+        if DEV.exists():
+            self.excluded_text |= {questions.fold(json.loads(line).get("q", ""))
+                                   for line in DEV.read_text(encoding="utf-8").splitlines() if line.strip()}
+        entries = json.loads(questions.REGISTER.read_text(encoding="utf-8"))["entries"]
+        self.all_pages = questions.pilot_pages(entries, questions.FILES)
+        self.gids = {p["id"] for p in gc.guide_pages()}
+        self.seen_text, self.seen_terms = set(), set()
+
+    def common(self, part, row):
+        w = gc.wordings(row)
+        if any(not v for v in w.values()):
+            return "a wording is empty"
+        if not 1 <= len(w["keyword"].split()) <= KEYWORD_WORDS[part]:
+            return "keyword too long"
+        if re.search(r"\d", w["spoken"]):
+            return "spoken has digits"
+        if {questions.fold(v) for v in w.values()} & (self.seen_text | self.excluded_text):
+            return "same wording as another unit or an earlier set"
+        return None
+
+    def topic(self, row):
+        terms = [questions.fold(x) for x in row.get("terms") or [] if str(x).strip()]
+        reason = self.common("A", row)
+        if not reason and not str(row.get("topic") or "").strip():
+            reason = "no topic name"
+        if not reason and not terms:
+            reason = "no key terms"
+        if not reason and gc.overlaps(terms, self.excluded_terms):
+            reason = "overlaps a topic of the existing question sets, the pilot or guide-challenge-1"
+        named, near = gc.near_decoy(terms, self.hidden)
+        if not reason and named:
+            reason = "overlaps a hidden not-covered entry's name"
+        if not reason and gc.overlaps(terms, self.seen_terms):
+            reason = "overlaps an earlier topic"
+        if not reason and not all(gc.contains_any(terms, v) for v in gc.wordings(row).values()):
+            reason = "a wording has none of its key terms"
+        if not reason and not questions.check_topic(self.all_pages, {"terms": terms})["passed"]:
+            reason = "a register page holds a key term"
+        return reason, {"decoyTopic": bool(near)}, terms
+
+    def lay(self, row):
+        return self.common("B", row), {}, []
+
+    def detail(self, row):
+        subject = [questions.fold(x) for x in row.get("subjectTerms") or [] if str(x).strip()]
+        other = [questions.fold(x) for x in row.get("detailTerms") or [] if str(x).strip()]
+        reason = self.common("C", row)
+        if not reason and (not subject or not other):
+            reason = "no subject or detail terms"
+        if not reason and row.get("kind") not in gc.DETAIL_KINDS:
+            reason = "unknown detail kind"
+        if not reason and not all(gc.contains_any(subject, v) and gc.contains_any(other, v)
+                                  for v in gc.wordings(row).values()):
+            reason = "a wording lacks a subject or detail term"
+        if not reason:
+            held, _, hits, passed = questions.near_miss(self.all_pages, subject, other)
+            if not passed:
+                reason = "a page mentioning the subject mentions the detail" if hits else "no page names the subject"
+            elif not set(held) & self.gids:
+                reason = "the subject's page is not a Guides page"
+        return reason, {}, []
+
+    def check(self, part, row):
+        return {"A": self.topic, "B": self.lay, "C": self.detail}[part](row)
+
+    def keep(self, row, terms):
+        self.seen_text |= {questions.fold(v) for v in gc.wordings(row).values()}
+        self.seen_terms |= set(terms)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The run
+
+class Run:
+    def __init__(self, args):
+        self.args = args
+        self.out = Path(args.out)
+        self.state_path = self.out / "writer" / "state.json"
+        self.requests_path = self.out / "writer" / "requests.jsonl"
+        self.log_path = Path(args.log)
+        self.state = {"done": [], "rows": {"A": [], "B": [], "C": []},
+                      "stats": {p: {"requests": 0, "failedRequests": 0, "unparseable": 0, "returned": 0, "kept": 0,
+                                    "rejected": {}, "short": [], "seconds": 0.0} for p in "ABC"}}
+        if self.state_path.exists():
+            self.state = json.loads(self.state_path.read_text(encoding="utf-8"))
+        self.checks = Checks()
+        for part in "ABC":              # the kept rows so far count as seen, as in the build's order
+            for row in self.state["rows"][part]:
+                terms = [questions.fold(x) for x in row.get("terms") or []] if part == "A" else []
+                self.checks.keep(row, terms)
+
+    def log(self, line):
+        self.log_path.parent.mkdir(parents=True, exist_ok=True)
+        with self.log_path.open("a", encoding="utf-8") as f:
+            f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + line + "\n")
+        print(line, flush=True)
+
+    def save(self):
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.state_path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(self.state, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(self.state_path)
+        for part, name in FILES.items():
+            (self.out / name).write_text(json.dumps(self.state["rows"][part], indent=1, ensure_ascii=False) + "\n",
+                                         encoding="utf-8")
+
+    def record(self, rec):
+        self.requests_path.parent.mkdir(parents=True, exist_ok=True)
+        with self.requests_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+    def group(self, part, key, group, system, static_names):
+        plan, st = PLAN[part], self.state["stats"][part]
+        rejected = collections.Counter(st["rejected"])
+        kept, spare, used = [], [], []
+        if part == "A":
+            used = [r["topic"] for r in self.state["rows"]["A"]]
+        dry = 0
+        for rnd in range(plan["rounds"]):
+            if len(kept) >= plan["target"] or (part == "C" and rnd >= 2 and len(kept) + len(spare) >= plan["target"]):
+                break
+            if dry >= DRY_ROUNDS:                   # a saturated domain or page: stop asking
+                st["stoppedDry"] = st.get("stoppedDry", 0) + 1
+                break
+            before = (len(kept), len(spare))
+            n = plan["ask"] if part != "B" else plan["target"] - len(kept)
+            user = user_prompt(part, group, n, static_names, used)
+            rows = None
+            for attempt in range(ATTEMPTS):
+                seed = seed_of(part, key, rnd, attempt)
+                rows, rec = ask(self.args.endpoint, self.args.model, system, user, part, key, n, seed,
+                                plan["max_tokens"])
+                st["requests"] += 1
+                st["seconds"] = round(st["seconds"] + rec.get("seconds", 0), 1)
+                rec.update(round=rnd, attempt=attempt)
+                self.record(rec)
+                if rows is not None:
+                    break
+                st["unparseable" if rec.get("error") == "unparseable" else "failedRequests"] += 1
+            if rows is None:
+                dry += 1
+                continue
+            st["returned"] += len(rows)
+            for row in rows:
+                row = dict(row, **({"domain": key} if part == "A" else {"page": key}))
+                used.append(row.get("topic") if part == "A" else
+                            (f"({row.get('kind')}) {row.get('question')}" if part == "C" else row.get("question")))
+                reason, extra, terms = self.checks.check(part, row)
+                if not reason and len(kept) >= plan["target"]:
+                    reason = "more than the target"
+                if not reason and part == "C" and row["kind"] in {k["kind"] for k in kept}:
+                    spare.append(row)               # a second detail of one kind waits for one of another kind
+                    continue
+                if reason:
+                    rejected[reason] += 1
+                else:
+                    row.update(extra)
+                    kept.append(row)
+                    self.checks.keep(row, terms)
+            dry = dry + 1 if (len(kept), len(spare)) == before else 0
+        for row in spare:                           # fill from the second-of-a-kind details, re-checked
+            reason = self.checks.check(part, row)[0] or ("more than the target" if len(kept) >= plan["target"] else None)
+            if reason:
+                rejected[reason] += 1
+            else:
+                kept.append(row)
+                self.checks.keep(row, [])
+        if len(kept) < plan["target"]:
+            st["short"].append({"group": key, "kept": len(kept)})
+        st["kept"] += len(kept)
+        st["rejected"] = dict(sorted(rejected.items()))
+        self.state["rows"][part] += kept
+        return len(kept)
+
+    def run(self, parts, limit):
+        t0 = time.time()
+        pages = gc.guide_pages()
+        doms = gc.domains()
+        static = static_names()
+        groups = {"A": [(d["domain"], d) for d in doms], "B": [(p["id"], p) for p in pages],
+                  "C": [(p["id"], p) for p in pages]}
+        self.log(f"start: parts {''.join(parts)}, {len(doms)} domains, {len(pages)} pages, {len(static)} excluded "
+                 f"topic names, {len(self.checks.excluded_terms)} excluded terms, {len(self.checks.excluded_text)} "
+                 f"excluded wordings, resumed groups {len(self.state['done'])}")
+        for part in parts:
+            system = brief_prompt(part)
+            todo = [(k, g) for k, g in groups[part] if f"{part}|{k}" not in self.state["done"]][:limit or None]
+            for i, (key, group) in enumerate(todo, 1):
+                n = self.group(part, key, group, system, static)
+                self.state["done"].append(f"{part}|{key}")
+                self.save()
+                st = self.state["stats"][part]
+                self.log(f"{part} {i}/{len(todo)}: kept {n}; part kept {st['kept']}, requests {st['requests']}, "
+                         f"failed {st['failedRequests']}, unparseable {st['unparseable']}, short groups "
+                         f"{len(st['short'])}, model seconds {st['seconds']:.0f}")
+        summary = {"set": SET_NAME, "model": self.args.model, "temperature": TEMPERATURE, "topP": TOP_P,
+                   "plan": PLAN, "brief": gc.sha256_file(BRIEF), "writer": gc.sha256_file(Path(__file__)),
+                   "kept": {p: len(self.state["rows"][p]) for p in "ABC"},
+                   "decoyTopic": sum(bool(r.get("decoyTopic")) for r in self.state["rows"]["A"]),
+                   "detailKinds": dict(collections.Counter(r["kind"] for r in self.state["rows"]["C"])),
+                   "domainsKept": len({r["domain"] for r in self.state["rows"]["A"]}),
+                   "stats": self.state["stats"], "wallSeconds": round(time.time() - t0)}
+        (self.out / "writer" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+        self.log_path.with_name(self.log_path.stem + "-summary.json").write_text(json.dumps(summary, indent=1) + "\n",
+                                                                                 encoding="utf-8")
+        self.log("done: " + json.dumps({k: summary[k] for k in ("kept", "decoyTopic", "detailKinds", "domainsKept")}))
+
+
+def static_names():
+    """Part A's "topics that already exist elsewhere": the existing question sets' topics (fresh slots too), the
+    earlier sets' raw topics (the pilot's, guide-challenge-1's; read here, never printed) and the hidden entries'
+    names."""
+    names = [s["slots"].get("subject") or s["slots"].get("domain")
+             for s in questions.TOPIC_SLOTS + questions.FRESH_TOPIC_SLOTS]
+    for raw in gc.SETS[SET_NAME]["excludeRaw"]:
+        names += [t.get("topic", "") for t in gc.read_raw(PILOT / raw)[0]]
+    names += [d["name"] for d in json.loads(gc.DECOYS.read_text(encoding="utf-8"))]
+    return list(dict.fromkeys(x.strip() for x in names if x and x.strip()))
+
+
+def dry_run():
+    """Prompt sizes only (characters; about 3.5 per token), no endpoint."""
+    static = static_names()
+    used = ["x" * 30] * 230
+    sizes = {}
+    for part, groups in (("A", gc.domains()), ("B", gc.guide_pages()), ("C", gc.guide_pages())):
+        system = brief_prompt(part)
+        n = PLAN[part]["ask"]
+        sizes[part] = max(len(system) + len(user_prompt(part, g, n, static, used if part == "A" else used[:12]))
+                          for g in groups)
+    print(json.dumps({"staticNames": len(static), "maxPromptChars": sizes,
+                      "maxPromptTokensApprox": {k: round(v / 3.5) for k, v in sizes.items()}}))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--endpoint", default="http://127.0.0.1:8080/v1/chat/completions")
+    ap.add_argument("--model", default="qwen2.5-14b")
+    ap.add_argument("--out", default=str(PILOT / ".sealed" / "raw-2"))
+    ap.add_argument("--log", default=str(LOG))
+    ap.add_argument("--parts", default="ABC")
+    ap.add_argument("--limit", type=int, default=0, help="groups per part (a smoke run); 0 = all")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    if not a.endpoint.startswith("http://127.0.0.1:"):
+        ap.error("the endpoint must be the local server on 127.0.0.1")
+    gc.use_set(SET_NAME)
+    if a.dry_run:
+        dry_run()
+        return 0
+    run = Run(a)
+    try:
+        run.run([p for p in "ABC" if p in a.parts], a.limit)
+    except BaseException as e:  # noqa: BLE001  counts only: the exception's type and where, never its message
+        where = ", ".join(f"{Path(f.filename).name}:{f.lineno}" for f in traceback.extract_tb(e.__traceback__)[-3:])
+        run.log(f"stopped: {type(e).__name__} at {where}")
+        run.save()
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

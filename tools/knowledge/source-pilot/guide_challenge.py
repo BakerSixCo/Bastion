@@ -8,14 +8,16 @@ Three parts, each unit with four wordings (keyword, question, spoken, misspelled
   detail     a covered subject with a detail no page mentions beside it (questions.near_miss): a heldBy page should be
              in the first 5
 
-The writer and auditor are fresh Claude Sonnet agents (briefs in guide-challenge/). The person tuning the filter never
-reads the sealed set: build and measure print counts only, and measure refuses a sealed set without a committed
-freeze file whose SHA-256 matches.
+guide-challenge-1's writer and auditor were fresh Claude Sonnet agents (briefs in guide-challenge/); guide-challenge-2's
+writer is local Qwen2.5-14B (guide-challenge/qwen_writer.py, same brief), its auditor a fresh blind Claude agent. The
+person tuning the filter never reads a sealed set: build and measure print counts only, and measure refuses a sealed
+set without a committed freeze file whose SHA-256 matches. --set-name picks the set (seed, sealed file, raw folder,
+manifest, freeze file); the default is guide-challenge-1, unchanged.
 
     PY=tools/.venv-docling/Scripts/python
     $PY -I tools/knowledge/source-pilot/guide_challenge.py inputs --out DIR        # pages and domains for the agents
-    $PY -I ... audit-input --raw DIR                                               # the auditor's mixed question list
-    $PY -I ... build --raw DIR [--pilot] [--exclude-raw PILOT_DIR]
+    $PY -I ... [--set-name NAME] audit-input [--raw DIR]                           # the auditor's mixed question list
+    $PY -I ... [--set-name NAME] build [--raw DIR] [--pilot] [--exclude-raw DIR ...]
     $PY -I ... measure --set FILE [--freeze FILE] [--candidate path.py:factory]
 """
 import argparse
@@ -45,6 +47,31 @@ MANIFEST = HERE / "guide-challenge-manifest.json"
 PILOT_MANIFEST = HERE / "guide-challenge-pilot-manifest.json"
 DOMAINS_DOC = ROOT / "docs" / "library-goal.md"
 BRIEFS = HERE / "guide-challenge"
+PLAN = "docs/chatgpt-tasks/guide-challenge-1-plan.md"
+DECOYS = ROOT / "tools" / "knowledge" / "guide-tags" / "decoys.json"
+
+# Each sealed set: its seed (audit order, misspellings), sealed file, raw folder, manifest, freeze file and plan. A
+# later set also excludes the earlier sets' raw topics and wordings, every existing question set's topics (fresh slots
+# too) and the hidden "not covered" entries' names (guide_tags), and marks topics near a hidden entry (decoyTopic).
+SETS = {
+    "guide-challenge-1": {"seed": SEED, "set": ".sealed/guide-challenge-1.jsonl", "raw": ".sealed/raw",
+                          "manifest": "guide-challenge-manifest.json", "freeze": "guide-challenge-freeze.json",
+                          "plan": PLAN, "excludeRaw": [], "freshSlots": False, "decoys": False},
+    "guide-challenge-2": {"seed": "guide-challenge-2 2026-12-09", "set": ".sealed/guide-challenge-2.jsonl",
+                          "raw": ".sealed/raw-2", "manifest": "guide-challenge-2-manifest.json",
+                          "freeze": "guide-challenge-2-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-2-plan.md",
+                          "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw"], "freshSlots": True, "decoys": True},
+}
+SET_NAME = "guide-challenge-1"
+
+
+def use_set(name):
+    """Point the module's set paths and seed at one sealed set (guide-challenge-1 is the default, as before)."""
+    global SET_NAME, SEED, SEALED_SET, MANIFEST, FREEZE, PLAN
+    cfg = SETS[name]
+    SET_NAME, SEED, PLAN = name, cfg["seed"], cfg["plan"]
+    SEALED_SET, MANIFEST, FREEZE = HERE / cfg["set"], HERE / cfg["manifest"], HERE / cfg["freeze"]
+    return cfg
 
 
 def sha256_file(path):
@@ -206,6 +233,32 @@ def wordings(row):
     return {s: str(row.get(s) or "").strip() for s in SHAPES}
 
 
+def exclusions(exclude_raw=(), fresh_slots=False):
+    """(topic terms, wordings) a new set must not repeat: the existing question sets' topic terms (tuning and holdout;
+    with fresh_slots the fresh families' too), and each excluded raw folder's topic terms and lay/detail wordings."""
+    slots = questions.TOPIC_SLOTS + (questions.FRESH_TOPIC_SLOTS if fresh_slots else [])
+    terms = {questions.fold(x) for slot in slots for x in slot["terms"]}
+    text = set()
+    for raw in exclude_raw or ():
+        et, el, ed = read_raw(raw)
+        terms |= {questions.fold(x) for t in et for x in t.get("terms", [])}
+        text |= {questions.fold(r.get(s, "")) for r in el + ed for s in SHAPES}
+    return terms, text
+
+
+def decoys(path=DECOYS):
+    """guide_tags' hidden "not covered" entries: [(folded name, [folded examples])]."""
+    return [(questions.fold(d["name"]), [questions.fold(x) for x in d.get("examples", [])])
+            for d in json.loads(Path(path).read_text(encoding="utf-8"))]
+
+
+def near_decoy(terms, hidden):
+    """(names a hidden entry, near one): a key term overlaps a hidden entry's name; or overlaps its name or is in
+    one of its examples (decoyTopic: the tuned search has seen this topic's neighbourhood)."""
+    names = overlaps(terms, [name for name, _ in hidden])
+    return names, names or any(contains_any(terms, x) for _, examples in hidden for x in examples)
+
+
 def variants(part, unit, row, right, extra):
     w = wordings(row)
     w["spoken"] = spoken(w["spoken"])
@@ -217,19 +270,18 @@ def variants(part, unit, row, right, extra):
     return items, bool(m)
 
 
-def build(raw, all_pages, gpages, exclude_raw=None):
-    """(items, counts, dropped). all_pages: questions.pilot_pages of every register entry; gpages: guide_pages()."""
+def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=None):
+    """(items, counts, dropped). all_pages: questions.pilot_pages of every register entry; gpages: guide_pages();
+    exclude_raw: a raw folder or a list of them; hidden: decoys() for a set that must avoid the hidden entries."""
     topics, lay, detail = read_raw(raw)
     audit = read_audit(raw)
     gids = {p["id"] for p in gpages}
     topics_of = {p["id"]: set(p["topics"]) for p in gpages}
-    # Every topic is new: none overlaps the existing question sets' topics (tuning and holdout) or the pilot's.
-    excluded_terms = {questions.fold(x) for slot in questions.TOPIC_SLOTS for x in slot["terms"]}
-    excluded_text = set()
-    if exclude_raw:
-        et, el, ed = read_raw(exclude_raw)
-        excluded_terms |= {questions.fold(x) for t in et for x in t.get("terms", [])}
-        excluded_text = {questions.fold(r.get(s, "")) for r in el + ed for s in SHAPES}
+    # Every topic is new: none overlaps the existing question sets' topics (tuning and holdout) or the excluded raw
+    # folders' (the pilot's; for a later set the earlier sets' too).
+    if isinstance(exclude_raw, (str, Path)):
+        exclude_raw = [exclude_raw]
+    excluded_terms, excluded_text = exclusions(exclude_raw, fresh_slots)
     dropped = collections.Counter()
     items, seen_text, seen_terms = [], set(), set()
     typo_missing = collections.Counter()
@@ -250,6 +302,9 @@ def build(raw, all_pages, gpages, exclude_raw=None):
             reason = "no key terms"
         if not reason and overlaps(terms, excluded_terms):
             reason = "overlaps a topic of the existing question sets or the pilot"
+        named, near = near_decoy(terms, hidden) if hidden else (False, None)
+        if not reason and named:
+            reason = "overlaps a hidden not-covered entry's name"
         if not reason and overlaps(terms, seen_terms):
             reason = "overlaps an earlier topic"
         if not reason and not all(contains_any(terms, v) for v in wordings(t).values()):
@@ -266,8 +321,10 @@ def build(raw, all_pages, gpages, exclude_raw=None):
             continue
         n += 1
         unit = f"u-{n:04d}"
-        new, ok = variants("uncovered", unit, t, [], {"domain": t.get("domain", ""), "topic": t.get("topic", ""),
-                                                      "check": dict(check, auditor=[])})
+        extra = {"domain": t.get("domain", ""), "topic": t.get("topic", ""), "check": dict(check, auditor=[])}
+        if hidden:
+            extra["decoyTopic"] = near
+        new, ok = variants("uncovered", unit, t, [], extra)
         typo_missing["uncovered"] += not ok
         items += new
         seen_text |= {questions.fold(v) for v in wordings(t).values()}
@@ -336,6 +393,8 @@ def build(raw, all_pages, gpages, exclude_raw=None):
             c["byDomain"] = dict(sorted(collections.Counter(
                 it["domain"].split(".")[0] for it in mine if it["shape"] == "question").items(),
                 key=lambda kv: int(kv[0]) if kv[0].isdigit() else 99))
+            if hidden:
+                c["decoyTopic"] = sum(bool(it["decoyTopic"]) for it in mine if it["shape"] == "question")
         if part == "detail":
             c["byKind"] = dict(collections.Counter(it["kind"] for it in mine if it["shape"] == "question"))
         counts[part] = c
@@ -343,17 +402,20 @@ def build(raw, all_pages, gpages, exclude_raw=None):
 
 
 def cmd_build(args):
+    cfg = SETS[SET_NAME]
     raw = Path(args.raw)
     out = PILOT_SET if args.pilot else SEALED_SET
     manifest_path = PILOT_MANIFEST if args.pilot else MANIFEST
     entries = json.loads(questions.REGISTER.read_text(encoding="utf-8"))["entries"]
     all_pages = questions.pilot_pages(entries, questions.FILES)
-    items, counts, dropped = build(raw, all_pages, guide_pages(), args.exclude_raw)
+    exclude = args.exclude_raw if args.exclude_raw is not None else [HERE / x for x in cfg["excludeRaw"]]
+    items, counts, dropped = build(raw, all_pages, guide_pages(), exclude, cfg["freshSlots"],
+                                   decoys() if cfg["decoys"] else None)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("".join(json.dumps(it, ensure_ascii=False) + "\n" for it in items), encoding="utf-8")
     raw_files = {p.name: sha256_file(p) for p in sorted(raw.glob("*.json"))}
     manifest = {
-        "plan": "docs/chatgpt-tasks/guide-challenge-1-plan.md",
+        "plan": PLAN,
         "set": {"file": out.relative_to(HERE).as_posix(), "sha256": sha256_file(out), "lines": len(items),
                 "sealed": not args.pilot},
         "seed": SEED,
@@ -363,6 +425,9 @@ def cmd_build(args):
         "counts": counts,
         "dropped": dropped,
     }
+    if cfg["decoys"]:
+        manifest["writer"] = {p.name: sha256_file(p) for p in sorted(BRIEFS.glob("*.py"))}
+        manifest["decoys"] = sha256_file(DECOYS)
     manifest_path.write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({"set": manifest["set"], "counts": counts, "dropped": dropped}, indent=1))
     return 0
@@ -395,7 +460,7 @@ def sealed_guard(path, freeze):
         return
     if not freeze:
         raise PermissionError(f"{Path(path).name} is sealed: measure it once, with a committed freeze file "
-                              "(docs/chatgpt-tasks/guide-challenge-1-plan.md, 'When it is opened')")
+                              f"({PLAN}, 'When it is opened')")
     freeze = Path(freeze).resolve()
     rel = freeze.relative_to(ROOT).as_posix()
     tracked = subprocess.run(["git", "ls-files", "--error-unmatch", rel], cwd=ROOT, capture_output=True).returncode
@@ -506,7 +571,13 @@ def sha256_tree(folder):
     return h.hexdigest()
 
 
+def only_set_1(what):
+    if SET_NAME != "guide-challenge-1":
+        raise SystemExit(f"{what} is guide-challenge-1's; {SET_NAME}'s is defined with its plan ({PLAN})")
+
+
 def cmd_freeze(args):
+    only_set_1("freeze")
     q = json.loads((HERE / "questions-manifest.json").read_text(encoding="utf-8"))["holdout"]
     para = json.loads((HERE / "paraphrases-manifest.json").read_text(encoding="utf-8"))["holdout"]
     challenge = json.loads((HERE / MANIFEST).read_text(encoding="utf-8"))["set"]
@@ -599,6 +670,7 @@ def evaluate_holdout(f, items, paraphrases, page_topics):
 def cmd_measure(args):
     import guide_test as gt
     if args.open:
+        only_set_1("measure --open")
         frozen = open_guard()
         items = [json.loads(x) for x in (HERE / frozen["set"]["file"]).read_text(encoding="utf-8").splitlines() if x.strip()]
     else:
@@ -648,16 +720,17 @@ def name_of(spec):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--set-name", choices=sorted(SETS), default="guide-challenge-1")
     sub = parser.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("inputs")
     p.add_argument("--out", required=True)
     p = sub.add_parser("audit-input")
-    p.add_argument("--raw", required=True)
+    p.add_argument("--raw", help="default: the set's raw folder")
     p.add_argument("--parts", type=int, default=1)
     p = sub.add_parser("build")
-    p.add_argument("--raw", required=True)
+    p.add_argument("--raw", help="default: the set's raw folder")
     p.add_argument("--pilot", action="store_true")
-    p.add_argument("--exclude-raw")
+    p.add_argument("--exclude-raw", action="append", help="repeatable; default: the set's (none for set 1)")
     p = sub.add_parser("freeze")
     p.add_argument("--date", required=True)
     p = sub.add_parser("measure")
@@ -667,6 +740,9 @@ def main(argv=None):
     p.add_argument("--candidate")
     p.add_argument("--json")
     args = parser.parse_args(argv)
+    cfg = use_set(args.set_name)
+    if getattr(args, "raw", "") is None:
+        args.raw = str(HERE / cfg["raw"])
     return {"inputs": cmd_inputs, "audit-input": cmd_audit_input, "build": cmd_build,
             "measure": cmd_measure, "freeze": cmd_freeze}[args.cmd](args)
 
