@@ -260,6 +260,8 @@ def near_decoy(terms, hidden):
 
 
 def variants(part, unit, row, right, extra):
+    if "writer" in row:                              # guide-challenge-2: results per writer family too
+        extra = dict(extra, writer=row["writer"])
     w = wordings(row)
     w["spoken"] = spoken(w["spoken"])
     items = [dict(part=part, unit=unit, shape=s, question=w[s], right=right, **extra) for s in SHAPES]
@@ -389,6 +391,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
         c = {"units": len(units), "items": len(mine),
              "byShape": dict(collections.Counter(it["shape"] for it in mine)),
              "noTypo": typo_missing[part]}
+        if any("writer" in it for it in mine):
+            c["byWriter"] = dict(collections.Counter(it.get("writer", "") for it in mine if it["shape"] == "question"))
         if part == "uncovered":
             c["byDomain"] = dict(sorted(collections.Counter(
                 it["domain"].split(".")[0] for it in mine if it["shape"] == "question").items(),

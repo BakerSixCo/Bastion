@@ -258,6 +258,9 @@ class Run:
         print(line, flush=True)
 
     def save(self):
+        for rows in self.state["rows"].values():    # every raw object names its writer (reported per family)
+            for row in rows:
+                row.setdefault("writer", self.args.model)
         self.state_path.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.state_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.state, ensure_ascii=False, indent=1), encoding="utf-8")
