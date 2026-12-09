@@ -110,6 +110,15 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
   - **Pilot (unsealed, 6 lay units, not a result):** the phone's filter found the right page for 2 of 6 Claude-written
     situations.
   - **Opened once, at freeze,** with a committed freeze file naming one candidate (plan, "When it is opened").
+- **Flagship ceiling, Qwen3-Embedding-8B (12-08; PC, 4-bit, tuning set; `guide-tuned-1-report.md` section 4).**
+  - The best balance is 84/87 lay, 25/27 uncovered quiet, 85/95 covered. That is the 300M model's ceiling, one
+    uncovered topic short.
+  - Quiet on all 27 only at 66/95 covered.
+  - So a bigger model doesn't solve it: a covered subject with an unknown detail looks like an uncovered topic to every
+    model tried. Left: per-page entry terms, or an owner call on whether such questions should list the subject's
+    page.
+  - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
+    next device-owner test.
 - **Not done:**
   - the frozen floor and the one-time holdout check;
   - any phone measurement (LiteRT loading, latency, memory, size);

@@ -136,13 +136,13 @@ def main(argv=None):
     encoder = Encoder(args.model)
     dense = Dense(encoder, gt.PAGES)
     cache, rows = {}, []
-    if encoder.spec.get("runtime") == "litert":
+    if encoder.spec.get("runtime"):
         for it in items + paraphrases:                     # every query, so one pass finds every missing text
             dense.scores(it["question"])
         if encoder.missing:
             todo = vectors_file(args.model).with_suffix(".todo.json")
             todo.write_text(json.dumps(sorted(set(encoder.missing))), encoding="utf-8")
-            print(f"{len(set(encoder.missing))} texts have no vector yet; run litert_embed.py {todo}", file=sys.stderr)
+            print(f"{len(set(encoder.missing))} texts have no vector yet; run its embed script ({encoder.spec['runtime']}) on {todo}", file=sys.stderr)
             return 2
     if args.both:
         return sweep_both(dense, cache, items, paraphrases, [float(x) for x in args.high.split(",")], args.low_from)

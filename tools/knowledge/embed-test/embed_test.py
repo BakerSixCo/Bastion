@@ -55,6 +55,16 @@ MODELS["embeddinggemma-2"] = {
     # e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c. Prompts from google/embeddinggemma-2's card.
     "repo": "litert-community/embeddinggemma-2-740m-litert-lm", "runtime": "litert",
     "query": "task: search result | query: ", "doc": "title: {title} | text: {text}"}
+MODELS["qwen3-embedding-8b"] = {
+    # The flagship ceiling test (owner 12-08 "Yes", "You clear space then go"): Alibaba's Qwen3-Embedding-8B, Apache-2.0,
+    # first on the RTEB retrieval leaderboard in late-November 2026 snapshots. Qwen's own 4-bit file
+    # (Qwen/Qwen3-Embedding-8B-GGUF, Qwen3-Embedding-8B-Q4_K_M.gguf, 4.68 GB, SHA-256
+    # 3fcd3febec8b3fd64435204db75bf0dd73b91e8d0661e0331acfe7e7c3120b85), run on the CPU by llama.cpp b13083's official
+    # Windows build through gguf_embed.py (last-token pooling, as the card says). 4-bit because the library conversion
+    # holds most of the PC's memory. Query instruction: the card's own default for retrieval, not tuned here.
+    "repo": "Qwen/Qwen3-Embedding-8B-GGUF", "runtime": "llamacpp", "dim": 4096,
+    "query": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+    "doc": "{title}\n{text}"}
 FLOORS = [round(0.30 + 0.02 * i, 2) for i in range(36)]   # 0.30 .. 1.00
 
 
@@ -67,8 +77,8 @@ class Encoder:
         import torch
         self.torch, self.spec, self.name = torch, MODELS[name], name
         self.cache, self.missing = {}, []
-        if self.spec.get("runtime") == "litert":
-            # Vectors computed by litert_embed.py from the shipping file; texts not there yet are collected (missing)
+        if self.spec.get("runtime"):
+            # Vectors computed outside (litert_embed.py, gguf_embed.py); texts not there yet are collected (missing)
             # and get a zero vector, so a first run lists them and no score from it is used.
             f = vectors_file(name)
             if f.exists():
@@ -88,11 +98,11 @@ class Encoder:
 
     def encode(self, texts, batch=16):
         torch = self.torch
-        if self.spec.get("runtime") == "litert":
+        if self.spec.get("runtime"):
             for t in texts:
                 if t not in self.cache:
                     self.missing.append(t)
-                    self.cache[t] = torch.zeros(768)
+                    self.cache[t] = torch.zeros(self.spec.get("dim", 768))
             return [self.cache[t] for t in texts]
         todo = [t for t in dict.fromkeys(texts) if t not in self.cache]
         for i in range(0, len(todo), batch):

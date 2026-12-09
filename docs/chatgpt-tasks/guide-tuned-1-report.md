@@ -120,10 +120,48 @@ scratchpad and is not committed.
 - **Not checked:** the same file on a phone. The same runtime version on Android should give the same vectors; the
   phone spike has to show it.
 
+## 4. The flagship ceiling: Qwen3-Embedding-8B (owner 12-08 "Yes", "You clear space then go", "You can run it go")
+
+How far can meaning-based ranking go with the best open model there is? This is a PC ceiling test, not a phone
+candidate: an 8B model does not fit on the phone.
+- **Model:** Alibaba's Qwen3-Embedding-8B, Apache-2.0. It ranked first on the RTEB retrieval leaderboard in
+  late-November 2026 snapshots.
+- **Runtime:** Qwen's own 4-bit file (`Qwen3-Embedding-8B-Q4_K_M.gguf`, SHA-256 `3fcd3feb…0b85`), run on the CPU by
+  llama.cpp b13083's official Windows build (zip SHA-256 `0401bb6f…304c`), through `embed-test/gguf_embed.py`.
+  - Last-token pooling; the server adds the end-of-text token itself (checked).
+  - Queries use the card's default retrieval instruction, not tuned here.
+  - 4-bit because the library conversion held most of the PC's memory.
+- **Same test as sections 2–3:** 1,393 texts (the 867 page names, the tuning questions and the lay paraphrases),
+  embedded in 41 minutes on 4 threads.
+
+| Variant (tuning set; floors read off it) | Lay groups | Uncovered quiet | Covered subject listed |
+|---|---|---|---|
+| Phone's word filter (common terms) | 75/87 | 13/27 | 86/95 |
+| Qwen3-8B alone, floor 0.48 | 84/87 | 24/27 | 80/95 |
+| Qwen3-8B alone, floor 0.52 | 81/87 | 27/27 | 66/95 |
+| **Qwen3-8B hybrid, high 0.51, low 0.43** | 84/87 | 25/27 | 85/95 |
+| Qwen3-8B hybrid, high 0.51, low 0.37 | 84/87 | 24/27 | 87/95 |
+| (EmbeddingGemma 300M hybrid; cannot ship) | 85/87 | 25/27 | 84/95 |
+| (EmbeddingGemma 2 hybrid; the file the phone would load) | 85/87 | 20/27 | 84/95 |
+
+- **The ceiling is the same place as the 300M model.** With the covered subject still listed (85/95), the best open
+  model keeps 25 of 27 uncovered topics quiet, one short of the bar.
+- **It does separate more cleanly.** Its uncovered topics score 0.28–0.52, so a single floor of 0.52 keeps all 27
+  quiet with 81/87 lay. But it then drops 29 of the 95 covered subjects with an added detail.
+- **So the limit is the questions, not the model size.** "Snake bite while on warfarin" and an uncovered topic look
+  alike to every model tried: a subject near the pages plus words no page holds.
+  - Raising the model from 300M to 8B parameters moved the trade-off very little.
+  - The remaining lever is the one Gemini named: build-time entry terms per page (controlled vocabulary), or an owner
+    decision on whether a covered subject with an uncovered detail should list its page.
+- **EmbeddingGemma 2 sits well below this ceiling** (20/27 at the same covered level). A phone model would gain from
+  a better small model, but no model reaches all three bars on this set.
+- **Not checked:** full precision (4-bit may cost a little), and anything outside the tuning set. The sealed sets
+  stay closed.
+
 ## Next (the rest of the trinity's order)
 
 1. **Done 12-08 (section 3).** EmbeddingGemma 2 was re-measured on the PC with the shipping file and runtime.
-2. **Seal a larger set**, with the covered-subject bar fixed in advance:
+2. **Done 12-08 (`guide-challenge-1-plan.md`):** seal a larger set, with the covered-subject bar fixed in advance:
    - about 60–90 uncovered questions;
    - short, misspelled and spoken-style queries;
    - lay wording not written by Google's model.
