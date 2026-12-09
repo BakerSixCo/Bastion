@@ -274,25 +274,29 @@ class Run:
         with self.requests_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
-    def group(self, part, key, group, system, static_names):
+    def group(self, part, key, group, system, static_names, have=(), offset=0):
+        """Ask for one domain or page until its target is kept. have: its rows kept earlier (a top-up), which count
+        toward the target; offset: added to the round in the seed (a top-up asks with new seeds)."""
         plan, st = PLAN[part], self.state["stats"][part]
+        need = plan["target"] - len(have)
         rejected = collections.Counter(st["rejected"])
-        kept, spare, used = [], [], []
+        kept, spare, used = [], [], [(f"({r.get('kind')}) {r.get('question')}" if part == "C" else r.get("question"))
+                                     for r in have]
         if part == "A":
             used = [r["topic"] for r in self.state["rows"]["A"]]
         dry = 0
         for rnd in range(plan["rounds"]):
-            if len(kept) >= plan["target"] or (part == "C" and rnd >= 2 and len(kept) + len(spare) >= plan["target"]):
+            if len(kept) >= need or (part == "C" and rnd >= 2 and len(kept) + len(spare) >= need):
                 break
             if dry >= DRY_ROUNDS:                   # a saturated domain or page: stop asking
                 st["stoppedDry"] = st.get("stoppedDry", 0) + 1
                 break
             before = (len(kept), len(spare))
-            n = plan["ask"] if part != "B" else plan["target"] - len(kept)
+            n = plan["ask"] if part != "B" else need - len(kept)
             user = user_prompt(part, group, n, static_names, used)
             rows = None
             for attempt in range(ATTEMPTS):
-                seed = seed_of(part, key, rnd, attempt)
+                seed = seed_of(part, key, rnd + offset, attempt)
                 rows, rec = ask(self.args.endpoint, self.args.model, system, user, part, key, n, seed,
                                 plan["max_tokens"])
                 st["requests"] += 1
@@ -311,9 +315,9 @@ class Run:
                 used.append(row.get("topic") if part == "A" else
                             (f"({row.get('kind')}) {row.get('question')}" if part == "C" else row.get("question")))
                 reason, extra, terms = self.checks.check(part, row)
-                if not reason and len(kept) >= plan["target"]:
+                if not reason and len(kept) >= need:
                     reason = "more than the target"
-                if not reason and part == "C" and row["kind"] in {k["kind"] for k in kept}:
+                if not reason and part == "C" and row["kind"] in {k["kind"] for k in list(have) + kept}:
                     spare.append(row)               # a second detail of one kind waits for one of another kind
                     continue
                 if reason:
@@ -324,18 +328,37 @@ class Run:
                     self.checks.keep(row, terms)
             dry = dry + 1 if (len(kept), len(spare)) == before else 0
         for row in spare:                           # fill from the second-of-a-kind details, re-checked
-            reason = self.checks.check(part, row)[0] or ("more than the target" if len(kept) >= plan["target"] else None)
+            reason = self.checks.check(part, row)[0] or ("more than the target" if len(kept) >= need else None)
             if reason:
                 rejected[reason] += 1
             else:
                 kept.append(row)
                 self.checks.keep(row, [])
-        if len(kept) < plan["target"]:
-            st["short"].append({"group": key, "kept": len(kept)})
+        if len(kept) < need:
+            st["short"].append({"group": key, "kept": len(have) + len(kept)})
         st["kept"] += len(kept)
         st["rejected"] = dict(sorted(rejected.items()))
         self.state["rows"][part] += kept
         return len(kept)
+
+    def topup(self, part):
+        """One more pass, with new seeds, over the part's pages that are short of the target (part B or C)."""
+        t0 = time.time()
+        st = self.state["stats"][part]
+        passes = st.get("topUps", 0) + 1
+        pages = {p["id"]: p for p in gc.guide_pages()}
+        system, static = brief_prompt(part), static_names()
+        short = [s["group"] for s in st["short"]]
+        self.log(f"top-up {passes} of part {part}: {len(short)} short pages, part kept {st['kept']}")
+        for i, key in enumerate(short, 1):
+            have = [r for r in self.state["rows"][part] if r["page"] == key]
+            st["short"] = [s for s in st["short"] if s["group"] != key]
+            n = self.group(part, key, pages[key], system, static, have=have, offset=1000 * passes)
+            self.save()
+            self.log(f"{part} top-up {i}/{len(short)}: kept {n}; part kept {st['kept']}, requests {st['requests']}, "
+                     f"short groups {len(st['short'])}")
+        st["topUps"] = passes
+        self.finish(t0)
 
     def run(self, parts, limit):
         t0 = time.time()
@@ -358,6 +381,9 @@ class Run:
                 self.log(f"{part} {i}/{len(todo)}: kept {n}; part kept {st['kept']}, requests {st['requests']}, "
                          f"failed {st['failedRequests']}, unparseable {st['unparseable']}, short groups "
                          f"{len(st['short'])}, model seconds {st['seconds']:.0f}")
+        self.finish(t0)
+
+    def finish(self, t0):
         summary = {"set": SET_NAME, "model": self.args.model, "temperature": TEMPERATURE, "topP": TOP_P,
                    "plan": PLAN, "brief": gc.sha256_file(BRIEF), "writer": gc.sha256_file(Path(__file__)),
                    "kept": {p: len(self.state["rows"][p]) for p in "ABC"},
@@ -406,6 +432,7 @@ def main():
     ap.add_argument("--log", help="default: tools/gpu/out/<set>-writer.log")
     ap.add_argument("--parts", default="ABC")
     ap.add_argument("--limit", type=int, default=0, help="groups per part (a smoke run); 0 = all")
+    ap.add_argument("--topup", choices=("B", "C"), help="one more pass over that part's short pages, new seeds")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if not a.endpoint.startswith("http://127.0.0.1:"):
@@ -420,7 +447,10 @@ def main():
         return 0
     run = Run(a)
     try:
-        run.run([p for p in "ABC" if p in a.parts], a.limit)
+        if a.topup:
+            run.topup(a.topup)
+        else:
+            run.run([p for p in "ABC" if p in a.parts], a.limit)
     except BaseException as e:  # noqa: BLE001  counts only: the exception's type and where, never its message
         where = ", ".join(f"{Path(f.filename).name}:{f.lineno}" for f in traceback.extract_tb(e.__traceback__)[-3:])
         run.log(f"stopped: {type(e).__name__} at {where}")
