@@ -449,17 +449,21 @@ def source_entry(register, name, digest):
 def choose_candidate(rows, today):
     """Nominate at most one entry in a comparable medical scope."""
     eligible = []
+    undated_classes = set()
     for entry, authority in rows:
         flag = authority.get("outdated", {})
         if "historic" in entry.get("flags", []) or (flag.get("evidence") and not flag.get("cards")):
             continue
         interval = edition_interval(entry)
-        if is_review_due(interval,today):
-            continue
-        eligible.append((entry,authority,interval))
+        if interval is None:
+            undated_classes.add(authority["class"])
+        elif not is_review_due(interval, today):
+            eligible.append((entry,authority,interval))
     if not eligible:
         return None,"no_eligible"
     rank = min(item[1]["class"] for item in eligible)
+    if rank in undated_classes:
+        return None,"undated_peer"
     candidates = [item for item in eligible if item[1]["class"] == rank]
     if len(candidates) == 1:
         return candidates[0][0],"single"
