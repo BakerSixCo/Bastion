@@ -102,6 +102,8 @@ def env_for(lane):
     env["PYTHONUTF8"] = "1"
     env["TEMP"] = env["TMP"] = str(scratch(lane))
     if lane == "A":
+        # gradle-A/gradle.properties sets kotlin.compiler.execution.strategy=in-process: the Kotlin daemon's
+        # folder under LOCALAPPDATA is not writable by the sandbox account (12-10).
         env.update(GRADLE_USER_HOME=str(LANES_HOME / "gradle-A"), GRADLE_RO_DEP_CACHE=str(LANES_HOME / "ro-cache"),
                    ANDROID_USER_HOME=str(LANES_HOME / "android-A"), ANDROID_HOME=str(SDK), ANDROID_SDK_ROOT=str(SDK))
     return env
@@ -115,7 +117,10 @@ def prompt(lane, meta, state, again):
         tools += (" Gradle runs offline: from android/ run `.\\gradlew.bat :app:testDebugUnitTest` and "
                   "`.\\gradlew.bat :app:lintDebug` (JAVA_HOME, the SDK and a read-only dependency cache are set). "
                   "A dependency that is not already cached cannot be added: say so in the report. There is no "
-                  "emulator or adb in this sandbox: name the emulator checks you could not run; Claude runs them.")
+                  "emulator or adb in this sandbox: name the emulator checks you could not run; Claude runs them. "
+                  "PodLiveSimTest needs the simulated radio over localhost, which the sandbox blocks: it fails here "
+                  "with an IOException; report it as not runnable in the sandbox and do not change it. A full "
+                  "`testDebugUnitTest` takes about 10 minutes here; run single classes with --tests while you work.")
     lead = ("Continue the task you started: the previous run ended without a committed report. "
             if again else "")
     return (f"{lead}You are BASTION's Lane {lane}, a ChatGPT engineer working beside Claude, run headless by "
