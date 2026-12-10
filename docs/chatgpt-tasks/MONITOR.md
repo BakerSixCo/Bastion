@@ -14,6 +14,18 @@ handoff: any Claude session (Fable returns about 2026-11-30 03:00) can pick up f
 | Sessions 1–4 (lanes A–D; E retired) | their task files (`tasks/`), read through `checkin.py` | `python -I $HOME/StudioProjects/Bastion/tools/chatgpt/idle_wait.py` run from the worktree (the folder sets the lane): fetches every 10 min, returns on a queue change or after 60 min, then runs again |
 | Claude | this cycle | at least hourly |
 
+**Headless lanes (owner 12-10, "Grant it").** Claude runs lanes A–C itself through the Codex CLI that comes with the
+owner's Codex app (ChatGPT subscription only): `python -I tools/chatgpt/lane_run.py <lane>`, one process per lane,
+started through WMI so it outlives the Claude app. It fetches, switches the worktree to the NEXT task's branch,
+records the heartbeat, runs `codex exec --sandbox workspace-write` (no network, never-approve) in the worktree, and
+stops a lane whose task ends twice without a committed report. Stop: create `~/.bastion-lanes/STOP` or `STOP-<lane>`.
+Logs: `~/.bastion-lanes/logs/`. The sandbox account `CodexSandboxOffline` was granted read/run (icacls `(OI)(CI)RX`)
+on Python 3.12, `tools/.venv-docling`, `tools/kit/library/incoming/redbook`, the Android SDK and
+`~/.bastion-lanes/ro-cache` (a copy of Gradle's `modules-2`, Gradle's read-only dependency cache), and modify on
+`~/.bastion-lanes/gradle-A` and `android-A` (Lane A's own Gradle and Android homes, offline init script). Undo:
+`icacls <path> /remove CodexSandboxOffline /T` on each. Lane A has no emulator or adb in the sandbox: its emulator
+checks are Claude's. The owner can still open a lane in the Codex app instead; never run both on one lane.
+
 **Lanes A–D are live (reopened 12-04); E is retired.** Their work is the task shelf, `docs/chatgpt-tasks/tasks/` (its README gives the fields and who changes what). Keep open tasks only in the Now note's priority classes; when a lane has none, say so rather than inventing work.
 
 ## Each cycle
