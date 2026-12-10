@@ -23,7 +23,10 @@ TEMP, since it cannot write the user's TEMP either), and stops a lane whose task
 Logs: `~/.bastion-lanes/logs/`. The sandbox account `CodexSandboxOffline` was granted read/run (icacls `(OI)(CI)RX`)
 on Python 3.12, `tools/.venv-docling`, `tools/kit` (read-only, owner 12-10 "Yes"), the Android SDK and
 `~/.bastion-lanes/ro-cache` (a copy of Gradle's `modules-2`, Gradle's read-only dependency cache), and modify on
-`~/.bastion-lanes/gradle-A` and `android-A` (Lane A's own Gradle and Android homes, offline init script). Undo:
+`~/.bastion-lanes/gradle-A` and `android-A` (Lane A's own Gradle and Android homes, offline init script). Also list-only
+(`(RD,RA)`, this folder only, owner 12-10 "Yes to all") on the folders above those: `~`, `AppData`, `AppData\Local`,
+`AppData\Local\Android`, `AppData\Local\Programs`, `...\Programs\Python`, `StudioProjects`, `Bastion`, `Bastion\tools` and
+`~/.bastion-lanes`, because Java resolves real paths folder by folder (Gradle failed without it). Undo:
 `icacls <path> /remove CodexSandboxOffline /T` on each. Lane A has no emulator or adb in the sandbox: its emulator
 checks are Claude's. The owner can still open a lane in the Codex app instead; never run both on one lane.
 

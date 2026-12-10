@@ -1,7 +1,7 @@
 ---
 id: lib-overlap-5
 lane: B
-status: ready
+status: done  # blessed 12-10 (Claude): merged 817f0aa6
 order: 1
 branch: chatgpt/lib-overlap-5
 updated: 2026-12-10 06:10

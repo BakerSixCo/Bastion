@@ -18,7 +18,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [lib-overlap-5: register labels that misname their files, and undated peers dropped silently (review of `lib-overlap-4`, 12-05)](tasks/lib-overlap-5.md) | ready | `chatgpt/lib-overlap-5` |
 | 2 | [library-coverage-map-1: what the kit already covers of the library goal (Claude 12-05)](tasks/library-coverage-map-1.md) | ready | `chatgpt/library-coverage-map-1` |
 
 ## Lane C
@@ -36,4 +35,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 
-Done: 24 task files (status `done`).
+Done: 25 task files (status `done`).
