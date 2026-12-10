@@ -450,13 +450,20 @@ class Run:
         st = self.state["stats"][part]
         passes = st.get("topUps", 0) + 1
         pages = {p["id"]: p for p in gc.guide_pages()}
+        domains = {d["domain"]: d for d in gc.domains()}
         system, static = brief_prompt(part), static_names()
-        short = [s["group"] for s in st["short"]]
-        self.log(f"top-up {passes} of part {part}: {len(short)} short pages, part kept {st['kept']}")
-        for i, key in enumerate(short, 1):
-            have = [r for r in self.state["rows"][part] if r["page"] == key]
-            st["short"] = [s for s in st["short"] if s["group"] != key]
-            n = self.group(part, key, pages[key], system, static, have=have, offset=1000 * passes)
+        short = [(s.get("kind"), s["group"]) for s in st["short"]]
+        self.log(f"top-up {passes} of part {part}: {len(short)} short groups, part kept {st['kept']}")
+        for i, (kind, key) in enumerate(short, 1):
+            if kind:                    # part A by kind: a domain (named, described) or a page (sibling)
+                where = "near" if kind == "sibling" else "domain"
+                have = [r for r in self.state["rows"][part] if r.get("kind") == kind and r.get(where) == key]
+                group = pages[key] if kind == "sibling" else domains[key]
+            else:
+                have = [r for r in self.state["rows"][part] if r["page"] == key]
+                group = pages[key]
+            st["short"] = [s for s in st["short"] if (s.get("kind"), s["group"]) != (kind, key)]
+            n = self.group(part, key, group, system, static, have=have, offset=1000 * passes, kind=kind)
             self.save()
             self.log(f"{part} top-up {i}/{len(short)}: kept {n}; part kept {st['kept']}, requests {st['requests']}, "
                      f"short groups {len(st['short'])}")
@@ -561,7 +568,8 @@ def main():
     ap.add_argument("--log", help="default: tools/gpu/out/<set>-writer.log")
     ap.add_argument("--parts", default="ABC")
     ap.add_argument("--limit", type=int, default=0, help="groups per part (a smoke run); 0 = all")
-    ap.add_argument("--topup", choices=("B", "C"), help="one more pass over that part's short pages, new seeds")
+    ap.add_argument("--topup", choices=("A", "B", "C"),
+                    help="one more pass over that part's short pages (A: short domains and pages by kind), new seeds")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if not a.endpoint.startswith("http://127.0.0.1:"):

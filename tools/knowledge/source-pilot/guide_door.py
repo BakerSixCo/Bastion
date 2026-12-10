@@ -57,6 +57,7 @@ CALIB = ROOT / "tools" / "knowledge" / "guide-door" / "calib"
 CALIB_SET = CALIB / "calib.jsonl"
 STATS = CALIB / "stats.jsonl"
 RESULTS = CALIB / "calibration.json"
+STATS_CACHE = ROOT / "tools" / "gpu" / "out" / "guide-door-calib" / "stats-cache.json"   # out of git
 PLAN = "docs/chatgpt-tasks/guide-challenge-5-plan.md"
 SHAPES = ("keyword", "question", "spoken")
 FAMILIES = ("gemini", "qwen2.5-14b", "phi-4")
@@ -370,19 +371,41 @@ def sha256_file(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def code_key():
+    """SHA-256 over the code and data a line's numbers depend on (a cached line is reused only while it holds)."""
+    h = hashlib.sha256()
+    for p in (HERE / "guide_tags.py", HERE / "guide_hybrid.py", HERE / "guide_v2.py", HERE / "guide_test.py",
+              HERE / "matcher.py", Path(__file__), guide_tags.TAGS, guide_tags.DECOYS):
+        h.update(p.name.encode() + b"\0" + hashlib.sha256(p.read_bytes()).digest())
+    return h.hexdigest()
+
+
 def cmd_stats(args):
     """The door's numbers for every written-shape line of the calibration set, into stats.jsonl (keyed by unit and
-    shape; the questions stay in calib.jsonl)."""
+    shape; the questions stay in calib.jsonl). Calibration lines only (unsealed): their numbers are cached by question
+    under tools/gpu/out/ (out of git) while code_key() holds, so a rebuilt set reuses them."""
     items = [it for it in load_jsonl(CALIB_SET) if it["shape"] in SHAPES and it["part"] in ("uncovered", "lay")]
-    door = Door(guide_tags.Search(keep=False).half())
+    key = code_key()
+    cache = json.loads(STATS_CACHE.read_text(encoding="utf-8")) if STATS_CACHE.exists() else {}
+    if cache.get("key") != key:
+        cache = {"key": key, "lines": {}}
+    door = None
     rows = []
     for i, it in enumerate(items, 1):
-        line = door.line(it["question"])
-        door.forget()
+        line = cache["lines"].get(it["question"])
+        if line is None:
+            door = door or Door(guide_tags.Search(keep=False).half())
+            line = door.line(it["question"])
+            door.forget()
+            cache["lines"][it["question"]] = line
         rows.append({"part": it["part"], "unit": it["unit"], "shape": it["shape"], "writer": it.get("writer", ""),
                      "kind": it.get("kind", ""), "right": it["right"], **line})
         if i % 250 == 0:
             print(f"stats: {i}/{len(items)}", flush=True)
+            STATS_CACHE.parent.mkdir(parents=True, exist_ok=True)
+            STATS_CACHE.write_text(json.dumps(cache), encoding="utf-8")
+    STATS_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    STATS_CACHE.write_text(json.dumps(cache), encoding="utf-8")
     STATS.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     print(f"stats: {len(rows)} lines -> {STATS.relative_to(ROOT).as_posix()}")
     return 0
