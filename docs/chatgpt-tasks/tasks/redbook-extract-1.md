@@ -1,7 +1,7 @@
 ---
 id: redbook-extract-1
 lane: C
-status: ready
+status: done  # sent back 12-10 (Claude): redbook-extract-1-fix
 order: 1
 branch: chatgpt/redbook-extract-1-wip
 updated: 2026-12-10 06:10

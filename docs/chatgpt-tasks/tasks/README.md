@@ -6,12 +6,14 @@ files. A lane runs `tools/chatgpt/checkin.py`, which prints its list, each task'
 
 ## Now
 
-**ChatGPT reset Thu 12-10; the lanes are back (owner 12-10: "Chat got should be ready to rock").** The source-card
+**ChatGPT reset Thu 12-10; the lanes are back (owner 12-10: "Chat got should be ready to rock"), run headless by
+Claude through the Codex CLI (`tools/chatgpt/lane_run.py`; owner: "I want to work through you and you interact with our
+models").** The source-card
 pipeline Claude took on 12-07 is built and blessed. Guides (official pages, word for word) replaced Ask and the chat model
 is out of release builds (owner 12-07); Guides search is Claude's work (guide-challenge-5 runs now), so no lane touches
 `guide/` or `tools/knowledge/source-pilot/`. Open work, in order: Lane A (phone code) runs `one-message-1`, `gps-off-1`,
-`harden-1`, `wipe-2`; Lane B (library data) runs `lib-overlap-5`, then `library-coverage-map-1`; Lane C resumes
-`redbook-extract-1` from its WIP branch. Lane D has no open work: `lib-medical-labels-1` waits on section records, and
+`harden-1`, `wipe-2`; Lane B (library data) runs `lib-overlap-5`, then `library-coverage-map-1`; Lane C runs
+`redbook-extract-1-fix` (Docling in place of markdownify). Lane D has no open work: `lib-medical-labels-1` waits on section records, and
 the written-card gate tasks stay parked (no medical text of ours ships, build-sheet decision 22). Lane E stays
 decommissioned.
 

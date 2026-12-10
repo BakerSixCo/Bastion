@@ -88,10 +88,19 @@ def switch(meta, wt):
     return r.returncode == 0
 
 
+def scratch(lane):
+    """The lane's own temp folder: the sandbox account cannot write the user's TEMP (Gradle's generated catalog
+    classes failed there, 12-10). Passed to codex with --add-dir, which grants the sandbox write access."""
+    path = LANES_HOME / f"tmp-{lane}"
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
 def env_for(lane):
     env = dict(os.environ)
     env["PATH"] = os.pathsep.join([str(PYTHON), str(PYTHON / "Scripts"), env.get("PATH", "")])
     env["PYTHONUTF8"] = "1"
+    env["TEMP"] = env["TMP"] = str(scratch(lane))
     if lane == "A":
         env.update(GRADLE_USER_HOME=str(LANES_HOME / "gradle-A"), GRADLE_RO_DEP_CACHE=str(LANES_HOME / "ro-cache"),
                    ANDROID_USER_HOME=str(LANES_HOME / "android-A"), ANDROID_HOME=str(SDK), ANDROID_SDK_ROOT=str(SDK))
@@ -114,17 +123,22 @@ def prompt(lane, meta, state, again):
             f"Your task is {tid} ({state}). Its spec: `git show {tasks.BRANCH}:{tasks.TASKS}/{tid}.md`. "
             f"This worktree is already fetched and on branch {branch}: do not fetch, push, merge, switch branches, "
             f"or run checkin.py or idle_wait.py (the runner does those). The sandbox has no network and you can "
-            f"write only inside this worktree (plus git's own folder); git commits work. {tools} "
-            f"Do exactly what the spec says. Finish: run its tests, write docs/chatgpt-tasks/{tid}-report.md "
-            f"(every result labelled: tested how, or not tested), and commit all of it with a clear message, the "
-            f"report in the last commit (not a WIP commit). If the task cannot be done, commit a report saying why. "
-            f"Do this one task only, then stop.")
+            f"write only inside this worktree and $env:TEMP. {tools} "
+            f"Git: read commands work, but the sandbox cannot write this worktree's git folder, so do not run git "
+            f"add, commit, stash, reset or checkout, and do not work around it: when you stop, the runner commits "
+            f"every change in the worktree (git add -A) with the message you write to $env:TEMP\\COMMIT_MSG "
+            f"(first line a one-line summary). Never write your user name or an absolute path under the user folder "
+            f"into a file; write $HOME instead. "
+            f"Do exactly what the spec says. Finish: run its tests and write docs/chatgpt-tasks/{tid}-report.md "
+            f"(every result labelled: tested how, or not tested). If the task cannot be done, write a report saying "
+            f"why. Do this one task only, then stop.")
 
 
 def run_codex(exe, lane, meta, state, wt, effort, again):
     stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M")
     base = LOGS / f"{lane}-{meta['id']}-{stamp}"
-    cmd = [str(exe), "exec", "--sandbox", "workspace-write", "--add-dir", str(REPO / ".git"), "-C", str(wt),
+    cmd = [str(exe), "exec", "--sandbox", "workspace-write", "--add-dir", str(REPO / ".git"),
+           "--add-dir", str(scratch(lane)), "-C", str(wt),
            "-c", 'approval_policy="never"', "-c", f'model_reasoning_effort="{effort}"',
            "-c", 'shell_environment_policy.inherit="all"', "-o", str(base) + ".last.md"]
     if lane == "A":
@@ -137,6 +151,27 @@ def run_codex(exe, lane, meta, state, wt, effort, again):
             return r.returncode
         except subprocess.TimeoutExpired:
             return "timeout"
+
+
+def commit_lane_work(lane, meta, wt):
+    """Commit what Codex left in the worktree (the sandbox cannot write the worktree's git folder, tested 12-10).
+    Returns the commit's short hash, or None when nothing changed."""
+    if not git("status", "--porcelain", cwd=wt).stdout.strip():
+        return None
+    msg_file = scratch(lane) / "COMMIT_MSG"
+    message = msg_file.read_text(encoding="utf-8", errors="replace").strip() if msg_file.exists() else ""
+    if not message:
+        message = f"{meta['id']}: work from Lane {lane} (no commit message written)"
+    message += f"\n\nLane {lane} via Codex CLI (tools/chatgpt/lane_run.py); committed by the runner."
+    git("add", "-A", cwd=wt)
+    r = subprocess.run(["git", "commit", "-q", "-F", "-"], cwd=wt, input=message, capture_output=True, text=True,
+                       encoding="utf-8")
+    if msg_file.exists():
+        msg_file.unlink()
+    if r.returncode != 0:
+        log(lane, f"{meta['id']}: commit failed: {(r.stderr or r.stdout).strip()[:200]}")
+        return None
+    return git("rev-parse", "--short", "HEAD", cwd=wt).stdout.strip()
 
 
 def checkin(wt, *args):
@@ -178,8 +213,9 @@ def main(argv):
         for again in (False, True):
             log(lane, f"{meta['id']}: codex run {'2 (continue)' if again else '1'} ({state})")
             rc = run_codex(exe, lane, meta, state, wt, a.effort, again)
+            made = commit_lane_work(lane, meta, wt)
             after, _ = tasks.progress(meta, wt)
-            log(lane, f"{meta['id']}: codex exit {rc}; branch: {after}")
+            log(lane, f"{meta['id']}: codex exit {rc}; commit {made or 'none'}; branch: {after}")
             if after == "committed":
                 done = True
                 break
