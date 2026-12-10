@@ -1,4 +1,4 @@
-# guide-challenge-1: writer brief (v2, after the pilot)
+# guide-challenge-1: writer brief (v3: kinds of topic, for guide-challenge-5 and its calibration)
 
 You are writing test questions for BASTION, an offline phone app for people in the backcountry, off-grid or in an
 emergency. The app has a list of guide pages and a search box where people type or speak a few words to find a page.
@@ -18,6 +18,8 @@ Every object has three wordings of the same need:
 For each domain in `domains.json` that your task names, write the number of topics your task gives. A topic is
 something a real person might look up on such a phone: a practical need, an emergency, an illness, a how-to, gear or a
 skill. Use the domain's subject list for ideas and spread over it. No two topics may be about the same thing.
+Be specific: each topic is one particular thing (an illness, injury, creature, plant, hazard, task, piece of gear or
+skill), not a broad area such as first aid, navigation or shelter.
 Your task lists topics that already exist elsewhere: do not write those, or anything close to them.
 
 Fields: `domain` (the domain's `domain` string, copied exactly), `topic` (a short name), `terms`, `keyword`,
@@ -27,6 +29,15 @@ Fields: `domain` (the domain's `domain` string, copied exactly), `topic` (a shor
 trailing `*` matches any ending (`blister*` matches blister, blisters, blistered). Name the topic only. Leave out
 general words such as "how", "treat", "first aid", "make", "signs" or "safe". Each of `keyword`, `question` and
 `spoken` must contain at least one of the terms.
+
+When your task names a kind of topic, add the field `kind` with that kind:
+- `named`: a topic as above, named in its wordings.
+- `sibling`: something right next to the subject of the page your task names from `pages.json` (the same body part,
+  cause, creature, place or kind of emergency) that no page in `pages.json` covers. It is named in its wordings, as
+  above. Add the field `near` with that page's id, and leave `domain` empty.
+- `described`: a topic told without its name, the way a person who does not know the name would say it: what they
+  see, feel, hear or face (for example, an illness told by its signs). `terms` still lists every name of the topic,
+  but none of `keyword`, `question` and `spoken` may contain any of them.
 
 ## Part B: situations (`lay.json`)
 

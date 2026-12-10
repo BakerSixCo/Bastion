@@ -18,6 +18,16 @@ listed until the target is met or the rounds run out. Each kept topic is marked 
 
 The seal: this script prints and logs counts only. Questions, prompts and responses are written only under .sealed/
 (raw-2/: topics.json, lay.json, detail.json; raw-2/writer/: state, requests). It resumes from its state file.
+
+guide-challenge-5's calibration set (--set-name guide-door-calib; unsealed, tools/knowledge/guide-door/calib/raw/): two
+local families write in turn (Qwen2.5-14B, then Phi-4 with --model phi-4), each into its own files
+(topics-<model>.json, lay-<model>.json; state and requests under tools/gpu/out/guide-door-calib/writer-<model>/, out of
+git). Part A asks by kind of topic (writer-brief.md): named and described per domain, sibling per page (with every page
+title, so it can pick one no page covers). The other writers' kept rows count as seen.
+
+    python -I tools/gpu/with_llama_server.py --model tools/kit/pc-eval/models/phi-4-Q4_K.gguf --alias phi-4 \
+        --ctx 16384 -- tools/.venv-docling/Scripts/python.exe -I \
+        tools/knowledge/source-pilot/guide-challenge/qwen_writer.py --set-name guide-door-calib --model phi-4 --parts AB
 """
 import argparse
 import collections
@@ -35,6 +45,7 @@ PILOT = HERE.parent
 ROOT = PILOT.parents[2]
 sys.path.insert(0, str(PILOT))
 import guide_challenge as gc  # noqa: E402
+import matcher  # noqa: E402
 import questions  # noqa: E402
 
 SET_NAME = "guide-challenge-2"   # --set-name (guide-challenge-3 since 12-09)
@@ -48,6 +59,10 @@ PLAN = {"A": {"target": 6, "ask": 8, "rounds": 5, "max_tokens": 3000},
         "C": {"target": 2, "ask": 4, "rounds": 5, "max_tokens": 2000}}
 KEYWORD_WORDS = {"A": 3, "B": 3, "C": 5}
 FILES = {"A": "topics.json", "B": "lay.json", "C": "detail.json"}
+# part A by kind of topic (a set with topicKinds): kept per domain (named, described) or per page (sibling)
+KIND_PLAN = {"named": {"target": 3, "ask": 6, "rounds": 5, "max_tokens": 2600},
+             "described": {"target": 3, "ask": 6, "rounds": 5, "max_tokens": 2600},
+             "sibling": {"target": 2, "ask": 4, "rounds": 5, "max_tokens": 1800}}
 ATTEMPTS = 3                       # per round, for a failed request or unparseable reply
 DRY_ROUNDS = 2                     # stop a group after this many rounds in a row keep nothing (about 2 min a round)
 
@@ -69,10 +84,16 @@ def brief_prompt(part):
             "only, in the form it asks for.")
 
 
-def schema(part, key, n):
+def schema(part, key, n, kind=None):
     string = {"type": "string", "minLength": 1}
     terms = {"type": "array", "items": string, "minItems": 1, "maxItems": 12}
-    if part == "A":
+    if part == "A" and kind == "sibling":
+        fields = {"kind": {"type": "string", "enum": [kind]}, "near": {"type": "string", "enum": [key]},
+                  "topic": string, "terms": terms}
+    elif part == "A" and kind:
+        fields = {"kind": {"type": "string", "enum": [kind]}, "domain": {"type": "string", "enum": [key]},
+                  "topic": string, "terms": terms}
+    elif part == "A":
         fields = {"domain": {"type": "string", "enum": [key]}, "topic": string, "terms": terms}
     elif part == "B":
         fields = {"page": {"type": "string", "enum": [key]}}
@@ -86,10 +107,27 @@ def schema(part, key, n):
                   "required": [name], "additionalProperties": False}
 
 
-def user_prompt(part, group, n, static_names, used):
-    name, _ = schema(part, "", n)
-    fields = ", ".join(schema(part, "", n)[1]["properties"][name]["items"]["properties"])
-    if part == "A":
+def user_prompt(part, group, n, static_names, used, kind=None):
+    name, _ = schema(part, "", n, kind)
+    fields = ", ".join(schema(part, "", n, kind)[1]["properties"][name]["items"]["properties"])
+    if part == "A" and kind:
+        out = ("Topics that already exist elsewhere. Do not write these, or anything close to them:\n"
+               + "; ".join(static_names) + "\n\n")
+        if used:
+            out += "Topics already written for this test. Do not repeat them, or anything close to them:\n" + \
+                   "; ".join(used) + "\n\n"
+        if kind == "sibling":
+            page = {k: group[k] for k in ("id", "title", "topics")}
+            out += ("Every page in pages.json (titles): " + "; ".join(page_titles()) + "\n\n"
+                    f"Page from pages.json: {json.dumps(page, ensure_ascii=False)}\n"
+                    f"Write {n} topics of kind sibling for this page: each right next to its subject and covered by no "
+                    "page in pages.json, each about a different thing.")
+        else:
+            out += (f"Domain from domains.json: {json.dumps(group, ensure_ascii=False)}\n"
+                    f"Write {n} topics of kind {kind} for this domain, spread over its subjects.")
+            if kind == "described":
+                out += " Tell each without its name: no wording may contain any of its terms."
+    elif part == "A":
         out = ("Topics that already exist elsewhere. Do not write these, or anything close to them:\n"
                + "; ".join(static_names) + "\n\n")
         if used:
@@ -113,6 +151,22 @@ def user_prompt(part, group, n, static_names, used):
     return out + f'\n\nReply as {{"{name}": [...]}} with exactly {n} objects, each with the fields {fields}.'
 
 
+_TITLES = []
+
+
+def page_titles():
+    if not _TITLES:
+        _TITLES.extend(p["title"] for p in gc.guide_pages())
+    return _TITLES
+
+
+def writer_file(part, model):
+    """The raw file a writer's part goes to: one per writer in a set with perWriterFiles (topics-<model>.json)."""
+    if gc.SETS[SET_NAME].get("perWriterFiles"):
+        return FILES[part].replace(".json", f"-{model}.json")
+    return FILES[part]
+
+
 # ---------------------------------------------------------------------------------------------------------------
 # The endpoint
 
@@ -121,13 +175,13 @@ def seed_of(*parts):
                           "big") % 2 ** 31
 
 
-def ask(endpoint, model, system, user, part, key, n, seed, max_tokens):
+def ask(endpoint, model, system, user, part, key, n, seed, max_tokens, kind=None):
     """(rows, record): the parsed objects (or None on failure) and what to keep in the sealed request log."""
-    name, sch = schema(part, key, n)
+    name, sch = schema(part, key, n, kind)
     body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "temperature": TEMPERATURE, "top_p": TOP_P, "seed": seed, "max_tokens": max_tokens,
             "response_format": {"type": "json_schema", "json_schema": {"name": name, "schema": sch, "strict": True}}}
-    record = {"part": part, "key": key, "n": n, "seed": seed, "user": user}
+    record = {"part": part, "key": key, "n": n, "seed": seed, "user": user, **({"kind": kind} if kind else {})}
     t = time.time()
     try:
         req = Request(endpoint, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
@@ -163,6 +217,8 @@ class Checks:
         if DEV.exists():
             self.excluded_text |= {questions.fold(json.loads(line).get("q", ""))
                                    for line in DEV.read_text(encoding="utf-8").splitlines() if line.strip()}
+        self.kinds = bool(cfg.get("topicKinds"))
+        self.dev_uncovered = gc.dev_exclusions()[1] if cfg.get("excludeDev") else []
         entries = json.loads(questions.REGISTER.read_text(encoding="utf-8"))["entries"]
         self.all_pages = questions.pilot_pages(entries, questions.FILES)
         self.gids = {p["id"] for p in gc.guide_pages()}
@@ -194,7 +250,15 @@ class Checks:
             reason = "overlaps a hidden not-covered entry's name"
         if not reason and gc.overlaps(terms, self.seen_terms):
             reason = "overlaps an earlier topic"
-        if not reason and not all(gc.contains_any(terms, v) for v in gc.wordings(row).values()):
+        if not reason and any(gc.contains_any(terms, x) for x in self.dev_uncovered):
+            reason = "a key term is in an uncovered line of the dev set"
+        kind = row.get("kind", "named") if self.kinds else None
+        if not reason and self.kinds and kind not in gc.TOPIC_KINDS:
+            reason = "unknown topic kind"
+        if not reason and kind == "described":
+            if any(gc.contains_any(terms, v) for v in gc.wordings(row).values()):
+                reason = "a described wording names its topic"
+        elif not reason and not all(gc.contains_any(terms, v) for v in gc.wordings(row).values()):
             reason = "a wording has none of its key terms"
         if not reason and not questions.check_topic(self.all_pages, {"terms": terms})["passed"]:
             reason = "a register page holds a key term"
@@ -237,8 +301,10 @@ class Run:
     def __init__(self, args):
         self.args = args
         self.out = Path(args.out)
-        self.state_path = self.out / "writer" / "state.json"
-        self.requests_path = self.out / "writer" / "requests.jsonl"
+        cfg = gc.SETS[SET_NAME]
+        self.work = (PILOT / cfg["work"] / f"writer-{args.model}") if cfg.get("work") else self.out / "writer"
+        self.state_path = self.work / "state.json"
+        self.requests_path = self.work / "requests.jsonl"
         self.log_path = Path(args.log)
         self.state = {"done": [], "rows": {"A": [], "B": [], "C": []},
                       "stats": {p: {"requests": 0, "failedRequests": 0, "unparseable": 0, "returned": 0, "kept": 0,
@@ -246,10 +312,16 @@ class Run:
         if self.state_path.exists():
             self.state = json.loads(self.state_path.read_text(encoding="utf-8"))
         self.checks = Checks()
-        for part in "ABC":              # the kept rows so far count as seen, as in the build's order
-            for row in self.state["rows"][part]:
-                terms = [questions.fold(x) for x in row.get("terms") or []] if part == "A" else []
-                self.checks.keep(row, terms)
+        others = []
+        if cfg.get("perWriterFiles"):   # the other writers' kept rows (their files so far) count as seen too
+            mine = {writer_file(p, args.model) for p in "ABC"}
+            others = [(p, row) for p in "ABC" for f in sorted(self.out.glob(FILES[p].replace(".json", "-*.json")))
+                      if f.name not in mine for row in json.loads(f.read_text(encoding="utf-8"))]
+        for part, row in others + [(p, r) for p in "ABC" for r in self.state["rows"][p]]:
+            terms = [questions.fold(x) for x in row.get("terms") or []] if part == "A" else []
+            self.checks.keep(row, terms)
+        self.other_topics = [row["topic"] for part, row in others if part == "A" and row.get("topic")]
+        self.other_rows_a = [row for part, row in others if part == "A"]
 
     def log(self, line):
         self.log_path.parent.mkdir(parents=True, exist_ok=True)
@@ -265,25 +337,31 @@ class Run:
         tmp = self.state_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.state, ensure_ascii=False, indent=1), encoding="utf-8")
         tmp.replace(self.state_path)
-        for part, name in FILES.items():
-            (self.out / name).write_text(json.dumps(self.state["rows"][part], indent=1, ensure_ascii=False) + "\n",
-                                         encoding="utf-8")
+        self.out.mkdir(parents=True, exist_ok=True)
+        for part in FILES:
+            if not self.state["rows"][part] and gc.SETS[SET_NAME].get("perWriterFiles"):
+                continue
+            (self.out / writer_file(part, self.args.model)).write_text(
+                json.dumps(self.state["rows"][part], indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     def record(self, rec):
         self.requests_path.parent.mkdir(parents=True, exist_ok=True)
         with self.requests_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
-    def group(self, part, key, group, system, static_names, have=(), offset=0):
+    def group(self, part, key, group, system, static_names, have=(), offset=0, kind=None):
         """Ask for one domain or page until its target is kept. have: its rows kept earlier (a top-up), which count
-        toward the target; offset: added to the round in the seed (a top-up asks with new seeds)."""
-        plan, st = PLAN[part], self.state["stats"][part]
+        toward the target; offset: added to the round in the seed (a top-up asks with new seeds); kind: part A's kind
+        of topic (a set with topicKinds)."""
+        plan, st = (KIND_PLAN[kind] if kind else PLAN[part]), self.state["stats"][part]
         need = plan["target"] - len(have)
         rejected = collections.Counter(st["rejected"])
         kept, spare, used = [], [], [(f"({r.get('kind')}) {r.get('question')}" if part == "C" else r.get("question"))
                                      for r in have]
-        if part == "A":
-            used = [r["topic"] for r in self.state["rows"]["A"]]
+        if part == "A" and kind:          # by kind: only the names near this domain or page (a short prompt)
+            static_names, used = self.related_names(kind, key, group)
+        elif part == "A":
+            used = self.other_topics + [r["topic"] for r in self.state["rows"]["A"]]
         dry = 0
         for rnd in range(plan["rounds"]):
             if len(kept) >= need or (part == "C" and rnd >= 2 and len(kept) + len(spare) >= need):
@@ -293,12 +371,13 @@ class Run:
                 break
             before = (len(kept), len(spare))
             n = plan["ask"] if part != "B" else need - len(kept)
-            user = user_prompt(part, group, n, static_names, used)
+            user = user_prompt(part, group, n, static_names, used, kind)
             rows = None
             for attempt in range(ATTEMPTS):
-                seed = seed_of(part, key, rnd + offset, attempt)
+                seed = seed_of(part, key, rnd + offset, attempt) if not kind else \
+                    seed_of(part, kind, key, rnd + offset, attempt, self.args.model)
                 rows, rec = ask(self.args.endpoint, self.args.model, system, user, part, key, n, seed,
-                                plan["max_tokens"])
+                                plan["max_tokens"], kind)
                 st["requests"] += 1
                 st["seconds"] = round(st["seconds"] + rec.get("seconds", 0), 1)
                 rec.update(round=rnd, attempt=attempt)
@@ -311,7 +390,12 @@ class Run:
                 continue
             st["returned"] += len(rows)
             for row in rows:
-                row = dict(row, **({"domain": key} if part == "A" else {"page": key}))
+                if kind == "sibling":
+                    row = dict(row, kind=kind, near=key, domain="")
+                elif kind:
+                    row = dict(row, kind=kind, domain=key)
+                else:
+                    row = dict(row, **({"domain": key} if part == "A" else {"page": key}))
                 used.append(row.get("topic") if part == "A" else
                             (f"({row.get('kind')}) {row.get('question')}" if part == "C" else row.get("question")))
                 reason, extra, terms = self.checks.check(part, row)
@@ -335,11 +419,30 @@ class Run:
                 kept.append(row)
                 self.checks.keep(row, [])
         if len(kept) < need:
-            st["short"].append({"group": key, "kept": len(have) + len(kept)})
+            st["short"].append({"group": key, "kept": len(have) + len(kept), **({"kind": kind} if kind else {})})
         st["kept"] += len(kept)
         st["rejected"] = dict(sorted(rejected.items()))
         self.state["rows"][part] += kept
         return len(kept)
+
+    def related_names(self, kind, key, group):
+        """(existing topic names, topics written for this set) to list in a by-kind request: for a domain, those of the
+        same domain and those sharing a word with its name or subjects; for a page (sibling), those near the same page
+        and those sharing a word with its title or topic names. The code checks still test every topic against all."""
+        if not hasattr(self, "static_entries"):
+            self.static_entries = [(n, dom, word_keys(n)) for n, dom in static_entries()]
+        if kind == "sibling":
+            words = word_keys(group["title"] + " " + " ".join(group["topics"]))
+            same = lambda dom, near: near == key
+        else:
+            words = word_keys(group["domain"] + " " + " ".join(group["subjects"]))
+            number = group["domain"].split(".")[0]
+            same = lambda dom, near: dom == number
+        static = [n for n, dom, k in self.static_entries if same(dom, None) or k & words]
+        rows = [r for r in self.other_rows_a + self.state["rows"]["A"] if r.get("topic")]
+        used = [r["topic"] for r in rows if same(str(r.get("domain") or "").split(".")[0], r.get("near"))
+                or word_keys(r["topic"]) & words]
+        return list(dict.fromkeys(static)), list(dict.fromkeys(used))
 
     def topup(self, part):
         """One more pass, with new seeds, over the part's pages that are short of the target (part B or C)."""
@@ -367,15 +470,22 @@ class Run:
         static = static_names()
         groups = {"A": [(d["domain"], d) for d in doms], "B": [(p["id"], p) for p in pages],
                   "C": [(p["id"], p) for p in pages]}
+        kinds = gc.SETS[SET_NAME].get("topicKinds")
+        if kinds:                       # part A by kind: named and described per domain, sibling per page
+            groups["A"] = ([("named", d["domain"], d) for d in doms] + [("described", d["domain"], d) for d in doms]
+                           + [("sibling", p["id"], p) for p in pages])
         self.log(f"start: parts {''.join(parts)}, {len(doms)} domains, {len(pages)} pages, {len(static)} excluded "
                  f"topic names, {len(self.checks.excluded_terms)} excluded terms, {len(self.checks.excluded_text)} "
                  f"excluded wordings, resumed groups {len(self.state['done'])}")
         for part in parts:
             system = brief_prompt(part)
-            todo = [(k, g) for k, g in groups[part] if f"{part}|{k}" not in self.state["done"]][:limit or None]
-            for i, (key, group) in enumerate(todo, 1):
-                n = self.group(part, key, group, system, static)
-                self.state["done"].append(f"{part}|{key}")
+            if kinds and part == "A":
+                todo = [g for g in groups[part] if f"A|{g[0]}|{g[1]}" not in self.state["done"]][:limit or None]
+            else:
+                todo = [(None, k, g) for k, g in groups[part] if f"{part}|{k}" not in self.state["done"]][:limit or None]
+            for i, (kind, key, group) in enumerate(todo, 1):
+                n = self.group(part, key, group, system, static, kind=kind)
+                self.state["done"].append(f"A|{kind}|{key}" if kind else f"{part}|{key}")
                 self.save()
                 st = self.state["stats"][part]
                 self.log(f"{part} {i}/{len(todo)}: kept {n}; part kept {st['kept']}, requests {st['requests']}, "
@@ -388,10 +498,11 @@ class Run:
                    "plan": PLAN, "brief": gc.sha256_file(BRIEF), "writer": gc.sha256_file(Path(__file__)),
                    "kept": {p: len(self.state["rows"][p]) for p in "ABC"},
                    "decoyTopic": sum(bool(r.get("decoyTopic")) for r in self.state["rows"]["A"]),
+                   "topicKinds": dict(collections.Counter(r.get("kind", "") for r in self.state["rows"]["A"])),
                    "detailKinds": dict(collections.Counter(r["kind"] for r in self.state["rows"]["C"])),
                    "domainsKept": len({r["domain"] for r in self.state["rows"]["A"]}),
                    "stats": self.state["stats"], "wallSeconds": round(time.time() - t0)}
-        (self.out / "writer" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+        (self.work / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
         self.log_path.with_name(self.log_path.stem + "-summary.json").write_text(json.dumps(summary, indent=1) + "\n",
                                                                                  encoding="utf-8")
         self.log("done: " + json.dumps({k: summary[k] for k in ("kept", "decoyTopic", "detailKinds", "domainsKept")}))
@@ -407,6 +518,24 @@ def static_names():
         names += [t.get("topic", "") for t in gc.read_raw(PILOT / raw)[0]]
     names += [d["name"] for d in json.loads(gc.DECOYS.read_text(encoding="utf-8"))]
     return list(dict.fromkeys(x.strip() for x in names if x and x.strip()))
+
+
+def static_entries():
+    """static_names() with each name's domain number where it has one (question-set slots, earlier raw topics); the
+    hidden entries' names have none."""
+    out = [(s["slots"].get("subject") or s["slots"].get("task") or s["slots"].get("domain"),
+            str(s["slots"].get("domain", "")).split(".")[0])
+           for s in questions.TOPIC_SLOTS + questions.FRESH_TOPIC_SLOTS]
+    for raw in gc.SETS[SET_NAME]["excludeRaw"]:
+        out += [(t.get("topic", ""), str(t.get("domain", "")).split(".")[0]) for t in gc.read_raw(PILOT / raw)[0]]
+    out += [(d["name"], None) for d in json.loads(gc.DECOYS.read_text(encoding="utf-8"))]
+    return [(n.strip(), d) for n, d in out if n and n.strip()]
+
+
+def word_keys(text):
+    """Crude word keys for picking related names: the first five letters of each word of 4+ letters, not a function
+    word."""
+    return {w[:5] for w in re.findall(r"[a-z]+", questions.fold(text)) if len(w) >= 4 and w not in matcher.FUNCTION_WORDS}
 
 
 def dry_run():
@@ -443,7 +572,8 @@ def main():
     if cfg.get("layPerPage"):               # a set's own part B target (guide-challenge-4: 5); others keep PLAN's
         PLAN["B"] = dict(PLAN["B"], target=cfg["layPerPage"])
     a.out = a.out or str(PILOT / cfg["raw"])
-    a.log = a.log or str(OUT_DIR / f"{SET_NAME}-writer.log")
+    a.log = a.log or str(OUT_DIR / (f"{SET_NAME}-{a.model}-writer.log" if cfg.get("perWriterFiles")
+                                    else f"{SET_NAME}-writer.log"))
     if a.dry_run:
         dry_run()
         return 0

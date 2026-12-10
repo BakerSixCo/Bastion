@@ -73,8 +73,23 @@ SETS = {
                           "freeze": "guide-challenge-4-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-4-plan.md",
                           "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2", ".sealed/raw-3"],
                           "freshSlots": True, "decoys": True, "layPerPage": 5},
+    # guide-challenge-5's calibration set (docs/chatgpt-tasks/guide-challenge-5-plan.md): unsealed and committed, for
+    # tuning the second door only. Three writer families in their own raw files (topics-<writer>.json,
+    # lay-<writer>.json), uncovered topics of three kinds, no audit by agents (Claude reads it: the error analysis),
+    # and the Gemini dev set's wordings and uncovered topics excluded too. Writer logs and replies stay out of git
+    # (tools/gpu/out/).
+    "guide-door-calib": {"seed": "guide-door-calib 2026-12-09", "set": "../guide-door/calib/calib.jsonl",
+                         "raw": "../guide-door/calib/raw", "manifest": "../guide-door/calib/manifest.json",
+                         "freeze": None, "plan": "docs/chatgpt-tasks/guide-challenge-5-plan.md",
+                         "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2", ".sealed/raw-3",
+                                        ".sealed/raw-4"],
+                         "freshSlots": True, "decoys": True, "layPerPage": 2, "audited": False, "sealed": False,
+                         "topicKinds": True, "excludeDev": True, "perWriterFiles": True,
+                         "work": "../../gpu/out/guide-door-calib"},
 }
 SET_NAME = "guide-challenge-1"
+TOPIC_KINDS = ("named", "sibling", "described")     # guide-challenge-5: uncovered topics by kind (plan, calibration)
+DEV = ROOT / "tools" / "knowledge" / "guide-tags" / "dev-gemini.jsonl"
 
 
 def use_set(name):
@@ -82,8 +97,17 @@ def use_set(name):
     global SET_NAME, SEED, SEALED_SET, MANIFEST, FREEZE, PLAN
     cfg = SETS[name]
     SET_NAME, SEED, PLAN = name, cfg["seed"], cfg["plan"]
-    SEALED_SET, MANIFEST, FREEZE = HERE / cfg["set"], HERE / cfg["manifest"], HERE / cfg["freeze"]
+    SEALED_SET, MANIFEST = HERE / cfg["set"], HERE / cfg["manifest"]
+    FREEZE = HERE / cfg["freeze"] if cfg.get("freeze") else None
     return cfg
+
+
+def dev_exclusions():
+    """(folded wordings, folded uncovered questions) of the Gemini dev set (tools/knowledge/guide-tags/), for sets that
+    exclude it: no wording may repeat one of its lines, and no topic may have a key term in one of its uncovered lines."""
+    rows = [json.loads(x) for x in DEV.read_text(encoding="utf-8").splitlines() if x.strip()] if DEV.exists() else []
+    return ({questions.fold(r.get("q", "")) for r in rows},
+            [questions.fold(r.get("q", "")) for r in rows if r.get("page") == "NONE"])
 
 
 def sha256_file(path):
@@ -284,11 +308,15 @@ def variants(part, unit, row, right, extra):
     return items, bool(m)
 
 
-def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=None):
+def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=None, audited=True, kinds=False,
+          dev=False):
     """(items, counts, dropped). all_pages: questions.pilot_pages of every register entry; gpages: guide_pages();
-    exclude_raw: a raw folder or a list of them; hidden: decoys() for a set that must avoid the hidden entries."""
+    exclude_raw: a raw folder or a list of them; hidden: decoys() for a set that must avoid the hidden entries.
+    audited=False (the calibration set) skips the blind auditor's checks; kinds=True requires each topic's kind
+    (TOPIC_KINDS): a described topic's wordings hold none of its key terms, the others' each hold one; dev=True also
+    excludes the Gemini dev set's wordings and any topic with a key term in one of its uncovered lines."""
     topics, lay, detail = read_raw(raw)
-    audit = read_audit(raw)
+    audit = read_audit(raw) if audited else {}
     gids = {p["id"] for p in gpages}
     topics_of = {p["id"]: set(p["topics"]) for p in gpages}
     # Every topic is new: none overlaps the existing question sets' topics (tuning and holdout) or the excluded raw
@@ -296,6 +324,10 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
     if isinstance(exclude_raw, (str, Path)):
         exclude_raw = [exclude_raw]
     excluded_terms, excluded_text = exclusions(exclude_raw, fresh_slots)
+    dev_text, dev_uncovered = dev_exclusions() if dev else (set(), [])
+    excluded_text = excluded_text | dev_text
+    if dev and hidden:
+        excluded_text |= {x for _, examples in hidden for x in examples}
     dropped = collections.Counter()
     by_writer = collections.defaultdict(collections.Counter)    # guide-challenge-2: what each writer lost
     items, seen_text, seen_terms = [], set(), set()
@@ -322,14 +354,22 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
             reason = "overlaps a hidden not-covered entry's name"
         if not reason and overlaps(terms, seen_terms):
             reason = "overlaps an earlier topic"
-        if not reason and not all(contains_any(terms, v) for v in wordings(t).values()):
+        if not reason and any(contains_any(terms, x) for x in dev_uncovered):
+            reason = "a key term is in an uncovered line of the dev set"
+        kind = t.get("kind", "named") if kinds else None
+        if not reason and kinds and kind not in TOPIC_KINDS:
+            reason = "unknown topic kind"
+        if not reason and kind == "described":
+            if any(contains_any(terms, v) for v in wordings(t).values()):
+                reason = "a described wording names its topic"
+        elif not reason and not all(contains_any(terms, v) for v in wordings(t).values()):
             reason = "a wording has none of its key terms"
         check = questions.check_topic(all_pages, {"terms": terms}) if not reason else None
         if not reason and not check["passed"]:
             reason = "a register page holds a key term"
-        if not reason and f"u{i}" not in audit:
+        if audited and not reason and f"u{i}" not in audit:
             reason = "not audited"
-        if not reason and audit[f"u{i}"]:
+        if audited and not reason and audit[f"u{i}"]:
             reason = "the auditor found a page"
         if reason:
             dropped[f"uncovered: {reason}"] += 1
@@ -338,9 +378,14 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
             continue
         n += 1
         unit = f"u-{n:04d}"
-        extra = {"domain": t.get("domain", ""), "topic": t.get("topic", ""), "check": dict(check, auditor=[])}
+        extra = {"domain": t.get("domain", ""), "topic": t.get("topic", ""),
+                 "check": dict(check, auditor=[]) if audited else dict(check)}
         if hidden:
             extra["decoyTopic"] = near
+        if kinds:
+            extra["kind"] = kind
+            if t.get("near"):
+                extra["near"] = t["near"]
         new, ok = variants("uncovered", unit, t, [], extra)
         typo_missing["uncovered"] += not ok
         items += new
@@ -354,9 +399,9 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
         if not reason and page not in gids:
             reason = "not a Guides page"
         right = sorted(p for p in gids if p == page or topics_of[p] & topics_of.get(page, set())) if not reason else []
-        if not reason and f"l{i}" not in audit:
+        if audited and not reason and f"l{i}" not in audit:
             reason = "not audited"
-        if not reason and not set(audit[f"l{i}"]) & set(right):
+        if audited and not reason and not set(audit[f"l{i}"]) & set(right):
             reason = "the auditor picked no right page"
         if reason:
             dropped[f"lay: {reason}"] += 1
@@ -365,7 +410,8 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
             continue
         n += 1
         unit = f"l-{n:04d}"
-        new, ok = variants("lay", unit, s, right, {"page": page, "check": {"auditor": audit[f"l{i}"]}})
+        new, ok = variants("lay", unit, s, right, {"page": page,
+                                                   "check": {"auditor": audit[f"l{i}"]} if audited else {}})
         typo_missing["lay"] += not ok
         items += new
         seen_text |= {questions.fold(v) for v in wordings(s).values()}
@@ -418,6 +464,10 @@ def build(raw, all_pages, gpages, exclude_raw=None, fresh_slots=False, hidden=No
                 key=lambda kv: int(kv[0]) if kv[0].isdigit() else 99))
             if hidden:
                 c["decoyTopic"] = sum(bool(it["decoyTopic"]) for it in mine if it["shape"] == "question")
+            if kinds:
+                c["byKind"] = dict(collections.Counter(it["kind"] for it in mine if it["shape"] == "question"))
+                c["byWriterAndKind"] = dict(sorted(collections.Counter(
+                    f"{it.get('writer', '')}/{it['kind']}" for it in mine if it["shape"] == "question").items()))
         if part == "detail":
             c["byKind"] = dict(collections.Counter(it["kind"] for it in mine if it["shape"] == "question"))
         counts[part] = c
@@ -435,14 +485,15 @@ def cmd_build(args):
     all_pages = questions.pilot_pages(entries, questions.FILES)
     exclude = args.exclude_raw if args.exclude_raw is not None else [HERE / x for x in cfg["excludeRaw"]]
     items, counts, dropped = build(raw, all_pages, guide_pages(), exclude, cfg["freshSlots"],
-                                   decoys() if cfg["decoys"] else None)
+                                   decoys() if cfg["decoys"] else None, cfg.get("audited", True),
+                                   cfg.get("topicKinds", False), cfg.get("excludeDev", False))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("".join(json.dumps(it, ensure_ascii=False) + "\n" for it in items), encoding="utf-8")
     raw_files = {p.name: sha256_file(p) for p in sorted(raw.glob("*.json"))}
     manifest = {
         "plan": PLAN,
         "set": {"file": out.relative_to(HERE).as_posix(), "sha256": sha256_file(out), "lines": len(items),
-                "sealed": not args.pilot},
+                "sealed": not args.pilot and cfg.get("sealed", True)},
         "seed": SEED,
         "registerPagesChecked": len(all_pages),
         "briefs": {p.name: sha256_file(p) for p in sorted(BRIEFS.glob("*.md"))},
