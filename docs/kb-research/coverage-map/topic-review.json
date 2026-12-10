@@ -1,0 +1,2854 @@
+[
+  {
+    "topic": "Advanced scientific instrumentation",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Digital laboratory instruments and advanced research",
+    "aliases": [
+      "scientific instrumentation"
+    ]
+  },
+  {
+    "topic": "Agricultural storage",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settlement storage and mechanized grain storage",
+    "aliases": [
+      "stored grain",
+      "grain storage",
+      "postharvest storage"
+    ],
+    "candidates": [
+      "usda-stored-grain-insect-reference"
+    ]
+  },
+  {
+    "topic": "Algebra",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Formal school mathematics and industrial technical training",
+    "aliases": [
+      "elementary algebra",
+      "intermediate algebra",
+      "college algebra"
+    ]
+  },
+  {
+    "topic": "Alternating current",
+    "levels": [
+      5
+    ],
+    "basis": "Electrification and grid or generator supply",
+    "aliases": [
+      "alternating current"
+    ]
+  },
+  {
+    "topic": "Animal diseases",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settled husbandry and modern veterinary services",
+    "aliases": [
+      "livestock diseases",
+      "poultry diseases",
+      "ruminant diseases"
+    ]
+  },
+  {
+    "topic": "Animal power",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Settlement draft animals and mechanical drives",
+    "aliases": [
+      "animal traction",
+      "animal powered"
+    ]
+  },
+  {
+    "topic": "Antennas",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrified radio and modern telecommunications",
+    "aliases": [
+      "transmission lines and antennas"
+    ]
+  },
+  {
+    "topic": "Arithmetic",
+    "levels": [
+      2
+    ],
+    "basis": "Settlement numeracy and schooling",
+    "aliases": [
+      "prealgebra 2e",
+      "basic arithmetic"
+    ]
+  },
+  {
+    "topic": "Astronomical observation",
+    "levels": [
+      2,
+      3,
+      8
+    ],
+    "basis": "Unaided observation, optical instruments and observatories",
+    "aliases": [
+      "observational astronomy",
+      "astronomical observations"
+    ]
+  },
+  {
+    "topic": "Atmospheric science",
+    "levels": [
+      5,
+      7
+    ],
+    "basis": "Instrument networks and computational analysis",
+    "aliases": [
+      "atmospheric sciences"
+    ]
+  },
+  {
+    "topic": "Automotive repair",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Mechanized transport and powered workshops",
+    "aliases": [
+      "automotive maintenance",
+      "motor vehicle repair",
+      "automotive vehicles"
+    ]
+  },
+  {
+    "topic": "Baking",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Settlement ovens and mechanical milling",
+    "aliases": [
+      "bread baking",
+      "baking bread"
+    ]
+  },
+  {
+    "topic": "Battery technologies",
+    "levels": [
+      5,
+      7
+    ],
+    "basis": "Electrification and advanced batteries",
+    "aliases": [
+      "battery energy storage",
+      "storage batteries",
+      "battery technology"
+    ]
+  },
+  {
+    "topic": "Beekeeping",
+    "levels": [
+      2
+    ],
+    "basis": "Settled agriculture and apiaries",
+    "aliases": [
+      "honey bee management",
+      "beekeeping basics",
+      "varroa management"
+    ],
+    "candidates": [
+      "F0486",
+      "hbhc-tools-for-varroa-management"
+    ]
+  },
+  {
+    "topic": "Bicycle repair",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Manufactured bicycles and workshop tools",
+    "aliases": [
+      "bicycle maintenance",
+      "repairing bicycles"
+    ]
+  },
+  {
+    "topic": "Biomass energy",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Local biomass fuel and powered conversion equipment",
+    "aliases": [
+      "bioenergy",
+      "biomass power",
+      "biogas"
+    ]
+  },
+  {
+    "topic": "Blacksmithing",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Traditional forges and workshop tools",
+    "aliases": [
+      "blacksmith s manual",
+      "blacksmith practice",
+      "blacksmithing"
+    ]
+  },
+  {
+    "topic": "Bookbinding",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Hand binding and preindustrial tools",
+    "aliases": [
+      "bookbinding and the care of books"
+    ],
+    "candidates": [
+      "pg-26672-cockerell-bookbinding"
+    ]
+  },
+  {
+    "topic": "Breastfeeding",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Household and community care",
+    "aliases": [
+      "breast feeding",
+      "lactation support"
+    ]
+  },
+  {
+    "topic": "Bridge engineering",
+    "levels": [
+      3,
+      6
+    ],
+    "basis": "Manual structures and engineered civil infrastructure",
+    "aliases": [
+      "timber bridges",
+      "bridge design"
+    ]
+  },
+  {
+    "topic": "Calendar systems",
+    "levels": [
+      2
+    ],
+    "basis": "Calendar-based settlement agriculture and recordkeeping",
+    "aliases": [
+      "calendar calculation",
+      "calendrical calculations"
+    ]
+  },
+  {
+    "topic": "Calibration methods",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Industrial standards and scientific instrumentation",
+    "aliases": [
+      "calibration procedures",
+      "measurement calibration"
+    ]
+  },
+  {
+    "topic": "Canning",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Manufactured jars, canning equipment and household utilities",
+    "aliases": [
+      "home canning",
+      "pressure canning"
+    ]
+  },
+  {
+    "topic": "Cattle",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settled herding and mechanized dairy and beef operations",
+    "aliases": [
+      "beef cattle",
+      "beef book",
+      "cattle husbandry"
+    ]
+  },
+  {
+    "topic": "Celestial navigation",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Observation, printed tables and mechanical instruments",
+    "aliases": [
+      "sight reduction tables",
+      "american practical navigator"
+    ],
+    "candidates": [
+      "F0910"
+    ]
+  },
+  {
+    "topic": "Ceramics",
+    "levels": [
+      2,
+      4
+    ],
+    "basis": "Settlement kilns and industrial ceramics",
+    "aliases": [
+      "potter s craft",
+      "ceramic manufacturing"
+    ],
+    "candidates": [
+      "pg-40411-binns-potters-craft"
+    ]
+  },
+  {
+    "topic": "Chemical safety",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Industrial chemical handling and modern workplaces",
+    "aliases": [
+      "chemical hazards",
+      "chemical safety"
+    ]
+  },
+  {
+    "topic": "Childbirth",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community maternity support and modern obstetric services",
+    "aliases": [
+      "pregnancy and childbirth",
+      "maternal newborn nursing"
+    ]
+  },
+  {
+    "topic": "Civil law",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settled legal institutions and professional reference",
+    "aliases": [
+      "civil code"
+    ]
+  },
+  {
+    "topic": "Classical mechanics",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Mechanized industry and engineering education",
+    "aliases": [
+      "engineering mechanics",
+      "mechanical physics"
+    ]
+  },
+  {
+    "topic": "Clothing repair",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Hand sewing supplies and basic community trades",
+    "aliases": [
+      "clothing maintenance",
+      "mending clothes"
+    ]
+  },
+  {
+    "topic": "Cognitive psychology",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Formal psychology and organized experimental methods",
+    "aliases": [
+      "psychology 2e"
+    ]
+  },
+  {
+    "topic": "Cold-weather survival",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Field exposure and improvised shelter or clothing",
+    "aliases": [
+      "cold weather survival",
+      "cold weather operations",
+      "arctic and extreme cold weather"
+    ]
+  },
+  {
+    "topic": "Community food planning",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community reserves and modern relief logistics",
+    "aliases": [
+      "community food security",
+      "emergency food planning",
+      "food and water in an emergency"
+    ],
+    "candidates": [
+      "fema-477-food-water"
+    ]
+  },
+  {
+    "topic": "Community healthcare",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community organization and primary health systems",
+    "aliases": [
+      "community health",
+      "primary health care"
+    ]
+  },
+  {
+    "topic": "Composting",
+    "levels": [
+      2
+    ],
+    "basis": "Settled cultivation and locally available organic materials",
+    "aliases": [
+      "composting at home",
+      "composting manual"
+    ]
+  },
+  {
+    "topic": "Concrete",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Industrial cement and construction equipment",
+    "aliases": [
+      "portland cement",
+      "concrete construction"
+    ]
+  },
+  {
+    "topic": "Conservation biology",
+    "levels": [
+      6
+    ],
+    "basis": "Organized conservation and environmental monitoring",
+    "aliases": [
+      "biodiversity conservation",
+      "wildlife conservation"
+    ]
+  },
+  {
+    "topic": "Conventional fuel science",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Engine technology and industrial energy supply",
+    "aliases": [
+      "fossil fuels",
+      "fuel science",
+      "fuel properties"
+    ]
+  },
+  {
+    "topic": "Cooking",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Household food preparation and settled kitchens",
+    "aliases": [
+      "food preparation",
+      "outdoor cooking"
+    ]
+  },
+  {
+    "topic": "Crop harvesting",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Hand or mechanized harvest",
+    "aliases": [
+      "harvesting crops",
+      "harvest and postharvest"
+    ]
+  },
+  {
+    "topic": "Dairy processing",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settlement dairy preparation and mechanical processing",
+    "aliases": [
+      "dairy technology",
+      "milk processing",
+      "dairy products"
+    ]
+  },
+  {
+    "topic": "Dams and reservoirs",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Mechanized civil works and utility infrastructure",
+    "aliases": [
+      "dam construction",
+      "reservoir design"
+    ]
+  },
+  {
+    "topic": "Defensive cybersecurity",
+    "levels": [
+      7
+    ],
+    "basis": "Digital computers and networks",
+    "aliases": [
+      "cybersecurity framework",
+      "small business cybersecurity"
+    ],
+    "candidates": [
+      "nist-cswp-50"
+    ]
+  },
+  {
+    "topic": "Dehydration",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Traditional drying and powered dehydrators",
+    "aliases": [
+      "drying foods",
+      "drying food",
+      "food dehydration"
+    ]
+  },
+  {
+    "topic": "Desert survival",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unbuilt terrain and improvised hand tools",
+    "aliases": [
+      "hot weather survival",
+      "desert operations"
+    ]
+  },
+  {
+    "topic": "Diagnostic medicine",
+    "levels": [
+      6
+    ],
+    "basis": "Clinical laboratories and imaging services",
+    "aliases": [
+      "clinical diagnosis",
+      "diagnostic tests"
+    ]
+  },
+  {
+    "topic": "Differential calculus",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Engineering and higher mathematics education",
+    "aliases": [
+      "single variable calculus",
+      "differential and integral calculus"
+    ]
+  },
+  {
+    "topic": "Digital preservation",
+    "levels": [
+      7
+    ],
+    "basis": "Digital file systems and archive services",
+    "aliases": [
+      "digital preservation handbook",
+      "digital archiving"
+    ]
+  },
+  {
+    "topic": "Direct current",
+    "levels": [
+      5
+    ],
+    "basis": "Electrification and battery circuits",
+    "aliases": [
+      "direct current"
+    ]
+  },
+  {
+    "topic": "Disability care",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community support and organized clinical services",
+    "aliases": [
+      "people with disabilities",
+      "disability support"
+    ]
+  },
+  {
+    "topic": "Disaster preparedness",
+    "levels": [
+      2,
+      5,
+      6
+    ],
+    "basis": "Household provisions and organized emergency services",
+    "aliases": [
+      "emergency preparedness",
+      "are you ready"
+    ]
+  },
+  {
+    "topic": "Document preservation",
+    "levels": [
+      2,
+      7
+    ],
+    "basis": "Paper archives and digital document repositories",
+    "aliases": [
+      "preservation of documents",
+      "care of books"
+    ]
+  },
+  {
+    "topic": "Early childhood education",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community instruction and formal teaching institutions",
+    "aliases": [
+      "early childhood learning",
+      "early learning outcomes framework"
+    ],
+    "candidates": [
+      "F0864"
+    ]
+  },
+  {
+    "topic": "Ecology",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Formal field and environmental science education",
+    "aliases": [
+      "general ecology",
+      "ecosystem ecology"
+    ]
+  },
+  {
+    "topic": "Edible plant identification",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Field observation and basic tools",
+    "aliases": [
+      "wild edible plants",
+      "edible wild plants"
+    ]
+  },
+  {
+    "topic": "Electrical theory",
+    "levels": [
+      5
+    ],
+    "basis": "Electrification and technical trade education",
+    "aliases": [
+      "electrical fundamentals",
+      "electricity and electronics training"
+    ]
+  },
+  {
+    "topic": "Electrical transmission",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Networks for transmitting electrical power",
+    "aliases": [
+      "power transmission",
+      "electricity transmission"
+    ]
+  },
+  {
+    "topic": "Electrical wiring",
+    "levels": [
+      5
+    ],
+    "basis": "Electrified buildings and equipment",
+    "aliases": [
+      "wiring and soldering",
+      "electrical wiring",
+      "conductors wiring"
+    ]
+  },
+  {
+    "topic": "Electricity",
+    "levels": [
+      5
+    ],
+    "basis": "Electrification and electrical trades",
+    "aliases": [
+      "electrical theory",
+      "electrical fundamentals"
+    ]
+  },
+  {
+    "topic": "Electronic repair",
+    "levels": [
+      5,
+      7
+    ],
+    "basis": "Electrified workshop and digital equipment repair",
+    "aliases": [
+      "electronics repair",
+      "electronic equipment repair"
+    ]
+  },
+  {
+    "topic": "Emergency communications",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Radio and organized communication services",
+    "aliases": [
+      "auxfog",
+      "nifog",
+      "auxiliary communications"
+    ]
+  },
+  {
+    "topic": "Emergency evacuation",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community movement and organized transport",
+    "aliases": [
+      "evacuation planning",
+      "mass evacuation"
+    ]
+  },
+  {
+    "topic": "Emergency medical care",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized emergency response and clinical infrastructure",
+    "aliases": [
+      "basic emergency care",
+      "prehospital emergency care",
+      "prehospital trauma"
+    ]
+  },
+  {
+    "topic": "Emergency medical services",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized transport and emergency clinical services",
+    "aliases": [
+      "emergency medical services systems",
+      "prehospital emergency care"
+    ]
+  },
+  {
+    "topic": "Emergency shelter",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Improvised field shelters",
+    "aliases": [
+      "shelter and clothing",
+      "emergency shelters",
+      "emergency sheltering"
+    ]
+  },
+  {
+    "topic": "Emergency signaling",
+    "levels": [
+      1,
+      5
+    ],
+    "basis": "Simple field signals or radio equipment",
+    "aliases": [
+      "emergency signals",
+      "distress signals",
+      "international code of signals"
+    ]
+  },
+  {
+    "topic": "Energy conservation",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household fuel economy and modern building practice",
+    "aliases": [
+      "energy saving",
+      "energy conservation"
+    ]
+  },
+  {
+    "topic": "Energy efficiency",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrified appliances and modern energy systems",
+    "aliases": [
+      "energy efficient",
+      "energy efficiency"
+    ]
+  },
+  {
+    "topic": "Environmental sanitation",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settlement sanitation and organized public health services",
+    "aliases": [
+      "field sanitation",
+      "environmental health and sanitation"
+    ]
+  },
+  {
+    "topic": "Equipment maintenance and repair",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Mechanical equipment and electrified workshop tools",
+    "aliases": [
+      "equipment maintenance",
+      "maintenance and repair",
+      "equipment repair"
+    ]
+  },
+  {
+    "topic": "Equipment schematics",
+    "levels": [
+      5,
+      7
+    ],
+    "basis": "Industrial electrical and digital equipment documentation",
+    "aliases": [
+      "circuit schematics",
+      "wiring diagrams"
+    ]
+  },
+  {
+    "topic": "Fermentation",
+    "levels": [
+      2
+    ],
+    "basis": "Settlement food processing",
+    "aliases": [
+      "fermenting vegetables",
+      "fermented foods",
+      "food fermentation"
+    ]
+  },
+  {
+    "topic": "Fire prevention",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household prevention and organized building inspection",
+    "aliases": [
+      "home fire safety",
+      "fire safety"
+    ]
+  },
+  {
+    "topic": "Fire safety and heat management",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Hand-managed fires and early settlement fire safety",
+    "aliases": [
+      "fire safety",
+      "fire building"
+    ]
+  },
+  {
+    "topic": "Firefighting",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized crews and powered equipment",
+    "aliases": [
+      "fire fighting",
+      "fire service"
+    ]
+  },
+  {
+    "topic": "First aid",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Basic field supplies and organized community response",
+    "aliases": [
+      "basic emergency care",
+      "first aid manual"
+    ],
+    "candidates": [
+      "ifrc-first-aid-guidelines"
+    ]
+  },
+  {
+    "topic": "Flood, earthquake, wildfire and volcanic hazards",
+    "levels": [
+      6
+    ],
+    "basis": "Official hazard mapping and alerts",
+    "aliases": [
+      "natural hazards",
+      "flood hazards",
+      "volcano hazards",
+      "earthquake hazards",
+      "wildfire preparedness"
+    ],
+    "candidates": [
+      "usgs-earthquake-volcano-pages"
+    ]
+  },
+  {
+    "topic": "Food rationing",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Household reserves and settlement distribution",
+    "aliases": [
+      "rationing food",
+      "emergency food supplies",
+      "food and water in an emergency"
+    ],
+    "candidates": [
+      "fema-477-food-water"
+    ]
+  },
+  {
+    "topic": "Food safety",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household food handling and modern public health oversight",
+    "aliases": [
+      "safe food handling",
+      "food hygiene"
+    ]
+  },
+  {
+    "topic": "Food smoking",
+    "levels": [
+      2
+    ],
+    "basis": "Settlement smoking equipment",
+    "aliases": [
+      "smoking meat",
+      "smoking fish"
+    ]
+  },
+  {
+    "topic": "Foodborne illnesses",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settlement food hygiene and modern public health",
+    "aliases": [
+      "foodborne illness",
+      "foodborne disease",
+      "foodborne pathogenic"
+    ]
+  },
+  {
+    "topic": "Forestry",
+    "levels": [
+      2,
+      5,
+      6
+    ],
+    "basis": "Traditional woodlots and organized forest management",
+    "aliases": [
+      "forest management",
+      "silviculture"
+    ]
+  },
+  {
+    "topic": "Freeze-drying",
+    "levels": [
+      6
+    ],
+    "basis": "Modern vacuum and refrigeration equipment",
+    "aliases": [
+      "freeze drying",
+      "freeze dried food"
+    ]
+  },
+  {
+    "topic": "General chemistry",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Formal laboratory chemistry education",
+    "aliases": [
+      "chemistry 2e",
+      "introductory chemistry"
+    ]
+  },
+  {
+    "topic": "General surgery",
+    "levels": [
+      6
+    ],
+    "basis": "Modern operating theatre and clinical support",
+    "aliases": [
+      "primary surgery",
+      "surgical care"
+    ]
+  },
+  {
+    "topic": "Genomics",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Digital analysis and advanced research infrastructure",
+    "aliases": [
+      "genome science"
+    ]
+  },
+  {
+    "topic": "Geographic information system datasets",
+    "levels": [
+      7
+    ],
+    "basis": "Digital geospatial databases",
+    "aliases": [
+      "gis data",
+      "geospatial data"
+    ]
+  },
+  {
+    "topic": "Geographic information systems",
+    "levels": [
+      7
+    ],
+    "basis": "Digital spatial data and computing",
+    "aliases": [
+      "arcgis",
+      "qgis",
+      "geographic information system"
+    ]
+  },
+  {
+    "topic": "Geometry",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Mechanical drafting and formal technical education",
+    "aliases": [
+      "plane geometry",
+      "euclidean geometry"
+    ]
+  },
+  {
+    "topic": "Geothermal energy",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered heat pumps and industrial plants",
+    "aliases": [
+      "geothermal power",
+      "geothermal heat pumps",
+      "geothermal electricity"
+    ]
+  },
+  {
+    "topic": "Geriatric medicine",
+    "levels": [
+      6
+    ],
+    "basis": "Organized specialist and primary care",
+    "aliases": [
+      "geriatric care",
+      "integrated care for older people"
+    ],
+    "candidates": [
+      "who-icope-handbook-2"
+    ]
+  },
+  {
+    "topic": "Grain processing",
+    "levels": [
+      2,
+      4
+    ],
+    "basis": "Settlement grinding and industrial processing",
+    "aliases": [
+      "grain milling",
+      "cereal processing",
+      "grain handling"
+    ]
+  },
+  {
+    "topic": "Gravity-fed water systems",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Local reservoirs, elevation and gravity distribution",
+    "aliases": [
+      "gravity-fed canal",
+      "gravity-fed irrigation kit for refugees",
+      "gravity flow water systems"
+    ]
+  },
+  {
+    "topic": "Grief and bereavement",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community support and professional resources",
+    "aliases": [
+      "grief and loss",
+      "bereavement support"
+    ]
+  },
+  {
+    "topic": "Groundwater identification",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Local groundwater access and modern aquifer surveys",
+    "aliases": [
+      "finding groundwater",
+      "groundwater resources"
+    ],
+    "candidates": [
+      "usgs-water-science-school"
+    ]
+  },
+  {
+    "topic": "Groundwater resources",
+    "levels": [
+      3,
+      6
+    ],
+    "basis": "Water gauging and modern resource surveys",
+    "aliases": [
+      "ground water resources",
+      "groundwater hydrology"
+    ]
+  },
+  {
+    "topic": "Hazardous material recognition",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized public safety and industrial transport",
+    "aliases": [
+      "emergency response guidebook",
+      "hazardous materials identification"
+    ]
+  },
+  {
+    "topic": "Healthcare in resource-limited environments",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Basic community services and small clinical facilities",
+    "aliases": [
+      "resource limited",
+      "limited resources",
+      "prolonged casualty care"
+    ]
+  },
+  {
+    "topic": "Heat transfer",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Heat engines and industrial services",
+    "aliases": [
+      "thermal engineering",
+      "heat transmission"
+    ]
+  },
+  {
+    "topic": "High-performance computing",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Digital systems and scientific computing infrastructure",
+    "aliases": [
+      "supercomputing"
+    ]
+  },
+  {
+    "topic": "Household budgeting",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household accounting and modern financial services",
+    "aliases": [
+      "managing household finances",
+      "household budget"
+    ]
+  },
+  {
+    "topic": "Human anatomy",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Medical teaching with modern textbooks and illustrations",
+    "aliases": [
+      "anatomy and physiology"
+    ]
+  },
+  {
+    "topic": "Human nutritional requirements",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Diet planning and professional nutrition reference",
+    "aliases": [
+      "human nutrition",
+      "nutrition for nurses",
+      "dietary guidelines"
+    ]
+  },
+  {
+    "topic": "Human physiology",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Medical teaching and laboratory physiology",
+    "aliases": [
+      "anatomy and physiology"
+    ]
+  },
+  {
+    "topic": "Human power",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unaided or basic hand-powered tasks",
+    "aliases": [
+      "human powered",
+      "pedal power"
+    ]
+  },
+  {
+    "topic": "Hydroelectric power",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrification and engineered waterways",
+    "aliases": [
+      "micro hydro",
+      "hydropower",
+      "hydropower - equipment",
+      "hydroelectricity"
+    ]
+  },
+  {
+    "topic": "Hydrogeology",
+    "levels": [
+      6
+    ],
+    "basis": "Borehole monitoring and aquifer characterization",
+    "aliases": [
+      "groundwater hydrology",
+      "ground water hydrology"
+    ]
+  },
+  {
+    "topic": "Hydrology",
+    "levels": [
+      3,
+      6
+    ],
+    "basis": "Gauging and modern watershed monitoring",
+    "aliases": [
+      "water science school",
+      "surface water hydrology"
+    ],
+    "candidates": [
+      "usgs-water-science-school"
+    ]
+  },
+  {
+    "topic": "Industrial automation",
+    "levels": [
+      5,
+      7
+    ],
+    "basis": "Mechanized plants and computer-based production control",
+    "aliases": [
+      "programmable logic controller"
+    ]
+  },
+  {
+    "topic": "Infant nutrition",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household feeding and clinical nutrition reference",
+    "aliases": [
+      "infant feeding",
+      "nutrition during infancy"
+    ]
+  },
+  {
+    "topic": "Infection control",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Basic hygiene and modern facility prevention",
+    "aliases": [
+      "infection prevention",
+      "infection prevention and control"
+    ]
+  },
+  {
+    "topic": "Integral calculus",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Engineering and higher mathematics education",
+    "aliases": [
+      "single variable calculus",
+      "differential and integral calculus"
+    ]
+  },
+  {
+    "topic": "Internal combustion engines",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Early engines and mechanized vehicles",
+    "aliases": [
+      "gas and oil engines",
+      "internal combustion engine",
+      "automotive vehicles"
+    ],
+    "candidates": [
+      "army-tm-9-8000"
+    ]
+  },
+  {
+    "topic": "International System of Units",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Standardized scientific and industrial measurement",
+    "aliases": [
+      "international system of units si",
+      "nist guide for the use"
+    ]
+  },
+  {
+    "topic": "Irrigation",
+    "levels": [
+      2,
+      3,
+      5
+    ],
+    "basis": "Settled cultivation, mechanical conveyance and powered irrigation",
+    "aliases": [
+      "irrigation water",
+      "irrigation systems",
+      "irrigation and drainage"
+    ]
+  },
+  {
+    "topic": "Laboratory medicine",
+    "levels": [
+      6
+    ],
+    "basis": "Clinical laboratories",
+    "aliases": [
+      "clinical laboratory",
+      "laboratory tests"
+    ]
+  },
+  {
+    "topic": "Lathes",
+    "levels": [
+      3,
+      4
+    ],
+    "basis": "Hand lathes and early industrial machine tools",
+    "aliases": [
+      "hand lathe",
+      "lathe practice"
+    ],
+    "candidates": [
+      "pg-48179-manual-of-the-hand-lathe"
+    ]
+  },
+  {
+    "topic": "Latrines and septic systems",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settlement sanitation and installed septic systems",
+    "aliases": [
+      "pit latrines",
+      "field latrines",
+      "septic systems"
+    ],
+    "candidates": [
+      "wedc-latrine-guides"
+    ]
+  },
+  {
+    "topic": "Library construction and management",
+    "levels": [
+      2,
+      7
+    ],
+    "basis": "Community libraries and digital catalogues",
+    "aliases": [
+      "library management",
+      "library administration"
+    ]
+  },
+  {
+    "topic": "Long-term food storage",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settlement pantries and modern storage equipment",
+    "aliases": [
+      "food storage",
+      "storing food",
+      "emergency food supplies"
+    ]
+  },
+  {
+    "topic": "Macronutrients and micronutrients",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household nutrition and modern dietary education",
+    "aliases": [
+      "macronutrient",
+      "micronutrient",
+      "human vitamin and mineral requirements",
+      "nutrition for nurses"
+    ]
+  },
+  {
+    "topic": "Maritime navigation",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Marine instruments, charts and powered navigation aids",
+    "aliases": [
+      "american practical navigator",
+      "radar navigation"
+    ]
+  },
+  {
+    "topic": "Maritime survival",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Shipboard provisions and rescue equipment",
+    "aliases": [
+      "survival at sea",
+      "sea survival",
+      "distress and safety communications"
+    ]
+  },
+  {
+    "topic": "Measurement instrument principles",
+    "levels": [
+      4,
+      6
+    ],
+    "basis": "Workshop measuring tools and formal metrology",
+    "aliases": [
+      "measuring tools",
+      "measurement instruments"
+    ],
+    "candidates": [
+      "F0703"
+    ]
+  },
+  {
+    "topic": "Mechanical clocks",
+    "levels": [
+      3,
+      4
+    ],
+    "basis": "Preindustrial mechanisms and precision manufacture",
+    "aliases": [
+      "clockmaking",
+      "mechanical clock"
+    ]
+  },
+  {
+    "topic": "Mechanical energy storage",
+    "levels": [
+      3,
+      6
+    ],
+    "basis": "Mechanical flywheels and grid-scale storage",
+    "aliases": [
+      "flywheel energy storage"
+    ]
+  },
+  {
+    "topic": "Mechanical maintenance",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Workshop and powered equipment servicing",
+    "aliases": [
+      "maintenance engineering",
+      "equipment maintenance"
+    ]
+  },
+  {
+    "topic": "Medical equipment maintenance",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered clinical and diagnostic equipment",
+    "aliases": [
+      "medical equipment management",
+      "maintenance of medical equipment"
+    ]
+  },
+  {
+    "topic": "Medical imaging",
+    "levels": [
+      6,
+      7
+    ],
+    "basis": "Clinical imaging and digital diagnostic systems",
+    "aliases": [
+      "diagnostic imaging"
+    ]
+  },
+  {
+    "topic": "Medication safety",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized distribution and professional medicines systems",
+    "aliases": [
+      "safe use of medicines",
+      "medication errors",
+      "medicines safety"
+    ]
+  },
+  {
+    "topic": "Mesh networking",
+    "levels": [
+      7
+    ],
+    "basis": "Digital network nodes and peer routing",
+    "aliases": [
+      "meshtastic documentation",
+      "meshtastic user guide"
+    ]
+  },
+  {
+    "topic": "Microgrids",
+    "levels": [
+      5,
+      6,
+      7
+    ],
+    "basis": "Electrical networks and digital controls",
+    "aliases": [
+      "microgrid",
+      "remote microgrids"
+    ]
+  },
+  {
+    "topic": "Morse code",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Manual signals and electrical telegraph or radio",
+    "aliases": [
+      "international code of signals"
+    ]
+  },
+  {
+    "topic": "Mountain survival",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unbuilt terrain and improvised hand tools",
+    "aliases": [
+      "mountain warfare and cold weather",
+      "mountaineering"
+    ]
+  },
+  {
+    "topic": "Multivariable calculus",
+    "levels": [
+      6
+    ],
+    "basis": "Advanced technical mathematics education",
+    "aliases": [
+      "multivariate calculus"
+    ]
+  },
+  {
+    "topic": "Municipal water infrastructure",
+    "levels": [
+      6
+    ],
+    "basis": "Engineered municipal utility networks",
+    "aliases": [
+      "municipal water systems",
+      "drinking water infrastructure"
+    ]
+  },
+  {
+    "topic": "Natural disaster recovery",
+    "levels": [
+      6
+    ],
+    "basis": "Formal incident recovery infrastructure",
+    "aliases": [
+      "disaster recovery",
+      "community recovery"
+    ]
+  },
+  {
+    "topic": "Natural hazard assessment",
+    "levels": [
+      6
+    ],
+    "basis": "Formal monitoring and hazard mapping",
+    "aliases": [
+      "natural hazards assessment",
+      "hazard maps"
+    ]
+  },
+  {
+    "topic": "Neonatal care",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Newborn clinical infrastructure",
+    "aliases": [
+      "newborn care",
+      "maternal newborn nursing"
+    ]
+  },
+  {
+    "topic": "Nuclear energy principles and safety",
+    "levels": [
+      6,
+      8
+    ],
+    "basis": "Civil nuclear utilities and advanced safety oversight",
+    "aliases": [
+      "nuclear reactor safety",
+      "nuclear power safety",
+      "civilian nuclear power",
+      "nuclear power"
+    ]
+  },
+  {
+    "topic": "Nursing",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized clinical care and professional instruction",
+    "aliases": [
+      "clinical nursing",
+      "fundamentals of nursing",
+      "nursing interventions"
+    ]
+  },
+  {
+    "topic": "Ocean charts",
+    "levels": [
+      3,
+      7
+    ],
+    "basis": "Paper nautical charts or electronic chart systems",
+    "aliases": [
+      "nautical charts",
+      "electronic navigational charts"
+    ]
+  },
+  {
+    "topic": "Off-grid energy systems",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Standalone electrical generation and local grids",
+    "aliases": [
+      "off grid power",
+      "off grid energy",
+      "off grid solar",
+      "stand alone power"
+    ]
+  },
+  {
+    "topic": "Open file formats",
+    "levels": [
+      7
+    ],
+    "basis": "Digital storage and exchange",
+    "aliases": [
+      "open document format",
+      "sustainability of digital formats"
+    ]
+  },
+  {
+    "topic": "Oral hygiene",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Household hygiene and community supplies",
+    "aliases": [
+      "oral health",
+      "dental care"
+    ]
+  },
+  {
+    "topic": "Orchard management",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settled fruit growing and mechanized orchard care",
+    "aliases": [
+      "orchard production",
+      "fruit tree production"
+    ]
+  },
+  {
+    "topic": "Orienteering and cartography",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Paper maps and compass surveying",
+    "aliases": [
+      "map reading and land navigation",
+      "map projections",
+      "topographic map symbols"
+    ]
+  },
+  {
+    "topic": "Pathology",
+    "levels": [
+      6
+    ],
+    "basis": "Modern diagnostic laboratories",
+    "aliases": [
+      "general pathology",
+      "clinical pathology"
+    ]
+  },
+  {
+    "topic": "Personal and communal hygiene",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Individuals and settlements using basic facilities",
+    "aliases": [
+      "field hygiene and sanitation",
+      "personal hygiene",
+      "hand hygiene"
+    ]
+  },
+  {
+    "topic": "Pharmacology",
+    "levels": [
+      6
+    ],
+    "basis": "Clinical medicines and professional training",
+    "aliases": [
+      "pharmacology for nurses",
+      "clinical pharmacology"
+    ]
+  },
+  {
+    "topic": "Photovoltaic energy",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrification and manufactured PV equipment",
+    "aliases": [
+      "solar photovoltaics",
+      "solar photovoltaic",
+      "solar photovoltaic (pv) energy",
+      "photovoltaic systems"
+    ],
+    "candidates": [
+      "F0609"
+    ]
+  },
+  {
+    "topic": "Physical constants",
+    "levels": [
+      5,
+      8
+    ],
+    "basis": "Industrial measurement and advanced physical metrology",
+    "aliases": [
+      "fundamental physical constants",
+      "codata recommended values"
+    ],
+    "candidates": [
+      "F0908"
+    ]
+  },
+  {
+    "topic": "Physical media preservation",
+    "levels": [
+      2,
+      7
+    ],
+    "basis": "Paper archives and digital storage media",
+    "aliases": [
+      "preserving collections",
+      "preservation of library materials"
+    ]
+  },
+  {
+    "topic": "Pickling",
+    "levels": [
+      2,
+      4
+    ],
+    "basis": "Settled food processing and preservation equipment",
+    "aliases": [
+      "pickled products",
+      "pickling vegetables"
+    ]
+  },
+  {
+    "topic": "Poisonous plant and fungi identification",
+    "aliases": [
+      "poisonous plants",
+      "poisonous mushrooms",
+      "toxic plants"
+    ]
+  },
+  {
+    "topic": "Pottery",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Settlement kilns and traditional trades",
+    "aliases": [
+      "potter s craft",
+      "how to make pottery"
+    ]
+  },
+  {
+    "topic": "Poultry",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Settlement poultry keeping and mechanized production",
+    "aliases": [
+      "poultry keeping",
+      "poultry production",
+      "farm raised poultry"
+    ]
+  },
+  {
+    "topic": "Power distribution",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrical distribution networks",
+    "aliases": [
+      "electric distribution",
+      "electrical distribution"
+    ]
+  },
+  {
+    "topic": "Power plant maintenance",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered generation and modern plant services",
+    "aliases": [
+      "power plant operation",
+      "power station maintenance",
+      "generation plant maintenance"
+    ]
+  },
+  {
+    "topic": "Precalculus",
+    "levels": [
+      5
+    ],
+    "basis": "Industrial-era technical mathematics education",
+    "aliases": [
+      "precalculus 2e"
+    ]
+  },
+  {
+    "topic": "Precision machining",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Industrial machining and workshop measurement",
+    "aliases": [
+      "machine tool practice",
+      "lathe practice"
+    ],
+    "candidates": [
+      "pg-76925-elementary-lathe-practice"
+    ]
+  },
+  {
+    "topic": "Pregnancy nutrition",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Household nutrition and clinical reference",
+    "aliases": [
+      "nutrition during pregnancy",
+      "maternal nutrition"
+    ]
+  },
+  {
+    "topic": "Prenatal care",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Community maternity support and modern prenatal services",
+    "aliases": [
+      "antenatal care",
+      "maternal newborn nursing"
+    ]
+  },
+  {
+    "topic": "Primitive living skills",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unbuilt terrain and improvised hand tools",
+    "aliases": [
+      "primitive skills",
+      "primitive technology",
+      "bushcraft"
+    ]
+  },
+  {
+    "topic": "Psychiatry",
+    "levels": [
+      6
+    ],
+    "basis": "Organized specialist care",
+    "aliases": [
+      "psychiatric mental health",
+      "clinical psychiatry"
+    ]
+  },
+  {
+    "topic": "Pumped hydro storage",
+    "levels": [
+      6
+    ],
+    "basis": "Heavy civil works and grid utilities",
+    "aliases": [
+      "pumped storage hydropower",
+      "pumped hydroelectric storage"
+    ]
+  },
+  {
+    "topic": "Pumps and pumping systems",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Mechanical pumps and electric drives",
+    "aliases": [
+      "water pumping",
+      "water pumps",
+      "pumping systems",
+      "hand pumps"
+    ]
+  },
+  {
+    "topic": "Quantum computing",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Digital computing and advanced quantum laboratories",
+    "aliases": [
+      "quantum computation"
+    ]
+  },
+  {
+    "topic": "Quantum mechanics",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Advanced computing and physics research",
+    "aliases": [
+      "quantum physics"
+    ]
+  },
+  {
+    "topic": "Radiation science and protection",
+    "levels": [
+      6,
+      8
+    ],
+    "basis": "Modern radiological monitoring and facility controls",
+    "aliases": [
+      "radiation protection",
+      "radiation safety"
+    ]
+  },
+  {
+    "topic": "Radio propagation",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrified radio systems",
+    "aliases": [
+      "wave propagation",
+      "radio wave propagation"
+    ]
+  },
+  {
+    "topic": "Rainwater harvesting",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Rooftop or other nonpowered collection and storage",
+    "aliases": [
+      "rainwater collection and storage"
+    ],
+    "candidates": [
+      "twdb-texas-manual-rainwater-harvesting"
+    ]
+  },
+  {
+    "topic": "Recycling",
+    "levels": [
+      4,
+      6
+    ],
+    "basis": "Industrial sorting and materials recovery",
+    "aliases": [
+      "materials recovery",
+      "recycling of materials"
+    ]
+  },
+  {
+    "topic": "Refrigeration",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered cooling and engineered cold chains",
+    "aliases": [
+      "mechanical refrigeration",
+      "cold storage"
+    ]
+  },
+  {
+    "topic": "Regional and traditional cuisines",
+    "levels": [
+      2
+    ],
+    "basis": "Settlement cooking and regional food culture",
+    "aliases": [
+      "traditional cooking",
+      "regional cuisine"
+    ]
+  },
+  {
+    "topic": "Regional maps",
+    "levels": [
+      3,
+      7
+    ],
+    "basis": "Printed cartography and digital spatial data",
+    "aliases": [
+      "regional map data",
+      "geographic names information system"
+    ],
+    "candidates": [
+      "F0894"
+    ]
+  },
+  {
+    "topic": "Renewable energy",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrical generation and distributed modern power",
+    "aliases": [
+      "renewable electricity",
+      "renewable power"
+    ]
+  },
+  {
+    "topic": "Renewable energy research",
+    "levels": [
+      6,
+      8
+    ],
+    "basis": "Modern power systems and advanced research",
+    "aliases": [
+      "renewable energy laboratory"
+    ]
+  },
+  {
+    "topic": "Residential construction",
+    "levels": [
+      3,
+      5
+    ],
+    "basis": "Traditional building trades and mechanized construction",
+    "aliases": [
+      "home construction",
+      "residential buildings"
+    ]
+  },
+  {
+    "topic": "Resource identification",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Local resource recognition with basic field tools",
+    "aliases": [
+      "natural resource identification",
+      "resource identification in survival"
+    ]
+  },
+  {
+    "topic": "Salting",
+    "levels": [
+      2
+    ],
+    "basis": "Traditional salt preservation",
+    "aliases": [
+      "salt curing",
+      "salt preservation",
+      "salting foods"
+    ]
+  },
+  {
+    "topic": "Satellite science",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Modern orbital systems and instrument infrastructure",
+    "aliases": [
+      "satellite remote sensing",
+      "artificial satellites"
+    ]
+  },
+  {
+    "topic": "Search and rescue",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized teams and dispatch infrastructure",
+    "aliases": [
+      "land search and rescue",
+      "sar operations"
+    ],
+    "candidates": [
+      "land-sar-addendum-2011"
+    ]
+  },
+  {
+    "topic": "Seed saving and preservation",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Hand selection and household seed storage",
+    "aliases": [
+      "seed saving",
+      "seed storage",
+      "seed preservation",
+      "seed conservation"
+    ]
+  },
+  {
+    "topic": "Semiconductor manufacturing science",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Modern fabrication plants and research tools",
+    "aliases": [
+      "semiconductor fabrication",
+      "semiconductor device fabrication"
+    ]
+  },
+  {
+    "topic": "Sewage management",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settlement sanitation and municipal sewage networks",
+    "aliases": [
+      "sewage disposal",
+      "sewer systems",
+      "sanitation systems"
+    ]
+  },
+  {
+    "topic": "Simple machines",
+    "levels": [
+      3
+    ],
+    "basis": "Preindustrial mechanical tools",
+    "aliases": [
+      "elementary mechanics",
+      "mechanical principles"
+    ]
+  },
+  {
+    "topic": "Small-engine repair",
+    "levels": [
+      5
+    ],
+    "basis": "Mechanized equipment and powered workshops",
+    "aliases": [
+      "small engine maintenance",
+      "small engines"
+    ]
+  },
+  {
+    "topic": "Soil fertility",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Local soil husbandry and laboratory testing",
+    "aliases": [
+      "soil fertility",
+      "soil nutrients",
+      "soil testing"
+    ]
+  },
+  {
+    "topic": "Solar thermal energy",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Passive heating and pumped solar thermal loops",
+    "aliases": [
+      "solar thermal",
+      "solar water heating",
+      "passive solar"
+    ]
+  },
+  {
+    "topic": "Source verification",
+    "levels": [
+      7
+    ],
+    "basis": "Digital provenance records and document repositories",
+    "aliases": [
+      "source evaluation",
+      "evaluating sources"
+    ]
+  },
+  {
+    "topic": "Space exploration",
+    "levels": [
+      7,
+      8
+    ],
+    "basis": "Digitally controlled spacecraft and space science",
+    "aliases": [
+      "spaceflight",
+      "space flight"
+    ]
+  },
+  {
+    "topic": "Statistics",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized observation and quantitative analysis",
+    "aliases": [
+      "introductory statistics",
+      "high school statistics"
+    ]
+  },
+  {
+    "topic": "Steam engines",
+    "levels": [
+      3,
+      4
+    ],
+    "basis": "Early manufacturing and industrial steam power",
+    "aliases": [
+      "steam engine",
+      "steam engineering"
+    ]
+  },
+  {
+    "topic": "Steam power",
+    "levels": [
+      3,
+      4,
+      5
+    ],
+    "basis": "Preindustrial mechanics, steam plants and early electrification",
+    "aliases": [
+      "steam engine",
+      "industrial steam"
+    ]
+  },
+  {
+    "topic": "Sterilization",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered reprocessing equipment and clinical facilities",
+    "aliases": [
+      "sterilization and disinfection"
+    ]
+  },
+  {
+    "topic": "Subsistence farming",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Hand cultivation and settled agriculture",
+    "aliases": [
+      "subsistence agriculture",
+      "small scale agriculture"
+    ]
+  },
+  {
+    "topic": "Technical drawing standards",
+    "levels": [
+      4,
+      6
+    ],
+    "basis": "Industrial drafting and formal engineering standards",
+    "aliases": [
+      "technical drawing standards",
+      "engineering drawing standards"
+    ]
+  },
+  {
+    "topic": "Thermal energy storage",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Powered heat storage and building services",
+    "aliases": [
+      "heat storage"
+    ]
+  },
+  {
+    "topic": "Thermal power generation",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Thermal power stations and grid infrastructure",
+    "aliases": [
+      "thermal power plant",
+      "thermal generation"
+    ]
+  },
+  {
+    "topic": "Thermodynamics",
+    "levels": [
+      4,
+      5
+    ],
+    "basis": "Industrial heat engines and power systems",
+    "aliases": [
+      "engineering thermodynamics"
+    ]
+  },
+  {
+    "topic": "Thermoregulation",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Field exposure and basic clothing and shelter",
+    "aliases": [
+      "heat stress control",
+      "cold weather injuries",
+      "hypothermia prevention"
+    ]
+  },
+  {
+    "topic": "Timber construction",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Woodworking and structural timber",
+    "aliases": [
+      "timber framing",
+      "wood frame construction"
+    ]
+  },
+  {
+    "topic": "Toolmaking",
+    "levels": [
+      1,
+      3,
+      4
+    ],
+    "basis": "Hand tools, preindustrial workshops and industrial machining",
+    "aliases": [
+      "making tools",
+      "machine tools"
+    ]
+  },
+  {
+    "topic": "Topographic maps",
+    "levels": [
+      3,
+      7
+    ],
+    "basis": "Printed topography or digital spatial datasets",
+    "aliases": [
+      "topographic map symbols",
+      "topographic map data"
+    ]
+  },
+  {
+    "topic": "Transformers",
+    "levels": [
+      5
+    ],
+    "basis": "Electrification and electrical distribution",
+    "aliases": [
+      "current and transformers",
+      "power transformers"
+    ]
+  },
+  {
+    "topic": "Trauma and PTSD",
+    "levels": [
+      6
+    ],
+    "basis": "Formal mental-health and trauma services",
+    "aliases": [
+      "post traumatic stress disorder",
+      "coping with traumatic events"
+    ]
+  },
+  {
+    "topic": "Trauma medicine",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Organized prehospital and clinical support",
+    "aliases": [
+      "casualty response",
+      "trauma care",
+      "management in trauma",
+      "trauma life support"
+    ]
+  },
+  {
+    "topic": "Tropical survival",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unbuilt terrain and improvised hand tools",
+    "aliases": [
+      "jungle survival",
+      "jungle operations"
+    ]
+  },
+  {
+    "topic": "Vaccination science",
+    "levels": [
+      6,
+      8
+    ],
+    "basis": "Public health services and research infrastructure",
+    "aliases": [
+      "vaccination",
+      "principles of vaccination",
+      "immunization principles"
+    ]
+  },
+  {
+    "topic": "Vehicle maintenance",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Mechanized vehicles and service facilities",
+    "aliases": [
+      "automotive maintenance",
+      "vehicle service manuals"
+    ]
+  },
+  {
+    "topic": "Veterinary medicine",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settled husbandry and modern veterinary services",
+    "aliases": [
+      "veterinary care",
+      "animal health management"
+    ],
+    "candidates": [
+      "where-there-is-no-animal-doctor"
+    ]
+  },
+  {
+    "topic": "Vitamins and minerals",
+    "aliases": [
+      "vitamin and mineral requirements",
+      "micronutrients"
+    ]
+  },
+  {
+    "topic": "Waste disposal",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Local disposal and formal waste services",
+    "aliases": [
+      "field waste management",
+      "solid waste management"
+    ]
+  },
+  {
+    "topic": "Wastewater treatment",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Engineered treatment plants",
+    "aliases": [
+      "sewage treatment",
+      "water and wastewater treatment"
+    ]
+  },
+  {
+    "topic": "Water purification and filtration",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Household or settlement treatment with basic supplies",
+    "aliases": [
+      "water purification",
+      "water filtration",
+      "make water safe",
+      "household water treatment",
+      "biosand filter"
+    ],
+    "candidates": [
+      "cawst-biosand-filter-construction-manual"
+    ]
+  },
+  {
+    "topic": "Water quality testing",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Field test supplies and modern water laboratories",
+    "aliases": [
+      "drinking water quality",
+      "water testing",
+      "water quality monitoring"
+    ]
+  },
+  {
+    "topic": "Water storage and distribution",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Local storage and powered distribution systems",
+    "aliases": [
+      "field water supplies",
+      "water storage",
+      "water distribution"
+    ]
+  },
+  {
+    "topic": "Water wheels",
+    "levels": [
+      3,
+      4
+    ],
+    "basis": "Preindustrial mills and early power transmission",
+    "aliases": [
+      "water wheel",
+      "waterwheel"
+    ]
+  },
+  {
+    "topic": "Waterborne disease prevention",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Settlement sanitation and formal public health surveillance",
+    "aliases": [
+      "waterborne disease",
+      "waterborne illness",
+      "safe water during an emergency"
+    ]
+  },
+  {
+    "topic": "Weather prediction",
+    "levels": [
+      2,
+      6
+    ],
+    "basis": "Local observation or a modern forecast service",
+    "aliases": [
+      "weather forecasting",
+      "weather forecast"
+    ],
+    "candidates": [
+      "F0845"
+    ]
+  },
+  {
+    "topic": "Weaving",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Traditional hand looms and preindustrial workshops",
+    "aliases": [
+      "hand loom weaving"
+    ]
+  },
+  {
+    "topic": "Well construction and maintenance",
+    "levels": [
+      2,
+      5
+    ],
+    "basis": "Hand-built or mechanically drilled water wells",
+    "aliases": [
+      "water well construction",
+      "water wells",
+      "well maintenance",
+      "private drinking water wells"
+    ]
+  },
+  {
+    "topic": "Wilderness medicine",
+    "levels": [
+      1,
+      2
+    ],
+    "basis": "Care references written for austere field settings",
+    "aliases": [
+      "wilderness and environmental medicine",
+      "survival medicine",
+      "wilderness first aid"
+    ]
+  },
+  {
+    "topic": "Wilderness navigation",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Terrain and hand-carried navigation aids",
+    "aliases": [
+      "movement and navigation",
+      "land navigation",
+      "map reading"
+    ]
+  },
+  {
+    "topic": "Wilderness survival",
+    "levels": [
+      0,
+      1
+    ],
+    "basis": "Unbuilt terrain and improvised tools",
+    "aliases": [
+      "survival atp 3 50 21",
+      "wilderness survival skills",
+      "outdoor survival"
+    ]
+  },
+  {
+    "topic": "Wind energy",
+    "levels": [
+      5,
+      6
+    ],
+    "basis": "Electrification and modern turbines",
+    "aliases": [
+      "wind power",
+      "small wind",
+      "wind turbine"
+    ]
+  },
+  {
+    "topic": "Windmills",
+    "levels": [
+      3,
+      4
+    ],
+    "basis": "Mechanical wind-driven milling and pumping",
+    "aliases": [
+      "wind mill",
+      "wind powered water pumping"
+    ]
+  },
+  {
+    "topic": "Woodworking",
+    "levels": [
+      2,
+      3
+    ],
+    "basis": "Traditional hand and preindustrial workshop tools",
+    "aliases": [
+      "handwork in wood",
+      "essentials of woodworking",
+      "woodwork joints"
+    ]
+  }
+]
