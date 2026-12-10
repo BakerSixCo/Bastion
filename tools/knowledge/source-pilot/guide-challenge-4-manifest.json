@@ -1,0 +1,132 @@
+{
+ "plan": "docs/chatgpt-tasks/guide-challenge-4-plan.md",
+ "set": {
+  "file": ".sealed/guide-challenge-4.jsonl",
+  "sha256": "4e08e3250f84cefddac0514122dfa602136ca817a81e61d29074123f53f7670a",
+  "lines": 1899,
+  "sealed": true
+ },
+ "seed": "guide-challenge-4 2026-12-09",
+ "registerPagesChecked": 64,
+ "briefs": {
+  "auditor-brief.md": "814920cc560d1e9884fce7c77210386fb798f08a0fac4f27883fe09108e92e2e",
+  "writer-brief.md": "3c8be553842308e2d5d3fcc126db386ae3c34de8f3d0ade5ee6053fe2432ae11"
+ },
+ "raw": {
+  "audit-1.json": "1efad502d537a2474cf71a32286d1363c9520166b6cc00d21eb7fb7e8e169944",
+  "audit-2.json": "3bc8d1fa47655f1cf3b724201afa8efca84d0e3306c34d29a9bd82447523e5cc",
+  "audit-questions-1.json": "ad03ff2f65d1e728cde057b73bc831bf7c01c43ad0fa056f83335973c8f1d6ed",
+  "audit-questions-2.json": "15edfe2fe76fc3dfcbfe2c90e5d9afe0500f81902f1fde98e9b0bca6ab218638",
+  "detail.json": "be836e074cc7fd19dff633927851b409b63422217b41598af7babcaa822305e7",
+  "lay.json": "181a73284f8f47fb04599587c80d82d77fec3c57e779afc275f99ce1aacd847c",
+  "topics-gemini.json": "16a819267666138da426bb95b810a35cc34eabf7d402cd231421fb77a21c1cf5",
+  "topics.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+ },
+ "counts": {
+  "uncovered": {
+   "units": 183,
+   "items": 732,
+   "byShape": {
+    "keyword": 183,
+    "question": 183,
+    "spoken": 183,
+    "misspelled": 183
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 183
+   },
+   "byDomain": {
+    "1": 4,
+    "2": 5,
+    "3": 6,
+    "4": 3,
+    "5": 6,
+    "6": 4,
+    "7": 4,
+    "9": 6,
+    "10": 6,
+    "11": 6,
+    "12": 6,
+    "13": 5,
+    "14": 3,
+    "15": 3,
+    "16": 2,
+    "17": 3,
+    "18": 3,
+    "19": 4,
+    "20": 4,
+    "21": 5,
+    "22": 6,
+    "23": 6,
+    "24": 4,
+    "25": 6,
+    "26": 6,
+    "27": 6,
+    "28": 6,
+    "29": 6,
+    "30": 6,
+    "31": 6,
+    "32": 3,
+    "33": 6,
+    "34": 5,
+    "35": 2,
+    "36": 5,
+    "37": 5,
+    "38": 3,
+    "39": 4,
+    "40": 4
+   },
+   "decoyTopic": 0
+  },
+  "lay": {
+   "units": 227,
+   "items": 907,
+   "byShape": {
+    "keyword": 227,
+    "question": 227,
+    "spoken": 227,
+    "misspelled": 226
+   },
+   "noTypo": 1,
+   "byWriter": {
+    "qwen2.5-14b": 227
+   }
+  },
+  "detail": {
+   "units": 65,
+   "items": 260,
+   "byShape": {
+    "keyword": 65,
+    "question": 65,
+    "spoken": 65,
+    "misspelled": 65
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "qwen2.5-14b": 65
+   },
+   "byKind": {
+    "medicine": 21,
+    "gear": 8,
+    "symptom": 3,
+    "place": 17,
+    "population": 5,
+    "condition": 11
+   }
+  },
+  "droppedByWriter": {
+   "qwen2.5-14b": {
+    "lay: the auditor picked no right page": 3
+   }
+  }
+ },
+ "dropped": {
+  "lay: the auditor picked no right page": 3
+ },
+ "writer": {
+  "gemini_topics.py": "80e6f19a28cee834c87bbd875e9166ab0a1faa214f6dc93f43351a727322ca20",
+  "qwen_writer.py": "bcd7e3621d032c09b5f533313a0104a1149834fd4558ca5c8db805f5ca43ee67"
+ },
+ "decoys": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb"
+}
