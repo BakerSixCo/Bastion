@@ -422,8 +422,15 @@ with Meshtastic and ATAK").
         - The gap was a scoring bug. The judge read revised's Snowball stems with another stemmer. Post hoc, judged with
           its own stemmer, revised scores 214. The judge now refuses a search that does not name its stemmer
           (`test_honest.py`).
-      - **Next: guide-challenge-4 re-tests revised** with the fixed judge on a fresh sealed set (same writers, same
-        rules).
+      - **guide-challenge-4 (opened 12-09, tested on the PC; `docs/chatgpt-tasks/guide-challenge-4-report.md`): revised
+        passes rule 1.** It re-tested revised with the fixed judge on a fresh sealed set.
+        - Lay: 210 vs 199 of 227 (14 better, 3 worse, p = 0.0064).
+        - Uncovered honest: 180 vs 180 of 183.
+        - Nothing listed: 123 vs 123.
+        - Detail: 63 vs 63 of 65.
+        - All bars pass.
+      - **So revised replaces the hybrid on the phone** once a JVM golden test and an emulator parity check of the same
+        frozen code pass. The S24+ install waits for the owner's OK.
       - **Then a second door, for questions the hybrid leaves empty (2/3).** It must pass its own sealed set
         (guide-challenge-5).
 22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there

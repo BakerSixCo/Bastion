@@ -30,8 +30,9 @@ decision 21; tags in `tools/knowledge/guide-tags/`, PC code `guide_tags.py`) ran
 its pre-registered rule (guide-challenge-2, 12-09): it found the right page more often (lay 153 vs 141 of 158, p = 0.0009)
 but listed a page for more uncovered topics (nothing listed 102 vs 142 of 222) and lost 4 details. Revised (the hybrid
 decides whether anything is listed, tags order the pages) failed guide-challenge-3 (12-09) only on a stemmer bug in the PC
-judge (fixed, `test_honest.py`; lay 129 vs 123 of 139); it returns only by passing a fresh sealed set (guide-challenge-4).
-The phone code is in commit 5ac015e3.
+judge (fixed, `test_honest.py`; lay 129 vs 123 of 139), then passed guide-challenge-4 (12-09, PC: lay 210 vs 199 of 227,
+p = 0.0064; uncovered honest, nothing listed and detail equal), so it replaces the hybrid on the phone after a JVM golden
+test and emulator parity. The tag phone code is in commit 5ac015e3.
 
 **Out of scope:** home automation (no Home Assistant, no home server, no
 home-control agent), cloud AI fallback in field mode, custom ROMs/rooting
