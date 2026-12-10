@@ -1,7 +1,7 @@
 ---
 id: library-coverage-map-1
 lane: B
-status: ready
+status: done  # blessed 12-10 (Claude): merged 6fafa540; title/heading evidence only
 order: 2
 branch: chatgpt/library-coverage-map-1
 updated: 2026-12-10 06:10

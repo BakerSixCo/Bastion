@@ -14,17 +14,7 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 | 3 | [harden-1: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)](tasks/harden-1.md) | ready | `chatgpt/harden-1` |
 | 4 | [wipe-2: a wipe that really erases (owner decision 11-30)](tasks/wipe-2.md) | ready | `chatgpt/wipe-2` |
 
-## Lane B
-
-| # | Task | Status | Branch |
-|---|---|---|---|
-| 2 | [library-coverage-map-1: what the kit already covers of the library goal (Claude 12-05)](tasks/library-coverage-map-1.md) | ready | `chatgpt/library-coverage-map-1` |
-
 ## Lane C
-
-| # | Task | Status | Branch |
-|---|---|---|---|
-| 1 | [redbook-extract-1-fix: convert with Docling, from the reader tree (review of `redbook-extract-1`, Claude 12-10)](tasks/redbook-extract-1-fix.md) | fix | `chatgpt/redbook-extract-1-wip` |
 
 - Parked: [lib-headings-4-fix](tasks/lib-headings-4-fix.md)
 
@@ -35,4 +25,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 
-Done: 25 task files (status `done`).
+Done: 27 task files (status `done`).

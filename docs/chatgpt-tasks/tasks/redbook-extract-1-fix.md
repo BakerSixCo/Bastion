@@ -1,7 +1,7 @@
 ---
 id: redbook-extract-1-fix
 lane: C
-status: fix
+status: done  # blessed 12-10 (Claude): merged 52904b3f
 order: 1
 branch: chatgpt/redbook-extract-1-wip
 updated: 2026-12-10 15:10
