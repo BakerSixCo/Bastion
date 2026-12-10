@@ -4,7 +4,7 @@ lane: C
 status: fix
 order: 1
 branch: chatgpt/redbook-extract-1-wip
-updated: 2026-12-10 15:40
+updated: 2026-12-10 15:10
 ---
 
 # redbook-extract-1-fix: convert with Docling, from the reader tree (review of `redbook-extract-1`, Claude 12-10)
