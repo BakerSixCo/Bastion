@@ -1,9 +1,10 @@
 ---
 id: gps-off-1
 lane: A
-status: parked
+status: ready
+order: 2
 branch: chatgpt/gps-off-1
-updated: 2026-12-05 09:38
+updated: 2026-12-10 06:10
 ---
 
 # gps-off-1: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)
@@ -21,3 +22,7 @@ states everywhere.)
    check on the S24+ is Claude's (owner's phone).
 
 (Moved from `lane-a-queue.md` on 2026-12-05; this file is the spec now.)
+
+**Claude 12-10:** Home already says "Location is off" (`ui/HomeText.kt`). Still open: the map and route notes
+(`ui/MapScreen.kt`, `ui/RouteSession.kt`) and NAV replies, item 2 (Apply setup) and item 3 (no assisted GPS wording,
+Home's "a minute or more" included).

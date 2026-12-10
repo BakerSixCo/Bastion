@@ -1,9 +1,10 @@
 ---
 id: harden-1
 lane: A
-status: parked
+status: ready
+order: 3
 branch: chatgpt/harden-1
-updated: 2026-12-05 09:38
+updated: 2026-12-10 06:10
 ---
 
 # harden-1: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)

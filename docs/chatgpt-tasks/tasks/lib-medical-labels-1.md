@@ -4,7 +4,7 @@ lane: D
 status: blocked
 branch: chatgpt/lib-medical-labels-1
 updated: 2026-12-04 13:00
-needs: converted sections and overlap labels on them (the Docling run, about 56 h left)
+needs: section records from Docling (the conversion finished; Claude's heading work on claude/lib-headings-5 is at 80 of 156 tuning files) and overlap labels on them
 ---
 
 # lib-medical-labels-1: review list for medical `older-guidance` labels (library method P3, after Lane B's `lib-overlap-1`)

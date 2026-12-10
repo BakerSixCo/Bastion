@@ -1,9 +1,10 @@
 ---
 id: library-coverage-map-1
 lane: B
-status: parked  # Monday 12-07, after the Claude budget resets
+status: ready
+order: 2
 branch: chatgpt/library-coverage-map-1
-updated: 2026-12-05 14:42
+updated: 2026-12-10 06:10
 ---
 
 # library-coverage-map-1: what the kit already covers of the library goal (Claude 12-05)

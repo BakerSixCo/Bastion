@@ -1,9 +1,10 @@
 ---
 id: redbook-extract-1
 lane: C
-status: parked
+status: ready
+order: 1
 branch: chatgpt/redbook-extract-1-wip
-updated: 2026-12-04 17:00
+updated: 2026-12-10 06:10
 ---
 
 # redbook-extract-1: the NTIA Redbook's current edition as one Markdown file (Claude 12-04)
@@ -36,3 +37,5 @@ Python only, unit tests for the tokenizer span finder; one commit for the script
 managed asset, never committed). Claude reviews and records it in `overrides.json`.
 
 (Moved from `lane-c-queue.md` on 2026-12-05; this file is the spec now.)
+
+**Claude 12-10:** Resumed. Continue from your WIP on `chatgpt/redbook-extract-1-wip`.

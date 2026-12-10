@@ -6,19 +6,14 @@ files. A lane runs `tools/chatgpt/checkin.py`, which prints its list, each task'
 
 ## Now
 
-**Redirect (owner 2026-12-06): BASTION stops writing its own cards.** Cards become source cards: whole, unchanged
-sections of current official publications (`docs/source-cards-design.md`, build-sheet decision 17). The written-card
-gate work (reviewer trials, checklists, hazard registers) is parked, and round three stays sealed. Lane D builds
-`source-cards-1`; Lane A finishes `page-view-1`, the original-page view every source card opens. **Owner 12-06 "Proceed":**
-the prep list in `docs/kb-research/source-cards-trinity/consensus.md` is queued. From Monday 12-07, Lane B runs
-`lay-sources-1` then `source-questions-1`, Lane C runs `html-tree-1`, and Lane A runs `source-list-phone-1` after
-`page-view-1`.
-
-**Claude builds the source-card pipeline (owner 12-07: "Let's go as quickly and as accurately as possible with what we
-have, we have Claude and Gemini, gpu and npu").** The lanes had stopped on 12-05 and ChatGPT resets Thu 12-10 00:38, so
-Claude took `source-cards-1`, `lay-sources-1`, `html-tree-1`, `page-view-1`, `source-list-phone-1` and
-`source-questions-1` (branches `claude/<id>`), and `lib-headings-4-fix` (on `claude/lib-headings-5`). Do not start them. Lane E stays decommissioned. After the reset, new
-lane work is written here; until then no lane has open work.
+**ChatGPT reset Thu 12-10; the lanes are back (owner 12-10: "Chat got should be ready to rock").** The source-card
+pipeline Claude took on 12-07 is built and blessed. Guides (official pages, word for word) replaced Ask and the chat model
+is out of release builds (owner 12-07); Guides search is Claude's work (guide-challenge-5 runs now), so no lane touches
+`guide/` or `tools/knowledge/source-pilot/`. Open work, in order: Lane A (phone code) runs `one-message-1`, `gps-off-1`,
+`harden-1`, `wipe-2`; Lane B (library data) runs `lib-overlap-5`, then `library-coverage-map-1`; Lane C resumes
+`redbook-extract-1` from its WIP branch. Lane D has no open work: `lib-medical-labels-1` waits on section records, and
+the written-card gate tasks stay parked (no medical text of ours ships, build-sheet decision 22). Lane E stays
+decommissioned.
 
 ## Fields
 

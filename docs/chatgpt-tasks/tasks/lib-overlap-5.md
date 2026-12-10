@@ -1,9 +1,10 @@
 ---
 id: lib-overlap-5
 lane: B
-status: parked
+status: ready
+order: 1
 branch: chatgpt/lib-overlap-5
-updated: 2026-12-05 09:45
+updated: 2026-12-10 06:10
 ---
 
 # lib-overlap-5: register labels that misname their files, and undated peers dropped silently (review of `lib-overlap-4`, 12-05)
@@ -24,3 +25,5 @@ its Wood-Frame null record (the printed rule gives the file's real date, 1955-02
 4. Replace the narrowed content-dates test with one that checks every record: an ISO date (or null with a reason) and
    evidence with pages.
 Per-area counts and nominations before and after; tests under `python -I`.
+
+**Claude 12-10:** Ready. Start from current `origin/claude/hello-e9r4rq`.
