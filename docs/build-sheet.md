@@ -431,6 +431,11 @@ with Meshtastic and ATAK").
         - All bars pass.
       - **So revised replaces the hybrid on the phone** once a JVM golden test and an emulator parity check of the same
         frozen code pass. The S24+ install waits for the owner's OK.
+      - **Revised is on the phone (12-09, `guide/GuideRevised`; the hybrid lists, `guide/GuideTags` orders).**
+        - Tested on the PC: the golden file is `revised_candidate` itself on 1,040 unsealed questions.
+        - JVM: every case gives the PC's pages and unknown words (`GuideRevisedTest`).
+        - Tested on the emulator: 1,040 of 1,040 identical (`GuideMeaningParityTest`).
+        - Not tested: the S24+ and a release build on a device.
       - **Then a second door, for questions the hybrid leaves empty (2/3).** It must pass its own sealed set
         (guide-challenge-5).
 22. **No people** (owner 2026-12-09: "NO ONE will provide help to you. There will no people writing questions, there

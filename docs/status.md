@@ -119,7 +119,18 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     page.
   - Disk was freed for it (Gradle cache, `Bastion_Clean` emulator; owner 12-08). Recreate `Bastion_Clean` before the
     next device-owner test.
-- **Guides tag search: the owner's tags design (12-09, decision 21; on the phone 5ac015e3, back out by the sealed test's rule).**
+- **Guides "revised" search on the phone (12-09, decision 21; guide-challenge-4's primary).** `guide/GuideRevised`: the
+  names-only hybrid (`guide/GuideHybrid`) decides whether anything is listed and names the unknown words; the owner's
+  tag search (`guide/GuideTags`, restored from 5ac015e3, float16 asset `guides-tags-vectors.bin`) orders the pages, then
+  the hybrid's own; first 5. Without the model, word search, said on screen.
+  - Tested on the PC: `tools/knowledge/source-pilot/guide_tags_build.py` writes the golden file from
+    `guide_tags.revised_candidate()` on 1,040 unsealed questions (`guides-revised-golden.json`; 813 list a page).
+  - JVM (`GuideRevisedTest`): with the PC's scores every case lists the PC's pages and unknown words; with the PC's
+    question vectors (104 cases) too. 528 JVM tests (PodLiveSimTest flaked once, passed on rerun), lint clean.
+  - Tested on the emulator (`GuideMeaningParityTest`): 1,040 of 1,040 identical to the PC, question vectors cosine
+    1.000000; median 139 ms to embed a question plus 4 ms to rank.
+  - Release build (R8) builds; arm64 APK 48 MB. Not tested: the S24+, a release build on a device.
+- **Guides tag search: the owner's tags design (12-09, decision 21; on the phone 5ac015e3, back out by the sealed test's rule; it orders the pages of "revised" above).**
   - Sealed test guide-challenge-2 (tested on the PC; `docs/chatgpt-tasks/guide-challenge-2-report.md`): right page for
     more lay situations (153 vs the hybrid's 141 of 158, p = 0.0009), but a page listed for more uncovered topics
     (nothing listed 102 vs 142 of 222; honest 195 vs 222) and 57 vs 61 of 67 details. By the pre-registered rule the
@@ -141,7 +152,7 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     question plus 4 ms to rank; "grandma swallowed some meat and her lips are turning blue" lists Choking first (the
     names-only search listed nothing).
   - Not yet (no people, decision 22): a blind tag check by local Qwen2.5-14B.
-- **Guides meaning search on the phone (12-08; parity tested on emulator; the phone's search again since the 12-09 sealed test).** The frozen hybrid (Snowball words +
+- **Guides meaning search on the phone (12-08; parity tested on emulator; the phone's search 12-09 until "revised" above, now its listing gate).** The frozen hybrid (Snowball words +
   EmbeddingGemma 2 over page names) now runs in the app: `guide/GuideHybrid`, `guide/GuideMeaning`. Phone vs PC: 578 of
   578 golden cases identical, question vectors cosine 1.000000 (`GuideMeaningParityTest`, emulator; median 320 ms per
   question). Without the model, word search, said on screen. `provision.ps1` copies the model; `phone-check.ps1` checks

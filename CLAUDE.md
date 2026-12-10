@@ -31,8 +31,11 @@ its pre-registered rule (guide-challenge-2, 12-09): it found the right page more
 but listed a page for more uncovered topics (nothing listed 102 vs 142 of 222) and lost 4 details. Revised (the hybrid
 decides whether anything is listed, tags order the pages) failed guide-challenge-3 (12-09) only on a stemmer bug in the PC
 judge (fixed, `test_honest.py`; lay 129 vs 123 of 139), then passed guide-challenge-4 (12-09, PC: lay 210 vs 199 of 227,
-p = 0.0064; uncovered honest, nothing listed and detail equal), so it replaces the hybrid on the phone after a JVM golden
-test and emulator parity. The tag phone code is in commit 5ac015e3.
+p = 0.0064; uncovered honest, nothing listed and detail equal), and **revised is now the phone's search** (12-09,
+`guide/GuideRevised`: `GuideHybrid` lists and names the unknown words; `GuideTags`, float16 `guides-tags-vectors.bin`,
+orders, then the hybrid's own pages; first 5). Its golden file is `guide_tags.revised_candidate` itself
+(`guide_tags_build.py`, unsealed questions only): `GuideRevisedTest` on the JVM; `GuideMeaningParityTest` tested on the
+emulator, 1,040 of 1,040 identical. Not tested on the S24+.
 
 **Out of scope:** home automation (no Home Assistant, no home server, no
 home-control agent), cloud AI fallback in field mode, custom ROMs/rooting

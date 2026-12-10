@@ -31,8 +31,18 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
     /** A listed page: the query's terms (stems) it holds, and the user's own words for them. */
     data class Hit(val id: String, val terms: List<String>, val words: List<String>)
 
-    /** [terms] are the query's content terms; [unknown] the ones no page holds, [unknownWords] as the user typed them. */
-    data class Result(val terms: List<String>, val hits: List<Hit>, val unknown: List<String>, val unknownWords: List<String>)
+    /**
+     * [terms] are the query's content terms; [unknown] the ones no page holds, [unknownWords] as the user typed them.
+     * [meaning]: listed by the meaning search ([GuideRevised]), where pages are ordered by meaning and words may match
+     * hidden tags, not only names.
+     */
+    data class Result(
+        val terms: List<String>,
+        val hits: List<Hit>,
+        val unknown: List<String>,
+        val unknownWords: List<String>,
+        val meaning: Boolean = false,
+    )
 
     private val docs = docs.toList()
 
@@ -53,9 +63,7 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
      */
     fun filter(query: String): Result {
         val terms = termsOf(query, stemmer)
-        // The user's word for each term (the last one typed, as the prototype shows it).
-        val said = HashMap<String, String>()
-        for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) said[stem(w, stemmer)] = w
+        val typed = said(query, stemmer)
         val unknown = terms.filter { it !in df }
         // Common: held by at least a fifth of the pages, tested in integers as guide_test.py does (5·df ≥ n).
         val rare = terms.filter { 5L * (df[it] ?: 0) < docs.size }.toSet()
@@ -68,8 +76,8 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
                 den = hit.fold(BigInteger.ONE) { p, t -> p * BigInteger.valueOf(2L * df.getValue(t) + 1) },
             )
         }.sortedWith { a, b -> (b.num * a.den).compareTo(a.num * b.den).takeIf { it != 0 } ?: (a.order - b.order) }
-        val hits = scored.take(limit).map { s -> Hit(s.id, s.hit, s.hit.map { said[it] ?: it }) }
-        return Result(terms, hits, unknown, unknown.map { said[it] ?: it })
+        val hits = scored.take(limit).map { s -> Hit(s.id, s.hit, s.hit.map { typed[it] ?: it }) }
+        return Result(terms, hits, unknown, unknown.map { typed[it] ?: it })
     }
 
     /** A listed page's summed IDF as exp(sum) = [num] / [den]. */
@@ -113,6 +121,13 @@ class GuideFilter(docs: List<Doc>, private val limit: Int = LIMIT, private val s
                 val t = stem(w, stemmer)
                 if (t !in out) out += t
             }
+            return out
+        }
+
+        /** The user's word for each term of [query] (the last one typed, as the prototype shows it). */
+        fun said(query: String, stemmer: Stemmer = Stemmer.LIGHT): Map<String, String> {
+            val out = HashMap<String, String>()
+            for (w in tokens(query)) if (length(w) >= 2 && w !in FUNCTION_WORDS) out[stem(w, stemmer)] = w
             return out
         }
 

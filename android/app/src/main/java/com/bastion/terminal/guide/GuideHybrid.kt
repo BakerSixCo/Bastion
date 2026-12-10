@@ -86,6 +86,7 @@ class GuideVectors(
  * rule with the Snowball stemmer, guide_v2.py) and scores at least [LOW]; best score first, at most [GuideFilter.LIMIT].
  * Words no page holds are named on screen, as with word search. On the sealed set it found the right page for 80 of
  * 166 lay situations against 69 for word search, and listed nothing for 105 of 188 uncovered topics against 33.
+ * Since guide-challenge-4 it is the listing gate of [GuideRevised]: whether anything is listed, and the unknown words.
  * Nothing here answers a question: it only orders page names.
  */
 class GuideHybrid(guides: Guides, private val vectors: GuideVectors) {
@@ -100,10 +101,13 @@ class GuideHybrid(guides: Guides, private val vectors: GuideVectors) {
     }
 
     /** The pages for [query], given its question vector [q] (from [GuideMeaning.queryVector]). */
-    fun filter(query: String, q: FloatArray): GuideFilter.Result {
+    fun filter(query: String, q: FloatArray): GuideFilter.Result = rank(query, vectors.best(q))
+
+    /** The pages for [query], given each page's best score [best] ([GuideVectors.best], in [ids] order). */
+    fun rank(query: String, best: DoubleArray): GuideFilter.Result {
+        require(best.size == vectors.ids.size) { "${best.size} scores for ${vectors.ids.size} pages" }
         val w = words.filter(query)
         val rare = w.hits.associateBy { it.id }
-        val best = vectors.best(q)
         val listed = vectors.ids.indices
             .sortedWith(compareBy<Int> { -best[it] }.thenBy { it })
             .filter { best[it] >= HIGH || (vectors.ids[it] in rare && best[it] >= LOW) }
@@ -114,6 +118,12 @@ class GuideHybrid(guides: Guides, private val vectors: GuideVectors) {
         }
         return GuideFilter.Result(w.terms, hits, w.unknown, w.unknownWords)
     }
+
+    /** Page ids in the PC's page order. */
+    val ids: List<String> get() = vectors.ids
+
+    /** Each page's best score for [q], in [ids] order. */
+    fun best(q: FloatArray): DoubleArray = vectors.best(q)
 
     /** Each page's best score for [q], by page id (for the parity test). */
     fun scores(q: FloatArray): Map<String, Double> = vectors.best(q).let { b -> vectors.ids.withIndex().associate { (i, id) -> id to b[i] } }
