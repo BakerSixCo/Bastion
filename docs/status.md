@@ -129,7 +129,14 @@ Scripts: `tools/knowledge/embed-test/`. The holdout was not opened, nothing is f
     question vectors (104 cases) too. 528 JVM tests (PodLiveSimTest flaked once, passed on rerun), lint clean.
   - Tested on the emulator (`GuideMeaningParityTest`): 1,040 of 1,040 identical to the PC, question vectors cosine
     1.000000; median 139 ms to embed a question plus 4 ms to rank.
-  - Release build (R8) builds; arm64 APK 48 MB. Not tested: the S24+, a release build on a device.
+  - Release build (R8) builds; arm64 APK 48 MB.
+  - Tested on the S24+ (12-09, release build, owner "Ok"): installed over the 12-05 release build (data kept); the
+    meaning model copied, SHA-256 checked; `phone-check.ps1` all automatic checks pass (build current, meaning model
+    present). Guides says it finds pages "by topic, heading and meaning". Seven typed questions, not from any test set,
+    list exactly the PC's pages in the PC's order (`revised_candidate`), with the same words named as in no guide:
+    snake bite (5), choking (3), creek water (5), cold numb fingers (3), bee sting with throat swelling (4), malaria
+    (4 pages, "malaria" named as in no guide), and a bitten-by-a-rattler sentence (nothing listed on both; the second
+    door, guide-challenge-5, is for such questions). Speed on the phone not measured.
 - **Guides tag search: the owner's tags design (12-09, decision 21; on the phone 5ac015e3, back out by the sealed test's rule; it orders the pages of "revised" above).**
   - Sealed test guide-challenge-2 (tested on the PC; `docs/chatgpt-tasks/guide-challenge-2-report.md`): right page for
     more lay situations (153 vs the hybrid's 141 of 158, p = 0.0009), but a page listed for more uncovered topics
