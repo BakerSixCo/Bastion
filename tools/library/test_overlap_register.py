@@ -8,7 +8,7 @@ import unittest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-from overlap import CONTENT_DATES, choose_candidate, edition_interval, is_review_due, source_entry
+from overlap import CONTENT_DATES, choose_candidate, date_bounds, edition_interval, is_review_due, source_entry
 
 
 class RegisterTests(unittest.TestCase):
@@ -16,7 +16,7 @@ class RegisterTests(unittest.TestCase):
 
     @staticmethod
     def candidate(name, year, rank, flags=(), outdated=None):
-        row = {"file":name,"edition":str(year),"flags":list(flags)}
+        row = {"file":name,"edition":str(year) if year is not None else None,"flags":list(flags)}
         authority = {"class":rank}
         if outdated is not None:
             authority["outdated"] = outdated
@@ -35,6 +35,25 @@ class RegisterTests(unittest.TestCase):
     def test_two_fresh_class_one_sources_stay_neutral(self):
         rows = [self.candidate("one.pdf",2023,1),self.candidate("two.pdf",2025,1)]
         self.assertEqual(choose_candidate(rows,self.today),(None,"tie"))
+
+    def test_undated_peer_blocks_nomination_at_best_eligible_class(self):
+        for rank in (1, 2, 3):
+            with self.subTest(rank=rank):
+                rows = [self.candidate("current.pdf", 2025, rank),
+                        self.candidate("undated-20261020.pdf", None, rank)]
+                self.assertEqual(choose_candidate(rows, self.today), (None, "undated_peer"))
+                self.assertEqual(choose_candidate(rows[::-1], self.today), (None, "undated_peer"))
+
+    def test_excluded_or_lower_rank_undated_sources_do_not_block(self):
+        fresh = self.candidate("current.pdf", 2025, 1)
+        rows = [
+            self.candidate("historic.pdf", None, 1, flags=("historic",)),
+            self.candidate("outdated.pdf", None, 1, outdated={"evidence": "Superseded"}),
+            self.candidate("lower-rank.pdf", None, 2),
+            self.candidate("due.pdf", 2016, 1),
+        ]
+        self.assertEqual(choose_candidate([fresh, *rows], self.today), (fresh[0], "single"))
+        self.assertEqual(choose_candidate(rows, self.today), (None, "no_eligible"))
 
     def test_stale_or_mismatched_edition_cannot_win(self):
         rows = [self.candidate("stale.pdf",2019,1),
@@ -116,42 +135,50 @@ class RegisterTests(unittest.TestCase):
                  "editionPrinted": {"text": "10–1–25 Edition"}}
         self.assertEqual(edition_interval(entry), (date(2025, 10, 1), date(2025, 10, 1)))
 
-    def test_reprint_content_date_drives_order_and_review_window(self):
-        reprints = {"Geology (2013).pdf", "Facility Sanitation Controls and Inspections (2019).pdf"}
-        for file in reprints:
-            digest, evidence = next(
-                (sha, item) for sha, item in CONTENT_DATES.items() if item["file"] == file
-            )
-            with self.subTest(file=file):
-                entry, authority = self.candidate(evidence["file"],2025,1)
-                entry["sha256"] = digest
-                expected = date.fromisoformat(evidence["date"])
-                self.assertEqual(edition_interval(entry),(expected,expected))
-                newer = self.candidate("recent.pdf",2024,2)
-                self.assertEqual(choose_candidate([(entry,authority),newer],self.today)[0]["file"],
-                                 "recent.pdf")
-                entry["sha256"] = "different-copy"
-                self.assertEqual(edition_interval(entry)[0],date(2025,1,1))
+    def test_every_content_date_has_valid_date_or_reason_and_paged_evidence(self):
+        self.assertTrue(CONTENT_DATES)
+        for digest, record in CONTENT_DATES.items():
+            with self.subTest(digest=digest):
+                self.assertRegex(digest, r"\A[a-f0-9]{64}\Z")
+                self.assertTrue(record["file"].strip())
+                self.assertTrue(record["evidence"].strip())
+                pages = record["pages"]
+                self.assertIsInstance(pages, list)
+                self.assertTrue(pages)
+                for page in pages:
+                    self.assertIs(type(page), int)
+                    self.assertGreaterEqual(page, 1)
+                value = record["date"]
+                expected = None
+                if value is None:
+                    self.assertTrue(record["reason"].strip())
+                else:
+                    self.assertRegex(value, r"\A[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?\Z")
+                    expected = date_bounds(*value.split("-"))
+                    self.assertIsNotNone(expected, "content date is not a calendar date")
+                entry = {"file": record["file"], "edition": "2025", "sha256": digest}
+                self.assertEqual(edition_interval(entry), expected)
+                self.assertEqual(edition_interval(dict(entry, sha256="different-copy")), date_bounds(2025))
 
-    def test_verified_wrong_edition_and_substantive_revision_are_digest_bound(self):
-        # Wood-Frame House Construction: the file is the 1955 handbook, and the printed-date rule already gives
-        # 1955-02 for these bytes, so it needs no record (Claude review 12-05: a null record wiped a verified date).
-        self.assertFalse(any(e["file"].startswith("Wood-Frame") for e in CONTENT_DATES.values()))
-        wood = {"file": "Wood-Frame House Construction (1989).pdf", "edition": "1989",
-                "flags": ["edition-printed-differs"], "editionPrinted": {"text": "February 1955"}}
-        self.assertEqual(edition_interval(wood), (date(1955, 2, 1), date(1955, 2, 28)))
-        examples = {
-            "Rocks and Minerals of Pennsylvania (2023).pdf": ((date(2013, 4, 1), date(2013, 4, 30)),
-                                                            (date(2004, 5, 1), date(2004, 5, 31)),
-                                                            "Fourth Edition, May 2004"),
+    def test_corrected_register_editions(self):
+        path = HERE.parent / "kit" / "sources.json"
+        entries = {row["id"]: row for row in json.loads(path.read_text(encoding="utf-8"))["entries"]}
+        corrections = {
+            "lib-f0531-797a29c5605a": ("Wood-Frame House Construction", (1955, 2)),
+            "lib-gf-usda-container-tree-nursery-manual-93b6bed4b29c": (
+                "The Container Tree Nursery Manual, Volume Seven", (2010, 3)),
+            "lib-f0384-802ee309d0e1": ("Flood Fight Handbook", (2022,)),
+            "lib-f0732-a3713255715a": ("Rocks and Minerals of Pennsylvania", (2013, 4)),
+            "lib-f0072-6743bfcbf6ed": ("Guidelines for the management of snakebites", (2016,)),
+            "lib-f0167-a3a711d4fa13": ("Pediatric Surgery and Medicine", (2016,)),
+            "lib-f0170-529f45c52452": ("Basic laboratory procedures in clinical bacteriology", (2003,)),
         }
-        for file, (verified, ordinary, line) in examples.items():
-            with self.subTest(file=file):
-                digest = next(sha for sha, evidence in CONTENT_DATES.items() if evidence["file"] == file)
-                entry = {"file": file, "edition": "2025", "flags": ["edition-printed-differs"],
-                         "editionPrinted": {"text": line}}
-                self.assertEqual(edition_interval(dict(entry, sha256=digest)), verified)
-                self.assertEqual(edition_interval(dict(entry, sha256="different")), ordinary)
+        for key, (title, parts) in corrections.items():
+            with self.subTest(entry=key):
+                entry = entries[key]
+                self.assertTrue(entry["title"].startswith(title))
+                self.assertNotIn(entry["sha256"], CONTENT_DATES)
+                self.assertEqual(edition_interval(entry), date_bounds(*parts))
 
     def test_date_resolves_equally_ranked_nondedicated_sources(self):
         rows = [self.candidate("older.pdf",2023,2),self.candidate("newer.pdf",2025,2)]

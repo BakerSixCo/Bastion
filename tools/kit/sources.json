@@ -13956,12 +13956,10 @@
    "url": "https://iris.who.int/server/api/core/bitstreams/203cc3ab-107a-4ae6-9794-c477ed559ab3/content",
    "licence": "Licence not stated on the page (WHO SEARO 2016; likely CC BY-NC-SA 3.0 IGO inside the PDF - confirm)",
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "editionPrinted": {
-    "text": "2nd Edition",
-    "page": 1
+    "text": "© World Health Organization 2016",
+    "page": 5
    },
    "audience": "clinician",
    "subjects": [
@@ -21211,17 +21209,15 @@
   {
    "id": "lib-gf-usda-container-tree-nursery-manual-93b6bed4b29c",
    "file": "The Container Tree Nursery Manual, volumes 1-7 (1989).pdf",
-   "title": "The Container Tree Nursery Manual (Agriculture Handbook 674), volumes 1-7",
+   "title": "The Container Tree Nursery Manual, Volume Seven: Seedling Processing, Storage, and Outplanting",
    "publisher": "USDA Forest Service",
-   "edition": "1989",
+   "edition": "2010-03",
    "sha256": "93b6bed4b29cf6e7573ba94db489780bf3108696cf6cc0b80f65a75cafbc1c14",
    "origin": "url",
    "url": "https://research.fs.usda.gov/download/treesearch/35195.pdf",
    "licence": null,
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "pubNumber": "Agriculture Handbook 674",
    "editionPrinted": {
     "text": "March 2010",
@@ -27920,17 +27916,15 @@
   {
    "id": "lib-f0384-802ee309d0e1",
    "file": "Sandbagging Techniques (pamphlet) and Flood Fight Handbook (2004).pdf",
-   "title": "Sandbagging Techniques (pamphlet) and Flood Fight Handbook",
+   "title": "Flood Fight Handbook",
    "publisher": "US Army Corps of Engineers (Northwestern Division; St. Paul District)",
-   "edition": "2004",
+   "edition": "2022",
    "sha256": "802ee309d0e145c4224f7dd17e9559715bec9e3129d8ea63bb0fc2467eaa32ad",
    "origin": "browser-copy",
    "url": "https://web.archive.org/web/20261127053731id_/https://www.mvp.usace.army.mil/Portals/57/MVP%20Flood%20Fight%20Handbook%202022.pdf",
    "licence": "US federal government work, public domain; an offline copy may be passed on",
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "editionPrinted": {
     "text": "2022 Edition",
     "page": 1
@@ -29278,7 +29272,7 @@
    ],
    "pubNumber": "Educational Series 1",
    "editionPrinted": {
-    "text": "Fourth Edition, May 2004",
+    "text": "Third Printing, Revised, April 2013",
     "page": 4
    },
    "subjects": [
@@ -34775,12 +34769,10 @@
    "url": "https://medcoe.army.mil/pfw-images/dbimages/9780160936296.pdf",
    "licence": "US federal work, public domain.",
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "editionPrinted": {
-    "text": "Second Edition",
-    "page": 2
+    "text": "2016",
+    "page": 5
    },
    "audience": "clinician",
    "subjects": [
@@ -34865,12 +34857,10 @@
    "url": "https://iris.who.int/server/api/core/bitstreams/14cb514b-9632-419e-b806-18c3631c1040/content",
    "licence": "Page shows CC BY-NC-SA 3.0 IGO (check the PDF imprint).",
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "editionPrinted": {
-    "text": "2nd edition",
-    "page": 1
+    "text": "© World Health Organization 2003",
+    "page": 6
    },
    "audience": "trained",
    "subjects": [
@@ -39404,15 +39394,13 @@
    "file": "Wood-Frame House Construction (1989).pdf",
    "title": "Wood-Frame House Construction",
    "publisher": "USDA (Forest Service), Agriculture Handbook series",
-   "edition": "1989",
+   "edition": "1955-02",
    "sha256": "797a29c5605a3e68cc415a88535d499c9c2f98d769647530b6f487c73e0b6657",
    "origin": "url",
    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A-PURL-gpo18687/pdf/GOVPUB-A-PURL-gpo18687.pdf",
    "licence": "US federal government work, public domain; an offline copy may be passed on",
    "tier": "own",
-   "flags": [
-    "edition-printed-differs"
-   ],
+   "flags": [],
    "pubNumber": "Agriculture Handbook No. 73",
    "editionPrinted": {
     "text": "February 1955",
