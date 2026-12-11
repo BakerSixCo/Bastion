@@ -1,0 +1,2384 @@
+[
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Quinoa cultivation",
+  "terms": [
+   "quinoa",
+   "quinoa farming",
+   "quinoa growing",
+   "quinoa cultivation"
+  ],
+  "keyword": "quinoa cultivation",
+  "question": "What are the steps for growing quinoa successfully?",
+  "spoken": "How do I start growing quinoa?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Solanum melongena blight",
+  "terms": [
+   "eggplant blight",
+   "aubergine blight",
+   "solanum melongena blight*"
+  ],
+  "keyword": "aubergine blight",
+  "question": "What are the signs of eggplant blight?",
+  "spoken": "How do you spot eggplant blight?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "Fermented bean paste",
+  "terms": [
+   "fermented bean paste",
+   "bean paste fermentation",
+   "fermented soybean paste"
+  ],
+  "keyword": "fermented bean paste",
+  "question": "What is the process for making fermented bean paste?",
+  "spoken": "How do you make fermented bean paste?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "Kefir grains",
+  "terms": [
+   "kefir grains",
+   "milk kefir",
+   "yogurt kefir"
+  ],
+  "keyword": "kefir grains",
+  "question": "What is the best way to store kefir grains?",
+  "spoken": "How do I keep kefir grains alive?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Psoriasis",
+  "terms": [
+   "psoriasis",
+   "plaque psoriasis",
+   "skin inflammation",
+   "red patches",
+   "silver scales"
+  ],
+  "keyword": "psoriasis",
+  "question": "How do I manage psoriasis?",
+  "spoken": "I need help with psoriasis.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Gastroesophageal Reflux Disease (GERD)",
+  "terms": [
+   "gerd",
+   "gastroesophageal reflux",
+   "heartburn",
+   "acid reflux",
+   "esophagus"
+  ],
+  "keyword": "gerd",
+  "question": "What are the treatments for GERD?",
+  "spoken": "Explain gastroesophageal reflux disease.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Telemedicine Consultations",
+  "terms": [
+   "telemedicine",
+   "remote consultation",
+   "virtual doctor visit",
+   "online healthcare",
+   "e-consultation"
+  ],
+  "keyword": "telemedicine",
+  "question": "How can I set up a telemedicine consultation?",
+  "spoken": "What's the best way to have a virtual doctor visit?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Conjoined twins",
+  "terms": [
+   "conjoined twins",
+   "joined twins",
+   "Siamese twins"
+  ],
+  "keyword": "conjoined twins",
+  "question": "What are the surgical options for conjoined twins?",
+  "spoken": "How do doctors separate Siamese twins?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Cleft Lip and Palate",
+  "terms": [
+   "cleft lip",
+   "cleft palate",
+   "cleft",
+   "oral cleft"
+  ],
+  "keyword": "cleft treatment",
+  "question": "How is a cleft lip and palate treated?",
+  "spoken": "Can you tell me how they treat a cleft lip?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Baby's Teething",
+  "terms": [
+   "baby teething",
+   "teething",
+   "infant teething*"
+  ],
+  "keyword": "infant teething",
+  "question": "What are the signs of a baby teething?",
+  "spoken": "How can I tell if my baby's teething?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "8. Dentistry",
+  "topic": "Frenectomy",
+  "terms": [
+   "frenectomy*",
+   "ankyloglossia",
+   "tongue-tie"
+  ],
+  "keyword": "frenectomy",
+  "question": "What is a frenectomy and when is it needed?",
+  "spoken": "Tell me about tongue-tie surgery",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "Alexithymia",
+  "terms": [
+   "alexithymia",
+   "difficulty identifying feelings",
+   "emotional awareness"
+  ],
+  "keyword": "alexithymia",
+  "question": "What is alexithymia and how is it treated?",
+  "spoken": "Explain what alexithymia is",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "Situational Awareness",
+  "terms": [
+   "situational awareness",
+   "environmental perception",
+   "situational perception"
+  ],
+  "keyword": "situational awareness",
+  "question": "How can I improve my situational awareness?",
+  "spoken": "Can you help me with better situational awareness?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "P-adic Numbers",
+  "terms": [
+   "p-adic numbers",
+   "number system",
+   "prime base"
+  ],
+  "keyword": "p-adic numbers",
+  "question": "What are p-adic numbers and how are they different from real numbers?",
+  "spoken": "How do p-adic numbers differ from regular numbers?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "Complex Roots of Unity",
+  "terms": [
+   "roots of unity",
+   "complex roots of unity",
+   "unity roots"
+  ],
+  "keyword": "roots of unity",
+  "question": "What are the complex roots of unity?",
+  "spoken": "what are those roots of unity in complex numbers",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "L'Hôpital's Rule",
+  "terms": [
+   "l'hôpital's rule",
+   "l'hôpital"
+  ],
+  "keyword": "l'hôpital rule",
+  "question": "How do you apply L'Hôpital's Rule?",
+  "spoken": "Explain L'Hôpital's Rule to me.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "Fermionic Condensate",
+  "terms": [
+   "fermionic condensate*",
+   "fermions",
+   "Bose-Einstein condensate",
+   "superfluidity"
+  ],
+  "keyword": "fermionic condensate",
+  "question": "What is a fermionic condensate and how is it formed?",
+  "spoken": "Tell me about fermionic condensate and how it's different from Bose-Einstein condensate.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "Quantum Tunneling",
+  "terms": [
+   "quantum tunneling*",
+   "tunneling effect",
+   "barrier penetration",
+   "quantum mechanics"
+  ],
+  "keyword": "quantum tunneling",
+  "question": "What is quantum tunneling and how does it occur?",
+  "spoken": "How does quantum tunneling work and when does it happen?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "Lorentz force in electromagnetism",
+  "terms": [
+   "lorentz force",
+   "electromagnetism",
+   "charged particle",
+   "magnetic field",
+   "electric field",
+   "force vector"
+  ],
+  "keyword": "lorentz force electromagnetism",
+  "question": "What is the role of the Lorentz force in electromagnetic fields?",
+  "spoken": "I need to understand that Lorentz force in magnetic fields.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "Desertification reversal techniques",
+  "terms": [
+   "desertification",
+   "reversal",
+   "techniques",
+   "land restoration",
+   "sustainable agriculture"
+  ],
+  "keyword": "desertification reversal",
+  "question": "What techniques can reverse desertification?",
+  "spoken": "How can we reverse desertification in affected areas?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "Lava Tube Formation",
+  "terms": [
+   "lava tube",
+   "lava tubes",
+   "tube formation",
+   "lava cave"
+  ],
+  "keyword": "lava tube formation",
+  "question": "How do lava tubes form?",
+  "spoken": "Tell me how lava tubes are formed",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "Karst Topography",
+  "terms": [
+   "karst",
+   "karst topography",
+   "limestone landscape"
+  ],
+  "keyword": "karst topography",
+  "question": "What is karst topography?",
+  "spoken": "Explain karst topography to me",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Kepler's Second Law",
+  "terms": [
+   "kepler's second law",
+   "area law",
+   "equal areas law"
+  ],
+  "keyword": "Kepler's second law",
+  "question": "How does Kepler's Second Law apply to planetary motion?",
+  "spoken": "Explain Kepler's Second Law to me.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Lunar Libration",
+  "terms": [
+   "lunar libration",
+   "libration of the moon"
+  ],
+  "keyword": "lunar libration",
+  "question": "What is lunar libration and how is it observed?",
+  "spoken": "Can you tell me about lunar libration?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Astrolabe Use",
+  "terms": [
+   "astrolabe",
+   "using astrolabe"
+  ],
+  "keyword": "astrolabe use",
+  "question": "How do you use an astrolabe for celestial navigation?",
+  "spoken": "I need to know how to use an astrolabe.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Bamboo fiber textiles",
+  "terms": [
+   "bamboo fiber",
+   "bamboo textile",
+   "bamboo fabric",
+   "bamboo cloth"
+  ],
+  "keyword": "bamboo fiber textiles",
+  "question": "What are the properties of bamboo fiber textiles?",
+  "spoken": "Tell me about bamboo fiber textiles.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Epoxy resin for wood repair",
+  "terms": [
+   "epoxy resin",
+   "wood repair resin",
+   "wood epoxy"
+  ],
+  "keyword": "epoxy resin wood",
+  "question": "What are the uses of epoxy resin for wood repair?",
+  "spoken": "Can you explain how epoxy resin is used for wood repair?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Aluminum oxide",
+  "terms": [
+   "aluminum oxide",
+   "corundum",
+   "abrasive",
+   "cutting tool"
+  ],
+  "keyword": "aluminum oxide",
+  "question": "How is aluminum oxide used in tools?",
+  "spoken": "What are aluminum oxide tools used for?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "Plastic extrusion die design",
+  "terms": [
+   "plastic extrusion die design",
+   "extrusion die design",
+   "die design",
+   "plastic die design",
+   "extrusion die*"
+  ],
+  "keyword": "extrusion die",
+  "question": "What factors affect plastic extrusion die design?",
+  "spoken": "What should I consider when designing an extrusion die for plastics?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "Ceramic glaze formulation",
+  "terms": [
+   "ceramic glaze formulation",
+   "glaze formulation",
+   "ceramic glaze",
+   "formulation glaze",
+   "glaze formulation*"
+  ],
+  "keyword": "ceramic glaze",
+  "question": "How do I formulate a ceramic glaze?",
+  "spoken": "I need some help figuring out how to make a ceramic glaze.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "Inventory Turnover Ratio",
+  "terms": [
+   "inventory turnover",
+   "inventory turnover ratio",
+   "stock turnover"
+  ],
+  "keyword": "inventory turnover",
+  "question": "How can I calculate the inventory turnover ratio?",
+  "spoken": "What's the inventory turnover for my store?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "Opportunity Cost",
+  "terms": [
+   "opportunity cost",
+   "alternative cost"
+  ],
+  "keyword": "opportunity cost",
+  "question": "How do I determine the opportunity cost of a decision?",
+  "spoken": "What's the opportunity cost of choosing this option?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "Supply chain management",
+  "terms": [
+   "supply chain",
+   "logistics",
+   "inventory management",
+   "supply chain optimization"
+  ],
+  "keyword": "supply chain",
+  "question": "What are the best practices for effective supply chain management?",
+  "spoken": "How do I manage my supply chain better?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "Flipped classroom strategies",
+  "terms": [
+   "flipped classroom",
+   "inverted teaching",
+   "flipped learning",
+   "classroom strategies",
+   "inverted instruction"
+  ],
+  "keyword": "flipped classroom",
+  "question": "How can I implement a flipped classroom model?",
+  "spoken": "What are the strategies for a flipped classroom?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "Universal Design for Learning (UDL) principles",
+  "terms": [
+   "universal design learning",
+   "udl principles",
+   "inclusive education",
+   "accessible teaching",
+   "universal design"
+  ],
+  "keyword": "universal design learning",
+  "question": "What are the principles of Universal Design for Learning?",
+  "spoken": "Can you explain those UDL principles?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "Project-based learning frameworks",
+  "terms": [
+   "project-based learning",
+   "pbll frameworks",
+   "project learning",
+   "learning by projects"
+  ],
+  "keyword": "project-based learning",
+  "question": "What are the frameworks for project-based learning?",
+  "spoken": "I need some info on project-based learning frameworks.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Teleology",
+  "terms": [
+   "teleology*",
+   "final cause",
+   "purpose in nature"
+  ],
+  "keyword": "teleology",
+  "question": "How does teleology relate to natural sciences?",
+  "spoken": "What's this teleology thing about purpose in nature?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Kierkegaard's Leap of Faith",
+  "terms": [
+   "leap of faith*",
+   "kierkegaard",
+   "faith beyond reason"
+  ],
+  "keyword": "leap of faith",
+  "question": "What does Kierkegaard mean by the leap of faith?",
+  "spoken": "Tell me about Kierkegaard's idea of a leap of faith.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "Japanese Noh Theater",
+  "terms": [
+   "n*oh*",
+   "noh theater",
+   "noh performance",
+   "k*om*edie"
+  ],
+  "keyword": "noh theater",
+  "question": "How do I watch a Noh theater performance?",
+  "spoken": "Show me how to watch a Noh theater play",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "ANOVA Analysis",
+  "terms": [
+   "anova",
+   "analysis of variance",
+   "statistical test"
+  ],
+  "keyword": "anova",
+  "question": "What is ANOVA used for in statistical analysis?",
+  "spoken": "Can you give me information about ANOVA?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "Quantum Entanglement Experiments",
+  "terms": [
+   "quantum entanglement",
+   "quantum experiments",
+   "entanglement experiments"
+  ],
+  "keyword": "quantum entanglement",
+  "question": "What are the methods for conducting quantum entanglement experiments?",
+  "spoken": "How do you do experiments with quantum entanglement?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "Quality management ISO standards",
+  "terms": [
+   "quality management",
+   "ISO standards",
+   "ISO 9001",
+   "quality assurance",
+   "standard ISO",
+   "quality control",
+   "management standard"
+  ],
+  "keyword": "ISO quality management",
+  "question": "What are the ISO standards for quality management?",
+  "spoken": "What ISO standards do I follow for quality management?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Quantum cryptography",
+  "terms": [
+   "quantum cryptography",
+   "quantum key distribution",
+   "quantum secure communication"
+  ],
+  "keyword": "quantum cryptography",
+  "question": "What is quantum cryptography?",
+  "spoken": "What's quantum cryptography?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Molecular self-assembly",
+  "terms": [
+   "molecular self-assembly",
+   "self-assembling molecules",
+   "nanoscale construction"
+  ],
+  "keyword": "molecular self-assembly",
+  "question": "What is molecular self-assembly?",
+  "spoken": "What does molecular self-assembly mean?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Lab-on-a-chip devices",
+  "terms": [
+   "lab-on-a-chip",
+   "microfluidic devices",
+   "micrototal analysis systems"
+  ],
+  "keyword": "lab-on-a-chip",
+  "question": "What are lab-on-a-chip devices used for?",
+  "spoken": "What are those lab-on-a-chip things?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Heart rhythm irregularity",
+  "terms": [
+   "arrhythmia",
+   "irregular heartbeat",
+   "cardiac arrhythmia"
+  ],
+  "keyword": "heart skips beats",
+  "question": "What could cause my heart to feel like it's skipping beats?",
+  "spoken": "Sometimes my heart feels like it's skipping",
+  "decoyTopic": true,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Respiratory infection with a productive cough",
+  "terms": [
+   "bronchitis",
+   "chest infection",
+   "coughing up mucus"
+  ],
+  "keyword": "coughing up phlegm",
+  "question": "I've got this persistent cough with phlegm, what might it be?",
+  "spoken": "I'm coughing up a lot of phlegm and it's been days",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Intestinal blockage symptoms",
+  "terms": [
+   "bowel obstruction",
+   "intestinal blockage",
+   "bowel blockage"
+  ],
+  "keyword": "can't pass stool",
+  "question": "Why can't I pass stool even though I feel bloated?",
+  "spoken": "I feel bloated and can't seem to pass stool at all",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Orbital path of Earth around the Sun",
+  "terms": [
+   "Earth's orbit",
+   "orbital path",
+   "Sun orbit",
+   "anniversary"
+  ],
+  "keyword": "yearly Sun path",
+  "question": "How does Earth move around the Sun in a year?",
+  "spoken": "What path does Earth take around the Sun in a year?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "creep in plastics",
+  "terms": [
+   "plastic creep",
+   "viscoelastic deformation",
+   "creep behavior"
+  ],
+  "keyword": "plastic slowly bending",
+  "question": "What does it look like when a plastic material is experiencing creep?",
+  "spoken": "I'm trying to figure out why my plastic is slowly bending over time",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "17. Mechanical Engineering",
+  "topic": "Fluid leakage in hydraulic systems",
+  "terms": [
+   "hydraulic fluid leak",
+   "hydraulic system leak",
+   "fluid leakage",
+   "leak in hydraulic system"
+  ],
+  "keyword": "leak in hydraulics",
+  "question": "what are the signs of a fluid leak in a hydraulic system?",
+  "spoken": "how can I tell if my hydraulic system has a fluid leak?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "17. Mechanical Engineering",
+  "topic": "Valve leakage",
+  "terms": [
+   "valve leakage",
+   "valve seal failure",
+   "valve blow-by"
+  ],
+  "keyword": "fluid escape",
+  "question": "How can you tell if a valve is leaking?",
+  "spoken": "How can you tell if fluid is leaking out of a valve?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Fatigue during manual labor",
+  "terms": [
+   "human power fatigue",
+   "manual labor exhaustion"
+  ],
+  "keyword": "tiring",
+  "question": "What should I do when I feel exhausted from manual labor?",
+  "spoken": "What's the best way to handle feeling worn out when working really hard by hand?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Heat loss from the ground",
+  "terms": [
+   "geothermal heat loss",
+   "ground heat dissipation"
+  ],
+  "keyword": "losing earth warmth",
+  "question": "Why is the earth losing its warmth for my heating system?",
+  "spoken": "How do I stop the ground from cooling down for my heat source?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "23. Transportation and Logistics",
+  "topic": "Blocked loading dock",
+  "terms": [
+   "blocked dock",
+   "loading dock issue",
+   "dock obstruction",
+   "loading problem"
+  ],
+  "keyword": "loading dock blocked",
+  "question": "How can I clear a blocked loading dock?",
+  "spoken": "The loading dock is blocked and I can't get in",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "acoustic communication underwater",
+  "terms": [
+   "underwater acoustics",
+   "sonar",
+   "acoustic modems"
+  ],
+  "keyword": "sending messages underwater",
+  "question": "How do you communicate underwater?",
+  "spoken": "How do you talk to someone underwater?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "Interpreting and applying laws",
+  "terms": [
+   "judicial interpretation",
+   "legal interpretation",
+   "law application"
+  ],
+  "keyword": "interpret laws",
+  "question": "How are laws interpreted and applied by judges?",
+  "spoken": "How do judges decide what laws mean?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "Underground Communication Methods",
+  "terms": [
+   "underground communication",
+   "subterranean messaging",
+   "tunnel telegraphy"
+  ],
+  "keyword": "underground messages",
+  "question": "What are ways to send messages through tunnels?",
+  "spoken": "How do people talk through tunnels?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "26. Public Safety and Emergency Services",
+  "topic": "Proper procedure for evacuating a building during a fire",
+  "terms": [
+   "fire evacuation",
+   "building exit",
+   "emergency escape"
+  ],
+  "keyword": "fire, leave building",
+  "question": "How do I safely exit a building during a fire?",
+  "spoken": "There's a fire alarm going off, and I don't know the best way out. What should I do?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "The agreements made between countries to govern their interactions",
+  "terms": [
+   "treaty systems",
+   "international agreements",
+   "diplomatic treaties"
+  ],
+  "keyword": "international agreement systems",
+  "question": "What agreements govern interactions between countries?",
+  "spoken": "What kind of deals do countries make to work together?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "Corruption prevention",
+  "terms": [
+   "corruption prevention",
+   "anti-corruption",
+   "integrity measures",
+   "ethical governance",
+   "corruption control"
+  ],
+  "keyword": "keeping government honest",
+  "question": "What methods are used to prevent corruption in government?",
+  "spoken": "How do they stop people from being dishonest in government?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "Study of various national governments",
+  "terms": [
+   "comparative government",
+   "government comparison"
+  ],
+  "keyword": "different countries' governments",
+  "question": "How do the governmental systems of various countries compare?",
+  "spoken": "What are the differences between governments in different countries?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "When people trade without using money",
+  "terms": [
+   "direct exchange",
+   "non-monetary trade",
+   "goods exchange"
+  ],
+  "keyword": "trade without money",
+  "question": "How can people exchange items without using cash?",
+  "spoken": "how do people trade things without using money",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "A system where the value of money decreases over time, affecting purchasing power",
+  "terms": [
+   "value of money decreases",
+   "buying power",
+   "money worth less",
+   "currency value drop"
+  ],
+  "keyword": "money loses value",
+  "question": "What happens when the value of money goes down?",
+  "spoken": "What's it mean when your cash buys less over time?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "A situation where there is an imbalance between supply and demand, often leading to market inefficiencies",
+  "terms": [
+   "supply-demand imbalance",
+   "market inefficiency",
+   "too much/too little",
+   "market gap"
+  ],
+  "keyword": "supply demand problem",
+  "question": "What causes an imbalance between supply and demand?",
+  "spoken": "Why do some things have too much or too little?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "A way to assess learning by observing practical tasks",
+  "terms": [
+   "competency assessment",
+   "skills evaluation",
+   "practical assessment"
+  ],
+  "keyword": "observe tasks",
+  "question": "How can learning be assessed by observing practical tasks?",
+  "spoken": "What's a way to check if someone has learned by watching them do tasks?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Interconnection of all things",
+  "terms": [
+   "interconnection",
+   "holism",
+   "connectedness",
+   "holistic philosophy"
+  ],
+  "keyword": "everything interconnected",
+  "question": "What is the idea that everything is interconnected?",
+  "spoken": "the idea that everything is connected",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Linguistic change",
+  "terms": [
+   "linguistic change",
+   "linguistic evolution",
+   "language evolution"
+  ],
+  "keyword": "how languages evolve",
+  "question": "What causes languages to change over time?",
+  "spoken": "Why do languages change the way they do over the years?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Study of word meanings and relationships",
+  "terms": [
+   "semantics",
+   "meaning of words",
+   "word relationships"
+  ],
+  "keyword": "meaning behind words",
+  "question": "How do we understand the meaning and connection between words?",
+  "spoken": "What's the way to figure out what words really mean?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "Identifying and minimizing errors in measurement and data collection",
+  "terms": [
+   "error analysis",
+   "measurement error",
+   "data accuracy"
+  ],
+  "keyword": "reduce errors",
+  "question": "What methods can I use to minimize errors in my data?",
+  "spoken": "How do I make my measurements more accurate?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "A structured approach for making and testing predictions",
+  "terms": [
+   "structured approach",
+   "making predictions",
+   "testing predictions",
+   "scientific inquiry"
+  ],
+  "keyword": "structured predictions",
+  "question": "How can I systematically make and test predictions in my research?",
+  "spoken": "I need to know how to systematically make and test my predictions in research",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "3D bioprinting of tissues",
+  "terms": [
+   "3D bioprinting",
+   "tissue engineering",
+   "bioprinter",
+   "bioink",
+   "organ fabrication"
+  ],
+  "keyword": "printing living tissues",
+  "question": "How can we print tissues using a 3D printer?",
+  "spoken": "I'm curious about printing living tissues with a machine.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Advanced Robotics for Healthcare",
+  "terms": [
+   "advanced robotics",
+   "healthcare robotics",
+   "surgical robots",
+   "rehabilitation robots",
+   "robotic prosthetics"
+  ],
+  "keyword": "robots in surgery",
+  "question": "How are robots being used to help in medical procedures?",
+  "spoken": "How do robots help doctors during surgery?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Advanced Material Properties",
+  "terms": [
+   "advanced materials",
+   "material properties"
+  ],
+  "keyword": "new material characteristics",
+  "question": "What are the characteristics of new materials?",
+  "spoken": "What are the new stuff made of and how do they work?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-snakes",
+  "topic": "King Cobra Safety",
+  "terms": [
+   "king cobra",
+   "king cobras"
+  ],
+  "keyword": "king cobra",
+  "question": "What are the dangers of a king cobra?",
+  "spoken": "What's dangerous about a king cobra?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-snakes",
+  "topic": "Lizard Bite at Work",
+  "terms": [
+   "lizard bite",
+   "lizard bites",
+   "lizard"
+  ],
+  "keyword": "lizard bite",
+  "question": "What should I do if I get bitten by a lizard at work?",
+  "spoken": "Uh, what do I do if a lizard bites me while I'm working?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-spiders",
+  "topic": "Hobo spider bite",
+  "terms": [
+   "hobo spider*",
+   "tegenaria*",
+   "house spider*"
+  ],
+  "keyword": "hobo spider bite",
+  "question": "What are the first aid steps for a hobo spider bite?",
+  "spoken": "How do I treat a hobo spider bite?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-insects-scorpions",
+  "topic": "Honey bee sting at work",
+  "terms": [
+   "honey bee sting",
+   "honey bee stings",
+   "honey bee stung",
+   "honey bee stings at work"
+  ],
+  "keyword": "honey bee sting",
+  "question": "How do I treat a honey bee sting at work?",
+  "spoken": "How to treat a honey bee sting at work?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-insects-scorpions",
+  "topic": "Fire Ant Stings",
+  "terms": [
+   "fire ant sting*",
+   "fire ant bite*"
+  ],
+  "keyword": "fire ant sting",
+  "question": "How can I treat a fire ant sting?",
+  "spoken": "How do I treat a fire ant sting?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-animals-after-disaster",
+  "topic": "Opossum Deterrence",
+  "terms": [
+   "opossum",
+   "opossums",
+   "opossum*",
+   "wildlife deterrence",
+   "animal deterrence"
+  ],
+  "keyword": "opossum deterrence",
+  "question": "How can I deter opossums from my campsite?",
+  "spoken": "How do I keep opossums away from my camp?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-carbon-monoxide-basics",
+  "topic": "Carbon Dioxide Poisoning",
+  "terms": [
+   "carbon dioxide poisoning",
+   "carbon dioxide exposure",
+   "carbon dioxide hazard",
+   "elevated carbon dioxide levels"
+  ],
+  "keyword": "carbon dioxide poisoning",
+  "question": "What are the signs and what should I do if I suspect carbon dioxide poisoning?",
+  "spoken": "Hey, what if I get carbon dioxide poisoning? What's that like and what should I do?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-carbon-monoxide-basics",
+  "topic": "Carbon Disulfide Poisoning",
+  "terms": [
+   "carbon disulfide*",
+   "CS2"
+  ],
+  "keyword": "carbon disulfide",
+  "question": "What happens if someone is exposed to carbon disulfide?",
+  "spoken": "What should I do if someone's been around too much carbon disulfide?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-potassium-iodide",
+  "topic": "Sodium Iodide for Radiation",
+  "terms": [
+   "sodium iodide",
+   "sodium iodide for radiation",
+   "sodium iodide in radiation emergencies",
+   "sodium iodide uses in radiation"
+  ],
+  "keyword": "sodium iodide radiation",
+  "question": "What is sodium iodide used for in radiation emergencies?",
+  "spoken": "Hey, what's sodium iodide used for when there's a radiation emergency?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-potassium-iodide",
+  "topic": "Selenium Supplements",
+  "terms": [
+   "selenium supplements",
+   "selenium"
+  ],
+  "keyword": "selenium supplements",
+  "question": "How do selenium supplements help in radiation protection?",
+  "spoken": "Can you explain selenium supplements for radiation?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-emergency-water-supply",
+  "topic": "Water Purification Tablets",
+  "terms": [
+   "water purification tablets",
+   "Purification tablets"
+  ],
+  "keyword": "water purification tablets",
+  "question": "How can I use water purification tablets for emergency water supplies?",
+  "spoken": "How do I use those purification tablets for my water?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-head-injuries",
+  "topic": "Brain Contusion",
+  "terms": [
+   "brain contusion",
+   "brain bruise"
+  ],
+  "keyword": "brain bruise",
+  "question": "What are the symptoms of a brain bruise?",
+  "spoken": "Tell me about the signs of a brain bruise",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-spider-bites",
+  "topic": "Wolf Spider Bite",
+  "terms": [
+   "wolf spider",
+   "wolf spider bite",
+   "wolf spider*"
+  ],
+  "keyword": "wolf spider bite",
+  "question": "What should I do if bitten by a wolf spider?",
+  "spoken": "What do I do if I got bitten by a wolf spider?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "ready-build-a-kit",
+  "topic": "emergency contact list",
+  "terms": [
+   "contact list",
+   "emergency contacts",
+   "important contacts",
+   "emergency phone list"
+  ],
+  "keyword": "emergency contacts",
+  "question": "What should I include in my emergency contact list?",
+  "spoken": "I need to know what to put in my emergency contacts list.",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "nws-cold-faqs",
+  "topic": "Cold Urticaria",
+  "terms": [
+   "cold urticaria",
+   "cold urticaria*"
+  ],
+  "keyword": "cold urticaria signs",
+  "question": "What are the signs of cold urticaria?",
+  "spoken": "What happens if I have cold urticaria?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "1. Wilderness Survival and Emergency Preparedness",
+  "topic": "Creating an emergency fire starter",
+  "terms": [
+   "emergency fire starter",
+   "fire starter kit",
+   "fire starting materials"
+  ],
+  "keyword": "emergency fire starter",
+  "question": "How can I create an emergency fire starter with available materials?",
+  "spoken": "How do I make an emergency fire starter?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "1. Wilderness Survival and Emergency Preparedness",
+  "topic": "Identify and use willow bark for pain relief",
+  "terms": [
+   "willow bark",
+   "salicin",
+   "natural pain relief",
+   "salicylic acid",
+   "anti-inflammatory"
+  ],
+  "keyword": "willow bark",
+  "question": "How do I use willow bark for pain relief in the wild?",
+  "spoken": "How do I use willow bark to help with pain?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "Artesian Well",
+  "terms": [
+   "artesian well",
+   "artesian aquifer",
+   "self-flowing well"
+  ],
+  "keyword": "artesian well",
+  "question": "How do I identify an artesian well?",
+  "spoken": "Hey, how do I find out if I've got an artesian well here?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Sweet Corn Earworm",
+  "terms": [
+   "sweet corn",
+   "earworm",
+   "corn earworm",
+   "helicoverpa zea"
+  ],
+  "keyword": "sweet corn earworm",
+  "question": "How do I protect sweet corn from earworms?",
+  "spoken": "What do I do if my sweet corn has earworms?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "Hypnotherapy",
+  "terms": [
+   "hypnotherapy*",
+   "hypnosis for therapy",
+   "therapeutic hypnosis",
+   "induced trance",
+   "suggestibility"
+  ],
+  "keyword": "hypnotherapy",
+  "question": "What are the benefits of hypnotherapy?",
+  "spoken": "Can hypnotherapy help with anxiety?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "12. Chemistry",
+  "topic": "Aluminum hydroxide in antacids",
+  "terms": [
+   "aluminum hydroxide",
+   "antacid",
+   "stomach acid neutralizer",
+   "pharmacology"
+  ],
+  "keyword": "aluminum hydroxide",
+  "question": "How does aluminum hydroxide work in antacids?",
+  "spoken": "Can you explain how aluminum hydroxide helps with indigestion?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "17. Mechanical Engineering",
+  "topic": "Hydraulic cylinder bore wear",
+  "terms": [
+   "hydraulic cylinder",
+   "bore wear",
+   "cylinder bore wear",
+   "hydraulic wear",
+   "cylinder internal wear"
+  ],
+  "keyword": "hydraulic cylinder wear",
+  "question": "What are the signs of wear in hydraulic cylinder bores?",
+  "spoken": "How can you tell if a hydraulic cylinder is worn out?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Perovskite Solar Cells",
+  "terms": [
+   "perovskite solar cells",
+   "perovskite solar"
+  ],
+  "keyword": "perovskite solar cells",
+  "question": "What are the benefits of perovskite solar cells?",
+  "spoken": "Tell me about perovskite solar cells.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Biomass Pellet Production",
+  "terms": [
+   "biomass pellets",
+   "pellet production",
+   "pellet mill",
+   "pelletizing biomass",
+   "biomass processing"
+  ],
+  "keyword": "biomass pellets",
+  "question": "What is the process for making biomass pellets?",
+  "spoken": "How do I make biomass pellets?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "23. Transportation and Logistics",
+  "topic": "Truck tire pressure",
+  "terms": [
+   "truck tire pressure",
+   "tire pressure"
+  ],
+  "keyword": "tire pressure",
+  "question": "How can I check the tire pressure on my truck?",
+  "spoken": "I need to know how to check my truck's tire pressure.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "23. Transportation and Logistics",
+  "topic": "Railroad Switch Points Maintenance",
+  "terms": [
+   "switch points",
+   "railroad switches",
+   "frog points",
+   "railway switch points",
+   "railway switches"
+  ],
+  "keyword": "railroad switches",
+  "question": "What are the maintenance steps for railroad switch points?",
+  "spoken": "I need to know how to maintain the railroad switches.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "Electoral College",
+  "terms": [
+   "electoral college",
+   "U.S. presidential election",
+   "electoral votes"
+  ],
+  "keyword": "electoral college",
+  "question": "How does the electoral college system work?",
+  "spoken": "Can you explain the electoral college?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Minoan Civilization",
+  "terms": [
+   "Minoan civilization",
+   "Minoans",
+   "Crete",
+   "palace of Knossos",
+   "Linear A"
+  ],
+  "keyword": "Minoan civilization",
+  "question": "What can you tell me about the Minoans?",
+  "spoken": "What's the deal with the Minoan people on Crete?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Sumerian King List",
+  "terms": [
+   "sumerian king list",
+   "list of ancient rulers",
+   "sumerian monarchy",
+   "early dynastic rulers"
+  ],
+  "keyword": "sumerian king list",
+  "question": "What is the Sumerian King List?",
+  "spoken": "Tell me about the list of ancient rulers from Sumer",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Machu Picchu",
+  "terms": [
+   "machu picchu",
+   "inca civilization",
+   "peru",
+   "lost city",
+   "inca ruins"
+  ],
+  "keyword": "machu picchu",
+  "question": "Where is Machu Picchu located?",
+  "spoken": "Tell me about the Inca ruins in Peru",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "32. Literature and Written Culture",
+  "topic": "The role of folklore in cultural identity",
+  "terms": [
+   "folklore*",
+   "cultural identity",
+   "oral traditions"
+  ],
+  "keyword": "folklore cultural role",
+  "question": "How does folklore contribute to cultural identity?",
+  "spoken": "Can you tell me how folklore shapes cultural identity?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "32. Literature and Written Culture",
+  "topic": "The evolution of essays from Montaigne to modern times",
+  "terms": [
+   "essays*",
+   "montaigne",
+   "essay evolution"
+  ],
+  "keyword": "essays evolution",
+  "question": "How have essays evolved from Montaigne to the present?",
+  "spoken": "Tell me about the development of essays from Montaigne's time",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Basque Language",
+  "terms": [
+   "basque",
+   "eu",
+   "euskara"
+  ],
+  "keyword": "Basque",
+  "question": "How do I learn the Basque language?",
+  "spoken": "Can you tell me how to learn Basque?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Old Norse Language",
+  "terms": [
+   "old norse",
+   "viking language",
+   "icelandic"
+  ],
+  "keyword": "Old Norse",
+  "question": "What are the basics of Old Norse?",
+  "spoken": "I'm curious about how to speak Old Norse.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Aramaic",
+  "terms": [
+   "aramaic",
+   "aramaic language",
+   "syracuse dialect",
+   "middle aramaic",
+   "aramaic script"
+  ],
+  "keyword": "aramaic language",
+  "question": "What are the main dialects of the Aramaic language?",
+  "spoken": "Tell me about the different dialects of Aramaic.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "Impasto Painting Technique",
+  "terms": [
+   "impasto",
+   "painting technique",
+   "thick paint"
+  ],
+  "keyword": "impasto",
+  "question": "How do I use the impasto painting technique?",
+  "spoken": "How do I do that thing where you use really thick paint?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "Jug Band Instruments",
+  "terms": [
+   "jug band",
+   "musical instruments",
+   "kazoo",
+   "gutbucket",
+   "washtub bass"
+  ],
+  "keyword": "jug band",
+  "question": "What are the typical instruments in a jug band?",
+  "spoken": "What's usually in those jug band groups?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "Hydrothermal Vents",
+  "terms": [
+   "hydrothermal vents",
+   "underwater geysers",
+   "deep-sea vents",
+   "thermal springs",
+   "chemosynthetic ecosystems"
+  ],
+  "keyword": "hydrothermal vents",
+  "question": "What are the locations of hydrothermal vents?",
+  "spoken": "How do I locate underwater geysers on the ocean floor?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "Amazon Rainforest",
+  "terms": [
+   "amazon rainforest",
+   "amazon",
+   "rainforest",
+   "south america"
+  ],
+  "keyword": "amazon rainforest",
+  "question": "What is the main river in the Amazon Rainforest?",
+  "spoken": "Can you give me details about the Amazon Rainforest in South America?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "Alluvial Fans",
+  "terms": [
+   "alluvial fan*",
+   "fan delta*",
+   "debris fan*"
+  ],
+  "keyword": "alluvial fans",
+  "question": "What are alluvial fans and where are they found?",
+  "spoken": "What's an alluvial fan and where do they form?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "Organizing a Community Yard Sale",
+  "terms": [
+   "yard sale*",
+   "community sale*",
+   "garage sale*",
+   "organizing sale*",
+   "selling items*",
+   "community event*"
+  ],
+  "keyword": "community yard sale",
+  "question": "How do I organize a community yard sale?",
+  "spoken": "Can you tell me how to set up a community yard sale?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "named",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "Organizing a community potluck",
+  "terms": [
+   "community potluck",
+   "event planning",
+   "food sharing",
+   "volunteer coordination",
+   "RSVP"
+  ],
+  "keyword": "plan community potluck",
+  "question": "How do I organize a community potluck?",
+  "spoken": "What do I need to know to organize a community potluck?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Newborn skin condition",
+  "terms": [
+   "erythema toxicum",
+   "neonatal rash",
+   "baby rash"
+  ],
+  "keyword": "baby red blotches",
+  "question": "Why does my newborn have blotchy red marks?",
+  "spoken": "Why's my baby got all these red blotchy spots?",
+  "decoyTopic": true,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Signs of delayed speech development",
+  "terms": [
+   "speech delay",
+   "language development",
+   "early childhood communication"
+  ],
+  "keyword": "baby not talking",
+  "question": "At what age should my child start forming words?",
+  "spoken": "Why isn't my little one saying anything yet?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "8. Dentistry",
+  "topic": "infection in the jawbone",
+  "terms": [
+   "osteomyelitis",
+   "jaw infection"
+  ],
+  "keyword": "swollen jaw pain",
+  "question": "What are the signs of an infection in my jawbone?",
+  "spoken": "My jaw is swollen and it hurts to chew",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "8. Dentistry",
+  "topic": "jaw misalignment",
+  "terms": [
+   "malocclusion",
+   "bite issues"
+  ],
+  "keyword": "misaligned teeth",
+  "question": "What can cause my teeth to be misaligned?",
+  "spoken": "My teeth don't line up right when I bite down",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "A lightweight, strong material used in aircraft and spacecraft",
+  "terms": [
+   "composite materials",
+   "lightweight strong material"
+  ],
+  "keyword": "lightweight aviation material",
+  "question": "What's the lightweight material used in aircraft construction?",
+  "spoken": "Tell me about that lightweight material for planes.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "Fraying in textile fibers",
+  "terms": [
+   "fiber fraying",
+   "textile wear",
+   "fiber breakdown"
+  ],
+  "keyword": "textile edge unraveling",
+  "question": "How can I stop my fabric from unraveling at the edges?",
+  "spoken": "Why is my cloth starting to come undone at the seams?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "Sagging ceiling beams",
+  "terms": [
+   "sagging beams",
+   "ceiling sag",
+   "structural sag"
+  ],
+  "keyword": "droopy ceiling",
+  "question": "My ceiling seems to be sagging, what could be the reason?",
+  "spoken": "It looks like my ceiling is sagging.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "Uneven pavement surfaces",
+  "terms": [
+   "uneven pavement",
+   "pavement dips",
+   "road surface uneven"
+  ],
+  "keyword": "bumpy road",
+  "question": "Why is the road surface so bumpy?",
+  "spoken": "The street feels like it's all bumps.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "19. Electrical and Electronic Engineering",
+  "topic": "A component that stores electrical energy temporarily and releases it when needed",
+  "terms": [
+   "temporary energy storage",
+   "electrical energy reservoir",
+   "energy release component"
+  ],
+  "keyword": "energy storage",
+  "question": "What is used to store and release electricity on demand?",
+  "spoken": "Can you tell me about things that hold onto electricity for a bit and then give it back?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "19. Electrical and Electronic Engineering",
+  "topic": "A method of connecting components to control the flow of electricity in a circuit",
+  "terms": [
+   "electrical connection method",
+   "current flow control",
+   "circuit connection technique"
+  ],
+  "keyword": "connecting components",
+  "question": "What is the technique for wiring components together in a circuit?",
+  "spoken": "Tell me about how to put wires together to make electricity flow the right way.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "19. Electrical and Electronic Engineering",
+  "topic": "A method of measuring how much electric charge flows through a point",
+  "terms": [
+   "amperage",
+   "current measurement",
+   "amp meter"
+  ],
+  "keyword": "measure current",
+  "question": "What's the best way to measure the current in my circuit?",
+  "spoken": "I need to figure out how much electric current is flowing here",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "20. Energy Production and Storage",
+  "topic": "water-driven energy",
+  "terms": [
+   "water wheels"
+  ],
+  "keyword": "water rotation power",
+  "question": "how can water motion be used to generate energy?",
+  "spoken": "how can moving water be used to make power?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "22. Skilled Trades and Vocational Knowledge",
+  "topic": "a method to join two pieces of wood at an angle",
+  "terms": [
+   "miter joint",
+   "woodworking"
+  ],
+  "keyword": "wood angled connection",
+  "question": "How do you join two pieces of wood at an angle?",
+  "spoken": "I need to know how to put two pieces of wood together at an angle",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "23. Transportation and Logistics",
+  "topic": "Cargo Shifting",
+  "terms": [
+   "cargo shifting",
+   "unsecured cargo"
+  ],
+  "keyword": "cargo keeps moving",
+  "question": "How do I prevent cargo from shifting during transport?",
+  "spoken": "My cargo keeps moving while I'm driving",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "A method for machines to learn from examples",
+  "terms": [
+   "machine learning",
+   "learning algorithms"
+  ],
+  "keyword": "teaching machines",
+  "question": "How can I teach a machine to learn from examples?",
+  "spoken": "How do I teach a machine to learn from examples?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "A method for machines to understand human language",
+  "terms": [
+   "natural language processing",
+   "language understanding"
+  ],
+  "keyword": "teaching machines language",
+  "question": "How can I make a machine understand human language?",
+  "spoken": "How do I make a machine understand human language?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "Saving data without the internet",
+  "terms": [
+   "offline data",
+   "local storage",
+   "no internet",
+   "saving files",
+   "data preservation"
+  ],
+  "keyword": "save without net",
+  "question": "How do I store data when I don't have internet access?",
+  "spoken": "I need a way to save my files without being online",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "26. Public Safety and Emergency Services",
+  "topic": "Unexpected person behavior",
+  "terms": [
+   "aggressive person",
+   "suspicious behavior",
+   "uncooperative individual",
+   "threatening behavior"
+  ],
+  "keyword": "person acting weird",
+  "question": "How can I handle someone who's acting aggressively and strangely?",
+  "spoken": "There's someone nearby acting really strange and kind of scary.",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "30. History and Archaeology",
+  "topic": "Ancient city ruins",
+  "terms": [
+   "ancient cities",
+   "archaeological sites",
+   "urban ruins",
+   "lost cities"
+  ],
+  "keyword": "ancient city ruins",
+  "question": "What are some places where old cities are found?",
+  "spoken": "Where can I find cities from the past that are buried?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "The way sounds are organized within a language.",
+  "terms": [
+   "phonology"
+  ],
+  "keyword": "sound patterns",
+  "question": "How are sounds organized in a language?",
+  "spoken": "What's the system for how sounds work in languages?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "A structured way to gather information",
+  "terms": [
+   "information gathering",
+   "data collection"
+  ],
+  "keyword": "gather information",
+  "question": "What is the structured way to gather information?",
+  "spoken": "How do I gather info in an organized way?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "Guidelines for ensuring the consistency of device measurements over time",
+  "terms": [
+   "measurement consistency",
+   "device calibration",
+   "instrument reliability"
+  ],
+  "keyword": "measure consistency devices",
+  "question": "What guidelines ensure that device measurements remain consistent over time?",
+  "spoken": "How do I make sure my measuring devices stay the same over time?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "Rules for how to draw technical plans",
+  "terms": [
+   "technical drawing standards",
+   "drawing conventions",
+   "blueprint rules",
+   "engineering drafting"
+  ],
+  "keyword": "standard drawing practices",
+  "question": "What are the standard practices for creating technical drawings?",
+  "spoken": "How should I make a technical drawing?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "A chart that shows the different ways to make sure parts fit together correctly",
+  "terms": [
+   "tolerances",
+   "fit and clearance",
+   "dimensional accuracy"
+  ],
+  "keyword": "part fitting",
+  "question": "How can I ensure parts fit together correctly?",
+  "spoken": "How do I know if these pieces will fit just right?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "Offline search functionality",
+  "terms": [
+   "offline search",
+   "local search engine",
+   "non-internet search",
+   "local database search",
+   "offline search engine"
+  ],
+  "keyword": "searching without internet",
+  "question": "How can I search my files when I'm not connected to the internet?",
+  "spoken": "What's the best way to look up stuff on my computer without using the internet?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "described",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "Digital data corruption",
+  "terms": [
+   "data corruption",
+   "bit rot",
+   "file corruption",
+   "data degradation",
+   "corrupted data"
+  ],
+  "keyword": "files not opening",
+  "question": "What causes my digital files to become unreadable?",
+  "spoken": "Why can't I open some of my digital files anymore?",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-spiders",
+  "topic": "Sydney funnel-web spider envenomation",
+  "terms": [
+   "Sydney funnel-web",
+   "sydney funnel-web spider",
+   "sydney funnel-web envenomation",
+   "Atrax spp."
+  ],
+  "keyword": "sydney funnel-web envenomation",
+  "question": "What is the treatment for a Sydney funnel-web spider envenomation?",
+  "spoken": "What should I do if a Sydney funnel-web spider bites me?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-animals-after-disaster",
+  "topic": "Feral Cat Encounters",
+  "terms": [
+   "feral cat",
+   "feral cats",
+   "stray cat",
+   "stray cats"
+  ],
+  "keyword": "stray cat",
+  "question": "How to handle feral cat encounters after a disaster?",
+  "spoken": "What should I do if I see stray cats after the disaster?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-anaphylaxis",
+  "topic": "Oral Allergy Syndrome",
+  "terms": [
+   "oral allergy syndrome",
+   "oral allergy syndrome*"
+  ],
+  "keyword": "oral allergy syndrome",
+  "question": "What are the symptoms of oral allergy syndrome?",
+  "spoken": "What does oral allergy syndrome feel like?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-anaphylaxis",
+  "topic": "Serum Sickness",
+  "terms": [
+   "serum sickness",
+   "serum sickness*"
+  ],
+  "keyword": "serum sickness symptoms",
+  "question": "What are the symptoms of serum sickness?",
+  "spoken": "How do you know if you've got serum sickness?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-spider-bites",
+  "topic": "Flea bite",
+  "terms": [
+   "flea bite",
+   "flea bites",
+   "flea bite*"
+  ],
+  "keyword": "flea bite treatment",
+  "question": "What is the treatment for a flea bite?",
+  "spoken": "How do I treat a flea bite?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-sprains-strains",
+  "topic": "Knee Strain Relief",
+  "terms": [
+   "knee strain",
+   "knee overuse*",
+   "knee injury*"
+  ],
+  "keyword": "knee overuse",
+  "question": "What are the ways to relieve a knee strain?",
+  "spoken": "How do I treat a knee injury?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-sprains-strains",
+  "topic": "Ankle Ligament Tear",
+  "terms": [
+   "ankle ligament tear",
+   "ankle ligament injury",
+   "ankle tear"
+  ],
+  "keyword": "ankle ligament tear",
+  "question": "How do I take care of an ankle ligament tear?",
+  "spoken": "What should I do for an ankle ligament injury?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "ready-build-a-kit",
+  "topic": "Personal Documents",
+  "terms": [
+   "personal documents",
+   "emergency documents",
+   "important documents for emergencies"
+  ],
+  "keyword": "personal documents",
+  "question": "Which personal documents are important to keep in an emergency kit?",
+  "spoken": "What personal documents should I keep ready for an emergency?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "ready-food",
+  "topic": "Compact Cooking Utensils for Emergencies",
+  "terms": [
+   "compact cooking utensils",
+   "emergency cooking tools",
+   "small cooking gear"
+  ],
+  "keyword": "emergency cooking tools",
+  "question": "What compact cooking utensils should I have for an emergency?",
+  "spoken": "What small cooking gear do I need for emergencies?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-safe-river-crossings",
+  "topic": "Crossing a fast-flowing river",
+  "terms": [
+   "fast-flowing river",
+   "swift river",
+   "rapid river"
+  ],
+  "keyword": "fast-flowing river",
+  "question": "How do I safely cross a fast-flowing river?",
+  "spoken": "How do I cross a swift river safely?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-safe-river-crossings",
+  "topic": "Crossing a river with a strong current",
+  "terms": [
+   "strong current",
+   "powerful current",
+   "fast current"
+  ],
+  "keyword": "strong current",
+  "question": "What are the best practices for crossing a river with a strong current?",
+  "spoken": "What should I do when crossing a river with a powerful current?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "phi-4"
+ }
+]

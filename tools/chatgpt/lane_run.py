@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import os
+import re
 import pathlib
 import subprocess
 import sys
@@ -153,9 +154,41 @@ def run_codex(exe, lane, meta, state, wt, effort, again):
         try:
             r = subprocess.run(cmd, cwd=wt, env=env_for(lane), stdout=out, stderr=subprocess.STDOUT,
                                timeout=RUN_LIMIT)
-            return r.returncode
+            rc = r.returncode
         except subprocess.TimeoutExpired:
-            return "timeout"
+            rc = "timeout"
+    return rc, usage_limit_reset(pathlib.Path(str(base) + ".log"))
+
+
+LIMIT_TEXT = "hit your usage limit"
+LIMIT_AT = re.compile(r"try again at (\d{1,2}):(\d{2})\s*([AP]M)", re.I)
+
+
+def usage_limit_reset(run_log, now=None):
+    """When a run ended on the ChatGPT plan's usage limit (12-10: wipe-3 stopped mid-task on it), the time to try
+    again: the plan's own "try again at 7:29 PM", or an hour from now if it gives none. None if no limit was hit."""
+    try:
+        text = run_log.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return None
+    if LIMIT_TEXT not in text:
+        return None
+    now = now or datetime.datetime.now()
+    m = LIMIT_AT.search(text)
+    if not m:
+        return now + datetime.timedelta(hours=1)
+    hour = int(m.group(1)) % 12 + (12 if m.group(3).upper() == "PM" else 0)
+    at = now.replace(hour=hour, minute=int(m.group(2)), second=0, microsecond=0)
+    return at if at > now else at + datetime.timedelta(days=1)
+
+
+def wait_for_reset(lane, at):
+    """Sleep until the plan's limit resets (plus two minutes), waking each minute to honour the STOP files."""
+    log(lane, f"usage limit: waiting until {at:%m-%d %H:%M}")
+    while datetime.datetime.now() < at + datetime.timedelta(minutes=2):
+        if stopped(lane):
+            return
+        time.sleep(60)
 
 
 def commit_lane_work(lane, meta, wt):
@@ -215,9 +248,11 @@ def main(argv):
             break
         checkin(wt, "--task", meta["id"])
         done = False
-        for again in (False, True):
-            log(lane, f"{meta['id']}: codex run {'2 (continue)' if again else '1'} ({state})")
-            rc = run_codex(exe, lane, meta, state, wt, a.effort, again)
+        runs, again = 0, False
+        # Two counted runs per task; a run cut short by the plan's usage limit is not counted: wait, then continue.
+        while runs < 2:
+            log(lane, f"{meta['id']}: codex run {runs + 1}{' (continue)' if again else ''} ({state})")
+            rc, limit = run_codex(exe, lane, meta, state, wt, a.effort, again)
             made = commit_lane_work(lane, meta, wt)
             after, _ = tasks.progress(meta, wt)
             log(lane, f"{meta['id']}: codex exit {rc}; commit {made or 'none'}; branch: {after}")
@@ -226,6 +261,11 @@ def main(argv):
                 break
             if stopped(lane):
                 break
+            again = True
+            if limit:
+                wait_for_reset(lane, limit)
+                continue
+            runs += 1
         if not done:
             log(lane, f"STOP: {meta['id']} has no committed report after two runs; Claude looks at it")
             break

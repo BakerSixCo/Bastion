@@ -1,0 +1,280 @@
+{
+ "label": "tested on the PC",
+ "plan": "docs/chatgpt-tasks/guide-challenge-5-plan.md",
+ "counts": {
+  "uncovered": {
+   "gemini": 348,
+   "qwen2.5-14b": 216,
+   "phi-4": 153
+  },
+  "lay": {
+   "gemini": 114,
+   "qwen2.5-14b": 67,
+   "phi-4": 90
+  }
+ },
+ "rules": {
+  "O": {
+   "pooled": [
+    0.3
+   ],
+   "pooledRisk": [
+    3,
+    717
+   ],
+   "pooledGain": [
+    10,
+    271
+   ],
+   "folds": {
+    "gemini": {
+     "threshold": [
+      0.3
+     ],
+     "risk": [
+      1,
+      348
+     ],
+     "upperBound": 0.0136,
+     "gain": [
+      7,
+      114
+     ],
+     "learnRisk": [
+      2,
+      369
+     ],
+     "learnGain": [
+      3,
+      157
+     ]
+    },
+    "qwen2.5-14b": {
+     "threshold": [
+      0.3
+     ],
+     "risk": [
+      1,
+      216
+     ],
+     "upperBound": 0.0218,
+     "gain": [
+      1,
+      67
+     ],
+     "learnRisk": [
+      2,
+      501
+     ],
+     "learnGain": [
+      9,
+      204
+     ]
+    },
+    "phi-4": {
+     "threshold": [
+      0.3
+     ],
+     "risk": [
+      1,
+      153
+     ],
+     "upperBound": 0.0306,
+     "gain": [
+      2,
+      90
+     ],
+     "learnRisk": [
+      2,
+      564
+     ],
+     "learnGain": [
+      8,
+      181
+     ]
+    }
+   },
+   "eligible": true,
+   "heldOutGain": 10,
+   "heldOutLay": 271,
+   "heldOutRate": 0.03690036900369004,
+   "heldOutRisk": 3,
+   "final": [
+    0.3
+   ],
+   "finalRisk": [
+    3,
+    717
+   ],
+   "finalGain": [
+    10,
+    271
+   ]
+  },
+  "G": {
+   "pooled": [
+    0.78,
+    3.5
+   ],
+   "pooledRisk": [
+    4,
+    717
+   ],
+   "pooledGain": [
+    9,
+    271
+   ],
+   "folds": {
+    "gemini": {
+     "threshold": [
+      0.8,
+      5.5
+     ],
+     "risk": [
+      0,
+      348
+     ],
+     "upperBound": 0.0086,
+     "gain": [
+      2,
+      114
+     ],
+     "learnRisk": [
+      0,
+      369
+     ],
+     "learnGain": [
+      1,
+      157
+     ]
+    },
+    "qwen2.5-14b": {
+     "threshold": [
+      0.78,
+      3.5
+     ],
+     "risk": [
+      3,
+      216
+     ],
+     "upperBound": 0.0355,
+     "gain": [
+      2,
+      67
+     ],
+     "learnRisk": [
+      1,
+      501
+     ],
+     "learnGain": [
+      7,
+      204
+     ]
+    },
+    "phi-4": {
+     "threshold": [
+      0.78,
+      3.5
+     ],
+     "risk": [
+      1,
+      153
+     ],
+     "upperBound": 0.0306,
+     "gain": [
+      0,
+      90
+     ],
+     "learnRisk": [
+      3,
+      564
+     ],
+     "learnGain": [
+      9,
+      181
+     ]
+    }
+   },
+   "eligible": true,
+   "heldOutGain": 4,
+   "heldOutLay": 271,
+   "heldOutRate": 0.014760147601476014,
+   "heldOutRisk": 4,
+   "final": [
+    0.8,
+    5.5
+   ],
+   "finalRisk": [
+    0,
+    717
+   ],
+   "finalGain": [
+    3,
+    271
+   ]
+  }
+ },
+ "chosen": "O",
+ "power": {
+  "sealedLayTarget": 342,
+  "heldOutRate": 0.03690036900369004,
+  "power": 0.9956304627849712,
+  "layForPower": 181,
+  "finalThresholdRateOnCalibration": 0.03690036900369004,
+  "powerAtFinalRate": 0.9956304627849712,
+  "layForPowerAtFinalRate": 181,
+  "enlarge": false
+ },
+ "pins": {
+  "tools/knowledge/guide-door/calib/calib.jsonl": "20745f31de59126a2f36490b427b17beb14290a0bec70f6e225f3d66c52b03b7",
+  "tools/knowledge/guide-door/calib/stats.jsonl": "1fb2e74fca666c09f0aa816568aec10ac2afa37ce37aafe0b1c2504bd2f39e4d",
+  "tools/knowledge/guide-tags/tags.json": "c69c1ac14c870622687c17a3515a4975d344096b5e703ea396c60ae454443296",
+  "tools/knowledge/guide-tags/decoys.json": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb",
+  "tools/knowledge/source-pilot/guide_door.py": "43692fa0bc63766f51814d2b62ac33c4223b16a6c74c85cd026c1dab1970b365"
+ },
+ "external": {
+  "rule": "O",
+  "threshold": [
+   0.3
+  ],
+  "sets": {
+   "guide-challenge-2": {
+    "uncoveredDoor2Listed": [
+     0,
+     222
+    ],
+    "upperBound": 0.0134,
+    "layGain": [
+     2,
+     158
+    ],
+    "layRevisedPasses": 148
+   },
+   "guide-challenge-3": {
+    "uncoveredDoor2Listed": [
+     1,
+     218
+    ],
+    "upperBound": 0.0216,
+    "layGain": [
+     0,
+     139
+    ],
+    "layRevisedPasses": 129
+   },
+   "guide-challenge-4": {
+    "uncoveredDoor2Listed": [
+     0,
+     183
+    ],
+    "upperBound": 0.0162,
+    "layGain": [
+     5,
+     227
+    ],
+    "layRevisedPasses": 210
+   }
+  },
+  "label": "tested on the PC"
+ }
+}
