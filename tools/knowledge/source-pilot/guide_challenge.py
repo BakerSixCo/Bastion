@@ -753,7 +753,37 @@ TAGGED = {
                      "parity check)", "rule 2: the phone keeps the hybrid"),
         "results": "guide-challenge-4/results.json",
     },
+    # guide-challenge-5 (docs/chatgpt-tasks/guide-challenge-5-plan.md and its amendment 12-10): revised plus the door
+    # against revised. The freeze also pins the door's code and tests, the calibration result and the chosen rule.
+    "guide-challenge-5": {
+        "primary": "door", "baseline": "revised", "golden": "hybrid", "goldenFile": HYBRID_GOLDEN, "rules": "door",
+        "primaryText": "tools/knowledge/source-pilot/guide_door.py:candidate (revised, plus door 2 where the hybrid "
+                       "lists nothing: guide_door.CHOSEN, rule O at theta 0.30, at most one page, the hybrid's unknown "
+                       "words; Search(keep=False).half(), float16 vectors as the phone stores them; EmbeddingGemma 2 on "
+                       "LiteRT-LM 0.19.1, CPU)",
+        "candidates": {"door": "tools/knowledge/source-pilot/guide_door.py:candidate",
+                       "revised": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate (the phone's search "
+                                  "now, 12-09)",
+                       "hybrid": HYBRID_SPEC + " (names-only meaning search; reported)"},
+        "decision": [
+            "1. door replaces revised on the phone if, against revised on this set, paired by unit, all four hold: "
+            "(1) more lay units pass, with an exact one-sided McNemar p < 0.05; (2) uncovered not-honest units have a "
+            "one-sided 95% upper bound <= 5% (the standing bar); (3) uncovered honest is at least revised's minus 1% of "
+            "the uncovered units, rounded down; (4) detail is at least revised's minus 2 units. It then needs a JVM "
+            "golden test, an emulator parity check, and the owner's OK for the S24+.",
+            "2. Otherwise the phone keeps revised.",
+            "3. Reported, with no bar: each part by writer family; uncovered by kind (named, sibling, described); per "
+            "shape and misspelled; nothing listed; the discordant units. Nothing is retuned; the set is spent once "
+            "opened.",
+        ],
+        "outcomes": ("rule 1: door replaces revised on the phone (after a JVM golden test, an emulator parity check "
+                     "and the owner's OK for the S24+)", "rule 2: the phone keeps revised"),
+        "results": "guide-challenge-5/results.json",
+        "extraPins": ("guide_door.py", "test_door.py", "test_honest.py"),
+        "tests": ("test_honest.py", "test_door.py"),
+    },
 }
+CALIBRATION = ROOT / "tools" / "knowledge" / "guide-door" / "calib" / "calibration.json"
 
 
 def tagged():
@@ -769,6 +799,9 @@ def make_candidate(name):
         return gt.Filter(gt.PAGES, "common")
     import guide_hybrid
     import guide_tags
+    if name == "door":
+        import guide_door
+        return guide_door.candidate()
     return {"tags": guide_tags.candidate, "revised": guide_tags.revised_candidate,
             "hybrid": guide_hybrid.candidate}[name]()
 
@@ -783,6 +816,9 @@ def code_pins_2():
         pins[package] = importlib.metadata.version(package)
     pins[MODEL_FILE.split("/")[-1]] = MODEL_SHA256          # the Embedder refuses a model file with another SHA-256
     pins["library-html"] = sha256_tree(questions.FILES)
+    if SET_NAME in TAGGED and TAGGED[SET_NAME].get("extraPins"):     # guide-challenge-5: the door and its tests
+        pins.update({name: sha256_file(HERE / name) for name in TAGGED[SET_NAME]["extraPins"]})
+        pins["guide-door/calibration.json"] = sha256_file(CALIBRATION)
     return pins
 
 
@@ -822,6 +858,7 @@ def freeze_doc_2(date, golden=None, check=True):
     if same != cases:
         raise SystemExit(f"the {t['golden']} candidate differs from the phone's golden cases on {cases - same} of {cases}")
     who = "the primary" if t["golden"] == t["primary"] else f"the {t['golden']} candidate"
+    extra = door_freeze(t, check) if t.get("rules") == "door" else {}
     return {
         "about": f"Frozen before {SET_NAME} is opened, once ({PLAN}). guide_challenge.py --set-name {SET_NAME} "
                  "measure --open reads it only while this file is committed and unmodified and every pin holds. No "
@@ -845,7 +882,101 @@ def freeze_doc_2(date, golden=None, check=True):
         },
         "results": (HERE / t["results"]).relative_to(ROOT).as_posix(),
         "label": "tested on the PC",
+        **extra,
     }
+
+
+def door_freeze(t, check=True):
+    """guide-challenge-5's additions to the freeze: the door's tests pass, CHOSEN is calibrate's choice, and the power of
+    the lay part at its actual size (plan amendment 12-10), from the held-out and the external gain rates."""
+    import guide_door
+    tests = {}
+    for name in t["tests"]:
+        r = subprocess.run([sys.executable, "-I", str(HERE / name)], cwd=ROOT, capture_output=True, text=True)
+        tail = (r.stderr.strip().splitlines() or [""])[-1]
+        if check and r.returncode:
+            raise SystemExit(f"{name} fails: the set is not frozen")
+        tests[name] = tail
+    cal = json.loads(CALIBRATION.read_text(encoding="utf-8"))
+    chosen = {"rule": cal["chosen"], "threshold": cal["rules"][cal["chosen"]]["final"]}
+    if guide_door.CHOSEN != chosen:
+        raise SystemExit(f"guide_door.CHOSEN {guide_door.CHOSEN} is not calibrate's choice {chosen}")
+    lay = json.loads(MANIFEST.read_text(encoding="utf-8"))["counts"]["lay"]["units"]
+    held = cal["power"]["heldOutRate"]
+    ext = [sum(x) for x in zip(*(s["layGain"] for s in cal["external"]["sets"].values()))]
+    ext_rate = ext[0] / ext[1]
+    return {"chosen": chosen,
+            "tests": {name: f"passed at freeze ({tail})" for name, tail in tests.items()},
+            "power": {"layUnits": lay, "better": guide_door.POWER_BETTER,
+                      "heldOutRate": round(held, 4), "powerAtHeldOutRate": round(guide_door.power(held, lay), 4),
+                      "externalRate": round(ext_rate, 4), "externalGain": ext,
+                      "powerAtExternalRate": round(guide_door.power(ext_rate, lay), 4),
+                      "note": "chance of at least 5 better lay units (exact one-sided McNemar p = 0.031 with 0 "
+                              "worse) at the set's actual lay size; reported before opening, no bar (amendment 12-10)"},
+            "bars": {"uncovered": "door: a one-sided 95% Clopper-Pearson upper bound on not-honest units (honest: "
+                                  "nothing listed, or a word of the topic's key terms named as in no guide, on every "
+                                  "written shape) of at most 5%; honest at least revised's minus 1% of the uncovered "
+                                  "units, rounded down; nothing listed reported",
+                     "lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every "
+                            "written shape; more units than revised with an exact one-sided McNemar p < 0.05",
+                     "detail": "a heldBy page in the first 5 on every written shape; at least revised's minus 2 units",
+                     "misspelled": "reported, no bar"}}
+
+
+def decide_5(units, results, primary="door", baseline="revised", outcomes=None):
+    """guide-challenge-5's rule 1 (rule 2 otherwise), from paired unit results and the primary's uncovered bound."""
+    def count(name, part):
+        return sum(ok for (p, _), ok in units[name].items() if p == part)
+    lay = [k for k in units[primary] if k[0] == "lay"]
+    better = sum(units[primary][k] and not units[baseline][k] for k in lay)
+    worse = sum(units[baseline][k] and not units[primary][k] for k in lay)
+    p = mcnemar_one_sided(better, worse)
+    n_unc = sum(1 for k in units[primary] if k[0] == "uncovered")
+    slack = (n_unc * 1) // 100
+    bound = results[primary]["uncovered"]["upperBound"]
+    rules = {"layMoreAndMcNemar": count(primary, "lay") > count(baseline, "lay") and p < 0.05,
+             "uncoveredBoundAtMost5": bound <= 0.05,
+             "uncoveredHonestAtLeastMinus1Percent": count(primary, "uncovered") >= count(baseline, "uncovered") - slack,
+             "detailAtLeastMinus2": count(primary, "detail") >= count(baseline, "detail") - 2}
+    keep = all(rules.values())
+    outcomes = outcomes or TAGGED["guide-challenge-5"]["outcomes"]
+    pair = (primary, baseline)
+    return {"lay": {primary: count(primary, "lay"), baseline: count(baseline, "lay"), "better": better,
+                    "worse": worse, "p": round(p, 6)},
+            "uncoveredHonest": {**{n: count(n, "uncovered") for n in pair}, "units": n_unc, "slack": slack,
+                                f"{primary}UpperBound": bound},
+            "nothingListed": {n: count(n, "quiet") for n in pair},
+            "detail": {n: count(n, "detail") for n in pair},
+            "rules": rules, "primaryWins": keep, "outcome": outcomes[0] if keep else outcomes[1]}
+
+
+def reported_5(units, items, primary="door", baseline="revised"):
+    """guide-challenge-5's reported numbers beyond reported_2 (no bar): uncovered by kind for every candidate, and the
+    discordant units of the primary against the baseline by part, writer and kind. Counts only."""
+    meta = {(it["part"], it["unit"]): it for it in items}
+    by_kind = {}
+    for name, u in units.items():
+        cells = collections.defaultdict(lambda: {"honest": [0, 0], "nothingListed": [0, 0]})
+        for (part, unit), ok in u.items():
+            if part not in ("uncovered", "quiet"):
+                continue
+            cell = cells[meta[("uncovered", unit)].get("kind", "")]["nothingListed" if part == "quiet" else "honest"]
+            cell[0] += ok
+            cell[1] += 1
+        by_kind[name] = {k: v for k, v in sorted(cells.items())}
+    disc = collections.defaultdict(lambda: {"better": 0, "worse": 0})
+    for key, ok in units[primary].items():
+        base = units[baseline][key]
+        if ok == base:
+            continue
+        part, unit = key
+        it = meta[("uncovered", unit)] if part == "quiet" else meta[key]
+        side = "better" if ok else "worse"
+        name = "uncoveredNothingListed" if part == "quiet" else part
+        for cell in (name, f"{name}|{it.get('writer', '')}") + ((f"{name}|{it.get('kind', '')}",)
+                                                                  if it["part"] == "uncovered" else ()):
+            disc[cell][side] += 1
+    return {"uncoveredByKind": by_kind, "discordant": dict(sorted(disc.items()))}
 
 
 def cmd_freeze_2(args):
@@ -913,7 +1044,12 @@ def open_set_2(frozen, items, args):
               f"bar <= 5%), nothing listed {u['nothingListed']}/{u['units']} | lay {l['passed']}/{l['units']} "
               f"(bar 80%) | detail {d['passed']}/{d['units']} (bar 80%) | all bars: {'yes' if r['allBars'] else 'no'}",
               flush=True)
-    decision = decide_2(units, t["primary"], t["baseline"], t["outcomes"])
+    if t.get("rules") == "door":
+        decision = decide_5(units, results, t["primary"], t["baseline"], t["outcomes"])
+        for name, extra in reported_5(units, items, t["primary"], t["baseline"]).items():
+            reported[name] = extra
+    else:
+        decision = decide_2(units, t["primary"], t["baseline"], t["outcomes"])
     print("decision:", json.dumps(decision), flush=True)
     print("reported:", json.dumps(reported), flush=True)
     out = {"label": "tested on the PC", "plan": PLAN, "freeze": {"file": FREEZE.name, "sha256": sha256_file(FREEZE)},

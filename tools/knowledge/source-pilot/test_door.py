@@ -267,6 +267,39 @@ class Calibration(unittest.TestCase):
         self.assertLess(gd.power(0.02, n - 1), 0.8)
 
 
+class Decision5(unittest.TestCase):
+    """guide-challenge-5's pre-registered decision (guide_challenge.decide_5) on made-up paired units."""
+
+    def units(self, lay_door, lay_rev, unc_door, unc_rev, det_door, det_rev, n_lay=300, n_unc=400, n_det=60):
+        def make(lay, unc, det):
+            u = {("lay", f"l{i}"): i < lay for i in range(n_lay)}
+            u.update({("uncovered", f"u{i}"): i < unc for i in range(n_unc)})
+            u.update({("quiet", f"u{i}"): i < unc for i in range(n_unc)})
+            u.update({("detail", f"d{i}"): i < det for i in range(n_det)})
+            return u
+        return {"door": make(lay_door, unc_door, det_door), "revised": make(lay_rev, unc_rev, det_rev)}
+
+    def results(self, bound):
+        return {"door": {"uncovered": {"upperBound": bound}}}
+
+    def test_passes(self):
+        import guide_challenge as gc
+        d = gc.decide_5(self.units(260, 254, 396, 398, 58, 59), self.results(0.03))
+        self.assertTrue(d["primaryWins"])
+        self.assertEqual((d["lay"]["better"], d["lay"]["worse"]), (6, 0))
+        self.assertEqual(d["uncoveredHonest"]["slack"], 4)
+
+    def test_each_rule_fails_alone(self):
+        import guide_challenge as gc
+        self.assertFalse(gc.decide_5(self.units(258, 254, 396, 398, 58, 59), self.results(0.03))["rules"]
+                         ["layMoreAndMcNemar"])                       # 4 better: p = 0.0625
+        self.assertFalse(gc.decide_5(self.units(260, 254, 396, 398, 58, 59), self.results(0.051))["primaryWins"])
+        self.assertFalse(gc.decide_5(self.units(260, 254, 393, 398, 58, 59), self.results(0.03))["rules"]
+                         ["uncoveredHonestAtLeastMinus1Percent"])     # 5 fewer, slack 4
+        self.assertFalse(gc.decide_5(self.units(260, 254, 396, 398, 56, 59), self.results(0.03))["rules"]
+                         ["detailAtLeastMinus2"])
+
+
 class Chosen(unittest.TestCase):
     def test_chosen_matches_calibration(self):
         """CHOSEN is the rule and final threshold calibrate wrote, not a hand-picked one."""
