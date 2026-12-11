@@ -17,6 +17,7 @@ import android.os.Build
 import android.provider.Telephony
 import android.telecom.TelecomManager
 import android.util.Log
+import androidx.annotation.ChecksSdkIntAtLeast
 import com.bastion.terminal.BuildConfig
 import com.bastion.terminal.device.KitApkPins.Companion.hex
 import java.io.File
@@ -74,6 +75,16 @@ object DeviceManager {
     private fun admin(c: Context) = ComponentName(c.applicationContext, BastionAdmin::class.java)
 
     fun isOwner(c: Context): Boolean = runCatching { dpm(c).isDeviceOwnerApp(c.packageName) }.getOrDefault(false)
+
+    @ChecksSdkIntAtLeast(api = Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
+    internal fun usesWipeDevice(sdkInt: Int): Boolean = sdkInt >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE
+
+    /** Requests a factory reset without formatting removable storage. The caller handles reset failures. */
+    @Suppress("DEPRECATION") // wipeData is required on Android 13 and below.
+    internal fun requestFactoryReset(c: Context) {
+        val policy = dpm(c)
+        if (usesWipeDevice(Build.VERSION.SDK_INT)) policy.wipeDevice(0) else policy.wipeData(0)
+    }
 
     private fun installed(c: Context, pkg: String) = runCatching { c.packageManager.getPackageInfo(pkg, 0) }.isSuccess
 

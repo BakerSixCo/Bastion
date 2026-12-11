@@ -27,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.device.DeviceManager
+import com.bastion.terminal.security.AppLock
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -77,6 +78,7 @@ fun DeviceCard(onKioskChanged: (Boolean) -> Unit) {
                 style = MaterialTheme.typography.bodyMedium,
             )
             if (owner) {
+                Text(AppLock.wipeDescription(deviceOwner = true), style = MaterialTheme.typography.bodyMedium)
                 // Both run off the main thread: copying the kit's apps (about 500 MB) on it froze the screen, so the
                 // button showed no press and was tapped twice (S24+ 12-02).
                 fun run(label: String, work: () -> List<String>, after: () -> Unit = {}) {

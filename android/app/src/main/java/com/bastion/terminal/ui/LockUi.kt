@@ -27,6 +27,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
+import com.bastion.terminal.device.DeviceManager
 import com.bastion.terminal.security.AppLock
 
 @Composable
@@ -49,28 +50,38 @@ fun LockScreen() {
     val ctx = LocalContext.current
     var pin by remember { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
+    var resetRequested by remember { mutableStateOf(false) }
     Column(
         Modifier.fillMaxSize().padding(32.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
     ) {
         Text("BASTION", style = MaterialTheme.typography.headlineLarge)
-        PinField(pin, { pin = it; note = null }, "PIN")
-        Button(
-            enabled = pin.length >= 4,
-            onClick = {
-                when (AppLock.submit(ctx, pin)) {
-                    AppLock.Result.OPEN -> Unit
-                    // Looks exactly like a normal unlock; the process restarts with empty data.
-                    AppLock.Result.WIPED -> AppLock.restartAfterWipe(ctx)
-                    AppLock.Result.WRONG, AppLock.Result.LOCKED_OUT -> {
-                        pin = ""
-                        val seconds = AppLock.lockedForSeconds(ctx)
-                        note = if (seconds > 0) "Too many tries. Wait $seconds s." else "Wrong PIN."
+        if (resetRequested) {
+            Text("Factory reset requested.")
+        } else {
+            PinField(pin, { pin = it; note = null }, "PIN")
+            Button(
+                enabled = pin.length >= 4,
+                onClick = {
+                    when (AppLock.submit(ctx, pin)) {
+                        AppLock.Result.OPEN -> Unit
+                        AppLock.Result.WIPED -> AppLock.restartAfterWipe(ctx)
+                        AppLock.Result.RESET_FAILED -> AppLock.restartAfterWipe(ctx, resetFailed = true)
+                        AppLock.Result.RESET_REQUESTED -> {
+                            pin = ""
+                            note = null
+                            resetRequested = true
+                        }
+                        AppLock.Result.WRONG, AppLock.Result.LOCKED_OUT -> {
+                            pin = ""
+                            val seconds = AppLock.lockedForSeconds(ctx)
+                            note = if (seconds > 0) "Too many tries. Wait $seconds s." else "Wrong PIN."
+                        }
                     }
-                }
-            },
-        ) { Text("Open") }
-        note?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
+                },
+            ) { Text("Open") }
+            note?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
+        }
     }
 }
 
@@ -81,6 +92,7 @@ fun SecurityCard() {
     var tick by remember { mutableIntStateOf(0) }
     val hasApp = remember(tick) { AppLock.hasAppPin(ctx) }
     val hasWipe = remember(tick) { AppLock.hasWipePin(ctx) }
+    val wipeDescription = AppLock.wipeDescription(DeviceManager.isOwner(ctx))
     var dialog by remember { mutableStateOf<String?>(null) } // "app" | "wipe" | "remove"
     var message by remember { mutableStateOf<String?>(null) }
 
@@ -88,15 +100,11 @@ fun SecurityCard() {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             StatusTitle("App lock", hasApp, okWord = "on", notWord = "off")
             Text(
-                when {
-                    !hasApp -> "No PIN. Anyone who opens this phone can open BASTION."
-                    hasWipe -> "BASTION locks when you leave it or after 5 minutes without interaction. Typing the wipe PIN erases your " +
-                        "library, packs, mesh inbox, approved radios and TAK certificates, then opens an empty BASTION. " +
-                        "The AI model and offline reference files are kept."
-                    else -> "BASTION locks when you leave it or after 5 minutes without interaction."
-                },
+                if (hasApp) "BASTION locks when you leave it or after 5 minutes without interaction."
+                else "No PIN. Anyone who opens this phone can open BASTION.",
                 style = MaterialTheme.typography.bodyMedium,
             )
+            if (hasWipe) Text(wipeDescription, style = MaterialTheme.typography.bodyMedium)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(onClick = { message = null; dialog = "app" }) { Text(if (hasApp) "Change PIN" else "Set PIN") }
                 if (hasApp) OutlinedButton(onClick = { message = null; dialog = "wipe" }) {
@@ -120,8 +128,7 @@ fun SecurityCard() {
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     if (kind == "wipe") Text(
-                        "Typing this PIN on the lock screen permanently erases BASTION's private data. It cannot be " +
-                            "undone. It must be different from your app PIN — pick one you won't type by accident.",
+                        "$wipeDescription Choose a PIN that differs from your app PIN and that you won't type by accident.",
                         style = MaterialTheme.typography.bodySmall,
                     )
                     if (kind == "unwipe") Text(

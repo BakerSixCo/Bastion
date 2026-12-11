@@ -1,5 +1,6 @@
 package com.bastion.terminal.security
 
+import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
@@ -8,7 +9,10 @@ import android.os.Looper
 import android.os.SystemClock
 import android.provider.Settings
 import android.util.Base64
+import android.util.Log
+import android.widget.Toast
 import androidx.core.content.edit
+import com.bastion.terminal.device.DeviceManager
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.io.File
@@ -20,22 +24,19 @@ import javax.crypto.spec.PBEKeySpec
  * Optional app PIN and **wipe PIN** (owner decision 2026-11-22).
  *
  * - App PIN: asked when BASTION opens.
- * - Wipe PIN: entered in the same box, it erases BASTION's private data
- *   (library, packs, mesh inbox, approved radios, TAK certificates,
- *   settings) and then opens BASTION as if nothing happened — an empty app,
- *   same PIN screen next time. It cannot be undone.
- * - Not erased: the AI model and offline reference (ZIM) files — public
- *   content, and large to replace in the field.
+ * - Wipe PIN: entered in the same box, it factory-resets a device-owner phone or
+ *   deletes BASTION's private data and both PINs on an ordinary install.
  *
  * PINs are never stored: only salted PBKDF2 hashes. This is a lock on the
  * app, not disk encryption — Android's own storage encryption (screen lock)
  * is what protects the files at rest.
  */
 object AppLock {
-    enum class Result { OPEN, WIPED, WRONG, LOCKED_OUT }
+    enum class Result { OPEN, WIPED, RESET_REQUESTED, RESET_FAILED, WRONG, LOCKED_OUT }
 
     private const val PREFS = "lock"
     private const val ITERATIONS = 120_000
+    private const val RESET_FAILED_EXTRA = "com.bastion.terminal.extra.WIPE_RESET_FAILED"
 
     private val session = PinSession()
     private val open = MutableStateFlow(false)
@@ -131,7 +132,11 @@ object AppLock {
 
     @Synchronized
     fun clearPins(c: Context) {
-        prefs(c).edit(commit = true) { clear() }
+        val cutoff = wipedAt(c)
+        prefs(c).edit(commit = true) {
+            clear()
+            if (cutoff != 0L) putLong("wiped_at", cutoff)
+        }
         lockSession()
     }
 
@@ -142,13 +147,12 @@ object AppLock {
 
     fun clearWipePin(c: Context) = prefs(c).edit().remove("wipe").apply()
 
-    /** Checks a PIN typed on the lock screen. A wipe PIN erases and reports [Result.WIPED]. */
+    /** Checks a PIN typed on the lock screen and carries out the selected wipe when it matches. */
     @Synchronized
     fun submit(c: Context, pin: String, now: Long = SystemClock.elapsedRealtime()): Result {
         val result = verify(c, pin, now, allowWipe = true)
         if (result == Result.OPEN) openSession()
-        if (result == Result.WIPED) wipe(c)
-        return result
+        return if (result == Result.WIPED) wipe(c) else result
     }
 
     /**
@@ -197,45 +201,84 @@ object AppLock {
     fun lockedForSeconds(c: Context, now: Long = SystemClock.elapsedRealtime()): Long =
         throttle(prefs(c), now, bootCount(c)).secondsLeft(now)
 
-    /**
-     * What a wipe **keeps**; everything else BASTION stored is erased. Keeping a short
-     * keep-list (instead of a list of things to delete) means new private data added later
-     * is wiped by default.
-     */
     /** Mesh messages timestamped at or before this are ignored (0 = never wiped). */
     fun wipedAt(c: Context): Long = prefs(c).getLong("wiped_at", 0L)
 
+    // Keep-lists make new private files and preferences eligible for deletion by default.
     val KEEP_FILE_DIRS = setOf("models")
-    val KEEP_PREFS = setOf("lock", "local_ai")
+    val KEEP_PREFS = setOf("local_ai")
 
-    /** Erases BASTION's private data. Keeps the PINs, the AI model and ZIM files. */
-    fun wipe(c: Context) {
-        val app = c.applicationContext
-        app.databaseList().forEach { app.deleteDatabase(it) }
-        app.filesDir.listFiles()?.filterNot { it.name in KEEP_FILE_DIRS }?.forEach { it.deleteRecursively() }
-        File(app.applicationInfo.dataDir, "shared_prefs").listFiles()?.forEach { f ->
-            val name = f.name.removeSuffix(".xml")
-            if (name !in KEEP_PREFS) {
-                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit(commit = true) { clear() }
-                f.delete()
-            }
-        }
-        app.cacheDir.listFiles()?.forEach { it.deleteRecursively() }
-        // Messages announced before this moment must never be read back in: a Meshtastic
-        // notification still on screen was re-ingested after a wipe (found on emulator).
-        prefs(c).edit(commit = true) { putLong("wiped_at", System.currentTimeMillis()) }
+    internal fun wipeDescription(deviceOwner: Boolean): String = if (deviceOwner) {
+        "The wipe PIN factory-resets this phone, erasing internal data including BASTION, Meshtastic, ATAK and Kiwix. " +
+            "It deletes BASTION's docs folders from phone storage and the SD card. Reference files on the SD card, " +
+            "including ZIMs and maps, are kept. If the reset fails, BASTION deletes its private data and both PINs. " +
+            "Companion apps' data, the AI model and reference files are then kept, and deleted files may still be " +
+            "recoverable from flash storage."
+    } else {
+        "The wipe PIN deletes BASTION's private data, both PINs and BASTION's docs folders on phone storage and " +
+            "the SD card. Meshtastic, ATAK and Kiwix data, the AI model and offline reference files such as ZIMs " +
+            "and maps are kept. Deleted files may still be recoverable from flash storage."
     }
 
-    /**
-     * After a wipe the open database handles and in-memory lists still hold
-     * old data, so the process is restarted. A one-time flag opens the app
-     * straight away — to an onlooker the PIN simply worked.
-     */
-    fun restartAfterWipe(c: Context) {
-        prefs(c).edit(commit = true) { putBoolean("open_once", true) }
-        val i = c.packageManager.getLaunchIntentForPackage(c.packageName)
+    /** Deletes document import folders on every available app media volume. */
+    internal fun deleteMediaDocs(volumes: Iterable<File?>): Boolean {
+        var allDeleted = true
+        for (volume in volumes.filterNotNull()) {
+            if (!File(volume, "docs").deleteRecursively()) allDeleted = false
+        }
+        return allDeleted
+    }
+
+    @Suppress("DEPRECATION") // The import path still uses externalMediaDirs, including removable volumes.
+    private fun wipe(c: Context): Result {
+        val app = c.applicationContext
+        if (!deleteMediaDocs(app.externalMediaDirs.asList())) {
+            Log.w("BastionLock", "Could not remove every BASTION document import folder")
+        }
+        val owner = DeviceManager.isOwner(app)
+        if (owner) {
+            try {
+                DeviceManager.requestFactoryReset(app)
+                return Result.RESET_REQUESTED
+            } catch (e: Exception) {
+                Log.w("BastionLock", "Android rejected the factory reset request", e)
+            }
+        }
+
+        // Replace the PINs, salt and throttle together. Reject notifications posted before this wipe.
+        replaceLockPrefs(prefs(app), System.currentTimeMillis())
+        app.databaseList().forEach { app.deleteDatabase(it) }
+        app.filesDir.listFiles()?.filterNot { it.name in KEEP_FILE_DIRS }?.forEach { it.deleteRecursively() }
+        File(app.applicationInfo.dataDir, "shared_prefs").list()?.asSequence()
+            ?.map { it.removeSuffix(".bak") }
+            ?.filter { it.endsWith(".xml") }
+            ?.map { it.removeSuffix(".xml") }
+            ?.distinct()
+            ?.filterNot { it == PREFS || it in KEEP_PREFS }
+            ?.forEach { name ->
+                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit(commit = true) { clear() }
+                app.deleteSharedPreferences(name)
+            }
+        app.cacheDir.listFiles()?.forEach { it.deleteRecursively() }
+        return if (owner) Result.RESET_FAILED else Result.WIPED
+    }
+
+    internal fun replaceLockPrefs(prefs: SharedPreferences, cutoff: Long) {
+        prefs.edit(commit = true) {
+            clear()
+            putLong("wiped_at", cutoff)
+            putBoolean("open_once", true)
+        }
+    }
+
+    /** Restart to discard open database handles and in-memory copies of wiped data. */
+    fun restartAfterWipe(c: Context, resetFailed: Boolean = false) {
+        val launch = c.packageManager.getLaunchIntentForPackage(c.packageName)
             ?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-        if (i != null) c.startActivity(i)
+        if (launch != null) {
+            if (resetFailed) launch.putExtra(RESET_FAILED_EXTRA, true)
+            c.startActivity(launch)
+        }
         android.os.Process.killProcess(android.os.Process.myPid())
     }
 
@@ -243,13 +286,18 @@ object AppLock {
     @Synchronized
     fun needsPin(c: Context): Boolean {
         checkSession()
-        if (open.value || !hasAppPin(c)) return false
         val p = prefs(c)
         if (p.getBoolean("open_once", false)) {
             p.edit(commit = true) { remove("open_once") }
+            // Display the notice from the restarted process so it survives the old process exiting.
+            val launch = (c as? Activity)?.intent
+            if (launch?.getBooleanExtra(RESET_FAILED_EXTRA, false) == true) {
+                launch.removeExtra(RESET_FAILED_EXTRA)
+                Toast.makeText(c, "Phone reset failed. Used BASTION-only wipe.", Toast.LENGTH_LONG).show()
+            }
             openSession()
             return false
         }
-        return true
+        return !open.value && p.contains("app")
     }
 }

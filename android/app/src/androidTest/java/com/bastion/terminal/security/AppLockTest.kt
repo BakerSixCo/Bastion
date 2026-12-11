@@ -13,7 +13,7 @@ import org.junit.runner.RunWith
 /**
  * PIN checks on a real device (PBKDF2, SharedPreferences). The wipe itself is
  * NOT executed here — this runs inside the installed app and would erase the
- * emulator's real library. Its file list is checked instead.
+ * emulator's real library. Only isolated preferences are used to check the post-wipe keys.
  */
 @RunWith(AndroidJUnit4::class)
 class AppLockTest {
@@ -56,6 +56,12 @@ class AppLockTest {
             assertFalse(AppLock.hasWipePin(ctx))
             assertTrue(AppLock.checkAppPin(ctx, "4821"))
             assertEquals(AppLock.Result.WRONG, AppLock.submit(ctx, "9900", now = 100_000_000L))
+
+            // Later PIN changes must not let old Meshtastic notifications back in.
+            assertTrue(prefs.edit().putLong("wiped_at", 42L).commit())
+            AppLock.clearPins(ctx)
+            assertFalse(AppLock.hasAppPin(ctx))
+            assertEquals(42L, AppLock.wipedAt(ctx))
         } finally {
             prefs.edit().clear().apply {
                 for ((key, value) in saved) when (value) {
@@ -70,9 +76,18 @@ class AppLockTest {
     }
 
     @Test
-    fun wipeKeepsOnlyTheModelAndTheLock() {
-        // Everything is wiped except this short keep-list.
-        assertEquals(setOf("models"), AppLock.KEEP_FILE_DIRS)
-        assertEquals(setOf("lock", "local_ai"), AppLock.KEEP_PREFS)
+    fun postWipePreferencesContainOnlyTheCutoffAndOneTimeReopen() {
+        val ctx = InstrumentationRegistry.getInstrumentation().context
+        val name = "app-lock-wipe-test"
+        val prefs = ctx.getSharedPreferences(name, Context.MODE_PRIVATE)
+        try {
+            assertTrue(prefs.edit().putString("app", "old-app-hash").putString("wipe", "old-wipe-hash")
+                .putString("salt", "old-salt").putInt("wrong_tries", 5).putLong("wiped_at", 7L)
+                .putBoolean("some_future_setting", true).commit())
+            AppLock.replaceLockPrefs(prefs, cutoff = 42L)
+            assertEquals(mapOf("wiped_at" to 42L, "open_once" to true), prefs.all)
+        } finally {
+            ctx.deleteSharedPreferences(name)
+        }
     }
 }
