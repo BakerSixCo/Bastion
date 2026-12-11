@@ -277,8 +277,8 @@ object AppLock {
         }
     }
 
+    @Suppress("DEPRECATION") // The import path includes removable app media volumes.
     private fun deletePrivateData(app: Context) {
-        deleteDocs(app)
         app.databaseList().forEach { name ->
             app.deleteDatabase(name)
             Files.deleteIfExists(app.getDatabasePath(name).toPath())
@@ -296,6 +296,7 @@ object AppLock {
             }
         app.cacheDir.listFiles()?.forEach { check(it.deleteRecursively()) }
         app.noBackupFilesDir.listFiles()?.forEach { check(it.deleteRecursively()) }
+        check(deleteMediaDocs(app.externalMediaDirs.asList())) { "Could not remove every BASTION document import folder" }
     }
 
     internal fun replaceLockPrefs(prefs: SharedPreferences, cutoff: Long) {

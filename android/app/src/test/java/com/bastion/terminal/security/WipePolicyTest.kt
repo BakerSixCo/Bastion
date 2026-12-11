@@ -3,6 +3,7 @@ package com.bastion.terminal.security
 import com.bastion.terminal.device.DeviceManager
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -38,6 +39,10 @@ class WipePolicyTest {
             File(volume, "zim/reference.zim").writeText("test ZIM")
             File(volume, "maps").mkdirs()
             File(volume, "maps/reference.bmap").writeText("test map")
+            for (dir in listOf("speech", "embedding", "kit")) {
+                File(volume, dir).mkdirs()
+                File(volume, "$dir/reference").writeText(dir)
+            }
         }
 
         assertTrue(AppLock.deleteMediaDocs(listOf(phone, null, sd, empty)))
@@ -45,6 +50,9 @@ class WipePolicyTest {
             assertFalse(File(volume, "docs").exists())
             assertEquals("test ZIM", File(volume, "zim/reference.zim").readText())
             assertEquals("test map", File(volume, "maps/reference.bmap").readText())
+            for (dir in listOf("speech", "embedding", "kit")) {
+                assertEquals(dir, File(volume, "$dir/reference").readText())
+            }
         }
         assertTrue(AppLock.deleteMediaDocs(listOf(phone, sd, empty)))
     }
@@ -53,13 +61,35 @@ class WipePolicyTest {
     fun wipeWordingStatesWhichCompanionAndReferenceDataSurvives() {
         val ordinary = AppLock.wipeDescription(deviceOwner = false)
         assertTrue(ordinary.contains("both PINs"))
-        assertTrue(ordinary.contains("Meshtastic, ATAK and Kiwix data, the AI model and offline reference files"))
-        assertTrue(ordinary.contains("recoverable from flash storage"))
+        assertTrue(ordinary.contains("Meshtastic, ATAK and Kiwix data"))
+        assertTrue(ordinary.contains("ZIMs, maps, speech and embedding models"))
+        assertTrue(ordinary.contains("the kit and the AI model"))
+        assertTrue(ordinary.contains("Shared reference files are unencrypted by BASTION"))
+        assertTrue(ordinary.contains("destroys the encryption key"))
+        assertTrue(ordinary.contains("library, mesh inbox, casualty log, TAK files and approved radios"))
+        assertFalse(ordinary.contains("recoverable from flash storage"))
 
         val owner = AppLock.wipeDescription(deviceOwner = true)
         assertTrue(owner.contains("factory-resets this phone, erasing internal data including BASTION, Meshtastic, ATAK and Kiwix"))
         assertTrue(owner.contains("Reference files on the SD card, including ZIMs and maps, are kept"))
-        assertTrue(owner.contains("If the reset fails, BASTION deletes its private data and both PINs"))
-        assertTrue(owner.contains("Companion apps' data, the AI model and reference files are then kept"))
+        assertTrue(owner.contains("If the reset fails, the BASTION-only wipe runs. $ordinary"))
+    }
+
+    @Test
+    fun cryptoEraseDeletesTheKeyBeforeAnyPrivateData() {
+        val calls = mutableListOf<String>()
+        AppLock.cryptoErase(deleteKey = { calls += "key" }, deleteData = { calls += "data" })
+        assertEquals(listOf("key", "data"), calls)
+    }
+
+    @Test
+    fun failedKeyDeletionKeepsPrivateDataForTheNextAttempt() {
+        val unavailable = IllegalStateException("Key unavailable")
+        var deleted = false
+        val error = runCatching {
+            AppLock.cryptoErase(deleteKey = { throw unavailable }, deleteData = { deleted = true })
+        }.exceptionOrNull()
+        assertSame(unavailable, error)
+        assertFalse(deleted)
     }
 }

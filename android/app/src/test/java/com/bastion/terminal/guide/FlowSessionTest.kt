@@ -5,8 +5,6 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.io.File
-import java.nio.file.Files
 import java.util.TimeZone
 
 class FlowSessionTest {
@@ -89,15 +87,10 @@ class FlowSessionTest {
         assertTrue(s.log.single().test)
     }
 
-    @Test fun casualtyLogFileRoundTrip() {
-        val dir = Files.createTempDirectory("guide").toFile()
-        try {
-            val log = CasualtyLog(File(File(dir, CasualtyLog.DIR), "log.json"))
-            assertEquals(emptyList<LogEntry>(), log.load())
-            val e = listOf(LogEntry(5L, "fake", "q", "Test — Yes"), LogEntry(6L, "fake", "a", "Test step", test = true))
-            log.save(e); assertEquals(e, log.load())
-            log.save(emptyList()); assertEquals(emptyList<LogEntry>(), log.load())
-        } finally { dir.deleteRecursively() }
+    @Test fun casualtyLogPayloadRoundTrip() {
+        val entries = listOf(LogEntry(5L, "fake", "q", "Test — Yes"), LogEntry(6L, "fake", "a", "Test step", test = true))
+        assertEquals(entries, CasualtyLog.decode(CasualtyLog.encode(entries)))
+        assertEquals(emptyList<LogEntry>(), CasualtyLog.decode(CasualtyLog.encode(emptyList())))
     }
 
     /** The wipe PIN erases files/ except AppLock.KEEP_FILE_DIRS: the log's folder must not be kept. */

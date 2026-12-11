@@ -7,6 +7,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -110,10 +111,18 @@ class OriginalPdfTest {
         val store = LibraryStore.isolated(context, "page-view")
         val bytes = assets.open("qa/field-pdf.pdf").use { it.readBytes() }
         val pdf = store.importBytes(bytes, "field-pdf.pdf", "test") as ImportResult.Ok
-        val target = requireNotNull(store.originalPage(pdf.doc.id)) { "no original for an imported PDF" }
-        assertEquals(1, target.page)
-        assertTrue(target.boxes.isEmpty())
-        assertTrue(PageHashes.check(target.path, target.sha256, MemoryHashCache()) is CopyCheck.Matches)
+        val original = requireNotNull(store.originalPage(pdf.doc.id)) { "no original for an imported PDF" }
+        assertEquals("enc", original.path.extension)
+        assertFalse(original.path.readBytes().contentEquals(bytes))
+        val copy = store.withOriginalPage(pdf.doc.id) { opened ->
+            val target = requireNotNull(opened)
+            assertEquals(1, target.page)
+            assertTrue(target.boxes.isEmpty())
+            assertEquals("open", target.path.parentFile?.name)
+            assertTrue(PageHashes.check(target.path, target.sha256, MemoryHashCache()) is CopyCheck.Matches)
+            target.path
+        }
+        assertFalse(copy.exists())
         val note = store.importBytes("# Fake note\nNot a PDF.".toByteArray(), "note.md", "test") as ImportResult.Ok
         assertNull(store.originalPage(note.doc.id))
         assertNull(store.originalPage(-5))

@@ -1,9 +1,9 @@
 package com.bastion.terminal.security
 
+import android.app.Application
 import android.content.Context
 import android.system.Os
 import android.system.OsConstants
-import android.util.AtomicFile
 import com.google.crypto.tink.Aead
 import com.google.crypto.tink.KeysetHandle
 import com.google.crypto.tink.StreamingAead
@@ -29,7 +29,9 @@ import java.security.SecureRandom
 import java.util.concurrent.Executors
 
 /** Keys and the on-disk formats for BASTION's private stores. */
-internal class DataKey private constructor(private val app: Context) {
+internal class DataKey private constructor(private val app: Application) {
+    enum class Migration { COPY, CLEANUP, DONE }
+
     private class Primitives(val small: Aead, val stream: StreamingAead)
 
     // Held only for key setup and short filesystem operations. Long copies can finish writing temporary
@@ -37,7 +39,7 @@ internal class DataKey private constructor(private val app: Context) {
     private val storage = Any()
     private var wiping = false
     private var primitives: Primitives? = null
-    private val passphrase = AtomicFile(File(app.noBackupFilesDir, "private-db-key"))
+    private val passphrase = File(app.noBackupFilesDir, "private-db-key")
     private val openDir = File(app.cacheDir, "open")
     private var cleanedCache = false
 
@@ -90,21 +92,11 @@ internal class DataKey private constructor(private val app: Context) {
     fun databaseKey(): ByteArray = access {
         val aead = keys().small
         val aad = "sqlcipher key".encodeToByteArray()
-        val raw = if (passphrase.exists()) aead.decrypt(passphrase.readFully(), aad) else {
-            ByteArray(32).also {
-                SecureRandom().nextBytes(it)
-                val out = passphrase.startWrite()
-                try {
-                    out.write(aead.encrypt(it, aad))
-                    out.fd.sync()
-                    passphrase.finishWrite(out)
-                } catch (e: Exception) {
-                    passphrase.failWrite(out)
-                    throw e
-                }
-            }
-        }
+        val existing = passphrase.exists()
+        val raw = if (existing) aead.decrypt(passphrase.readBytes(), aad) else
+            ByteArray(32).also(SecureRandom()::nextBytes)
         try {
+            if (!existing) publish(passphrase) { it.write(aead.encrypt(raw, aad)) }
             sqlKey(raw)
         } finally {
             raw.fill(0)
@@ -224,7 +216,9 @@ internal class DataKey private constructor(private val app: Context) {
         val smallStoreIo = Executors.newSingleThreadExecutor()
 
         fun get(context: Context): DataKey =
-            instance ?: synchronized(lock) { instance ?: DataKey(context.applicationContext).also { instance = it } }
+            instance ?: synchronized(lock) {
+                instance ?: DataKey(context.applicationContext as Application).also { instance = it }
+            }
 
         private fun keyStore(): KeyStore = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
 
@@ -232,15 +226,13 @@ internal class DataKey private constructor(private val app: Context) {
 
         private fun publishFile(tmp: File, target: File) {
             Files.move(tmp.toPath(), target.toPath(), ATOMIC_MOVE)
-            val dir = Os.open(requireNotNull(target.parentFile).path, OsConstants.O_RDONLY or OsConstants.O_DIRECTORY, 0)
+            val dir = Os.open(requireNotNull(target.parentFile).path, OsConstants.O_RDONLY, 0)
             try {
                 Os.fsync(dir)
             } finally {
                 Os.close(dir)
             }
         }
-
-        enum class Migration { COPY, CLEANUP, DONE }
 
         fun migrationState(plainExists: Boolean, encryptedExists: Boolean): Migration = when {
             !plainExists -> Migration.DONE

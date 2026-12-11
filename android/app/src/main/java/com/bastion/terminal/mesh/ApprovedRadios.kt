@@ -1,5 +1,6 @@
 package com.bastion.terminal.mesh
 
+import android.app.Application
 import android.content.Context
 import android.util.Log
 import com.bastion.terminal.security.DataKey
@@ -10,7 +11,7 @@ import org.json.JSONObject
 import java.io.File
 
 /** Names retain card approval. A separately approved node ID authorizes DM actions, only with the PKI shortcut (MeshAuth). */
-class ApprovedRadios private constructor(private val app: Context) {
+class ApprovedRadios private constructor(private val app: Application) {
     data class Candidate(val name: String, val nodeId: String?)
 
     private val key = DataKey.get(app)
@@ -106,6 +107,8 @@ class ApprovedRadios private constructor(private val app: Context) {
         private const val NODE_PREFIX = "node:"
         @Volatile private var inst: ApprovedRadios? = null
         fun get(context: Context): ApprovedRadios =
-            inst ?: synchronized(this) { inst ?: ApprovedRadios(context.applicationContext).also { inst = it } }
+            inst ?: synchronized(this) {
+                inst ?: ApprovedRadios(context.applicationContext as Application).also { inst = it }
+            }
     }
 }
