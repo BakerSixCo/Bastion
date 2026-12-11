@@ -93,6 +93,23 @@ The free thresholds are τ and γ. Decoys are not used.
   - From the held-out gain rate, compute the chance of at least 5 better units at the sealed lay size.
   - If that chance is under 80%, the lay part is enlarged before writing.
 
+## Amendment 12-10, after calibration and before any sealed question is written (Claude)
+
+- **Calibration verified by independent code.** Claude's own script, not `guide_door.py`, recomputed from
+  `calib/stats.jsonl` (pins matched):
+  - every fold, bound and gain for both rules (O: θ 0.30 on every fold, held-out risk 1/348, 1/216, 1/153, gain 10;
+    G: held-out gain 4);
+  - the final θ 0.30;
+  - both power figures.
+- **The lay part is enlarged** (allowed by the power rule above; a larger fixed n keeps the exact McNemar test valid).
+  The plan's check used the held-out calibration gain rate (3.7%): 99.6% power at 342 lay units. The external check
+  on the audited sets 2–4 gave 7/524 (1.3%): only 48% power at 342, and 502 lay units for 80%. The sealed set is
+  audited like sets 2–4, and revised passes more of their lay units than of the unaudited calibration ones, so the
+  lower rate is the more credible one.
+- **New lay target:** 3 lay units per page per family (57 × 3 × 3 = 513).
+- **Stopping rule:** one first pass plus one top-up pass per family, as in calibration. Whatever results is the lay
+  part. Power at the actual size is reported before opening, and nothing else changes.
+
 ## The sealed set (`guide_challenge.py --set-name guide-challenge-5`)
 
 - **Writers.** Gemini, Qwen2.5-14B and Phi-4, one third each, in every part. New seeds; calibration and all earlier
