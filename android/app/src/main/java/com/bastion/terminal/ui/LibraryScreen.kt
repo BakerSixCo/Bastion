@@ -273,7 +273,7 @@ private fun PackCard(
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
             Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            SwitchRow("Use in Ask", "The AI on this phone answers from it.", inAsk, onInAsk)
+            SwitchRow("Use in library search", "Library search shows passages from it.", inAsk, onInAsk)
             SwitchRow(
                 "Include in mesh retrieval",
                 "Saved as a library preference. Automatic radio replies use approved cards only.",

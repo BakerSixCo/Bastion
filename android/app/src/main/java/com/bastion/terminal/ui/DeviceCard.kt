@@ -42,15 +42,13 @@ object Kiosk {
     fun sync(activity: Activity) {
         if (!DeviceManager.isOwner(activity)) return
         DeviceManager.refreshKiosk(activity)
-        runCatching {
-            if (isOn(activity)) {
-                DeviceManager.applyKioskRestrictions(activity, enabled = true)
-                activity.startLockTask()
-            } else {
-                activity.stopLockTask()
-                DeviceManager.applyKioskRestrictions(activity, enabled = false)
-            }
-        }.onFailure { android.util.Log.w("BastionDevice", "Could not apply kiosk mode", it) }
+        val on = isOn(activity)
+        // Restrictions on their own: stopLockTask throws from any activity but the one that started lock task, and
+        // before 12-11 that skipped clearing them, so USB debugging stayed blocked with kiosk off (emulator 12-11).
+        runCatching { DeviceManager.applyKioskRestrictions(activity, enabled = on) }
+            .onFailure { android.util.Log.w("BastionDevice", "Could not apply kiosk restrictions", it) }
+        runCatching { if (on) activity.startLockTask() else DeviceManager.endLockTask(activity) }
+            .onFailure { android.util.Log.w("BastionDevice", "Could not apply kiosk lock task", it) }
     }
 }
 
@@ -154,7 +152,7 @@ fun DeviceCard(onKioskChanged: (Boolean) -> Unit) {
                 confirmRelease = false
                 Kiosk.set(ctx, false)
                 onKioskChanged(false)
-                (ctx as? Activity)?.let { runCatching { it.stopLockTask() } }
+                ctx.findActivity()?.let { runCatching { DeviceManager.endLockTask(it) } }
                 lines = listOf(DeviceManager.release(ctx)); tick++
             }) { Text("Stop managing") }
         },

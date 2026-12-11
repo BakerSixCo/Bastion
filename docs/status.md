@@ -41,6 +41,73 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Kiosk, kit pins and app PIN hardening, device checks (harden-1, 2026-12-11)
+
+harden-1 (lane A, merged 12-10) changed kiosk mode, kit installs and the app PIN without any device run. These checks
+ran on the clean AVD `Bastion_Clean` with BASTION as device owner. The debug build was used unless a line says release.
+- **Found on the emulator and fixed:** turning kiosk off from any screen except the one that started it did not work.
+  - Android lets only the activity that started lock task stop it; from Home, `stopLockTask` threw "Invalid uid".
+  - The restrictions were cleared after that call in the same block, so they were skipped. In a release build that
+    leaves USB debugging blocked with kiosk off.
+  - Tasks opened while locked (Home, the dialer) also kept the phone locked, with Android Settings blocked, until a
+    restart.
+  - Fix: the restrictions are applied on their own. Turning kiosk off now ends lock task the documented
+    device-owner way: it revokes the lock-task allowlist with `setLockTaskPackages`, which ends every locked task,
+    then restores it. "Stop managing" uses the same exit. `KioskFeaturesTest` checks the wiring.
+  - Retested: with three locked tasks, kiosk off from Home gave lock task NONE, all five restrictions cleared, and
+    Android Settings opened with no restart. A second on/off cycle from one screen also worked.
+  - **Fixed release build, driven through the emulator console with adb cut:**
+    - Kiosk on cut adb.
+    - Kiosk off from BASTION's Settings in the Home task (not the task that turned it on) took effect at once.
+    - Then, with no restart: "Phone settings" opened Android Settings; Build number tapped 7 times unlocked
+      Developer options; USB debugging switched on; adb connected again.
+    - Lock task was NONE and none of BASTION's restrictions remained in force.
+    - Side effect: on this fallback path Android closes the screens that were open under kiosk, and BASTION shows
+      Home. Android clears every task that loses the lock-task allowlist. Turning kiosk off from the screen that
+      turned it on closes nothing.
+- **The S24+'s current build (release) has the bug. Rehearsed on the emulator with that build:**
+  - Kiosk on turned adb off on the emulator too.
+  - Kiosk off from Home, driven through the emulator console: Android Settings stayed blocked.
+  - After a restart: lock task off, restrictions cleared, Android Settings opens.
+  - The emulator turns adb back on at boot by itself, so the S24+'s last step (USB debugging back on by hand in
+    Developer options) could not be rehearsed.
+- **Kiosk (tested on emulator):**
+  - Kiosk on applies four restrictions: factory reset, safe boot, adding users and USB file transfer. The debug build
+    keeps adb.
+  - Android Settings is refused as a lock-task violation.
+  - Phone, Messages and Recents open; Home returns to BASTION once "Apply setup" has run.
+- **"Pair Bluetooth radio" in kiosk mode (tested on emulator):** it never opens Android's pairing screen. That screen
+  needs Bluetooth scan permission, which BASTION does not hold by design, so the button falls back to its note. The
+  note sent people to Meshtastic, which is not tested inside kiosk. It now names the route that works: turn kiosk
+  off, pair in Meshtastic → Connection, turn kiosk back on.
+- **Kit pins (tested on emulator):**
+  - The pinned F-Droid APK installed.
+  - Two APKs were refused before any install started: a copy with one byte added, and a valid APK not in the pins.
+  - No staged copies were left in BASTION's cache.
+- **App PIN and screen privacy (tested on emulator):**
+  - BASTION asks for the PIN after the user leaves it for another app and returns.
+  - A screenshot of the PIN screen is entirely black. A Guides page captures normally.
+  - The wrong-PIN count survives a force-stop: the fifth wrong PIN after a restart started a 30 s wait, then 60 s and
+    120 s.
+  - The wait follows elapsed time: with the clock moved one hour ahead, the correct PIN was still refused ("Wait 37 s").
+  - After a reboot, the outstanding 120 s wait starts again in full.
+  - `AppLockTest` passes (2 of 2).
+  - Left untouched in the foreground, BASTION was still open at 4 min and showed the PIN screen at 5 min 15 s.
+- **Not tested:**
+  - Any of this on the S24+.
+  - Bluetooth pairing inside kiosk mode with a real radio.
+  - Factory reset and safe boot while blocked (never invoked).
+  - Capture on the mesh inbox, casualty log and note screens: wiring only (`SecureScreenTest`).
+  - A file-picker import returning to the PIN screen, and a note draft surviving the re-lock.
+
+### Leftover "Ask" wording (2026-12-11)
+
+Guides replaced the Ask tab on 12-07, but ten user-facing texts still named Ask. They now say "library search". One
+was wrong in release builds: the pack switch "Use in Ask" said "The AI on this phone answers from it", though release
+builds have no chat model. It now reads "Use in library search: Library search shows passages from it." The same fix
+went into `phone-check.ps1`'s person-only items. Seen in the release build on the emulator (ZIM card text); JVM tests
+and lint pass.
+
 ### Wipe crypto-erase, stage 2: private stores encrypted (wipe-3, 2026-12-10, owner "Yes" to SQLCipher)
 
 A Tink keyset, wrapped by a non-exportable Android Keystore key, encrypts BASTION's private stores:
@@ -87,8 +154,9 @@ first start and can be resumed. Lane A wrote it; Claude reviewed it and fixed it
     hardening's device-owner checks had not been run, and I did not flag it before installing.
   - The kiosk switch did not say it turns off USB debugging. It now says so, and `phone-check.ps1` gives that hint
     when it finds no phone.
-  - Migration and search speed on the S24+ are not yet verified: they wait until the owner turns kiosk mode off and
-    USB debugging back on.
+  - Migration and search speed on the S24+ are not yet verified. They wait until the owner turns kiosk mode off,
+    restarts the phone (the build on it needs the restart, see the harden-1 checks above), and turns USB debugging back
+    on.
 - **Not tested:**
   - the wipe itself on a device (it is never run in an instrumented test);
   - recovery from physical flash.

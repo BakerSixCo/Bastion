@@ -271,11 +271,11 @@ internal const val RELEASE_ASK_INTRO =
 
 private fun aiIntro(s: AiState): String = if (!com.bastion.terminal.ai.AiAnswerPolicy.generationAllowed) RELEASE_ASK_INTRO else when (s) {
     is AiState.NoModel ->
-        "Local AI is not installed. Ask searches your library and shows real matching passages — " +
+        "Local AI is not installed. Library search shows real matching passages from your library — " +
             "retrieval only, no generated answers. Import a model in Settings to enable answers."
     is AiState.Importing -> "A model is being imported (see Settings). Retrieval works meanwhile."
     is AiState.Ready, is AiState.Loaded, is AiState.Loading ->
-        "Search first: Ask shows the matching passages. Then the on-device model can answer " +
+        "Search first: library search shows the matching passages. Then the on-device model can answer " +
             "using only those passages, with [n] citations you can open. Nothing leaves this phone."
     is AiState.Failed -> "Local AI failed: ${s.reason}. Retrieval still works."
 }

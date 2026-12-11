@@ -359,6 +359,15 @@ private fun AppsSettingsCard() {
 }
 
 /**
+ * Shown when Android will not open its pairing screen in kiosk mode. Stock Android lets only apps holding Bluetooth
+ * permission open it (emulator 12-11: SecurityException), and BASTION holds none by design. Whether Android's pairing
+ * prompt can appear for Meshtastic inside kiosk mode is not tested, so the reliable route is named.
+ */
+internal const val KIOSK_PAIRING_FALLBACK =
+    "Android did not open its pairing screen. To pair a radio, turn off \"Lock phone to BASTION\" under Device " +
+        "manager, pair the radio in Meshtastic → Connection, then turn it back on."
+
+/**
  * Android's own settings. Named "Phone settings" everywhere and said to be Android's, so it is never taken for
  * BASTION's settings (owner 12-01; Nielsen's consistency heuristic: one name per thing).
  */
@@ -387,9 +396,9 @@ private fun PhoneSettingsCard(kiosk: Boolean) {
                         }
                         null
                     } catch (_: ActivityNotFoundException) {
-                        if (kiosk) "Pair your radio in Meshtastic → Connection." else "This phone has no settings app."
+                        if (kiosk) KIOSK_PAIRING_FALLBACK else "This phone has no settings app."
                     } catch (_: SecurityException) {
-                        if (kiosk) "Pair your radio in Meshtastic → Connection." else "Could not open phone settings."
+                        if (kiosk) KIOSK_PAIRING_FALLBACK else "Could not open phone settings."
                     }
                 },
             ) { if (kiosk) Text("Pair Bluetooth radio") else Text("Phone settings") }
@@ -604,16 +613,16 @@ private fun NoChatModelCard() {
 }
 
 private fun localAiBody(s: AiState): String = when (s) {
-    is AiState.NoModel -> "Not installed. No model file is present, so Ask returns matching library " +
+    is AiState.NoModel -> "Not installed. No model file is present, so library search returns matching library " +
         "passages only. The PC setup tool copies the model that suits this phone, and BASTION imports it on start. " +
         "Or import a LiteRT-LM model (.litertlm), e.g. Gemma 4 E2B, copied onto this phone."
     is AiState.Importing -> "Importing model… ${TextUtil.formatSize(s.copiedBytes)}" +
         (s.totalBytes?.let { " of ${TextUtil.formatSize(it)}" } ?: "")
     is AiState.Ready -> "Model file present: ${s.file.name} (${TextUtil.formatSize(s.file.length())}). " +
-        "Not loaded yet — it loads on the first question in Ask."
+        "Not loaded yet — it loads on the first question in library search."
     is AiState.Loading -> "Loading ${s.file.name} into memory…"
     is AiState.Loaded -> "Loaded: ${s.label} (load took ${"%.1f".format(java.util.Locale.US, s.loadSeconds)} s). " +
-        "Ask can answer from your library with citations." + (s.note?.let { "\n$it" } ?: "")
+        "Library search can answer from your library with citations (test build)." + (s.note?.let { "\n$it" } ?: "")
     is AiState.Failed -> s.reason + (s.file?.let { " File: ${it.name}." } ?: "")
 }
 
@@ -648,7 +657,7 @@ private fun ZimCard() {
             when (val s = state) {
                 is ZimState.Ready -> {
                     Text(
-                        "Ask searches ${if (s.zims.size == 1) "this file" else "all ${s.zims.size} files"} alongside your library:",
+                        "Library search covers ${if (s.zims.size == 1) "this file" else "all ${s.zims.size} files"} alongside your library:",
                         style = MaterialTheme.typography.bodyMedium,
                     )
                     s.zims.forEach { z ->
@@ -671,8 +680,8 @@ private fun ZimCard() {
                 }
                 else -> Text(
                     when (s) {
-                        is ZimState.NoZim -> "None added. Add a Kiwix .zim file (e.g. offline Wikipedia) and Ask " +
-                            "will search it alongside your library, citing the articles it uses. Several can be added. " +
+                        is ZimState.NoZim -> "None added. Add a Kiwix .zim file (e.g. offline Wikipedia) and library " +
+                            "search will include it alongside your library, showing the articles it finds. Several can be added. " +
                             "Large files can instead be copied over USB into ${zim.folder().absolutePath}" +
                             (sd?.let { " or, on the SD card, ${it.dir.absolutePath}" } ?: "") + ", then Rescan."
                         is ZimState.Copying -> "Copying into BASTION's reference folder... ${TextUtil.formatSize(s.copiedBytes)}" +

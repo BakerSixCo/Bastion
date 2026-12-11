@@ -159,6 +159,27 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         runCatching { dpm(c).setLockTaskFeatures(admin(c), KIOSK_FEATURES) }
     }
 
+    /**
+     * Ends kiosk lock task for every task, not only this activity's. Android lets only the activity that started lock
+     * task stop it ("Invalid uid" from any other); tasks opened while locked (Home, Phone, a companion app) join it and
+     * keep the phone locked. The documented exit for the device owner is to revoke the allowlist with
+     * setLockTaskPackages, which ends every locked task (developer.android.com/work/dpc/dedicated-devices/lock-task-mode).
+     * Found on the emulator 12-11: switching kiosk off from Home left Settings blocked until a restart.
+     * The revoke is only the fallback: Android clears the activities of every task that loses the allowlist
+     * (LockTaskController.updateLockTaskPackages), so the screens open under kiosk close and BASTION shows Home
+     * (release build, emulator 12-11). stopLockTask from the task that started kiosk closes nothing, so it runs first.
+     */
+    fun endLockTask(activity: android.app.Activity) {
+        val am = activity.getSystemService(android.app.ActivityManager::class.java)
+        // Only BASTION's kiosk (LOCKED). Screen pinning that the user started (PINNED) is theirs to end.
+        if (am.lockTaskModeState != android.app.ActivityManager.LOCK_TASK_MODE_LOCKED) return
+        runCatching { activity.stopLockTask() }
+        if (am.lockTaskModeState == android.app.ActivityManager.LOCK_TASK_MODE_LOCKED && isOwner(activity)) {
+            dpm(activity).setLockTaskPackages(admin(activity), emptyArray())
+            refreshKiosk(activity)
+        }
+    }
+
     internal fun applyKioskRestrictions(c: Context, enabled: Boolean) {
         if (!isOwner(c)) return
         val d = dpm(c)

@@ -181,7 +181,7 @@ class ZimLibrary private constructor(private val app: Context) {
             publishLocked()
             open[target.absolutePath]?.info?.let {
                 if (it.hasFulltextIndex) "Added “${it.title}” (${"%,d".format(it.articleCount)} articles) on ${dest.label}."
-                else "Added “${it.title}”, but it has no full-text index, so Ask cannot search it."
+                else "Added “${it.title}”, but it has no full-text index, so library search cannot use it."
             } ?: problems[target.absolutePath] ?: "Could not open the ZIM file."
         }
     }

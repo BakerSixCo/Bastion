@@ -175,7 +175,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
             steps = emptyList(),
         ) else Step(
             n = 1, title = "AI model", done = status.modelReady,
-            state = if (status.modelReady) "A model is installed." else "No model yet — Ask can only show matching passages.",
+            state = if (status.modelReady) "A model is installed." else "No model yet — library search can only show matching passages.",
             steps = listOf(
                 "Set up with the PC tool? It copies the model that suits this phone's memory and BASTION imports it by itself. Otherwise:",
                 "Download “gemma-4-E2B-it.litertlm” (2.6 GB, free, Apache-2.0) from huggingface.co/litert-community/gemma-4-E2B-it-litert-lm.",
@@ -191,7 +191,7 @@ fun SetupGuide(status: SetupStatus, onClose: () -> Unit) {
                 "Offline Wikipedia: download a .zim file from library.kiwix.org. “WikiMed” (medicine, about 1 GB) is a good first one; “Wikipedia top 1M, no pictures” is about 16 GB.",
                 "In Settings, under Offline reference (ZIM), tap “Add ZIM” and pick the file — or copy big files over USB into $zimFolder and tap Rescan.",
                 "Your own plans: Library tab → “New pack” → pick what it is (trip, hunting plan, bug-out plan, team plan, contact list) and fill in the form. Or import files (.txt, .md, .pdf with real text, .epub).",
-                "The “Use in Ask” switch controls whether Ask searches a pack.",
+                "The “Use in library search” switch controls whether library search includes a pack.",
             ),
         )
         Step(

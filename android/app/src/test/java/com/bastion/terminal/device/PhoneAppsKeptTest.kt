@@ -34,7 +34,13 @@ class PhoneAppsKeptTest {
         val dm = read("device/DeviceManager.kt")
         val kiosk = body(dm, "fun refreshKiosk(")
         assertTrue("kiosk allow-list must include phoneApps(c)", "phoneApps(c)" in kiosk)
-        assertTrue("setLockTaskPackages only through refreshKiosk", dm.split("setLockTaskPackages(").size == 2)
+        // The one other call is endLockTask's revoke (Android's exit from lock task, 12-11), restored by refreshKiosk.
+        val end = body(dm, "fun endLockTask(")
+        assertTrue("setLockTaskPackages only through refreshKiosk", dm.replace(end, "").split("setLockTaskPackages(").size == 2)
+        assertTrue(
+            "endLockTask only revokes, then restores through refreshKiosk",
+            end.split("setLockTaskPackages(").size == 2 && "emptyArray())" in end && "refreshKiosk(activity)" in end,
+        )
         assertTrue("kiosk must refresh before locking", "DeviceManager.refreshKiosk(activity)" in read("ui/DeviceCard.kt"))
         assertTrue("every start repairs phone apps an older version hid", "restorePhoneApps(c)" in kiosk)
         val restore = body(dm, "fun restorePhoneApps(")

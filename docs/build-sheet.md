@@ -513,3 +513,13 @@ recommendations, or do you want to pick item by item?" Owner: **"Yes"**.
   a technology tree linking topics to what they need, free-to-share licensing for the kit, and provenance tiers.
   **Religion: history and reference only.** Nothing new enters the phone kit until the library rebuild finishes;
   `library-coverage-map-1` (Lane B, Monday 12-07) measures what the kit already covers.
+
+## Owner decisions, 2026-12-10
+
+- **Encrypt BASTION's private stores so the wipe can crypto-erase them** (owner "Yes" to adding SQLCipher; task
+  wipe-3). This completes the 11-30 wipe design for ordinary installs: a Keystore key that the wipe deletes. The method
+  is NIST SP 800-88 cryptographic erase.
+  - SQLCipher for Android 4.21.0 (Zetetic, BSD-style) holds the library index and the mesh inbox.
+  - Tink 1.24.0 (Apache-2.0, the 11-30 spec's "optionally Tink") encrypts the library files, casualty log, TAK
+    package and approved radios. Its keyset is wrapped by a non-exportable Android Keystore key.
+  - Existing data migrates on first start. Evidence: `docs/status.md`, wipe-3.

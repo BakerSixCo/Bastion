@@ -31,8 +31,9 @@ function Info([string]$name, [string]$detail) { Write-Host "[INFO] $name - $deta
 
 $abi = A shell getprop ro.product.cpu.abi
 # A release build in kiosk mode on a device-owner phone turns USB debugging off (KioskPolicy, harden-1): seen on the
-# S24+ 12-11, adb lost the phone the moment BASTION started after an update.
-if (-not $abi) { throw 'No device found. Connect the phone with USB debugging on. If BASTION is in kiosk mode (release build), turn kiosk mode off in BASTION first, then turn USB debugging back on in Developer options.' }
+# S24+ 12-11, adb lost the phone the moment BASTION started after an update. Builds before the 12-11 kiosk fix could leave
+# Settings blocked and debugging restricted after kiosk was turned off from Home; a restart clears both (emulator 12-11).
+if (-not $abi) { throw 'No device found. Connect the phone with USB debugging on. If BASTION is in kiosk mode (release build): turn "Lock phone to BASTION" off in BASTION > Settings > Device manager, restart the phone, then turn USB debugging back on in Settings > Developer options.' }
 $model = A shell getprop ro.product.model
 $sdk = [int](A shell getprop ro.build.version.sdk)
 Info 'Phone' "$model, Android $(A shell getprop ro.build.version.release) (SDK $sdk), $abi"
@@ -173,9 +174,10 @@ Write-Host '  - Channel QR (FAQ, from Meshtastic docs, not yet seen): Meshtastic
 Write-Host '  - Team alert vibration: Mesh > Units and TAK > "Feel the team alert vibration": felt in a front pocket, not heard at arm''s length in a quiet room; also with the phone on Mute (alarm vibrations ignore Mute).'
 Write-Host '  - ATAK: Mesh > Units and TAK > "Send to ATAK"; ATAK imports it and its TAK server dot turns green (emulator 12-01: Import > Choose App greys out .zip files).'
 Write-Host '  - Radio firmware: every radio on 2.8.1 or newer (Meshtastic > Connection shows it). Older radios carry TAK positions and chat only: alerts, markers, shapes and CASEVAC are dropped (measured 12-01).'
-Write-Host '  - Voice: in Ask, tap the microphone, allow it once, say "how do I treat a burn"; the words appear, then it searches after 2 s.'
-if ($WithChatModel) { Write-Host '  - Ask (debug/eval phone): Settings > Local AI names the model chosen for this phone (E4B on 12 GB, E2B on 8 GB); ask "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.' }
-else { Write-Host '  - Ask: Settings says "This build has no chat model"; ask "How do I treat hypothermia?", tap "Check verified answers" and note what is shown (a card, a short list to pick from, or the sources).' }
+# Guides replaced the Ask tab on 12-07; library search opens from Guides ("Search the library") or Home's search box.
+Write-Host '  - Voice: in Guides, tap the microphone ("Speak a topic"), allow it once, say "burn"; the word fills the topic filter and nothing opens by itself. In library search the words are shown for 2 s, then it searches.'
+if ($WithChatModel) { Write-Host '  - Library search (debug/eval phone): Settings > Local AI names the model chosen for this phone (E4B on 12 GB, E2B on 8 GB); search "How do I treat hypothermia?"; note load time, GPU or CPU, and what is shown.' }
+else { Write-Host '  - Library search (Guides > "Search the library"): Settings says "This build has no chat model"; search "How do I treat hypothermia?"; if "Check verified answers" is shown, tap it and note what is shown (a short list to pick from, or the sources).' }
 Write-Host '  - Routing: a walking route and a driving route across two state packs.'
 Write-Host '  - Kiosk: with "Lock phone to BASTION" on, open ATAK: the Home, Recent and Back buttons are there and Home returns to BASTION (S24+ 12-02: no Home button, stuck in ATAK). "Install kit apps" shows "Installing kit apps..." at once.'
 Write-Host '  - Library on first start: while documents are being added, Library and Settings show progress, never "No documents yet" or "0 document(s)" (S24+ 12-02, release build: both shown while 214 were already indexed; the indexer held the database).'
