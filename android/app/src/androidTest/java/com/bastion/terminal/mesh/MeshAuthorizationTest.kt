@@ -22,6 +22,7 @@ class MeshAuthorizationTest {
     @Test fun matchingPkiLocatePassesAuthorizationForAnApprovedFixtureNode() {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
         val radios = ApprovedRadios.get(context)
+        radios.awaitQueued()   // approvals load and save on a background queue (wipe-3)
         val name = "BASTION instrument fixture " + java.util.UUID.randomUUID()
         val nodeId = "!ca11ab1e"
         val location = MeshMessage(0, 1, name, "", "@base", direct = true)
@@ -39,6 +40,7 @@ class MeshAuthorizationTest {
             )
         } finally {
             radios.remove(name)
+            radios.awaitQueued()
         }
         assertFalse(radios.isActionApproved(name, nodeId))
     }
