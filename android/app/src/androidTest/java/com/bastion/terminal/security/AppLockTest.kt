@@ -42,8 +42,14 @@ class AppLockTest {
 
             // Wrong PINs: refused, and locked out after five.
             repeat(5) { assertEquals(AppLock.Result.WRONG, AppLock.submit(ctx, "0000", now = 1_000L)) }
+            assertEquals(5, prefs.getInt("wrong_tries", 0))
+            assertEquals(31_000L, prefs.getLong("locked_until", 0L))
+            AppLock.lockSession()
+            assertTrue(AppLock.needsPin(ctx))
+            assertEquals(AppLock.Result.LOCKED_OUT, AppLock.confirm(ctx, "4821", now = 2_000L))
             assertEquals(AppLock.Result.LOCKED_OUT, AppLock.submit(ctx, "4821", now = 2_000L))
             assertEquals(AppLock.Result.OPEN, AppLock.submit(ctx, "4821", now = 1_000L + 31_000L))
+            assertEquals(0, prefs.getInt("wrong_tries", -1))
 
             // Removing the wipe PIN keeps the app PIN; the old wipe PIN is then just a wrong PIN.
             AppLock.clearWipePin(ctx)
@@ -51,8 +57,15 @@ class AppLockTest {
             assertTrue(AppLock.checkAppPin(ctx, "4821"))
             assertEquals(AppLock.Result.WRONG, AppLock.submit(ctx, "9900", now = 100_000_000L))
         } finally {
-            prefs.edit().clear().commit()
-            prefs.edit().apply { saved.forEach { (k, v) -> if (v is String) putString(k, v) } }.commit()
+            prefs.edit().clear().apply {
+                for ((key, value) in saved) when (value) {
+                    is String -> putString(key, value)
+                    is Int -> putInt(key, value)
+                    is Long -> putLong(key, value)
+                    is Boolean -> putBoolean(key, value)
+                }
+            }.commit()
+            AppLock.lockSession()
         }
     }
 

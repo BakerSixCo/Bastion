@@ -18,9 +18,14 @@ class ScreenTourFixesTest {
         assertTrue("one saveable state per tab", "tabStates.SaveableStateProvider(tab.name)" in app)
         val holder = app.indexOf("val tabStates = rememberSaveableStateHolder()")
         assertTrue("holder declared", holder > 0)
-        for (overlay in listOf("if (locked)", "if (emergency)", "readerZimPath?.let", "if (settings)")) {
+        for (overlay in listOf("if (emergency)", "readerZimPath?.let", "if (settings)")) {
             assertTrue("holder outlives $overlay", holder < app.indexOf(overlay))
         }
+        val lock = app.indexOf("if (!sessionOpen && AppLock.hasAppPin(ctx))")
+        val screens = app.indexOf("val screens = rememberSaveableStateHolder()")
+        assertTrue("the screen state holder survives locking", screens in 0 until lock)
+        assertTrue("the PIN gate saves the unlocked screens together",
+            "screens.SaveableStateProvider(\"unlocked\") { BastionContent() }" in app)
     }
 
     @Test

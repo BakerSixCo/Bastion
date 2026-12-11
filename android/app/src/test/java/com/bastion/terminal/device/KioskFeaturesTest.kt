@@ -1,6 +1,8 @@
 package com.bastion.terminal.device
 
 import android.app.admin.DevicePolicyManager
+import android.os.UserManager
+import android.provider.Settings
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -31,11 +33,25 @@ class KioskFeaturesTest {
     }
 
     @Test
+    fun kioskRestrictsDeviceChangesAndBlocksDebuggingOnlyInRelease() {
+        val debug = setOf(
+            UserManager.DISALLOW_FACTORY_RESET, UserManager.DISALLOW_SAFE_BOOT,
+            UserManager.DISALLOW_ADD_USER, UserManager.DISALLOW_USB_FILE_TRANSFER,
+        )
+        assertEquals(debug, KioskPolicy.restrictions(enabled = true, debug = true))
+        assertEquals(debug + UserManager.DISALLOW_DEBUGGING_FEATURES, KioskPolicy.restrictions(enabled = true, debug = false))
+        assertTrue(KioskPolicy.restrictions(enabled = false, debug = false).isEmpty())
+        assertEquals(KioskPolicy.PAIR_RADIO, KioskPolicy.phoneSettingsAction(kiosk = true))
+        assertEquals(Settings.ACTION_SETTINGS, KioskPolicy.phoneSettingsAction(kiosk = false))
+    }
+
+    @Test
     fun theFeaturesAreAppliedWheneverKioskPackagesAre() {
         val src = sequenceOf(File("src/main"), File("app/src/main")).first { it.isDirectory }
         val dm = src.walkTopDown().first { it.invariantSeparatorsPath.endsWith("device/DeviceManager.kt") }.readText()
         val start = dm.indexOf("fun refreshKiosk(")
         val body = dm.substring(start, dm.indexOf("\n    }", start))
         assertTrue("refreshKiosk must set the lock-task features", "setLockTaskFeatures(admin(c), KIOSK_FEATURES)" in body)
+        assertTrue("the Settings application is excluded", "packages - KioskPolicy.SETTINGS_PACKAGE" in body)
     }
 }

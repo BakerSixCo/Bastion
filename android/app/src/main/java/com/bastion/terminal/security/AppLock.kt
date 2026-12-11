@@ -2,7 +2,15 @@ package com.bastion.terminal.security
 
 import android.content.Context
 import android.content.Intent
+import android.content.SharedPreferences
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemClock
+import android.provider.Settings
 import android.util.Base64
+import androidx.core.content.edit
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import java.io.File
 import java.security.SecureRandom
 import javax.crypto.SecretKeyFactory
@@ -29,11 +37,44 @@ object AppLock {
     private const val PREFS = "lock"
     private const val ITERATIONS = 120_000
 
-    /** True once the right PIN was entered in this process (or no PIN is set). */
-    @Volatile var unlocked = false
-        private set
-    private var wrongTries = 0
-    private var lockedUntil = 0L
+    private val session = PinSession()
+    private val open = MutableStateFlow(false)
+    val sessionOpen = open.asStateFlow()
+    private val handler by lazy { Handler(Looper.getMainLooper()) }
+    private val expiry = Runnable { checkSession() }
+
+    @Synchronized
+    private fun openSession() {
+        session.open(SystemClock.elapsedRealtime())
+        open.value = true
+        handler.removeCallbacks(expiry)
+        handler.postDelayed(expiry, PinSession.TIMEOUT_MS)
+    }
+
+    @Synchronized
+    fun lockSession() {
+        session.lock()
+        open.value = false
+        handler.removeCallbacks(expiry)
+    }
+
+    @Synchronized
+    fun checkSession() {
+        if (!open.value) return
+        val remaining = session.remaining(SystemClock.elapsedRealtime())
+        if (remaining == 0L) lockSession() else {
+            handler.removeCallbacks(expiry)
+            handler.postDelayed(expiry, remaining)
+        }
+    }
+
+    @Synchronized
+    fun recordInteraction() {
+        if (!open.value) return
+        val now = SystemClock.elapsedRealtime()
+        session.interact(now)
+        if (session.remaining(now) == 0L) lockSession()
+    }
 
     private fun prefs(c: Context) = c.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
@@ -56,9 +97,14 @@ object AppLock {
 
     fun validPin(pin: String): Boolean = pin.length in 4..12 && pin.all { it.isDigit() }
 
+    @Synchronized
     fun setAppPin(c: Context, pin: String) {
-        prefs(c).edit().putString("app", hash(pin, salt(c))).apply()
-        unlocked = true
+        val hashedPin = hash(pin, salt(c))
+        prefs(c).edit(commit = true) {
+            putString("app", hashedPin)
+            writeThrottle(PinThrottle())
+        }
+        openSession()
     }
 
     /** Returns false if it equals the app PIN (they must differ). */
@@ -69,9 +115,10 @@ object AppLock {
         return true
     }
 
+    @Synchronized
     fun clearPins(c: Context) {
-        prefs(c).edit().clear().apply()
-        unlocked = true
+        prefs(c).edit(commit = true) { clear() }
+        lockSession()
     }
 
     /** Checks without side effects (used by the settings dialogs; never wipes). */
@@ -82,20 +129,12 @@ object AppLock {
     fun clearWipePin(c: Context) = prefs(c).edit().remove("wipe").apply()
 
     /** Checks a PIN typed on the lock screen. A wipe PIN erases and reports [Result.WIPED]. */
-    fun submit(c: Context, pin: String, now: Long = System.currentTimeMillis()): Result {
-        if (now < lockedUntil) return Result.LOCKED_OUT
-        val p = prefs(c)
-        val h = hash(pin, salt(c))
-        return when (h) {
-            p.getString("app", null) -> { wrongTries = 0; unlocked = true; Result.OPEN }
-            p.getString("wipe", "\u0000") -> { wrongTries = 0; wipe(c); unlocked = true; Result.WIPED }
-            else -> {
-                wrongTries++
-                // After 5 wrong tries: 30 s, then doubling. Slows guessing; does not wipe.
-                if (wrongTries >= 5) lockedUntil = now + 30_000L * (1L shl minOf(wrongTries - 5, 6))
-                Result.WRONG
-            }
-        }
+    @Synchronized
+    fun submit(c: Context, pin: String, now: Long = SystemClock.elapsedRealtime()): Result {
+        val result = verify(c, pin, now, allowWipe = true)
+        if (result == Result.OPEN) openSession()
+        if (result == Result.WIPED) wipe(c)
+        return result
     }
 
     /**
@@ -103,15 +142,46 @@ object AppLock {
      * PIN" before security settings. Shares the lock screen's slow-down after wrong tries. Never wipes: like the other
      * settings dialogs ([checkAppPin]), a wipe PIN typed here is just a wrong PIN.
      */
-    fun confirm(c: Context, pin: String, now: Long = System.currentTimeMillis()): Result {
-        if (now < lockedUntil) return Result.LOCKED_OUT
-        if (checkAppPin(c, pin)) { wrongTries = 0; return Result.OPEN }
-        wrongTries++
-        if (wrongTries >= 5) lockedUntil = now + 30_000L * (1L shl minOf(wrongTries - 5, 6))
-        return Result.WRONG
+    fun confirm(c: Context, pin: String, now: Long = SystemClock.elapsedRealtime()): Result =
+        verify(c, pin, now, allowWipe = false)
+
+    @Synchronized
+    private fun verify(c: Context, pin: String, now: Long, allowWipe: Boolean): Result {
+        val p = prefs(c)
+        val boot = bootCount(c)
+        val state = throttle(p, now, boot)
+        if (state.secondsLeft(now) > 0) return Result.LOCKED_OUT
+        val h = hash(pin, salt(c))
+        val result = when {
+            h == p.getString("app", null) -> Result.OPEN
+            allowWipe && h == p.getString("wipe", null) -> Result.WIPED
+            else -> Result.WRONG
+        }
+        val next = if (result == Result.WRONG) state.failed(now, boot) else PinThrottle()
+        // The next launch must see a failed attempt even if this process is stopped immediately.
+        p.edit(commit = true) { writeThrottle(next) }
+        return result
     }
 
-    fun lockedForSeconds(now: Long = System.currentTimeMillis()): Long = ((lockedUntil - now + 999) / 1000).coerceAtLeast(0)
+    private fun bootCount(c: Context): Int = Settings.Global.getInt(c.contentResolver, Settings.Global.BOOT_COUNT, -1)
+
+    private fun throttle(p: SharedPreferences, now: Long, boot: Int): PinThrottle {
+        val stored = PinThrottle(
+            p.getInt("wrong_tries", 0), p.getLong("locked_until", 0),
+            p.getInt("lockout_boot", -1), p.getLong("lockout_recorded_at", 0),
+        )
+        val current = stored.current(now, boot)
+        if (current != stored) p.edit(commit = true) { writeThrottle(current) }
+        return current
+    }
+
+    private fun SharedPreferences.Editor.writeThrottle(state: PinThrottle): SharedPreferences.Editor =
+        putInt("wrong_tries", state.failures).putLong("locked_until", state.until)
+            .putInt("lockout_boot", state.boot).putLong("lockout_recorded_at", state.recordedAt)
+
+    @Synchronized
+    fun lockedForSeconds(c: Context, now: Long = SystemClock.elapsedRealtime()): Long =
+        throttle(prefs(c), now, bootCount(c)).secondsLeft(now)
 
     /**
      * What a wipe **keeps**; everything else BASTION stored is erased. Keeping a short
@@ -132,14 +202,14 @@ object AppLock {
         File(app.applicationInfo.dataDir, "shared_prefs").listFiles()?.forEach { f ->
             val name = f.name.removeSuffix(".xml")
             if (name !in KEEP_PREFS) {
-                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit().clear().commit()
+                app.getSharedPreferences(name, Context.MODE_PRIVATE).edit(commit = true) { clear() }
                 f.delete()
             }
         }
         app.cacheDir.listFiles()?.forEach { it.deleteRecursively() }
         // Messages announced before this moment must never be read back in: a Meshtastic
         // notification still on screen was re-ingested after a wipe (found on emulator).
-        prefs(c).edit().putLong("wiped_at", System.currentTimeMillis()).commit()
+        prefs(c).edit(commit = true) { putLong("wiped_at", System.currentTimeMillis()) }
     }
 
     /**
@@ -148,20 +218,22 @@ object AppLock {
      * straight away — to an onlooker the PIN simply worked.
      */
     fun restartAfterWipe(c: Context) {
-        prefs(c).edit().putBoolean("open_once", true).commit()
+        prefs(c).edit(commit = true) { putBoolean("open_once", true) }
         val i = c.packageManager.getLaunchIntentForPackage(c.packageName)
             ?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
         if (i != null) c.startActivity(i)
         android.os.Process.killProcess(android.os.Process.myPid())
     }
 
-    /** Called at app start: should the PIN screen be shown? */
+    /** Check the session and consume the one-time reopen after a wipe. */
+    @Synchronized
     fun needsPin(c: Context): Boolean {
-        if (unlocked || !hasAppPin(c)) return false
+        checkSession()
+        if (open.value || !hasAppPin(c)) return false
         val p = prefs(c)
         if (p.getBoolean("open_once", false)) {
-            p.edit().remove("open_once").apply()
-            unlocked = true
+            p.edit(commit = true) { remove("open_once") }
+            openSession()
             return false
         }
         return true

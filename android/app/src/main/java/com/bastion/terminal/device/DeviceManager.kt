@@ -17,7 +17,11 @@ import android.os.Build
 import android.provider.Telephony
 import android.telecom.TelecomManager
 import android.util.Log
+import com.bastion.terminal.BuildConfig
+import com.bastion.terminal.device.KitApkPins.Companion.hex
 import java.io.File
+import java.security.DigestInputStream
+import java.security.MessageDigest
 
 /** Android requires a receiver for a device-owner app; BASTION needs no callbacks from it. */
 class BastionAdmin : DeviceAdminReceiver()
@@ -123,25 +127,36 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
     }
 
     /**
-     * Settings, the file picker and Android's "Install this app?" screen stay reachable in kiosk mode (pairing a radio,
-     * importing files, installing from F-Droid; S24+ 12-01: kiosk was on, so the install screen must be allowed).
+     * The file picker and Android's install confirmation stay reachable for imports and F-Droid.
      */
     private val EXTRA_KIOSK = listOf(
-        "com.android.settings", "com.google.android.documentsui", "com.android.documentsui",
+        "com.google.android.documentsui", "com.android.documentsui",
         "com.google.android.packageinstaller", "com.android.packageinstaller",
     )
 
     /**
-     * The apps kiosk mode allows: BASTION, its companions, Settings, the file picker, the install screen, the phone's
+     * The apps kiosk mode allows: BASTION, its companions, the file picker, the install screen, the phone's
      * call and text apps, and the apps the user added ([addedApps]).
      */
     fun refreshKiosk(c: Context) {
         if (!isOwner(c)) return
         restorePhoneApps(c)
         runCatching {
-            dpm(c).setLockTaskPackages(admin(c), (listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c) + addedApps(c)).toTypedArray())
+            val packages = listOf(c.packageName) + COMPANIONS.keys + EXTRA_KIOSK + phoneApps(c) + addedApps(c)
+            dpm(c).setLockTaskPackages(admin(c), (packages - KioskPolicy.SETTINGS_PACKAGE).toTypedArray())
         }
         runCatching { dpm(c).setLockTaskFeatures(admin(c), KIOSK_FEATURES) }
+    }
+
+    internal fun applyKioskRestrictions(c: Context, enabled: Boolean) {
+        if (!isOwner(c)) return
+        val d = dpm(c)
+        val a = admin(c)
+        val wanted = KioskPolicy.restrictions(enabled, BuildConfig.DEBUG)
+        // Setting and clearing are idempotent. The per-user query omits global policies on newer Android.
+        for (restriction in KioskPolicy.restrictions(enabled = true, debug = false)) {
+            if (restriction in wanted) d.addUserRestriction(a, restriction) else d.clearUserRestriction(a, restriction)
+        }
     }
 
     /**
@@ -202,31 +217,60 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
         "com.android.phone", "com.android.server.telecom", "com.samsung.android.incallui",
     )
 
-    /** Installs every .apk in the kit folder silently. Needs the device-manager role. */
+    /** Installs pinned .apk files from the kit folder silently. Needs the device-manager role. */
     fun installKit(c: Context): List<String> {
         if (!isOwner(c)) return listOf("BASTION is not this phone's device manager, so it cannot install apps by itself.")
         val apks = kitFolder(c).listFiles { f -> f.isFile && f.name.endsWith(".apk", true) }?.sortedBy { it.name }.orEmpty()
         if (apks.isEmpty()) return listOf("No .apk files in ${kitFolder(c).absolutePath}.")
+        val pins = runCatching {
+            c.assets.open("kit-manifest.json").bufferedReader().use { KitApkPins.parse(it.readText()) }
+        }.getOrElse { return listOf("Could not read the bundled kit APK pins. No installs started.") }
         return apks.map { f ->
-            runCatching { install(c, f); "${f.name}: install started." }
+            runCatching { installPinned(c, f, pins); "${f.name}: install started." }
                 .getOrElse { "${f.name}: failed — ${it.message ?: it.javaClass.simpleName}" }
         }
     }
 
-    private fun install(c: Context, apk: File) {
+    private fun installPinned(c: Context, source: File, pins: KitApkPins) {
+        // Verify and install the same private bytes. The external kit may change during installation.
+        val staged = File.createTempFile("kit-", ".apk", c.cacheDir)
+        try {
+            val digest = MessageDigest.getInstance("SHA-256")
+            DigestInputStream(source.inputStream(), digest).use { input ->
+                staged.outputStream().use { output -> input.copyTo(output) }
+            }
+            val pin = pins.find(digest.digest().hex()) ?: error("APK file does not match the bundled kit manifest")
+            @Suppress("DEPRECATION") // This overload is required on Android 10–12.
+            val info = c.packageManager.getPackageArchiveInfo(staged.path, PackageManager.GET_SIGNING_CERTIFICATES)
+                ?: error("Android could not read the APK")
+            val currentSigners = info.signingInfo?.apkContentsSigners.orEmpty().map { KitApkPins.sha256(it.toByteArray()) }
+            check(pin.matches(info.packageName, currentSigners)) { "APK package or signing certificate does not match its kit pin" }
+            install(c, staged, source.name, pin.packageName)
+        } finally {
+            staged.delete()
+        }
+    }
+
+    private fun install(c: Context, apk: File, filename: String, pkg: String) {
         val installer = c.packageManager.packageInstaller
         val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL)
+        params.setAppPackageName(pkg)
         if (Build.VERSION.SDK_INT >= 31) params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
         val id = installer.createSession(params)
-        installer.openSession(id).use { s ->
-            apk.inputStream().use { input ->
-                s.openWrite("base.apk", 0, apk.length()).use { out -> input.copyTo(out); s.fsync(out) }
+        try {
+            installer.openSession(id).use { s ->
+                apk.inputStream().use { input ->
+                    s.openWrite("base.apk", 0, apk.length()).use { out -> input.copyTo(out); s.fsync(out) }
+                }
+                val done = PendingIntent.getBroadcast(
+                    c, id, Intent(c, InstallResult::class.java).putExtra("file", filename),
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE,
+                )
+                s.commit(done.intentSender)
             }
-            val done = PendingIntent.getBroadcast(
-                c, id, Intent(c, InstallResult::class.java).putExtra("file", apk.name),
-                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE,
-            )
-            s.commit(done.intentSender)
+        } catch (e: Exception) {
+            runCatching { installer.abandonSession(id) }
+            throw e
         }
     }
 
@@ -342,6 +386,7 @@ val alias = ComponentName(c.packageName, c.packageName + ".HomeAlias")
     fun release(c: Context): String = if (!isOwner(c)) "BASTION is not the device manager." else runCatching {
         // Never leave apps hidden with nothing able to bring them back.
         showHiddenApps(c)
+        applyKioskRestrictions(c, enabled = false)
         dpm(c).clearPackagePersistentPreferredActivities(admin(c), c.packageName)
         c.packageManager.setComponentEnabledSetting(
             ComponentName(c.packageName, c.packageName + ".HomeAlias"),

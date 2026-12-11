@@ -49,6 +49,7 @@ internal fun MeshReplyDialog(
     val destination = message.channel.ifBlank { message.sender }
 
     AlertDialog(
+        properties = androidx.compose.ui.window.DialogProperties(securePolicy = androidx.compose.ui.window.SecureFlagPolicy.SecureOn),
         onDismissRequest = onDismiss,
         title = { Text("Reply to $destination") },
         text = {

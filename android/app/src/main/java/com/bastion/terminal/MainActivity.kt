@@ -4,6 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import com.bastion.terminal.security.AppLock
 import com.bastion.terminal.ui.BastionApp
 import com.bastion.terminal.ui.BastionTheme
 
@@ -27,7 +28,18 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
+        AppLock.checkSession()
         // Kiosk mode, when BASTION is the device manager and the owner switched it on.
         com.bastion.terminal.ui.Kiosk.sync(this)
+    }
+
+    override fun onStop() {
+        AppLock.lockSession()
+        super.onStop()
+    }
+
+    override fun onUserInteraction() {
+        super.onUserInteraction()
+        AppLock.recordInteraction()
     }
 }

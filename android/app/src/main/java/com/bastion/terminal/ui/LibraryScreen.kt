@@ -34,6 +34,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -52,7 +53,16 @@ import java.util.Date
 import java.util.Locale
 
 /** What the plan editor is working on. [docId] < 0 = a new plan. */
-private data class Editing(val docId: Long, val packId: Long?, val title: String, val text: String)
+private data class Editing(val docId: Long, val packId: Long?, val title: String, val text: String) {
+    companion object {
+        val saver = listSaver<Editing?, Any>(
+            save = { draft -> draft?.let { listOf(it.docId, it.packId ?: -1L, it.title, it.text) }.orEmpty() },
+            restore = { values ->
+                Editing(values[0] as Long, (values[1] as Long).takeIf { it >= 0 }, values[2] as String, values[3] as String)
+            },
+        )
+    }
+}
 
 /**
  * Library, organised into **packs**: a trip, a hunting plan, a bug-out plan,
@@ -61,6 +71,7 @@ private data class Editing(val docId: Long, val packId: Long?, val title: String
  */
 @Composable
 fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit) {
+    SecureScreen()
     val ctx = LocalContext.current
     val store = remember { LibraryStore.get(ctx) }
     val tick by store.changeCounter.collectAsState()
@@ -72,10 +83,10 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
     var busy by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     var newPack by rememberSaveable { mutableStateOf(false) }
-    var editing by remember { mutableStateOf<Editing?>(null) }
+    var editing by rememberSaveable(stateSaver = Editing.saver) { mutableStateOf<Editing?>(null) }
     var deletePack by remember { mutableStateOf<Pack?>(null) }
     // Which pack the next picked file goes into (-1 = general library).
-    var importTarget by remember { mutableLongStateOf(-1L) }
+    var importTarget by rememberSaveable { mutableLongStateOf(-1L) }
 
     // Loading is not empty: until the first list and each new search return, say so instead of "0" or "No matches."
     var docsLoaded by remember { mutableStateOf(false) }
@@ -116,9 +127,10 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
         PlanEditor(
             e,
             onCancel = { editing = null },
-            onSave = { title, text ->
+            onChange = { editing = it },
+            onSave = {
                 scope.launch {
-                    message = when (val r = store.saveNote(title, text, e.packId, e.docId.takeIf { it >= 0 })) {
+                    message = when (val r = store.saveNote(e.title, e.text, e.packId, e.docId.takeIf { it >= 0 })) {
                         is ImportResult.Ok -> "Saved “${r.doc.title}”."
                         is ImportResult.Rejected ->
                             if (r.reason.startsWith("Already in the library")) "No changes to save." else r.reason
@@ -331,17 +343,15 @@ private fun NewPackDialog(onDismiss: () -> Unit, onCreate: (String, PackKind) ->
 
 /** Full-screen editor for a plan or note written on the phone. */
 @Composable
-private fun PlanEditor(e: Editing, onCancel: () -> Unit, onSave: (String, String) -> Unit) {
-    var title by rememberSaveable(e.docId, e.packId) { mutableStateOf(e.title) }
-    var text by rememberSaveable(e.docId, e.packId) { mutableStateOf(e.text) }
+private fun PlanEditor(e: Editing, onCancel: () -> Unit, onChange: (Editing) -> Unit, onSave: () -> Unit) {
     BackHandler(onBack = onCancel)
     Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
             TextButton(onClick = onCancel) { Text("Cancel") }
-            Button(enabled = title.isNotBlank() && text.isNotBlank(), onClick = { onSave(title, text) }) { Text("Save") }
+            Button(enabled = e.title.isNotBlank() && e.text.isNotBlank(), onClick = onSave) { Text("Save") }
         }
         OutlinedTextField(
-            value = title, onValueChange = { title = it.take(80) }, label = { Text("Title") },
+            value = e.title, onValueChange = { onChange(e.copy(title = it.take(80))) }, label = { Text("Title") },
             singleLine = true, modifier = Modifier.fillMaxWidth(),
         )
         Text(
@@ -351,7 +361,7 @@ private fun PlanEditor(e: Editing, onCancel: () -> Unit, onSave: (String, String
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         OutlinedTextField(
-            value = text, onValueChange = { text = it },
+            value = e.text, onValueChange = { onChange(e.copy(text = it)) },
             modifier = Modifier.fillMaxWidth().weight(1f),
             textStyle = MaterialTheme.typography.bodyMedium,
         )

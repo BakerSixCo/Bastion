@@ -49,6 +49,7 @@ import java.util.Locale
  */
 @Composable
 fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
+    SecureScreen()
     val ctx = LocalContext.current
     val inbox = remember { MeshInbox.get(ctx) }
     val changes by inbox.changes.collectAsState()

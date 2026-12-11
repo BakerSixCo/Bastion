@@ -44,7 +44,8 @@ private fun PinField(value: String, onChange: (String) -> Unit, label: String) {
 
 /** Shown before anything else when an app PIN is set. */
 @Composable
-fun LockScreen(onOpen: () -> Unit) {
+fun LockScreen() {
+    SecureScreen()
     val ctx = LocalContext.current
     var pin by remember { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
@@ -58,11 +59,14 @@ fun LockScreen(onOpen: () -> Unit) {
             enabled = pin.length >= 4,
             onClick = {
                 when (AppLock.submit(ctx, pin)) {
-                    AppLock.Result.OPEN -> onOpen()
+                    AppLock.Result.OPEN -> Unit
                     // Looks exactly like a normal unlock; the process restarts with empty data.
                     AppLock.Result.WIPED -> AppLock.restartAfterWipe(ctx)
-                    AppLock.Result.WRONG -> { pin = ""; note = "Wrong PIN." }
-                    AppLock.Result.LOCKED_OUT -> { pin = ""; note = "Too many tries. Wait ${AppLock.lockedForSeconds()} s." }
+                    AppLock.Result.WRONG, AppLock.Result.LOCKED_OUT -> {
+                        pin = ""
+                        val seconds = AppLock.lockedForSeconds(ctx)
+                        note = if (seconds > 0) "Too many tries. Wait $seconds s." else "Wrong PIN."
+                    }
                 }
             },
         ) { Text("Open") }
@@ -86,10 +90,10 @@ fun SecurityCard() {
             Text(
                 when {
                     !hasApp -> "No PIN. Anyone who opens this phone can open BASTION."
-                    hasWipe -> "A PIN is asked when BASTION opens. A wipe PIN is set: typing it instead erases your " +
+                    hasWipe -> "BASTION locks when you leave it or after 5 minutes without interaction. Typing the wipe PIN erases your " +
                         "library, packs, mesh inbox, approved radios and TAK certificates, then opens an empty BASTION. " +
                         "The AI model and offline reference files are kept."
-                    else -> "A PIN is asked when BASTION opens. No wipe PIN is set."
+                    else -> "BASTION locks when you leave it or after 5 minutes without interaction."
                 },
                 style = MaterialTheme.typography.bodyMedium,
             )
@@ -135,7 +139,11 @@ fun SecurityCard() {
             confirmButton = {
                 TextButton(onClick = {
                     // Changing anything needs the current app PIN (a wipe PIN typed here does NOT wipe).
-                    if (hasApp && !AppLock.checkAppPin(ctx, current)) { err = "Current PIN is wrong."; return@TextButton }
+                    if (hasApp && AppLock.confirm(ctx, current) != AppLock.Result.OPEN) {
+                        val seconds = AppLock.lockedForSeconds(ctx)
+                        err = if (seconds > 0) "Too many tries. Wait $seconds s." else "Current PIN is wrong."
+                        return@TextButton
+                    }
                     when (kind) {
                         "remove" -> { AppLock.clearPins(ctx); message = "PINs removed." }
                         "unwipe" -> { AppLock.clearWipePin(ctx); message = "Wipe PIN removed. Your app PIN is unchanged." }

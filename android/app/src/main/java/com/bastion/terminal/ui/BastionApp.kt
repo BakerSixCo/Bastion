@@ -46,11 +46,13 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import com.bastion.terminal.kiwix.ZimLibrary
+import com.bastion.terminal.security.AppLock
 
 /** [ASK] is the Guides tab (owner 12-07 "Proceed"); its name is kept so saved tab states stay valid. */
 private enum class Tab { HOME, ASK, MAP, MESH, LIBRARY }
@@ -63,9 +65,41 @@ object HomePress {
     val count = kotlinx.coroutines.flow.MutableStateFlow(0)
 }
 
-@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun BastionApp() {
+    val ctx = LocalContext.current
+    remember(ctx) { AppLock.needsPin(ctx) }
+    val sessionOpen by AppLock.sessionOpen.collectAsState()
+    val screens = rememberSaveableStateHolder()
+    // Turn-by-turn keeps the screen on even when the app PIN screen is showing.
+    val routeSession = remember { RouteSession.get(ctx) }
+    val rootView = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.DisposableEffect(routeSession.navigating) {
+        rootView.keepScreenOn = routeSession.navigating
+        onDispose { rootView.keepScreenOn = false }
+    }
+
+    // Restore the library and keep the mesh running even before the user unlocks.
+    LaunchedEffect(Unit) {
+        ZimLibrary.get(ctx).restore()
+        com.bastion.terminal.data.LibraryStore.get(ctx).importKit(ZimLibrary.get(ctx))
+    }
+    if (com.bastion.terminal.ai.AiAnswerPolicy.chatModelAllowed) LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
+    LaunchedEffect(Unit) { com.bastion.terminal.BastionService.sync(ctx) }
+    LaunchedEffect(Unit) { com.bastion.terminal.mesh.MeshInbox.reconnect(ctx) }
+
+    if (!sessionOpen && AppLock.hasAppPin(ctx)) {
+        Surface(color = MaterialTheme.colorScheme.background) { LockScreen() }
+    } else {
+        // An external picker can return while the PIN screen is up. Its launcher key survives
+        // the lock and the activity result is delivered when the original screen is composed again.
+        screens.SaveableStateProvider("unlocked") { BastionContent() }
+    }
+}
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+private fun BastionContent() {
     var tab by rememberSaveable { mutableStateOf(Tab.HOME) }
     // Each tab keeps its own saved state (map view, scroll, typed text) while another tab, Settings or a reader is
     // open, like Navigation's back stack (screen tour 12-01: reopening Map jumped back to the phone mid-route).
@@ -91,38 +125,7 @@ fun BastionApp() {
         }
     }
 
-    // Open every ZIM in BASTION's reference folders (phone storage and SD card).
     val ctx = LocalContext.current
-    // Turn-by-turn keeps the screen on whichever tab is open.
-    val routeSession = androidx.compose.runtime.remember { RouteSession.get(ctx) }
-    val rootView = androidx.compose.ui.platform.LocalView.current
-    androidx.compose.runtime.DisposableEffect(routeSession.navigating) {
-        rootView.keepScreenOn = routeSession.navigating
-        onDispose { }
-    }
-    // Then add the kit's documents (the docs folder, and PDFs inside document bundles) to the library.
-    LaunchedEffect(Unit) {
-        ZimLibrary.get(ctx).restore()
-        com.bastion.terminal.data.LibraryStore.get(ctx).importKit(ZimLibrary.get(ctx))
-    }
-    // The AI model that suits this phone's memory, from BASTION's models folder (no file picker). Beside the
-    // documents, not after them: indexing a kit's documents takes minutes.
-    // Release builds have no chat model (AiAnswerPolicy.chatModelAllowed): nothing is imported.
-    if (com.bastion.terminal.ai.AiAnswerPolicy.chatModelAllowed) LaunchedEffect(Unit) { com.bastion.terminal.ai.LocalAi.get(ctx).checkKit() }
-    // Always-on service (if enabled): keeps the mesh inbox and auto-answer alive in the background.
-    LaunchedEffect(Unit) { com.bastion.terminal.BastionService.sync(ctx) }
-    // Make sure the mesh inbox reader is actually connected (Android can leave it unbound).
-    LaunchedEffect(Unit) { com.bastion.terminal.mesh.MeshInbox.reconnect(ctx) }
-
-    // App PIN, if one is set. The wipe PIN is typed in the same box.
-    var locked by androidx.compose.runtime.remember {
-        mutableStateOf(com.bastion.terminal.security.AppLock.needsPin(ctx))
-    }
-    if (locked) {
-        Surface(color = MaterialTheme.colorScheme.background) { LockScreen(onOpen = { locked = false }) }
-        return
-    }
-
     var needsDisclaimer by androidx.compose.runtime.remember { mutableStateOf(Disclaimer.required(ctx)) }
     if (needsDisclaimer) {
         DisclaimerGate(onAccepted = { needsDisclaimer = false })
