@@ -13,7 +13,6 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
@@ -32,6 +31,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.GpsReading
 import com.bastion.terminal.nav.SkyReport
 import kotlinx.coroutines.delay
 import java.time.ZoneId
@@ -47,21 +47,20 @@ import kotlin.math.sin
 fun SkyTool(modifier: Modifier = Modifier, onRead: (String) -> Unit = {}) {
     val ctx = LocalContext.current
     val location = remember { LocationSource.get(ctx) }
-    val fix by location.fix.collectAsState()
-    var hasGps by remember { androidx.compose.runtime.mutableStateOf(location.hasPermission()) }
-    val askGps = rememberLocationAsk(onGranted = { hasGps = true })
-    LaunchedEffect(hasGps) { if (hasGps) location.start() }
+    val gps = rememberGpsReading(location)
+    val askGps = rememberLocationAsk(onGranted = location::start)
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
     LaunchedEffect(Unit) { while (true) { delay(30_000); now = System.currentTimeMillis() } }
 
     Card(modifier.fillMaxWidth()) {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text("Sky: stars, moon and light", style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
-            val f = fix
+            val f = gps.fix
             if (f == null) {
-                Text(if (hasGps) "Waiting for a GPS position…" else "The sky depends on where you are: allow GPS.",
-                    style = MaterialTheme.typography.bodyMedium)
-                if (!hasGps) OutlinedButton(onClick = { askGps.ask() }) { Text(LocationPermission.action(askGps.blocked)) }
+                GpsNotice(gps.status)
+                if (gps.status == GpsReading.Status.NO_PERMISSION) {
+                    OutlinedButton(onClick = { askGps.ask() }) { Text(LocationPermission.action(askGps.blocked)) }
+                }
                 return@Column
             }
             val report = remember(now, f.lat, f.lon) { SkyReport.build(now, f.lat, f.lon, ZoneId.systemDefault()) }

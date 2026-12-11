@@ -39,6 +39,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.GpsReading
 import com.bastion.terminal.nav.Nav
 import com.bastion.terminal.nav.Retrace
 import com.bastion.terminal.nav.Trail
@@ -62,7 +63,6 @@ internal object TrailText {
     const val STOP_GUIDING = "Stop walking back"
     const val FORGET = "Forget trail"
     const val FORGET_ASK = "Forget this trail? It cannot be brought back."
-    const val WAITING = "Waiting for a GPS fix…"
     const val ARRIVED = "You are back at the start of your trail."
     const val STRAIGHT = "No GPS fix on this stretch on the way out: the line here is straight, not the way you walked."
     const val NOT_KNOWN = "The arrow points straight at the next point of your trail. It does not know cliffs, rivers, " +
@@ -125,13 +125,13 @@ internal fun TrailScreen(onClose: () -> Unit) {
         }
         Text(TrailText.MEMORY_ONLY, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold)
 
-        if (!field.permission) {
+        if (!field.gpsOn) {
+            GpsNotice(GpsReading.Status.OFF)
+        } else if (!field.permission) {
             FilledTonalButton(onClick = field.askPermission, modifier = Modifier.heightIn(min = 56.dp)) {
                 Text(LocationPermission.action(field.locationBlocked))
             }
             if (field.locationBlocked) Text(LocationPermission.BLOCKED_HELP, style = MaterialTheme.typography.bodyMedium)
-        } else if (!field.gpsOn) {
-            FilledTonalButton(onClick = field.openLocationSettings, modifier = Modifier.heightIn(min = 56.dp)) { Text("Turn on Location") }
         }
         val ready = field.permission && field.gpsOn
         val has = st.points.isNotEmpty()
@@ -156,7 +156,7 @@ internal fun TrailScreen(onClose: () -> Unit) {
             TrailSession.Mode.RECORDING -> {
                 Text(TrailText.recording(st.points.size, st.lengthM), style = MaterialTheme.typography.titleMedium)
                 if (st.full) Text(TrailText.FULL, color = MaterialTheme.colorScheme.error)
-                if (!has) Text(TrailText.WAITING, color = dim)
+                if (ready && !has) GpsNotice(GpsReading.Status.WAITING)
                 Button(onClick = { session.walkBack() }, enabled = has, modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp)) {
                     Text(TrailText.WALK_BACK, fontSize = 22.sp, fontWeight = FontWeight.Bold)
                 }
@@ -165,9 +165,9 @@ internal fun TrailScreen(onClose: () -> Unit) {
                 }
             }
             TrailSession.Mode.RETRACING -> {
-                val s = st.step
+                val s = st.step.takeIf { ready }
                 when {
-                    s == null -> Text(TrailText.WAITING, style = MaterialTheme.typography.titleLarge)
+                    s == null -> if (ready) GpsNotice(GpsReading.Status.WAITING)
                     s.arrived -> Text(TrailText.ARRIVED, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                     else -> {
                         Text("Next point of your trail", style = MaterialTheme.typography.titleMedium, color = dim)
@@ -183,7 +183,7 @@ internal fun TrailScreen(onClose: () -> Unit) {
                 }
             }
         }
-        if (has) TrailSketch(st.points, field.fix?.takeIf { field.permission }, st.step)
+        if (has) TrailSketch(st.points, field.fix?.takeIf { ready }, st.step.takeIf { ready })
     }
 
     if (askForget) {

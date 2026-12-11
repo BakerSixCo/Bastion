@@ -10,6 +10,7 @@ import com.bastion.terminal.ai.CardStore
 import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.link.TakContact
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.GpsReading
 import com.bastion.terminal.nav.Nav
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -237,7 +238,8 @@ object MeshAutoResponder {
         val who = job.msg.sender
         val contacts = LinkClient.get(app).contacts.value
         val asker = MeshAuth.exactContact(who, contacts.filter { it.hasPosition }) { it.callsign }
-        val mine = LocationSource.get(app).fix.value
+        val gps = LocationSource.get(app).readingNow()
+        val mine = gps.fix
         // "@base" / "@hq" / "@bastion" = this phone, when it has a GPS fix.
         val self = mine?.let {
             TakContact(
@@ -252,20 +254,22 @@ object MeshAutoResponder {
         // "@gas", "@hospital": the nearest place of that kind on the offline maps — unless a unit goes by that name.
         val kind = Nav.placeKind(target)
         if (kind != null && to == null) {
-            nearest(app, job, kind, from, if (asker != null) "you" else "BASTION")
+            nearest(app, job, kind, from, if (asker != null) "you" else "BASTION", gps.status)
             return
         }
-        val body = if (to == null) "No position known for \"$target\"." else Nav.answer(
-            to.callsign, listOf(to), from,
-            if (asker != null) "you" else "BASTION", System.currentTimeMillis(),
-        )
+        val locationNote = navigationLocationNote(gps.status).takeIf { selfTarget || (from == null && to?.hasPosition == true) }
+        val body = when {
+            selfTarget && locationNote != null -> locationNote
+            to == null -> "No position known for \"$target\"."
+            else -> Nav.answer(to.callsign, listOf(to), from, if (asker != null) "you" else "BASTION", System.currentTimeMillis())
+        }
         // Plain ASCII for radio screens: the degree sign showed as "##" on the simulated node.
-        val text = navigationReply(body)
+        val text = navigationReply(body, locationNote.takeIf { !selfTarget })
         if (!sendAutomatic(app, job, text)) return
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
         MeshDiagnostics.record(MeshEvent.POSITION, bytes = MeshBridge.byteLength(text))
         MeshDiagnostics.detail(MeshEvent.POSITION) { "sender=$who" }
-        _status.value = "Sent $who a position for “$target”."
+        _status.value = if (to?.hasPosition == true) "Sent $who a position for “$target”." else "Sent $who a NAV reply for “$target”."
         // If an offline map covers both ends, follow with a walking route worked out from the
         // ground (computed like the bearing above — the AI model is not involved).
         val route = if (from != null && to?.hasPosition == true) {
@@ -376,12 +380,12 @@ object MeshAutoResponder {
     }
 
     /** Answers "@gas": the nearest places of one kind, then a walking route to the first if the maps can work one out. */
-    private suspend fun nearest(app: Context, job: Job, kind: String, from: Nav.Fix?, fromName: String) {
+    private suspend fun nearest(app: Context, job: Job, kind: String, from: Nav.Fix?, fromName: String, status: GpsReading.Status) {
         val who = job.msg.sender
         val maps = com.bastion.terminal.map.MapPacks.get(app)
         val found = if (from == null) emptyList() else runCatching { maps.nearest(from.lat, from.lon, kind, 2) }.getOrDefault(emptyList())
         val body = when {
-            from == null -> "I have no position for you or for BASTION, so I cannot find the nearest ${kind.lowercase()}."
+            from == null -> navigationLocationNote(status) ?: "I have no position to find the nearest ${kind.lowercase()}."
             maps.packs.value.none { p -> p.layers.any { it.point } } -> "My maps have no places on them."
             else -> Nav.placeAnswer(
                 kind,
@@ -399,7 +403,7 @@ object MeshAutoResponder {
         MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
         MeshDiagnostics.record(MeshEvent.NEAREST, count = found.size, bytes = MeshBridge.byteLength(text))
         MeshDiagnostics.detail(MeshEvent.NEAREST) { "sender=$who" }
-        _status.value = "Sent $who the nearest ${kind.lowercase()}."
+        _status.value = if (found.isNotEmpty()) "Sent $who the nearest ${kind.lowercase()}." else "Sent $who a NAV reply for ${kind.lowercase()}."
         val to = found.firstOrNull() ?: return
         val route = runCatching { maps.routeBetween(from!!.lat, from.lon, to.lat, to.lon) }.getOrNull() ?: return
         if (route.meters <= 150) return
@@ -415,10 +419,17 @@ object MeshAutoResponder {
         MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
     }
 
-    private fun navigationReply(body: String): String {
-        val message = NAV_PREFIX + body.replace("°", " deg")
+    internal fun navigationLocationNote(status: GpsReading.Status): String? = when (status) {
+        GpsReading.Status.OFF -> "Location is off on BASTION. Turn it on in Android Location settings."
+        GpsReading.Status.NO_PERMISSION -> "Location is not allowed on BASTION."
+        GpsReading.Status.WAITING -> "BASTION is waiting for GPS. ${GpsReading.FIRST_FIX}"
+        GpsReading.Status.FIX -> null
+    }
+
+    internal fun navigationReply(body: String, locationNote: String? = null): String {
+        val message = NAV_PREFIX + listOfNotNull(body, locationNote).joinToString(" ").replace("°", " deg")
         return message.takeIf { MeshBridge.byteLength(it) <= MeshBridge.MAX_BYTES }
-            ?: (NAV_PREFIX + "Details too long for radio.")
+            ?: (NAV_PREFIX + listOfNotNull("Details too long for radio.", locationNote).joinToString(" "))
     }
 
     private fun routePackets(summary: String, legs: List<String>): List<String> =

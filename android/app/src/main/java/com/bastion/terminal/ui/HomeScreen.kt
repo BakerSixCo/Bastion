@@ -3,7 +3,6 @@ package com.bastion.terminal.ui
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
-import android.location.LocationManager
 import android.os.BatteryManager
 import android.os.SystemClock
 import androidx.compose.foundation.layout.Arrangement
@@ -63,6 +62,7 @@ import com.bastion.terminal.guide.FlowStore
 import com.bastion.terminal.guide.GuideText
 import com.bastion.terminal.mesh.MeshInbox
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.GpsReading
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
@@ -198,16 +198,16 @@ private fun PositionCard(s: FieldState, onOpenMap: () -> Unit, onOpenTrail: () -
                 Text(p.main, style = MaterialTheme.typography.titleLarge)
             }
             Text(p.detail, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            if (!s.permission && s.locationBlocked) {
+            if (s.gpsOn && !s.permission && s.locationBlocked) {
                 Text(LocationPermission.BLOCKED_HELP, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                if (!s.permission) {
+                if (!s.gpsOn) {
+                    FilledTonalButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
+                } else if (!s.permission) {
                     FilledTonalButton(onClick = s.askPermission, modifier = Modifier.heightIn(min = 48.dp)) {
                         Text(LocationPermission.action(s.locationBlocked))
                     }
-                } else if (!s.gpsOn) {
-                    FilledTonalButton(onClick = { s.openLocationSettings() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Turn on Location") }
                 }
                 TextButton(onClick = onOpenMap, modifier = Modifier.heightIn(min = 48.dp)) { Text("Open map") }
                 // Retrace trail ("walk back the way I came"); says when one is recording.
@@ -294,38 +294,27 @@ internal class FieldState(
 internal fun rememberFieldState(): FieldState {
     val ctx = LocalContext.current
     val loc = remember { LocationSource.get(ctx) }
-    val fix by loc.fix.collectAsState()
-    var permission by remember { mutableStateOf(loc.hasPermission()) }
-    var gpsOn by remember { mutableStateOf(gpsEnabled(ctx)) }
+    val reading = rememberGpsReading(loc)
+    val fix = if (reading.status == GpsReading.Status.OFF) reading.lastFix else reading.fix
     var now by remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
-    val ask = rememberLocationAsk(onGranted = { permission = true; loc.start() })
+    val ask = rememberLocationAsk(onGranted = loc::start)
     LaunchedEffect(Unit) {
         while (true) {
-            permission = loc.hasPermission()
-            gpsOn = gpsEnabled(ctx)
-            if (permission && gpsOn) loc.start()
+            loc.start()
             now = SystemClock.elapsedRealtime()
             delay(5_000)
         }
     }
     val age = fix?.let { f -> f.elapsedMs?.let { now - it } ?: (System.currentTimeMillis() - f.time) }
     return FieldState(
-        permission, gpsOn, HomeText.position(permission, gpsOn, fix, age), now,
+        reading.permitted, reading.enabled, HomeText.position(reading.permitted, reading.enabled, fix, age), now,
         locationBlocked = ask.blocked,
         askPermission = { ask.ask() },
-        openLocationSettings = {
-            runCatching {
-                ctx.startActivity(Intent(android.provider.Settings.ACTION_LOCATION_SOURCE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-            }
-        },
+        openLocationSettings = { openLocationSettings(ctx) },
         fix = fix,
         ageMs = age,
     )
 }
-
-private fun gpsEnabled(c: Context): Boolean =
-    runCatching { (c.getSystemService(Context.LOCATION_SERVICE) as LocationManager).isProviderEnabled(LocationManager.GPS_PROVIDER) }
-        .getOrDefault(false)
 
 /** Percent and charging from Android's sticky battery broadcast (no permission). Null when Android doesn't say. */
 private fun batteryOf(c: Context): Pair<Int?, Boolean> {

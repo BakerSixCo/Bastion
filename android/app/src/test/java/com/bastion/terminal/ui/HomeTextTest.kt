@@ -14,7 +14,10 @@ class HomeTextTest {
     fun noPermissionNoGpsNoFix() {
         assertEquals("Location not allowed", HomeText.position(permission = false, gpsOn = true, fix = boise, ageMs = 1_000).main)
         assertEquals("Location is off", HomeText.position(true, gpsOn = false, fix = null, ageMs = null).main)
-        assertEquals("Waiting for GPS…", HomeText.position(true, true, null, null).main)
+        val waiting = HomeText.position(true, true, null, null)
+        assertEquals("Waiting for GPS…", waiting.main)
+        assertTrue(waiting.detail.contains("Without online GPS assistance"))
+        assertTrue(waiting.detail.contains("several minutes outdoors under open sky"))
     }
 
     @Test

@@ -31,4 +31,14 @@ class GpsSubscriptionTest {
         assertTrue(gps.listening); assertEquals(3, requests)
         gps.stop(); assertFalse(gps.listening)
     }
+
+    @Test fun restartCanRestoreFastRate() {
+        val rates = mutableListOf<Boolean>()
+        val gps = GpsSubscription(request = { rates += it }, remove = {})
+        gps.start()
+        gps.stop()
+        gps.start(fast = true)
+        assertEquals(listOf(false, true), rates)
+        assertTrue(gps.listening)
+    }
 }

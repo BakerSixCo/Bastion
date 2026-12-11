@@ -87,6 +87,7 @@ import com.bastion.terminal.map.TerrainRoute
 import com.bastion.terminal.map.RoadGraph
 import com.bastion.terminal.map.TileCache
 import com.bastion.terminal.nav.LocationSource
+import com.bastion.terminal.nav.GpsReading
 import com.bastion.terminal.nav.Nav
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -255,11 +256,10 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
 
     // Position and team.
     val location = remember { LocationSource.get(ctx) }
-    val fix by location.fix.collectAsState()
-    var hasGps by remember { mutableStateOf(location.hasPermission()) }
+    val gps = rememberGpsReading(location)
+    val fix = gps.fix
     // Precise and approximate together (Android 12+ drops a request for precise alone); Phone settings once turned down.
-    val askGps = rememberLocationAsk(onGranted = { hasGps = true })
-    LaunchedEffect(hasGps) { if (hasGps) location.start() }
+    val askGps = rememberLocationAsk(onGranted = location::start)
     val link = remember { LinkClient.get(ctx) }
     val contacts by link.contacts.collectAsState()
     val takDrawings by link.drawings.collectAsState()
@@ -327,6 +327,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     var destName by rs::destName
     var route by rs::route
     var routeNote by rs::routeNote
+    var locatingMe by remember { mutableStateOf(false) }
     var showGoTo by remember { mutableStateOf(false) }
     val pinStore = remember { com.bastion.terminal.map.Pins.get(ctx) }
     val pins by pinStore.pins.collectAsState()
@@ -356,6 +357,18 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
     }
 
     fun plan() = rs.plan()
+
+    LaunchedEffect(locatingMe, fix) {
+        if (!locatingMe || fix == null) return@LaunchedEffect
+        locatingMe = false
+        if (store.covers(fix.lat, fix.lon)) {
+            cx = Geo.x(fix.lon); cy = Geo.y(fix.lat)
+            if (zoom < 14) zoom = 14.0.coerceAtMost(maxZoom)
+        } else routeNote = "You are off the maps on this phone."
+    }
+    LaunchedEffect(rs.waitingForStart, navigating, fix) {
+        if (rs.waitingForStart && !navigating && fix != null) plan()
+    }
 
     // While navigating, the map follows the phone.
     LaunchedEffect(navState) {
@@ -688,11 +701,20 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             FilledTonalButton(onClick = { showLayers = true }) { Text("Layers") }
             FilledTonalButton(onClick = { showGoTo = true }) { Text("Go to") }
             FilledTonalButton(onClick = {
-                val f = fix
-                if (!hasGps) hasGps = location.hasPermission()   // allowed in Phone settings since
-                if (!hasGps) { if (askGps.blocked) routeNote = LocationPermission.BLOCKED_HELP; askGps.ask() }
-                else if (f != null && store.covers(f.lat, f.lon)) { cx = Geo.x(f.lon); cy = Geo.y(f.lat); if (zoom < 14) zoom = 14.0.coerceAtMost(maxZoom) }
-                else routeNote = if (f == null) "No GPS position yet. Outdoors it can take a minute." else "You are off the maps on this phone."
+                location.start()
+                val now = location.reading.value
+                val f = now.fix
+                when {
+                    f != null && store.covers(f.lat, f.lon) -> {
+                        cx = Geo.x(f.lon); cy = Geo.y(f.lat)
+                        if (zoom < 14) zoom = 14.0.coerceAtMost(maxZoom)
+                    }
+                    f != null -> routeNote = "You are off the maps on this phone."
+                    else -> {
+                        locatingMe = true
+                        if (now.status == GpsReading.Status.NO_PERMISSION) askGps.ask()
+                    }
+                }
             }) { Text("Me") }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 FilledTonalButton(onClick = { zoom = (zoom - 1).coerceAtLeast(minZoom) }, modifier = Modifier.size(48.dp), contentPadding = PaddingValues(0.dp)) { Text("−") }
@@ -702,7 +724,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
 
         // Turn-by-turn: big next instruction on top, what is left and two large buttons at the bottom.
         if (navigating) {
-            val s = navState
+            val s = navState.takeIf { fix != null }
             Card(
                 Modifier.align(Alignment.TopCenter).fillMaxWidth().padding(8.dp),
                 colors = androidx.compose.material3.CardDefaults.cardColors(containerColor = Color(0xFF1B5E20), contentColor = Color.White),
@@ -710,9 +732,18 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                 Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                     Text(s?.let { Guidance.arrow(it.next.turn) } ?: "…", fontSize = 56.sp, fontWeight = FontWeight.Bold)
                     Column {
-                        // No instruction while rerouting or after a failed reroute: show why instead.
-                        Text(s?.let { RoadGraph.miles(it.toNext) } ?: if (routeNote.isNotBlank()) "No directions" else "Waiting for GPS…", fontSize = 30.sp, fontWeight = FontWeight.Bold)
-                        Text(s?.let { Guidance.instruction(it.next) } ?: routeNote, fontSize = 20.sp)
+                        when {
+                            s != null -> {
+                                Text(RoadGraph.miles(s.toNext), fontSize = 30.sp, fontWeight = FontWeight.Bold)
+                                Text(Guidance.instruction(s.next), fontSize = 20.sp)
+                            }
+                            fix == null -> MapGpsNotice(gps, askGps)
+                            routeNote.isBlank() -> GpsNotice(GpsReading.Status.WAITING)
+                            else -> {
+                                Text("No directions", fontSize = 30.sp, fontWeight = FontWeight.Bold)
+                                Text(routeNote, fontSize = 20.sp)
+                            }
+                        }
                     }
                 }
             }
@@ -731,6 +762,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Button(
                             onClick = { rs.blockAhead() },
+                            enabled = fix != null,
                             colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = Color(0xFFB71C1C)),
                             modifier = Modifier.weight(1f).height(56.dp),
                         ) { Text("Blocked ahead", fontSize = 18.sp) }
@@ -748,7 +780,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
         }
 
         // Route card, bottom.
-        if (!navigating && (dest != null || routeNote.isNotBlank())) {
+        if (!navigating && (dest != null || routeNote.isNotBlank() || locatingMe)) {
             Card(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(start = 8.dp, end = 8.dp, bottom = 34.dp)) {
                 Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (dest != null) Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -790,6 +822,8 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                         }
                     }
                     if (routeNote.isNotBlank()) Text(routeNote, style = MaterialTheme.typography.bodyMedium)
+                    if (locatingMe || rs.waitingForStart) MapGpsNotice(gps, askGps)
+                    if (rs.waitingForStart) Text("Long-press the map and choose \"Start here\" to set a start manually.", style = MaterialTheme.typography.bodySmall)
                     Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if ((!drive && route != null) || (drive && drives.isNotEmpty())) TextButton(onClick = { showLegs = !showLegs }) { Text(if (showLegs) "Hide steps" else "Show steps") }
                         if (drive && drives.isNotEmpty() && fix != null) Button(onClick = {
@@ -798,7 +832,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                         }) { Text("Go") }
                         if (drive && dest != null && fix != null) TextButton(onClick = { start = null; plan() }) { Text("Reroute from me") }
                         if (blockedAt.isNotEmpty()) TextButton(onClick = { blockedAt.clear(); plan() }) { Text("Unblock (${blockedAt.size})") }
-                        TextButton(onClick = { rs.clear() }) { Text("Clear") }
+                        TextButton(onClick = { locatingMe = false; rs.clear() }) { Text("Clear") }
                     }
                 }
             }
@@ -912,6 +946,7 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text("Or long-press anywhere on the map.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    if (fix == null) MapGpsNotice(gps, askGps)
                     if (packs.any { p -> p.layers.any { it.point } }) {
                         // Nearest place of a kind: from this phone, or from the middle of the map with no GPS.
                         val f = fix
@@ -980,6 +1015,15 @@ private fun MapView(store: MapPacks, packs: List<MapPack>, modifier: Modifier) {
                 }
             },
         )
+    }
+}
+
+@Composable
+private fun MapGpsNotice(gps: GpsReading, ask: LocationAsk) {
+    GpsNotice(gps.status)
+    if (gps.status == GpsReading.Status.NO_PERMISSION) {
+        OutlinedButton(onClick = ask::ask) { Text(LocationPermission.action(ask.blocked)) }
+        if (ask.blocked) Text(LocationPermission.BLOCKED_HELP, style = MaterialTheme.typography.bodySmall)
     }
 }
 

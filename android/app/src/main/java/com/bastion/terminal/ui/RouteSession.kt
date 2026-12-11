@@ -68,8 +68,8 @@ class RouteSession private constructor(private val app: Context) {
     private var mph = 0.0
     /** Counts plan requests: a search result is used only if no newer request (or Clear) came after it. */
     private var request = 0
-    /** Navigating, but no current GPS fix to plan from yet: plan on the next one. */
-    private var planOnFix = false
+    /** No start was chosen and GPS has yet to supply one. */
+    var waitingForStart by mutableStateOf(false); private set
 
     /** A fix is current enough to navigate by (the cached last position may be far behind). */
     private fun isFresh(f: Nav.Fix) = Guidance.fresh(f.elapsedMs, SystemClock.elapsedRealtime())
@@ -85,14 +85,12 @@ class RouteSession private constructor(private val app: Context) {
         val req = ++request
         val to = dest ?: return
         // While navigating, only a current fix counts as "here".
-        val gps = location.fix.value?.takeIf { !navigating || isFresh(it) }
+        val gps = location.readingNow().fix?.takeIf { !navigating || isFresh(it) }
         val from = start ?: gps?.let { it.lat to it.lon }
         route = null; drives = emptyList(); chosen = 0
         navState = null   // never leave the old instruction up while a new route is worked out
-        if (from == null) {
-            if (navigating) { planOnFix = true; routeNote = "Waiting for a current GPS position…"; return }
-            routeNote = "Destination set. No GPS position yet — long-press the map and choose \"Start here\"."; return
-        }
+        waitingForStart = from == null
+        if (from == null) { routeNote = ""; return }
         if (drive) {
             routeNote = "Working out driving routes…"
             scope.launch {
@@ -136,19 +134,25 @@ class RouteSession private constructor(private val app: Context) {
 
     /** Starts turn-by-turn from where the phone is. */
     fun startNav() {
-        navState = null; offCount = 0; lastFix = null; mph = 0.0; planOnFix = false
+        navState = null; offCount = 0; lastFix = null; mph = 0.0; waitingForStart = false
         if (tts == null) tts = TextToSpeech(app) { ok -> if (ok == TextToSpeech.SUCCESS) chooseOfflineVoice() else voiceNote = com.bastion.terminal.nav.OfflineVoice.NONE }
         navigating = true
         location.fast(true)
         // Planned from a chosen start: plan again from here (on a current fix; plan() waits for one).
         if (start != null) { start = null; plan() }
         navJob?.cancel()
-        navJob = scope.launch { location.fix.collect { f -> if (f != null) onFix(f) } }
+        navJob = scope.launch {
+            location.reading.collect { reading ->
+                val f = reading.fix
+                if (f != null) onFix(f)
+                else { navState = null; lastFix = null; offCount = 0; mph = 0.0; tts?.stop() }
+            }
+        }
     }
 
     /** [stopSpeech] false lets the last words ("You have arrived.") finish. */
     fun endNav(stopSpeech: Boolean = true) {
-        navigating = false; planOnFix = false
+        navigating = false; waitingForStart = false
         navJob?.cancel(); navJob = null
         location.fast(false)
         if (stopSpeech) tts?.stop()
@@ -166,7 +170,7 @@ class RouteSession private constructor(private val app: Context) {
     /** Blocks the road 100 m ahead on the route and reroutes from here. */
     fun blockAhead() {
         val st = navState; val g = guidance
-        val at = if (st != null && g != null) g.pointAhead(st.along, 100.0) else location.fix.value?.let { it.lat to it.lon }
+        val at = if (st != null && g != null) g.pointAhead(st.along, 100.0) else location.readingNow().fix?.let { it.lat to it.lon }
         if (at != null) { blockedAt += at; start = null; plan() }
         say("Road blocked. Rerouting.")
     }
@@ -203,7 +207,7 @@ class RouteSession private constructor(private val app: Context) {
             if (dt in 0.5..30.0) mph = Cot.distanceMeters(p.lat, p.lon, f.lat, f.lon) / dt / 0.44704
         }
         lastFix = f
-        if (planOnFix) { planOnFix = false; plan(); return }
+        if (waitingForStart) { plan(); return }
         val g = guidance ?: return
         val acc = f.accuracyM
         val s = g.update(f.lat, f.lon, acc)
