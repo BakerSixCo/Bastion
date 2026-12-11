@@ -93,15 +93,15 @@ internal fun PositionScreen(onClose: () -> Unit) {
             Text(p.main, style = MaterialTheme.typography.titleLarge)
         }
         Text(p.detail, style = MaterialTheme.typography.bodyLarge, color = dim)
-        if (!field.permission) {
+        if (!field.gpsOn) {
+            FilledTonalButton(onClick = field.openLocationSettings, modifier = Modifier.heightIn(min = 56.dp)) { Text("Turn on Location") }
+        } else if (!field.permission) {
             FilledTonalButton(onClick = field.askPermission, modifier = Modifier.heightIn(min = 56.dp)) {
                 Text(LocationPermission.action(field.locationBlocked))
             }
-        } else if (!field.gpsOn) {
-            FilledTonalButton(onClick = field.openLocationSettings, modifier = Modifier.heightIn(min = 56.dp)) { Text("Turn on Location") }
         }
 
-        val message = PositionText.message(fix, field.ageMs)
+        val message = PositionText.message(fix, field.ageMs.takeIf { field.gpsOn })
         if (installed) {
             Button(
                 onClick = { note = if (MeshBridge.share(ctx, message)) PositionText.HANDED else PositionText.SHARE_FAILED },

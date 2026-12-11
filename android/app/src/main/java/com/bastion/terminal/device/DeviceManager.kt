@@ -11,6 +11,7 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
+import android.location.LocationManager
 import android.net.Uri
 import android.os.Build
 import android.provider.Telephony
@@ -79,7 +80,7 @@ object DeviceManager {
     }
 
     /**
-     * Grants permissions to BASTION and every installed companion, and makes
+     * Enables Location, grants permissions to BASTION and every installed companion, and makes
      * BASTION the home screen. Returns plain-words lines of what was done.
      */
     fun apply(c: Context): List<String> {
@@ -93,6 +94,15 @@ object DeviceManager {
             }.getOrDefault(false)
         }
         out += "BASTION: ${grant(c.packageName, OWN)} permission(s) granted."
+        out += if (Build.VERSION.SDK_INT >= 30) {
+            runCatching {
+                d.setLocationEnabled(a, true)
+                if (c.getSystemService(LocationManager::class.java)?.isLocationEnabled == true) "Location is on."
+                else "Could not turn on Location. Open Android Location settings to turn it on."
+            }.getOrElse { "Could not turn on Location (${it.javaClass.simpleName}). Open Android Location settings to turn it on." }
+        } else {
+            "Automatic Location setup requires Android 11 or later. To turn it on, open Android Location settings."
+        }
         for ((pkg, perms) in COMPANIONS) {
             out += if (installed(c, pkg)) "$pkg: ${grant(pkg, perms)} permission(s) granted." else "$pkg: not installed."
         }

@@ -10,7 +10,11 @@ import android.net.Uri
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -18,6 +22,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.app.ActivityCompat
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.bastion.terminal.nav.GpsReading
+import com.bastion.terminal.nav.LocationSource
 
 /** The rules for asking for location, as plain functions (LocationAskTest). */
 internal object LocationPermission {
@@ -92,3 +98,32 @@ internal fun rememberLocationAsk(onGranted: () -> Unit = {}): LocationAsk {
 }
 
 private const val ASKED = "location_asked"
+
+@Composable
+internal fun rememberGpsReading(source: LocationSource): GpsReading {
+    val reading by source.reading.collectAsState()
+    LifecycleResumeEffect(source) {
+        source.start()
+        onPauseOrDispose { }
+    }
+    return reading
+}
+
+internal fun openLocationSettings(context: Context) {
+    runCatching {
+        context.startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    }
+}
+
+@Composable
+internal fun LocationSettingsButton() {
+    val context = LocalContext.current
+    OutlinedButton(onClick = { openLocationSettings(context) }) { Text("Turn on Location") }
+}
+
+@Composable
+internal fun GpsNotice(status: GpsReading.Status) {
+    status.notice?.let { Text(it, style = MaterialTheme.typography.bodyMedium) }
+    if (status == GpsReading.Status.OFF) LocationSettingsButton()
+    if (status == GpsReading.Status.WAITING) Text(GpsReading.FIRST_FIX, style = MaterialTheme.typography.bodySmall)
+}

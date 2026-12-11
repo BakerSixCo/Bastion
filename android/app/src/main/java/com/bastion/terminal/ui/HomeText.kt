@@ -1,6 +1,7 @@
 package com.bastion.terminal.ui
 
 import com.bastion.terminal.map.Mgrs
+import com.bastion.terminal.nav.GpsReading
 import com.bastion.terminal.nav.Nav
 import kotlin.math.roundToInt
 
@@ -50,8 +51,8 @@ internal object HomeText {
      * there is no fix).
      */
     fun position(permission: Boolean, gpsOn: Boolean, fix: Nav.Fix?, ageMs: Long?): Position {
-        if (!permission) return Position("Location not allowed", "Allow BASTION to use GPS to see your grid here.", false)
-        val grid = fix?.let { Mgrs.format(it.lat, it.lon) }
+        if (gpsOn && !permission) return Position("Location not allowed", "Allow BASTION to use GPS to see your grid here.", false)
+        val grid = fix?.takeIf { permission }?.let { Mgrs.format(it.lat, it.lon) }
         val last = if (fix != null && ageMs != null) {
             val acc = fix.accuracyM?.let { "± ${it.roundToInt()} m · " }.orEmpty()
             if (grid.isNullOrBlank()) null else Triple(grid, acc, age(ageMs))
@@ -59,9 +60,9 @@ internal object HomeText {
         if (!gpsOn) return if (last != null) Position(last.first, "Location is off. Last fix ${last.third}.", false, grid = true, age = last.third)
         else Position("Location is off", "Turn on Location in Phone settings to see your grid.", false)
         if (fix != null && grid.isNullOrBlank()) return Position("Outside the MGRS grid", "MGRS covers 80°S to 84°N.", ageMs != null && ageMs <= STALE_MS)
-        if (last == null) return Position("Waiting for GPS…", "A first fix outdoors can take a minute or more.", false)
+        if (last == null) return Position("Waiting for GPS…", GpsReading.FIRST_FIX, false)
         return if (ageMs!! <= STALE_MS) Position(last.first, "${last.second}${last.third}", true, grid = true, age = last.third)
-        else Position(last.first, "Last fix ${last.third}. Waiting for a new one…", false, grid = true, age = last.third)
+        else Position(last.first, "Last fix ${last.third}. Waiting for a new one… ${GpsReading.FIRST_FIX}", false, grid = true, age = last.third)
     }
 
     /** Shown until the inbox has been read; "No new messages" is only said once it is known. */
@@ -98,8 +99,8 @@ internal object HomeText {
 
     /** Short GPS word for the status line. */
     fun gps(permission: Boolean, gpsOn: Boolean, current: Boolean): String = when {
-        !permission -> "GPS not allowed"
         !gpsOn -> "GPS off"
+        !permission -> "GPS not allowed"
         current -> "GPS fix"
         else -> "GPS searching"
     }

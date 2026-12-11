@@ -50,7 +50,8 @@ fun TeamAlertBanner(modifier: Modifier = Modifier, onOpenMap: () -> Unit = {}) {
     val link = remember { LinkClient.get(ctx) }
     val alerts by link.alerts.collectAsState()
     val casevacs by link.casevacs.collectAsState()
-    val fix by remember { LocationSource.get(ctx) }.fix.collectAsState()
+    val gps by remember { LocationSource.get(ctx) }.reading.collectAsState()
+    val fix = gps.fix
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
     LaunchedEffect(Unit) { while (true) { delay(15_000); now = System.currentTimeMillis() } }
     val shownAlerts = alerts.filterNot { it.dismissed }

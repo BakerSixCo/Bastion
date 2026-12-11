@@ -53,7 +53,7 @@ internal class TrailSession private constructor(private val app: Context) {
         retrace = Retrace(trail.points)
         publish(Mode.RETRACING)
         follow()
-        loc.fix.value?.let(::onFix)
+        loc.readingNow().fix?.let(::onFix)
     }
 
     /** Stops recording or guiding; the trail stays in memory. */
@@ -74,7 +74,13 @@ internal class TrailSession private constructor(private val app: Context) {
         loc.start()
         loc.freshFix()
         BastionService.sync(app)
-        if (job == null) job = scope.launch { loc.fix.collect { f -> if (f != null) onFix(f) } }
+        if (job == null) job = scope.launch {
+            loc.reading.collect { reading ->
+                val f = reading.fix
+                if (f != null) onFix(f)
+                else if (_state.value.mode == Mode.RETRACING) _state.value = _state.value.copy(step = null)
+            }
+        }
     }
 
     private fun onFix(f: Nav.Fix) {

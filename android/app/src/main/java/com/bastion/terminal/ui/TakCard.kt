@@ -25,6 +25,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.link.LinkClient
+import com.bastion.terminal.nav.GpsReading
+import com.bastion.terminal.nav.LocationSource
 import kotlinx.coroutines.launch
 import com.bastion.terminal.link.TakContact
 import java.util.Locale
@@ -47,11 +49,10 @@ fun TakCard() {
     val drawings by link.drawings.collectAsState()
     val alerts by link.alerts.collectAsState()
     LaunchedEffect(Unit) { link.start() }
-    val loc = remember { com.bastion.terminal.nav.LocationSource.get(ctx) }
-    val me by loc.fix.collectAsState()
+    val loc = remember { LocationSource.get(ctx) }
+    val gps = rememberGpsReading(loc)
     // Precise and approximate together (Android 12+ drops a request for precise alone); Phone settings once turned down.
     val locPermission = rememberLocationAsk(onGranted = { loc.start() })
-    LaunchedEffect(Unit) { loc.start() }
     var draft by rememberSaveable { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
     val scope = androidx.compose.runtime.rememberCoroutineScope()
@@ -123,17 +124,14 @@ fun TakCard() {
             )
             if (!state.connected) note?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
             if (state.connected) {
-                val here = me
-                Text(
-                    when {
-                        here != null -> "You: " + String.format(Locale.US, "%.5f, %.5f", here.lat, here.lon) +
-                            (here.accuracyM?.let { " (±${it.toInt()} m)" } ?: "") + ". Distances and bearings are from here."
-                        !loc.hasPermission() -> "BASTION doesn't know where this phone is, so it can't give distances."
-                        else -> "Waiting for a GPS fix…"
-                    },
+                val here = gps.fix
+                if (here == null) GpsNotice(gps.status)
+                else Text(
+                    "You: " + String.format(Locale.US, "%.5f, %.5f", here.lat, here.lon) +
+                        (here.accuracyM?.let { " (±${it.toInt()} m)" } ?: "") + ". Distances and bearings are from here.",
                     style = MaterialTheme.typography.bodySmall,
                 )
-                if (here == null && !loc.hasPermission()) OutlinedButton(onClick = {
+                if (gps.status == GpsReading.Status.NO_PERMISSION) OutlinedButton(onClick = {
                     locPermission.ask()
                 }) { Text(if (locPermission.blocked) "Allow location in Phone settings" else "Use this phone's location") }
                 Text("Units and markers (${contacts.size})", style = MaterialTheme.typography.labelLarge)
