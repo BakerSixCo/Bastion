@@ -22,7 +22,7 @@ class LibrarySearchSpeedTest {
     )
 
     @Test
-    fun searchTimesOnTheOwnLibrary() = runBlocking {
+    fun searchTimesOnTheOwnLibrary() = runBlocking<Unit> {
         val ctx = InstrumentationRegistry.getInstrumentation().targetContext
         val store = LibraryStore.get(ctx)
         var t = SystemClock.elapsedRealtimeNanos()

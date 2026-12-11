@@ -118,8 +118,21 @@ class LibraryStore private constructor(
             return dataKey.access { openHelper.writableDatabase }
         }
 
+    /**
+     * The library for screen reads, or null when it cannot be encrypted or opened (no space for the encrypted copy, key
+     * unavailable, a wipe finishing). Screens then show nothing and [bulkStatus] says why; the app does not crash on
+     * every start (found on the emulator 12-10). Imports and edits still fail loudly.
+     */
+    private fun dbOrNull(): SQLiteDatabase? = try {
+        db
+    } catch (e: Exception) {
+        Log.w("BastionLibrary", "The encrypted library is unavailable: ${e.javaClass.simpleName}")
+        if (!bulkStatus.value.startsWith("Could not")) bulkStatus.value = "Could not open the encrypted library."
+        null
+    }
+
     private fun newHelper(key: ByteArray) = object : SQLiteOpenHelper(
-        app, encryptedDbName, key, null, DB_VERSION, 0, DataKey.preserveDatabase, null, false,
+        app, encryptedDbName, key, null, DB_VERSION, 0, DataKey.preserveDatabase, DataKey.connectionHook, false,
     ) {
         init {
             // Write-ahead logging: readers (Library list, search, Settings count, Ask) keep working while an import
@@ -540,6 +553,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun listDocs(): List<DocMeta> = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext emptyList()
         db.rawQuery(
             "SELECT id,title,filename,imported_at,size_bytes,provenance,pack_id FROM docs ORDER BY imported_at DESC",
             null
@@ -565,7 +579,7 @@ class LibraryStore private constructor(
             val g = com.bastion.terminal.ai.Grounding
             val match = g.keywordQuery(question) ?: return@withContext emptyList()
             val terms = g.keyTerms(question)
-            val db = this@LibraryStore.db
+            val db = dbOrNull() ?: return@withContext emptyList()
             val lengths = HashMap<Long, Int>()
             // Phase 1: score candidates from matchinfo only (no passage text loaded).
             val scored = try {
@@ -647,7 +661,8 @@ class LibraryStore private constructor(
      * 2026-11-21 with a 20 MB import). The DB path is only a fallback.
      */
     suspend fun docText(id: Long): String? = withContext(Dispatchers.IO) {
-        val database = db // Finish legacy migration before looking for the encrypted files.
+        // Finish legacy migration before looking for the encrypted files.
+        val database = dbOrNull() ?: return@withContext null
         readLibraryText(id)?.let { return@withContext it }
         runCatching {
             database.rawQuery(
@@ -667,6 +682,7 @@ class LibraryStore private constructor(
         var size = 0L
         var sha = ""
         var provenance = ""
+        val db = dbOrNull() ?: return@withContext null
         val known = db.rawQuery(
             "SELECT filename,size_bytes,sha256,provenance FROM docs WHERE id=?", arrayOf(id.toString()),
         ).use { c ->
@@ -710,6 +726,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun docMeta(id: Long): DocMeta? = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext null
         db.rawQuery(
             "SELECT id,title,filename,imported_at,size_bytes,provenance,pack_id FROM docs WHERE id=?",
             arrayOf(id.toString())
@@ -749,6 +766,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun listPacks(): List<Pack> = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext emptyList()
         db.rawQuery(
             "SELECT p.id, p.name, p.kind, p.in_ask, p.mesh_ok, (SELECT COUNT(*) FROM docs d WHERE d.pack_id = p.id) " +
                 "FROM packs p ORDER BY p.created_at DESC", null,
@@ -818,6 +836,7 @@ class LibraryStore private constructor(
         }
 
     suspend fun stats(): Pair<Int, Long> = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext 0 to 0L
         db.rawQuery(
             "SELECT COUNT(*), COALESCE(SUM(size_bytes),0) FROM docs", null
         ).use { c -> if (c.moveToFirst()) c.getInt(0) to c.getLong(1) else 0 to 0L }

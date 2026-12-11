@@ -16,7 +16,9 @@ import com.google.crypto.tink.integration.android.SharedPrefKeysetWriter
 import com.google.crypto.tink.streamingaead.PredefinedStreamingAeadParameters
 import com.google.crypto.tink.streamingaead.StreamingAeadConfig
 import net.zetetic.database.DatabaseErrorHandler
+import net.zetetic.database.sqlcipher.SQLiteConnection
 import net.zetetic.database.sqlcipher.SQLiteDatabase
+import net.zetetic.database.sqlcipher.SQLiteDatabaseHook
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException
@@ -254,6 +256,21 @@ internal class DataKey private constructor(private val app: Application) {
 
         fun loadSqlCipher() = sqlCipher
 
+        /**
+         * Settings for every SQLCipher connection (WAL readers included), after Zetetic's performance guidance: every
+         * page read from disk is decrypted and authenticated, so keep more decrypted pages in SQLite's own cache
+         * (16 MB a connection instead of 2 MB), and turn off memory security, which locks and wipes every allocation
+         * (the key lives in this process either way; the wipe destroys it). Found 12-10: on the emulator, library
+         * search was 3.3x slower than plain SQLite without these.
+         */
+        val connectionHook = object : SQLiteDatabaseHook {
+            override fun preKey(connection: SQLiteConnection) = Unit
+            override fun postKey(connection: SQLiteConnection) {
+                connection.execute("PRAGMA cipher_memory_security = OFF", null, null)
+                connection.execute("PRAGMA cache_size = -16000", null, null)
+            }
+        }
+
         // SQLCipher's default corruption handler can delete a DB on failed open. Preserve it on any error.
         val preserveDatabase = DatabaseErrorHandler { _, exception -> throw exception }
 
@@ -264,8 +281,11 @@ internal class DataKey private constructor(private val app: Application) {
             when (migrationState(plain.exists(), encrypted.exists())) {
                 Migration.COPY -> {
                     try {
+                        // ATTACH opens with the main connection's flags: without CREATE_IF_NECESSARY it cannot create
+                        // the encrypted copy (ENOENT, found on the emulator 12-10). The source itself already exists.
                         val version = SQLiteDatabase.openDatabase(
-                            plain.path, byteArrayOf(), null, SQLiteDatabase.OPEN_READWRITE, preserveDatabase, null,
+                            plain.path, byteArrayOf(), null,
+                            SQLiteDatabase.OPEN_READWRITE or SQLiteDatabase.CREATE_IF_NECESSARY, preserveDatabase, null,
                         ).use { source ->
                             val version = source.version
                             source.execSQL("ATTACH DATABASE ? AS encrypted KEY ?", arrayOf(tmp.path, key.decodeToString()))

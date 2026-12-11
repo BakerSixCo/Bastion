@@ -62,8 +62,21 @@ class MeshInbox private constructor(app: Context) {
             return dataKey.access { openHelper.writableDatabase }
         }
 
+    /**
+     * The inbox for screen reads, or null when it cannot be encrypted or opened (no space for the encrypted copy, key
+     * unavailable, a wipe finishing). Screens then show no messages and [encryptionStatus] says why; the app does not
+     * crash on every start (found on the emulator 12-10). Incoming messages still fail loudly in the service's log.
+     */
+    private fun dbOrNull(): SQLiteDatabase? = try {
+        db
+    } catch (e: Exception) {
+        Log.w("MeshInbox", "The encrypted inbox is unavailable: ${e.javaClass.simpleName}")
+        if (_encryptionStatus.value.isEmpty()) _encryptionStatus.value = "BASTION could not open its encrypted mesh inbox."
+        null
+    }
+
     private fun newHelper(app: Context, key: ByteArray) = object : SQLiteOpenHelper(
-        app, "mesh.db.enc", key, null, 2, 0, DataKey.preserveDatabase, null, false,
+        app, "mesh.db.enc", key, null, 2, 0, DataKey.preserveDatabase, DataKey.connectionHook, false,
     ) {
         override fun onCreate(db: SQLiteDatabase) {
             db.execSQL(
@@ -98,6 +111,7 @@ class MeshInbox private constructor(app: Context) {
     }
 
     suspend fun recent(limit: Int = 100): List<MeshMessage> = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext emptyList()
         db.rawQuery(
             "SELECT id,time,sender,channel,text,direct FROM messages ORDER BY time DESC, id DESC LIMIT $limit", null,
         ).use { c ->
@@ -108,7 +122,7 @@ class MeshInbox private constructor(app: Context) {
     /** Messages that arrived since the Mesh tab was last open: how many, and the newest of them (for Home). */
     suspend fun unread(): Pair<Int, MeshMessage?> = withContext(Dispatchers.IO) {
         val after = arrayOf(seen.getLong("id", 0L).toString())
-        val db = this@MeshInbox.db
+        val db = dbOrNull() ?: return@withContext 0 to null
         val n = db.rawQuery("SELECT COUNT(*) FROM messages WHERE id > ?", after).use { c -> if (c.moveToFirst()) c.getInt(0) else 0 }
         val newest = if (n == 0) null else db.rawQuery(
             "SELECT id,time,sender,channel,text,direct FROM messages WHERE id > ? ORDER BY time DESC, id DESC LIMIT 1", after,
@@ -121,6 +135,7 @@ class MeshInbox private constructor(app: Context) {
 
     /** The Mesh tab is open: every message so far counts as seen. */
     suspend fun markSeen() = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext
         val max = db.rawQuery("SELECT MAX(id) FROM messages", null).use { c -> if (c.moveToFirst()) c.getLong(0) else 0L }
         if (max > seen.getLong("id", 0L)) {
             seen.edit().putLong("id", max).apply()
@@ -129,6 +144,7 @@ class MeshInbox private constructor(app: Context) {
     }
 
     suspend fun clear() = withContext(Dispatchers.IO) {
+        val db = dbOrNull() ?: return@withContext
         db.delete("messages", null, null)
         _changes.update { it + 1 }
     }

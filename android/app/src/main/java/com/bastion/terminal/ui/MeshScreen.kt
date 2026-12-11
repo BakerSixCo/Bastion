@@ -53,6 +53,7 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
     val ctx = LocalContext.current
     val inbox = remember { MeshInbox.get(ctx) }
     val changes by inbox.changes.collectAsState()
+    val inboxStatus by MeshInbox.encryptionStatus.collectAsState()
     val scope = rememberCoroutineScope()
     val installed = remember { MeshBridge.isInstalled(ctx) }
     var access by remember { mutableStateOf(MeshInbox.accessGranted(ctx)) }
@@ -96,6 +97,9 @@ fun MeshScreen(modifier: Modifier = Modifier, onAsk: (String) -> Unit) {
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
+                    // Encrypting the inbox, or why it could not be opened (then no messages are listed here).
+                    if (inboxStatus.isNotEmpty()) Text(inboxStatus, style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error)
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (installed) Button(onClick = { compose = "" }) { Text("Write message") }
                         if (installed && !access) OutlinedButton(onClick = {

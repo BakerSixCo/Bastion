@@ -77,7 +77,8 @@ class AppLockTest {
 
     @Test
     fun postWipePreferencesContainOnlyTheCutoffAndOneTimeReopen() {
-        val ctx = InstrumentationRegistry.getInstrumentation().context
+        // The app's own context with a throwaway file: the test APK's context is not writable from the app's process.
+        val ctx = InstrumentationRegistry.getInstrumentation().targetContext
         val name = "app-lock-wipe-test"
         val prefs = ctx.getSharedPreferences(name, Context.MODE_PRIVATE)
         try {

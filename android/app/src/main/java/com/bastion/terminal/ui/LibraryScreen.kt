@@ -75,6 +75,7 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
     val ctx = LocalContext.current
     val store = remember { LibraryStore.get(ctx) }
     val tick by store.changeCounter.collectAsState()
+    val libraryStatus by store.bulkStatus.collectAsState()
     val scope = rememberCoroutineScope()
     var docs by remember { mutableStateOf<List<DocMeta>>(emptyList()) }
     var packs by remember { mutableStateOf<List<Pack>>(emptyList()) }
@@ -161,6 +162,12 @@ fun LibraryScreen(modifier: Modifier = Modifier, onOpen: (Long, String) -> Unit)
             }
         }
         if (busy) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+        // Encrypting the library on first start after wipe-3, or why it could not be opened (never shown as empty).
+        if (libraryStatus.startsWith("Encrypting") || libraryStatus.startsWith("Could not")) item {
+            Text(libraryStatus, style = MaterialTheme.typography.bodySmall,
+                color = if (libraryStatus.startsWith("Could not")) MaterialTheme.colorScheme.error
+                    else MaterialTheme.colorScheme.primary)
+        }
         message?.let { m ->
             item { Text(m, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary) }
         }
