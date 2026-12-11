@@ -24,6 +24,7 @@ object MeshBridge {
 
     /** Meshtastic text payload limit (bytes of UTF-8), as enforced by the Meshtastic app. */
     const val MAX_BYTES = 200
+    internal const val NAV_PREFIX = "NAV: "
 
     fun isInstalled(context: Context): Boolean = try {
         context.packageManager.getPackageInfo(MESHTASTIC_PACKAGE, 0); true
@@ -99,35 +100,23 @@ object MeshBridge {
     }
 
     /**
-     * Packs up to three route messages after the initial position reply. The summary
-     * and each leg stay whole. If the route is too long, keep the longest prefix of
-     * legs that fits with the omission notice included in the byte budget.
+     * Builds one route message with a whole summary and as many consecutive whole legs
+     * as fit. An omission notice accounts for any legs that will not be sent.
      */
-    internal fun splitForNavigation(summary: String, legs: List<String>): List<String> {
-        val maxParts = 3
-        val prefix: (Int, Int) -> String = { part, total -> "NAV ${part + 1}/${total + 1}: " }
-        fun omitted(count: Int) = "+$count more legs, too long for radio."
+    internal fun navigationRoute(summary: String, legs: List<String>): String {
+        fun withOmissions(text: String, count: Int): String =
+            if (count == 0) text else "$text +$count more legs, too long for radio."
 
-        val bodyBudget = MAX_BYTES - byteLength(prefix(1, maxParts))
-        val summaryBytes = byteLength(summary)
-        if (summaryBytes > bodyBudget) {
-            val notice = "Route summary too long for radio."
-            return listOf(prefix(1, 1) + if (legs.isEmpty()) notice else "$notice ${omitted(legs.size)}")
+        var route = NAV_PREFIX + summary
+        var best = withOmissions(NAV_PREFIX + "Route summary too long for radio.", legs.size)
+        for (kept in 0..legs.size) {
+            // The complete route may fit once it no longer needs an omission notice.
+            if (byteLength(route) > MAX_BYTES) break
+            val candidate = withOmissions(route, legs.size - kept)
+            if (byteLength(candidate) <= MAX_BYTES) best = candidate
+            if (kept < legs.size) route += " ${legs[kept]}"
         }
-
-        // Bound the search by the total body budget before trying actual packet breaks.
-        var bytesLeft = maxParts * bodyBudget - summaryBytes
-        val upperBound = legs.takeWhile { leg ->
-            bytesLeft -= byteLength(leg)
-            bytesLeft >= 0
-        }.size
-        for (kept in upperBound downTo 0) {
-            val units = listOf(summary) + legs.take(kept)
-            val left = legs.size - kept
-            val withNotice = if (left == 0) units else units + omitted(left)
-            packUnits(withNotice, maxParts, prefix)?.let { return it }
-        }
-        error("The route summary and omission notice must fit in separate messages.")
+        return best
     }
 
     /** Hands [text] to the Meshtastic app's share screen. False if it can't be opened. */

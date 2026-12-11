@@ -34,45 +34,47 @@ class MeshBridgeTest {
 
     @Test
     fun navigation_sendsWholeSummaryAndLegsInOrder() {
-        val parts = MeshBridge.splitForNavigation("Mock route.", listOf("1. Mock leg A.", "2. Mock leg B."))
-        assertEquals(listOf("NAV 2/2: Mock route. 1. Mock leg A. 2. Mock leg B."), parts)
+        val message = MeshBridge.navigationRoute("Mock route.", listOf("1. Mock leg A.", "2. Mock leg B."))
+        assertEquals("NAV: Mock route. 1. Mock leg A. 2. Mock leg B.", message)
     }
 
     @Test
     fun navigation_accountsForPrefixAtExactByteLimit() {
         val summary = "é".repeat(95) + "."
-        val parts = MeshBridge.splitForNavigation(summary, emptyList())
-        assertEquals(listOf("NAV 2/2: $summary"), parts)
-        assertEquals(MeshBridge.MAX_BYTES, MeshBridge.byteLength(parts.single()))
+        val message = MeshBridge.navigationRoute(summary, listOf("Leg"))
+        assertEquals("NAV: $summary Leg", message)
+        assertEquals(MeshBridge.MAX_BYTES, MeshBridge.byteLength(message))
     }
 
     @Test
-    fun navigation_reservesSpaceForOmissionNoticeWithinThreeParts() {
-        val legs = (1..4).map { "$it. " + "é".repeat(86) + "." }
-        val parts = MeshBridge.splitForNavigation("Mock route.", legs)
+    fun navigation_keepsWholeLeadingLegsAndTheOmissionNoticeInOneMessage() {
+        val legs = (1..4).map { "$it. " + "é".repeat(39) + "." }
+        val message = MeshBridge.navigationRoute("Mock route.", legs)
         assertEquals(
-            listOf(
-                "NAV 2/4: Mock route. ${legs[0]}",
-                "NAV 3/4: ${legs[1]}",
-                "NAV 4/4: +2 more legs, too long for radio.",
-            ),
-            parts,
+            "NAV: Mock route. ${legs[0]} +3 more legs, too long for radio.",
+            message,
         )
-        assertTrue(parts.all { MeshBridge.byteLength(it) <= MeshBridge.MAX_BYTES })
+        assertTrue(MeshBridge.byteLength(message) <= MeshBridge.MAX_BYTES)
     }
 
     @Test
     fun navigation_omitsAnOversizedLegAndAllFollowingLegs() {
         val longLeg = "1. Mock leg A. " + "é".repeat(100)
-        val parts = MeshBridge.splitForNavigation("Mock route.", listOf(longLeg, "2. Mock leg B."))
-        assertEquals(listOf("NAV 2/2: Mock route. +2 more legs, too long for radio."), parts)
+        val message = MeshBridge.navigationRoute("Mock route.", listOf(longLeg, "2. Mock leg B."))
+        assertEquals("NAV: Mock route. +2 more legs, too long for radio.", message)
     }
 
     @Test
     fun navigation_usesABoundedNoticeForAnOversizedSummary() {
         val longSummary = "Mock route. " + "é".repeat(100)
-        val parts = MeshBridge.splitForNavigation(longSummary, listOf("1. Mock leg A."))
-        assertEquals(listOf("NAV 2/2: Route summary too long for radio. +1 more legs, too long for radio."), parts)
-        assertTrue(MeshBridge.byteLength(parts.single()) <= MeshBridge.MAX_BYTES)
+        assertEquals("NAV: Route summary too long for radio.", MeshBridge.navigationRoute(longSummary, emptyList()))
+    }
+
+    @Test
+    fun navigation_usesABoundedNoticeWhenTheSummaryAndOmissionNoticeCannotFitTogether() {
+        val summary = "é".repeat(97) + "."
+        val message = MeshBridge.navigationRoute(summary, listOf("1. Mock leg A."))
+        assertEquals("NAV: Route summary too long for radio. +1 more legs, too long for radio.", message)
+        assertTrue(MeshBridge.byteLength(message) <= MeshBridge.MAX_BYTES)
     }
 }

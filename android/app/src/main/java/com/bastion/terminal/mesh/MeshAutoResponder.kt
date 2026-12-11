@@ -9,6 +9,7 @@ import com.bastion.terminal.ai.CardRouter
 import com.bastion.terminal.ai.CardStore
 import com.bastion.terminal.link.LinkClient
 import com.bastion.terminal.link.TakContact
+import com.bastion.terminal.map.TerrainRoute
 import com.bastion.terminal.nav.LocationSource
 import com.bastion.terminal.nav.Nav
 import kotlinx.coroutines.CoroutineScope
@@ -44,7 +45,7 @@ import kotlinx.coroutines.launch
  *   No model is involved in any build (owner 2026-12-07). Replies contain approved radio lines, card titles,
  *   or a fixed notice.
  * - Positions and distances are computed ([Nav]), never generated.
- * - A few short numbered messages per card or navigation reply, marked "BASTION" / "NAV".
+ * - One whole card or position message, marked "BASTION" / "NAV". A route is a separate NAV message.
  * - One at a time, a small queue, a per-sender cool-down.
  */
 object MeshAutoResponder {
@@ -52,12 +53,8 @@ object MeshAutoResponder {
     private const val KEY_ENABLED = "auto_answer"
     private const val KEY_PUBLIC = "auto_answer_public"
     private const val REPLY_PREFIX = "BASTION: "
-    /** Computed (not AI-generated) navigation replies. */
-    const val NAV_PREFIX = "NAV: "
     private const val SENDER_COOLDOWN_MS = 20_000L
-    /** At most this many radio messages per answer. */
-    private const val MAX_PARTS = 4
-    private const val PART_GAP_MS = 4_000L
+    private const val ROUTE_GAP_MS = 4_000L
     private const val NOT_COVERED = "Not covered by radio."
     private const val UNAVAILABLE_SUFFIX = "Too long to send safely. Get to someone with BASTION or medical help."
     private val QUESTION_WHITESPACE = Regex("\\s+")
@@ -271,18 +268,8 @@ object MeshAutoResponder {
         val route = if (from != null && to?.hasPosition == true) {
             runCatching { com.bastion.terminal.map.MapPacks.get(app).routeBetween(from.lat, from.lon, to.lat, to.lon) }.getOrNull()
         } else null
-        if (route != null && route.meters > 150) {
-            val summary = "Route on foot: " + route.summary() + "."
-            val legs = route.legs.mapIndexed { i, leg -> leg.text(i + 1) }
-            val parts = routePackets(summary, legs)
-            for (part in parts) {
-                delay(PART_GAP_MS)
-                if (!sendAutomatic(app, job, part)) return
-                MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
-            }
-            MeshDiagnostics.record(MeshEvent.ROUTE, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
-            MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
-            _status.value = "Sent $who a position and a walking route for “$target”."
+        if (route != null && route.meters > 150 && sendRoute(app, job, route, target)) {
+            _status.value = "Sent $who a position and a walking route reply for “$target”."
         }
     }
 
@@ -329,15 +316,12 @@ object MeshAutoResponder {
         return menuFor(menu)
     }
 
-    /** The complete packets for a card question. */
-    internal fun answerFor(question: String, cards: List<Card>): List<String> = when (val match = matchCard(question, cards)) {
+    /** The complete message for a card question. */
+    internal fun answerFor(question: String, cards: List<Card>): String = when (val match = matchCard(question, cards)) {
         is CardMatch.Found -> cardReply(match.card)
-        is CardMatch.Menu -> listOf(menuText(match.cards))
-        CardMatch.NotCovered -> listOf(REPLY_PREFIX + NOT_COVERED)
+        is CardMatch.Menu -> menuText(match.cards)
+        CardMatch.NotCovered -> REPLY_PREFIX + NOT_COVERED
     }
-
-    private fun prefix(part: Int, total: Int): String =
-        if (total == 1) REPLY_PREFIX else "BASTION $part/$total: "
 
     private fun menuText(cards: List<Card>): String =
         REPLY_PREFIX + "Not sure which. Send one: " + cards.joinToString(" / ") { "?${it.title}" }
@@ -351,28 +335,23 @@ object MeshAutoResponder {
         return CardMatch.NotCovered
     }
 
-    private fun cardReply(card: Card): List<String> {
-        MeshReply.cardBody(card)?.let { body ->
-            MeshBridge.split(body, MAX_PARTS, ::prefix)?.let { return it }
-        }
-        val unavailable = "Not available by radio: ${card.title}. $UNAVAILABLE_SUFFIX"
-        return MeshBridge.split(unavailable, MAX_PARTS, ::prefix)
-            ?: listOf(REPLY_PREFIX + "Not available by radio. $UNAVAILABLE_SUFFIX")
+    private fun cardReply(card: Card): String {
+        MeshReply.cardText(card)?.let { return it }
+        val unavailable = REPLY_PREFIX + "Not available by radio: ${card.title}. $UNAVAILABLE_SUFFIX"
+        return unavailable.takeIf(MeshReply::canSend)
+            ?: (REPLY_PREFIX + "Not available by radio. $UNAVAILABLE_SUFFIX")
     }
 
     private suspend fun ask(app: Context, job: Job, question: String) {
         val who = job.msg.sender
         val cards = CardStore.get(app)
         navigationTarget(question, cards, direct = mayLocate(app, job))?.let { return locate(app, job, it) }
-        val parts = answerFor(question, cards)
-        for ((i, text) in parts.withIndex()) {
-            if (i > 0) delay(PART_GAP_MS)
-            if (!sendAutomatic(app, job, text)) return
-            MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION CARD → $who", job.msg.channel, text)
-        }
-        MeshDiagnostics.record(MeshEvent.CARD, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
+        val text = answerFor(question, cards)
+        if (!sendAutomatic(app, job, text)) return
+        MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION CARD → $who", job.msg.channel, text)
+        MeshDiagnostics.record(MeshEvent.CARD, bytes = MeshBridge.byteLength(text))
         MeshDiagnostics.detail(MeshEvent.CARD) { "sender=$who" }
-        _status.value = "Answered $who" + if (parts.size > 1) " in ${parts.size} messages." else "."
+        _status.value = "Answered $who."
     }
 
     /** Answers "@gas": the nearest places of one kind, then a walking route to the first if the maps can work one out. */
@@ -403,25 +382,24 @@ object MeshAutoResponder {
         val to = found.firstOrNull() ?: return
         val route = runCatching { maps.routeBetween(from!!.lat, from.lon, to.lat, to.lon) }.getOrNull() ?: return
         if (route.meters <= 150) return
-        val summary = "Route on foot to ${to.name}: " + route.summary() + "."
-        val legs = route.legs.mapIndexed { i, leg -> leg.text(i + 1) }
-        val parts = routePackets(summary, legs)
-        for (part in parts) {
-            delay(PART_GAP_MS)
-            if (!sendAutomatic(app, job, part)) return
-            MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, part)
-        }
-        MeshDiagnostics.record(MeshEvent.ROUTE, count = parts.size, bytes = parts.sumOf(MeshBridge::byteLength))
-        MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
+        sendRoute(app, job, route, to.name)
     }
 
     private fun navigationReply(body: String): String {
-        val message = NAV_PREFIX + body.replace("°", " deg")
-        return message.takeIf { MeshBridge.byteLength(it) <= MeshBridge.MAX_BYTES }
-            ?: (NAV_PREFIX + "Details too long for radio.")
+        val message = MeshBridge.NAV_PREFIX + body.replace("°", " deg")
+        return message.takeIf(MeshReply::canSend) ?: (MeshBridge.NAV_PREFIX + "Details too long for radio.")
     }
 
-    private fun routePackets(summary: String, legs: List<String>): List<String> =
-        MeshBridge.splitForNavigation(summary.replace("°", " deg"), legs.map { it.replace("°", " deg") })
-
+    private suspend fun sendRoute(app: Context, job: Job, route: TerrainRoute.Route, destination: String): Boolean {
+        val who = job.msg.sender
+        val summary = "Route on foot to $destination: ${route.summary()}.".replace("°", " deg")
+        val legs = route.legs.mapIndexed { i, leg -> leg.text(i + 1).replace("°", " deg") }
+        val text = MeshBridge.navigationRoute(summary, legs)
+        delay(ROUTE_GAP_MS)
+        if (!sendAutomatic(app, job, text)) return false
+        MeshInbox.get(app).add(System.currentTimeMillis(), "BASTION NAV → $who", job.msg.channel, text)
+        MeshDiagnostics.record(MeshEvent.ROUTE, bytes = MeshBridge.byteLength(text))
+        MeshDiagnostics.detail(MeshEvent.ROUTE) { "sender=$who" }
+        return true
+    }
 }
