@@ -1,0 +1,478 @@
+[
+ {
+  "page": "cdc-niosh-heat-related-illnesses",
+  "keyword": "heat",
+  "question": "What are the signs of heat stroke?",
+  "spoken": "What's the deal with heat stroke? How can I tell if someone has it?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-niosh-venomous-spiders",
+  "keyword": "redback spider",
+  "question": "How do I treat a redback spider bite?",
+  "spoken": "I was bitten by a redback spider, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "insect bite",
+  "question": "How do I treat a bug bite?",
+  "spoken": "How do I deal with this bug bite?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "protect myself snakes",
+  "question": "How do I stay safe from snakes after a hurricane?",
+  "spoken": "I'm worried about snakes after the hurricane, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "animals after flood",
+  "question": "What animals might I encounter after a flood and how do I stay safe?",
+  "spoken": "After the flood, I'm scared of wild animals, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-preventing-hypothermia",
+  "keyword": "staying warm",
+  "question": "How can I stay warm while camping?",
+  "spoken": "How do I stay warm when I'm camping?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-preventing-frostbite",
+  "keyword": "avoid frostbite",
+  "question": "What should I do to avoid frostbite while camping?",
+  "spoken": "How can I avoid frostbite while sleeping in a tent?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-potassium-iodide",
+  "keyword": "emergency iodine",
+  "question": "When should I take potassium iodide in a radiation emergency?",
+  "spoken": "When is the right time to take iodine tablets in a radiation emergency?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-potassium-iodide",
+  "keyword": "potassium iodide dosage",
+  "question": "How much potassium iodide should I take in a radiation emergency?",
+  "spoken": "How much potassium iodide do I need to take if there's a radiation emergency?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-treating-cholera",
+  "keyword": "diarrhea cholera",
+  "question": "What should I do if I have diarrhea because of cholera?",
+  "spoken": "Someone I'm with has diarrhea because of cholera, what do I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-travel-high-altitudes",
+  "keyword": "trek high altitude",
+  "question": "What should I do if I start feeling sick while trekking at high altitudes?",
+  "spoken": "I'm starting to feel unwell on a high-altitude trek",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "heart stopped",
+  "question": "What should I do if someone's heart has stopped?",
+  "spoken": "What do I do if someone's heart has stopped and they're not breathing?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "unconscious adult",
+  "question": "What should I do if an adult collapses and isn't breathing?",
+  "spoken": "What do I do if someone just collapsed and isn't breathing?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "severe allergy symptoms",
+  "question": "How can I tell if someone is experiencing a severe allergic reaction?",
+  "spoken": "How do I know if someone is having a really bad allergy attack?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-dehydration",
+  "keyword": "make rehydration drink",
+  "question": "How do I make a home rehydration drink?",
+  "spoken": "I need to make a drink to help someone who's dehydrated, how do I do that?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-shock",
+  "keyword": "treatment shock",
+  "question": "How do you treat someone who's in shock?",
+  "spoken": "How do you help someone who's going into shock?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "strain back",
+  "question": "What's the best way to deal with a strained back?",
+  "spoken": "I strained my back lifting something heavy, what should I do now?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "sprained foot",
+  "question": "How do I take care of a sprained foot?",
+  "spoken": "What should I do if I sprained my foot?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-animal-bites",
+  "keyword": "cat bite",
+  "question": "What should I do if I got bit by a stray cat?",
+  "spoken": "I just got bit by a stray cat, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-animal-bites",
+  "keyword": "dog scratch",
+  "question": "My son was playing with the neighbor's dog and got a scratch, what should I do?",
+  "spoken": "The neighbor's dog scratched my son, what do I do now?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-choking",
+  "keyword": "airway block",
+  "question": "How can I clear a blockage from someone's airway?",
+  "spoken": "How do I clear an airway blockage?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-eye-injuries",
+  "keyword": "foreign object eye",
+  "question": "What if something is stuck in my eye?",
+  "spoken": "There's something in my eye and I can't get it out.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "ready-build-a-kit",
+  "keyword": "go bag",
+  "question": "What should I include in my go bag?",
+  "spoken": "I want to make a go bag, what should I pack?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nws-heat-illness",
+  "keyword": "feeling dizzy",
+  "question": "How do I help someone feeling dizzy from heat?",
+  "spoken": "How can I help someone who's feeling dizzy because of the heat?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "safe shelter",
+  "question": "How do I find a safe place when lightning is around?",
+  "spoken": "I need to find somewhere safe if there's lightning around me.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "lightning outside",
+  "question": "What should I do if I see lightning while hiking?",
+  "spoken": "What should I do if I see lightning while I'm hiking?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-romo-acute-mountain-sickness",
+  "keyword": "trekking AMS",
+  "question": "I'm feeling dizzy and nauseous while trekking, could it be acute mountain sickness?",
+  "spoken": "I'm feeling dizzy and nauseous while trekking, could it be acute mountain sickness?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-romo-acute-mountain-sickness",
+  "keyword": "mountain sickness symptoms",
+  "question": "What are the symptoms of mountain sickness?",
+  "spoken": "I think I might have mountain sickness, what should I look out for?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-campfires",
+  "keyword": "gather firewood",
+  "question": "How much wood do I need for a campfire?",
+  "spoken": "I'm not sure how much wood I need for a campfire tonight",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-radiation-faq",
+  "keyword": "radiation faq",
+  "question": "What should I do if there is a nuclear attack?",
+  "spoken": "What do I do if there's a nuclear attack? Should I take potassium iodide?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-nuclear-blast-faq",
+  "keyword": "radioactive emergency",
+  "question": "How do I protect myself from radiation after a blast?",
+  "spoken": "What's the best way to keep myself safe from radiation if a nuclear bomb goes off?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "signs hypothermia",
+  "question": "What are the first signs of hypothermia?",
+  "spoken": "What are the early signs that someone might have hypothermia?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "cold symptoms",
+  "question": "What are the early symptoms of hypothermia?",
+  "spoken": "What are the first signs someone might have hypothermia?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "Grand Canyon snakes",
+  "question": "What should I do if I get bitten by a snake while hiking in the Grand Canyon?",
+  "spoken": "What do I do if I get bit by a snake while hiking in the Grand Canyon?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "hiking faqs",
+  "question": "What are the hiking FAQs for Grand Canyon?",
+  "spoken": "Hey, can you tell me the FAQs for hiking in the Grand Canyon?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-noca-food-storage-requirements",
+  "keyword": "food storage nps",
+  "question": "What are the rules for storing food in North Cascades NP?",
+  "spoken": "Hey, I need to know how to store my food in North Cascades National Park.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-noca-food-storage-requirements",
+  "keyword": "bear canister noca",
+  "question": "Do I need a bear canister in North Cascades?",
+  "spoken": "Do I have to use a bear canister for my food in the North Cascades?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-yell-backcountry-safety",
+  "keyword": "keep food safe",
+  "question": "how do i keep bears away from my food in yellowstone?",
+  "spoken": "How do I store my food to keep bears away in Yellowstone?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-grsm-faqs",
+  "keyword": "stay safe wildlife",
+  "question": "How do I stay safe from wildlife in Great Smoky Mountains NP?",
+  "spoken": "What do I need to know about staying safe from wild animals in Great Smoky Mountains NP?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-grsm-faqs",
+  "keyword": "FAQs",
+  "question": "What are the FAQs for Great Smoky Mountains National Park?",
+  "spoken": "Hey, I need to know the FAQs for Great Smoky Mountains National Park.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-deva-faqs",
+  "keyword": "FAQ Death Valley",
+  "question": "What are the most frequently asked questions about Death Valley NP?",
+  "spoken": "Hey, what are some common questions people ask about Death Valley?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-deva-faqs",
+  "keyword": "animals Death Valley",
+  "question": "What should I know about wild animals in Death Valley?",
+  "spoken": "What kinds of wild animals should I watch out for in Death Valley?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-jotr-faqs",
+  "keyword": "animal distance",
+  "question": "How far should I stay from dangerous animals in Joshua Tree?",
+  "spoken": "I need to know how to stay safe from animals when I'm camping in Joshua Tree.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-noca-faqs",
+  "keyword": "bear questions",
+  "question": "What are the bear FAQs for the North Cascades?",
+  "spoken": "I need to know about the bear FAQs in the North Cascades",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "animal questions",
+  "question": "Are there any dangerous animals I should be aware of while camping in Sequoia or Kings Canyon?",
+  "spoken": "Are there any dangerous animals around when camping?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-niosh-venomous-snakes",
+  "keyword": "avoid snake",
+  "question": "How do I avoid getting bitten by a venomous snake?",
+  "spoken": "How can I stay safe from venomous snakes when I'm hiking?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "scorpion",
+  "question": "What should I do if I get stung by a scorpion?",
+  "spoken": "What do I do if I just got stung by a scorpion?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-carbon-monoxide-basics",
+  "keyword": "CO poisoning symptoms",
+  "question": "How do I know if someone has carbon monoxide poisoning?",
+  "spoken": "My friend is feeling sick, could it be carbon monoxide poisoning?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-carbon-monoxide-basics",
+  "keyword": "symptoms co",
+  "question": "What are the symptoms of carbon monoxide exposure?",
+  "spoken": "How do I tell if someone's got carbon monoxide poisoning?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-radiation-get-inside",
+  "keyword": "get inside",
+  "question": "What should I do if there's a nuclear attack and I need to get inside?",
+  "spoken": "I need to know what to do if a nuclear bomb goes off and I need to get inside quickly",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-radiation-get-inside",
+  "keyword": "nuclear explosion inside",
+  "question": "What should I do if there's a nuclear explosion nearby and I need to get inside?",
+  "spoken": "What do I do if there's a nuclear blast and I need to get inside?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-emergency-water-supply",
+  "keyword": "find water emergency",
+  "question": "What are other sources of water if I run out?",
+  "spoken": "If I run out of water in an emergency, where else can I get some?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "wild animal scratch",
+  "question": "I was scratched by a raccoon, what should I do now?",
+  "spoken": "A raccoon scratched me, do I need to worry about rabies?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "bitten skunk",
+  "question": "What should I do if I got bitten by a skunk?",
+  "spoken": "I got bit by a skunk, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "allergy attack",
+  "question": "What should I do if I think someone is having an allergic reaction?",
+  "spoken": "What do I do if someone is having an allergic attack?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "ready-food",
+  "keyword": "food emergency",
+  "question": "What should I store for emergency food?",
+  "spoken": "I need to know what to store for emergency food",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-safe-river-crossings",
+  "keyword": "stream crossing",
+  "question": "What should I do when I need to cross a stream?",
+  "spoken": "What's the best way to cross a stream?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "watching wildlife",
+  "question": "How can I safely watch animals in the wild?",
+  "spoken": "I want to watch the wildlife without scaring them or getting too close.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "watch animals safely",
+  "question": "How can I watch animals in the wild without scaring them?",
+  "spoken": "How do I watch animals without them running away?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-olympic-wilderness-sanitation",
+  "keyword": "water safe",
+  "question": "How do I make water safe to drink in Olympic NP?",
+  "spoken": "How can I boil water to make it safe to drink in Olympic National Park?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "separated friends",
+  "question": "What if I get separated from my friends while out hiking?",
+  "spoken": "I can't find my friends, what should I do?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "lost hiking",
+  "question": "What do I do if I can't find my way back to camp?",
+  "spoken": "What should I do if I get lost and can't find my way back to camp?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "fda-ki-faq",
+  "keyword": "KI FAQ",
+  "question": "What does potassium iodide do?",
+  "spoken": "I'm wondering what potassium iodide does",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "radiation shield",
+  "question": "What can protect me from radiation?",
+  "spoken": "What should I use to shield myself from radiation?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "dirty bomb questions",
+  "question": "What are the basics of staying safe from a dirty bomb?",
+  "spoken": "I need to know what to do if there's a dirty bomb explosion near me.",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "dangerous animals",
+  "question": "Are there bears in Sequoia or Kings Canyon?",
+  "spoken": "I heard there might be bears in Sequoia, is that true?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "bear advice",
+  "question": "What do I do if I encounter a bear in Lassen Volcanic NP?",
+  "spoken": "What should I do if I run into a bear at Lassen?",
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "bear park",
+  "question": "What if I see a bear in Lassen Volcanic NP?",
+  "spoken": "What should I do if I spot a bear in Lassen Volcanic National Park?",
+  "writer": "qwen2.5-14b"
+ }
+]

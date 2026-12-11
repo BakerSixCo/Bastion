@@ -1,0 +1,141 @@
+{
+ "plan": "docs/chatgpt-tasks/guide-challenge-5-plan.md",
+ "set": {
+  "file": "../guide-door/calib/calib.jsonl",
+  "sha256": "20745f31de59126a2f36490b427b17beb14290a0bec70f6e225f3d66c52b03b7",
+  "lines": 3952,
+  "sealed": false
+ },
+ "seed": "guide-door-calib 2026-12-09",
+ "registerPagesChecked": 64,
+ "briefs": {
+  "auditor-brief.md": "814920cc560d1e9884fce7c77210386fb798f08a0fac4f27883fe09108e92e2e",
+  "writer-brief.md": "12e11b32801e759611ec53a783f8ecd8f99be3b85acf24ae8e5500dad57b4ecc"
+ },
+ "raw": {
+  "lay-gemini.json": "a06ea1b4c43b89f8f5b2178a5176437216c92ad2d588039832ec430c3af41966",
+  "lay-phi-4.json": "bc0bccec6256e084fc7333b981dc2c99d09a7eb281bc5400399912a864b038da",
+  "lay-qwen2.5-14b.json": "b8ec20d7fc876438aa0fca9e4de0c5246766e6dd8d0cff772a797711681c482b",
+  "topics-gemini.json": "559c4ec231fa9a424b27ad37c7cf0cd53642ea472811a948e0d7e64305b60ffc",
+  "topics-phi-4.json": "0d66142d7ba478fbb4d133791708ae894342d5523f6629e4f64ef9800b6d045f",
+  "topics-qwen2.5-14b.json": "8a5d1401bc876f8f656119b7efd8f36f39049b4c3e57e63c252acc37aaeeb402"
+ },
+ "counts": {
+  "uncovered": {
+   "units": 717,
+   "items": 2868,
+   "byShape": {
+    "keyword": 717,
+    "question": 717,
+    "spoken": 717,
+    "misspelled": 717
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 348,
+    "phi-4": 153,
+    "qwen2.5-14b": 216
+   },
+   "byDomain": {
+    "1": 9,
+    "2": 13,
+    "3": 15,
+    "4": 11,
+    "5": 12,
+    "6": 14,
+    "7": 16,
+    "8": 8,
+    "9": 13,
+    "10": 13,
+    "11": 12,
+    "12": 12,
+    "13": 12,
+    "14": 14,
+    "15": 14,
+    "16": 18,
+    "17": 14,
+    "18": 14,
+    "19": 10,
+    "20": 15,
+    "21": 14,
+    "22": 10,
+    "23": 11,
+    "24": 15,
+    "25": 15,
+    "26": 8,
+    "27": 16,
+    "28": 16,
+    "29": 14,
+    "30": 16,
+    "31": 13,
+    "32": 12,
+    "33": 18,
+    "34": 13,
+    "35": 17,
+    "36": 15,
+    "37": 13,
+    "38": 18,
+    "39": 12,
+    "40": 13,
+    "": 179
+   },
+   "decoyTopic": 6,
+   "byKind": {
+    "named": 282,
+    "described": 256,
+    "sibling": 179
+   },
+   "byWriterAndKind": {
+    "gemini/described": 116,
+    "gemini/named": 119,
+    "gemini/sibling": 113,
+    "phi-4/described": 55,
+    "phi-4/named": 72,
+    "phi-4/sibling": 26,
+    "qwen2.5-14b/described": 85,
+    "qwen2.5-14b/named": 91,
+    "qwen2.5-14b/sibling": 40
+   }
+  },
+  "lay": {
+   "units": 271,
+   "items": 1084,
+   "byShape": {
+    "keyword": 271,
+    "question": 271,
+    "spoken": 271,
+    "misspelled": 271
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 114,
+    "phi-4": 90,
+    "qwen2.5-14b": 67
+   }
+  },
+  "detail": {
+   "units": 0,
+   "items": 0,
+   "byShape": {},
+   "noTypo": 0,
+   "byKind": {}
+  },
+  "droppedByWriter": {
+   "qwen2.5-14b": {
+    "lay: same wording as another unit or the pilot": 1,
+    "uncovered: overlaps an earlier topic": 13,
+    "uncovered: same wording as another unit or the pilot": 2
+   }
+  }
+ },
+ "dropped": {
+  "lay: same wording as another unit or the pilot": 1,
+  "uncovered: overlaps an earlier topic": 13,
+  "uncovered: same wording as another unit or the pilot": 2
+ },
+ "writer": {
+  "gemini_topics.py": "d6b488545efaab168464d756c6a6f222828d87d1fe2850b097f3fe8d5dcd86bd",
+  "qwen_writer.py": "ccca690aeb804e37c2fe1679d39e82f64a932f183bef9822d1b219d5b910d79b"
+ },
+ "decoys": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb"
+}

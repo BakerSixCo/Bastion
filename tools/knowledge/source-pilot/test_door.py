@@ -267,5 +267,15 @@ class Calibration(unittest.TestCase):
         self.assertLess(gd.power(0.02, n - 1), 0.8)
 
 
+class Chosen(unittest.TestCase):
+    def test_chosen_matches_calibration(self):
+        """CHOSEN is the rule and final threshold calibrate wrote, not a hand-picked one."""
+        import json
+        doc = json.loads(gd.RESULTS.read_text(encoding="utf-8"))
+        self.assertIsNotNone(doc["chosen"])
+        self.assertEqual(gd.CHOSEN["rule"], doc["chosen"])
+        self.assertEqual(list(gd.CHOSEN["threshold"]), list(doc["rules"][doc["chosen"]]["final"]))
+
+
 if __name__ == "__main__":
     unittest.main()

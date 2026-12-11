@@ -77,7 +77,7 @@ POWER_BETTER, POWER_TARGET = 5, 0.80    # 5 better and 0 worse give p = 0.031
 SEALED_LAY_TARGET = 57 * 2 * 3  # 2 lay units per page per family, three families
 
 # The rule and threshold chosen by calibrate (docs/chatgpt-tasks/guide-door-calibration.md); None until then.
-CHOSEN = None
+CHOSEN = {"rule": "O", "threshold": [0.3]}   # calibrate 12-10: rule O, final threshold 0.30 (calibration.json)
 
 
 # ---------------------------------------------------------------------------------------------------------------

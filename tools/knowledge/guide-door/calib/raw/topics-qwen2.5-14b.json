@@ -1,0 +1,3551 @@
+[
+ {
+  "kind": "named",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "Sediment Filter",
+  "terms": [
+   "sediment filter",
+   "sediment filters"
+  ],
+  "keyword": "sediment filter",
+  "question": "How do I use a sediment filter for water?",
+  "spoken": "How do I filter water with a sediment filter?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Plant pathology",
+  "terms": [
+   "plant pathology",
+   "plant disease",
+   "disease in plants",
+   "plant health"
+  ],
+  "keyword": "plant pathology",
+  "question": "What is plant pathology?",
+  "spoken": "What do I need to know about plant pathology?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Integrated pest management",
+  "terms": [
+   "integrated pest management",
+   "IPM",
+   "pest control",
+   "pest management"
+  ],
+  "keyword": "integrated pest management",
+  "question": "What is integrated pest management?",
+  "spoken": "Can you tell me about integrated pest management?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "Comfrey",
+  "terms": [
+   "comfrey",
+   "symphytum"
+  ],
+  "keyword": "comfrey",
+  "question": "How do I grow comfrey?",
+  "spoken": "How do you grow comfrey?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "Calcium deficiency",
+  "terms": [
+   "calcium deficiency"
+  ],
+  "keyword": "calcium deficiency",
+  "question": "How do I prevent calcium deficiency?",
+  "spoken": "What can I do to avoid calcium deficiency?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "Salting meat",
+  "terms": [
+   "salt meat",
+   "salted meat",
+   "meat salting"
+  ],
+  "keyword": "salt meat",
+  "question": "How do you salt meat?",
+  "spoken": "How do I salt meat?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Cervical Insufficiency",
+  "terms": [
+   "cervical",
+   "insufficiency",
+   "incompetent",
+   "cervical insufficiency"
+  ],
+  "keyword": "cervical insufficiency",
+  "question": "What is cervical insufficiency?",
+  "spoken": "Can you explain cervical insufficiency?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "In Vitro Fertilization (IVF)",
+  "terms": [
+   "ivf",
+   "in vitro",
+   "fertilization",
+   "in vitro fertilization"
+  ],
+  "keyword": "in vitro fertilization",
+  "question": "How does IVF work?",
+  "spoken": "Tell me about in vitro fertilization",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "Childhood Vaccinations",
+  "terms": [
+   "vaccinations",
+   "immunizations",
+   "childhood vaccines",
+   "childhood immunizations"
+  ],
+  "keyword": "childhood vaccinations",
+  "question": "What are childhood vaccinations?",
+  "spoken": "Tell me about childhood vaccinations",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "8. Dentistry",
+  "topic": "canker sore",
+  "terms": [
+   "canker sore",
+   "aphthous ulcer",
+   "mouth ulcer",
+   "oral ulcer"
+  ],
+  "keyword": "canker sore",
+  "question": "How do I treat a canker sore?",
+  "spoken": "I have a canker sore, what do I do?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "8. Dentistry",
+  "topic": "oral lichen planus",
+  "terms": [
+   "oral lichen planus",
+   "oral lichen",
+   "oral planus",
+   "oral lesion"
+  ],
+  "keyword": "oral lichen planus",
+  "question": "What is oral lichen planus?",
+  "spoken": "What is oral lichen planus and how do I treat it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "8. Dentistry",
+  "topic": "oral cancer",
+  "terms": [
+   "oral cancer",
+   "mouth cancer*"
+  ],
+  "keyword": "oral cancer",
+  "question": "What are the signs of oral cancer?",
+  "spoken": "What should I look for if I think I have mouth cancer?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "self-esteem",
+  "terms": [
+   "self-esteem",
+   "boost self-esteem",
+   "improve self-esteem",
+   "self* esteem*"
+  ],
+  "keyword": "self-esteem",
+  "question": "How can I boost my self-esteem?",
+  "spoken": "I want to know how to improve my self-esteem",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "cognitive behavioral therapy",
+  "terms": [
+   "cognitive behavioral therapy",
+   "CBT*"
+  ],
+  "keyword": "cognitive behavioral therapy",
+  "question": "What is cognitive behavioral therapy?",
+  "spoken": "Can you tell me about cognitive behavioral therapy?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "emotional intelligence",
+  "terms": [
+   "emotional intelligence",
+   "emotional* intelligence*"
+  ],
+  "keyword": "emotional intelligence",
+  "question": "What is emotional intelligence?",
+  "spoken": "I'm curious about emotional intelligence",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "Catalan numbers",
+  "terms": [
+   "catalan numbers",
+   "catalan sequence"
+  ],
+  "keyword": "catalan numbers",
+  "question": "What are Catalan numbers?",
+  "spoken": "Tell me about Catalan numbers",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "Pell's equation",
+  "terms": [
+   "pell's equation",
+   "pell's number"
+  ],
+  "keyword": "pell's equation",
+  "question": "What is Pell's equation?",
+  "spoken": "What's Pell's equation about?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "10. Mathematics",
+  "topic": "Fermat's little theorem",
+  "terms": [
+   "fermat's little theorem",
+   "fermat theorem"
+  ],
+  "keyword": "fermat theorem",
+  "question": "What is Fermat's little theorem?",
+  "spoken": "Tell me about Fermat's little theorem",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "Laser pointer",
+  "terms": [
+   "laser pointer",
+   "laser beam",
+   "light amplification"
+  ],
+  "keyword": "laser pointer",
+  "question": "How does a laser pointer work?",
+  "spoken": "What's inside a laser pointer?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "Thermal conduction",
+  "terms": [
+   "heat transfer",
+   "thermal conduction",
+   "conductivity"
+  ],
+  "keyword": "thermal conduction",
+  "question": "What is thermal conduction?",
+  "spoken": "Tell me about thermal conduction",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "11. Physics",
+  "topic": "inductor",
+  "terms": [
+   "inductor",
+   "inductance",
+   "coils"
+  ],
+  "keyword": "inductor",
+  "question": "What is an inductor and how does it work?",
+  "spoken": "Explain what an inductor is.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "12. Chemistry",
+  "topic": "Chelation therapy",
+  "terms": [
+   "chelation therapy",
+   "chelation treatment",
+   "heavy metal detox"
+  ],
+  "keyword": "chelation therapy",
+  "question": "What is chelation therapy and how does it work?",
+  "spoken": "What is chelation therapy and how does it help with heavy metal poisoning?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "12. Chemistry",
+  "topic": "Zeolites",
+  "terms": [
+   "zeolites",
+   "zeolite minerals",
+   "microporous aluminosilicates"
+  ],
+  "keyword": "zeolites",
+  "question": "What are zeolites and what are their uses?",
+  "spoken": "Tell me about zeolites and what they are used for",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "12. Chemistry",
+  "topic": "Liposomes",
+  "terms": [
+   "liposomes",
+   "liposomal delivery",
+   "drug carriers"
+  ],
+  "keyword": "liposomes",
+  "question": "What are liposomes and what are they used for?",
+  "spoken": "Tell me about liposomes and how they are used to deliver drugs",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "mitochondria",
+  "terms": [
+   "mitochondria",
+   "mitochondrion",
+   "mtdna"
+  ],
+  "keyword": "mitochondria",
+  "question": "What are mitochondria?",
+  "spoken": "What are these mitochondria things?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "endoplasmic reticulum",
+  "terms": [
+   "endoplasmic reticulum",
+   "er",
+   "protein synthesis"
+  ],
+  "keyword": "endoplasmic reticulum",
+  "question": "What is the endoplasmic reticulum?",
+  "spoken": "What is endoplasmic reticulum?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "cytoskeleton",
+  "terms": [
+   "cytoskeleton",
+   "microtubule",
+   "filament"
+  ],
+  "keyword": "cytoskeleton",
+  "question": "What is the cytoskeleton?",
+  "spoken": "What is cytoskeleton?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "permafrost",
+  "terms": [
+   "permafrost*",
+   "frozen ground"
+  ],
+  "keyword": "permafrost",
+  "question": "What is permafrost?",
+  "spoken": "What's that permanently frozen ground?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Asteroid",
+  "terms": [
+   "asteroid",
+   "asteroids",
+   "minor planet"
+  ],
+  "keyword": "asteroid",
+  "question": "What is an asteroid?",
+  "spoken": "Tell me about asteroids in space",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Black Hole",
+  "terms": [
+   "black hole",
+   "singularity",
+   "event horizon*"
+  ],
+  "keyword": "black hole",
+  "question": "What is a black hole?",
+  "spoken": "Can you explain what a black hole is?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "Sidereal Time",
+  "terms": [
+   "sidereal time",
+   "stellar day",
+   "star time"
+  ],
+  "keyword": "sidereal time",
+  "question": "What is sidereal time?",
+  "spoken": "What's sidereal time and how is it different from regular time?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Aluminum foil",
+  "terms": [
+   "aluminum foil",
+   "tin foil",
+   "foil"
+  ],
+  "keyword": "foil",
+  "question": "How do I use aluminum foil for cooking?",
+  "spoken": "Tell me about aluminum foil",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Rubber bands",
+  "terms": [
+   "rubber bands",
+   "elastic bands",
+   "elastics"
+  ],
+  "keyword": "rubber bands",
+  "question": "What are rubber bands made of?",
+  "spoken": "What are these rubber bands made of?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "16. Materials Science",
+  "topic": "Ceramic tiles",
+  "terms": [
+   "ceramic tiles",
+   "tiles"
+  ],
+  "keyword": "ceramic tiles",
+  "question": "How do I install ceramic tiles?",
+  "spoken": "How do you put in these ceramic tiles?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "17. Mechanical Engineering",
+  "topic": "gear backlash",
+  "terms": [
+   "backlash",
+   "gear backlash"
+  ],
+  "keyword": "gear backlash",
+  "question": "How do I reduce gear backlash?",
+  "spoken": "What's the deal with gear backlash and how do I fix it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "17. Mechanical Engineering",
+  "topic": "spring preload",
+  "terms": [
+   "spring preload",
+   "preload"
+  ],
+  "keyword": "spring preload",
+  "question": "How do I set spring preload?",
+  "spoken": "How do you measure the preload on a spring?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "17. Mechanical Engineering",
+  "topic": "piston slap",
+  "terms": [
+   "piston slap",
+   "slap"
+  ],
+  "keyword": "piston slap",
+  "question": "Why does my engine have piston slap?",
+  "spoken": "What's causing the piston slap in my engine?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "tunnel support",
+  "terms": [
+   "tunnel support",
+   "tunnel brace",
+   "tunnel strut"
+  ],
+  "keyword": "tunnel support",
+  "question": "What is tunnel support?",
+  "spoken": "What is tunnel support made of?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "timber beam failure",
+  "terms": [
+   "timber beam failure",
+   "beam failure",
+   "timber beam",
+   "wood beam"
+  ],
+  "keyword": "beam failure",
+  "question": "What can cause a timber beam to fail?",
+  "spoken": "Why might a timber beam fail?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "beam deflection",
+  "terms": [
+   "beam deflection",
+   "deflection*"
+  ],
+  "keyword": "beam deflection",
+  "question": "how does beam deflection happen?",
+  "spoken": "how does beam deflection happen",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Pumped hydro storage systems",
+  "terms": [
+   "pumped hydro storage systems",
+   "pumped hydro",
+   "hydro storage"
+  ],
+  "keyword": "pumped hydro storage",
+  "question": "How do pumped hydro storage systems work?",
+  "spoken": "Tell me about pumped hydro storage systems",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Solar Water Heater",
+  "terms": [
+   "solar water heater",
+   "solar hot water",
+   "solar water heating"
+  ],
+  "keyword": "solar water heater",
+  "question": "How does a solar water heater work?",
+  "spoken": "How does a solar water heater work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Thermal Energy Storage",
+  "terms": [
+   "thermal energy storage",
+   "heat storage",
+   "thermal battery",
+   "heat battery"
+  ],
+  "keyword": "thermal energy storage",
+  "question": "How does thermal energy storage work?",
+  "spoken": "How does thermal energy storage work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "Thread rolling",
+  "terms": [
+   "thread rolling",
+   "roll thread",
+   "thread rolling machine",
+   "thread rolling process"
+  ],
+  "keyword": "thread rolling",
+  "question": "How does thread rolling work?",
+  "spoken": "Can you explain thread rolling?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "Water jet cutting",
+  "terms": [
+   "water jet cutting",
+   "water jet",
+   "water jet cutter",
+   "high-pressure water cutting"
+  ],
+  "keyword": "water jet cutting",
+  "question": "How do you cut metal with a water jet?",
+  "spoken": "How does water jet cutting work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "drill chuck",
+  "terms": [
+   "drill chuck",
+   "chuck"
+  ],
+  "keyword": "drill chuck",
+  "question": "how do I tighten a drill chuck?",
+  "spoken": "tighten a drill chuck",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "24. Communications",
+  "topic": "wireless router",
+  "terms": [
+   "wireless router",
+   "Wi-Fi router",
+   "network router"
+  ],
+  "keyword": "wireless router",
+  "question": "How do I set up a wireless router?",
+  "spoken": "How do I configure a wireless router?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "24. Communications",
+  "topic": "telephone line",
+  "terms": [
+   "telephone line",
+   "telephone cable"
+  ],
+  "keyword": "telephone line",
+  "question": "How do I connect a telephone line?",
+  "spoken": "I need to connect a telephone line",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "24. Communications",
+  "topic": "telephone system maintenance",
+  "terms": [
+   "telephone system",
+   "telephone maintenance",
+   "phone repairs"
+  ],
+  "keyword": "telephone system maintenance",
+  "question": "How do I maintain a telephone system?",
+  "spoken": "How do I keep this telephone system working?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "Buffer overflow",
+  "terms": [
+   "buffer overflow",
+   "buffer overrun"
+  ],
+  "keyword": "buffer overflow",
+  "question": "What is buffer overflow?",
+  "spoken": "What's a buffer overflow?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "Garbage collection",
+  "terms": [
+   "garbage collection",
+   "garbage collector"
+  ],
+  "keyword": "garbage collection",
+  "question": "How does garbage collection work?",
+  "spoken": "What's garbage collection in programming?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "Buffer underflow",
+  "terms": [
+   "buffer underflow",
+   "buffer underrun"
+  ],
+  "keyword": "buffer underflow",
+  "question": "What is a buffer underflow?",
+  "spoken": "Can you explain what a buffer underflow is?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "due process",
+  "terms": [
+   "due process",
+   "legal process",
+   "fair trial"
+  ],
+  "keyword": "due process",
+  "question": "What is due process in a legal context?",
+  "spoken": "What is due process?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "property rights",
+  "terms": [
+   "property rights",
+   "land ownership",
+   "private property"
+  ],
+  "keyword": "property rights",
+  "question": "What are property rights?",
+  "spoken": "What do property rights mean?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "Freedom of Speech",
+  "terms": [
+   "freedom of speech",
+   "free speech",
+   "right to speak"
+  ],
+  "keyword": "freedom of speech",
+  "question": "How is freedom of speech protected?",
+  "spoken": "Can you tell me about the freedom of speech?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "Gross Domestic Product (GDP)",
+  "terms": [
+   "gross domestic product",
+   "gdp",
+   "national income"
+  ],
+  "keyword": "gdp",
+  "question": "How do we calculate gross domestic product?",
+  "spoken": "What is gross domestic product?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "price gouging",
+  "terms": [
+   "price gouging",
+   "price hike",
+   "excessive pricing"
+  ],
+  "keyword": "price gouging",
+  "question": "What is price gouging?",
+  "spoken": "Tell me about price gouging",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "monopoly",
+  "terms": [
+   "monopoly",
+   "single seller",
+   "market control"
+  ],
+  "keyword": "monopoly",
+  "question": "What is a monopoly?",
+  "spoken": "What's a monopoly?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "vocational training",
+  "terms": [
+   "vocational training",
+   "vocational skills",
+   "train vocational",
+   "vocational program",
+   "vocational education"
+  ],
+  "keyword": "vocational training",
+  "question": "What is vocational training?",
+  "spoken": "What is vocational training?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "metacognition",
+  "terms": [
+   "metacognition",
+   "thinking about thinking",
+   "self-awareness",
+   "self-regulation"
+  ],
+  "keyword": "metacognition",
+  "question": "What is metacognition in education?",
+  "spoken": "What is metacognition and how does it help students?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "Teaching fractions",
+  "terms": [
+   "fractions",
+   "teaching fractions",
+   "math fractions"
+  ],
+  "keyword": "teaching fractions",
+  "question": "How do I teach fractions?",
+  "spoken": "How do you teach fractions?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Mayan Calendar",
+  "terms": [
+   "maya calendar",
+   "mayan",
+   "long count",
+   "haab"
+  ],
+  "keyword": "maya calendar",
+  "question": "How did the Mayan calendar work?",
+  "spoken": "Explain the Mayan calendar",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Fall of Constantinople",
+  "terms": [
+   "constantinople",
+   "ottoman",
+   "siege",
+   "mosque"
+  ],
+  "keyword": "fall constantinople",
+  "question": "What led to the Fall of Constantinople?",
+  "spoken": "Tell me about the Fall of Constantinople",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "30. History and Archaeology",
+  "topic": "Stonehenge",
+  "terms": [
+   "stonehenge",
+   "stone circle",
+   "prehistoric monument",
+   "ancient stone circle",
+   "sacred site"
+  ],
+  "keyword": "stonehenge",
+  "question": "What is Stonehenge?",
+  "spoken": "Tell me about Stonehenge",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "utilitarianism",
+  "terms": [
+   "utilitarianism",
+   "consequentialism",
+   "greatest happiness principle"
+  ],
+  "keyword": "utilitarianism",
+  "question": "What is utilitarianism?",
+  "spoken": "What is utilitarianism?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Plato's Allegory of the Cave",
+  "terms": [
+   "allegory of the cave",
+   "plato cave",
+   "cave allegory",
+   "platos cave allegory"
+  ],
+  "keyword": "cave allegory",
+  "question": "What is Plato's cave allegory?",
+  "spoken": "Tell me about Plato's cave allegory.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Philosophy of Science",
+  "terms": [
+   "philosophy of science",
+   "scientific philosophy",
+   "science philosophy",
+   "science and philosophy",
+   "philosophical science"
+  ],
+  "keyword": "philosophy of science",
+  "question": "What is the philosophy of science?",
+  "spoken": "Tell me about the philosophy of science.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "32. Literature and Written Culture",
+  "topic": "The Iliad",
+  "terms": [
+   "iliad",
+   "homer",
+   "troy"
+  ],
+  "keyword": "iliad",
+  "question": "What's The Iliad about?",
+  "spoken": "Tell me about The Iliad",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "32. Literature and Written Culture",
+  "topic": "Shakespeare's Macbeth",
+  "terms": [
+   "macbeth",
+   "shakespeare",
+   "macbeth shakespeare"
+  ],
+  "keyword": "macbeth",
+  "question": "How do I understand Shakespeare's Macbeth?",
+  "spoken": "Can you help me understand Macbeth by Shakespeare?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "32. Literature and Written Culture",
+  "topic": "Greek Mythology",
+  "terms": [
+   "greek mythology",
+   "mythology",
+   "greek myths"
+  ],
+  "keyword": "greek mythology",
+  "question": "What are some Greek myths?",
+  "spoken": "Tell me about some Greek myths.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "syntax",
+  "terms": [
+   "syntax",
+   "sentence structure",
+   "grammar rules"
+  ],
+  "keyword": "syntax",
+  "question": "What is syntax?",
+  "spoken": "What's syntax?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "etching",
+  "terms": [
+   "etching",
+   "aquatint",
+   "drypoint"
+  ],
+  "keyword": "etching",
+  "question": "How do I make an etching?",
+  "spoken": "Tell me how to make an etching",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "ballet",
+  "terms": [
+   "ballet",
+   "classical ballet",
+   "modern ballet"
+  ],
+  "keyword": "ballet",
+  "question": "What is ballet?",
+  "spoken": "Can you explain what ballet is?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "fresco",
+  "terms": [
+   "fresco",
+   "buon fresco",
+   "secco fresco"
+  ],
+  "keyword": "fresco",
+  "question": "What is fresco painting?",
+  "spoken": "Tell me about fresco painting",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "Peer review",
+  "terms": [
+   "peer review",
+   "review process",
+   "scientific review"
+  ],
+  "keyword": "peer review",
+  "question": "How does the peer review process work?",
+  "spoken": "How does the peer review process work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "Data analysis",
+  "terms": [
+   "data analysis",
+   "statistical analysis",
+   "analyze data"
+  ],
+  "keyword": "data analysis",
+  "question": "How do you analyze data?",
+  "spoken": "How do you analyze data?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "Interdisciplinary collaboration",
+  "terms": [
+   "interdisciplinary collaboration",
+   "interdisciplinary",
+   "collaborate"
+  ],
+  "keyword": "interdisciplinary",
+  "question": "How do researchers collaborate across disciplines?",
+  "spoken": "How does interdisciplinary collaboration work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "Global maps",
+  "terms": [
+   "global map*"
+  ],
+  "keyword": "global map",
+  "question": "How do I find global maps?",
+  "spoken": "Where can I find a global map?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "Regional maps",
+  "terms": [
+   "regional map*"
+  ],
+  "keyword": "regional map",
+  "question": "Can I get a regional map of North America?",
+  "spoken": "Where can I find regional maps?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "forest distribution",
+  "terms": [
+   "forest distribution",
+   "forest map",
+   "forest coverage"
+  ],
+  "keyword": "forest distribution",
+  "question": "What is forest distribution?",
+  "spoken": "What's forest distribution?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Microfluidic chip design",
+  "terms": [
+   "microfluidic chip design",
+   "microfluidic chip",
+   "chip design"
+  ],
+  "keyword": "microfluidic chip design",
+  "question": "What is microfluidic chip design?",
+  "spoken": "What's microfluidic chip design?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Biopharmaceuticals",
+  "terms": [
+   "biopharmaceuticals"
+  ],
+  "keyword": "biopharmaceuticals",
+  "question": "What are biopharmaceuticals?",
+  "spoken": "What are biopharmaceuticals?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "Nanorobots",
+  "terms": [
+   "nanorobots"
+  ],
+  "keyword": "nanorobots",
+  "question": "What are nanorobots?",
+  "spoken": "What are nanorobots?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "Recycling program management",
+  "terms": [
+   "recycling program",
+   "community recycling",
+   "recycling rules"
+  ],
+  "keyword": "recycling program",
+  "question": "How do I set up a recycling program in my community?",
+  "spoken": "How do I start a recycling program in my area?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "Archival storage",
+  "terms": [
+   "archival storage",
+   "archive storage",
+   "archive safekeeping",
+   "long-term preservation"
+  ],
+  "keyword": "archival storage",
+  "question": "What is archival storage?",
+  "spoken": "What's archival storage?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "Historical recordkeeping",
+  "terms": [
+   "historical recordkeeping",
+   "historical records",
+   "archival records",
+   "historical documentation"
+  ],
+  "keyword": "historical recordkeeping",
+  "question": "What is historical recordkeeping?",
+  "spoken": "What's historical recordkeeping?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "Version control",
+  "terms": [
+   "version control",
+   "version tracking",
+   "revision control",
+   "source code control"
+  ],
+  "keyword": "version control",
+  "question": "What is version control?",
+  "spoken": "What's version control?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "Water with a foul smell",
+  "terms": [
+   "foul-smelling water",
+   "rotten egg smell",
+   "sulfur smell"
+  ],
+  "keyword": "smelly water",
+  "question": "How do I get rid of the smell in my water?",
+  "spoken": "My water smells like rotten eggs.",
+  "decoyTopic": true,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "a container with water that has a strange color and a foul smell",
+  "terms": [
+   "strange color",
+   "foul smell",
+   "dirty water",
+   "unusual color",
+   "bad smell"
+  ],
+  "keyword": "strange smell",
+  "question": "How do I filter water that smells bad and has a weird color?",
+  "spoken": "The water in my container is yellowish and stinks",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "a pipe leaking water into a muddy stream",
+  "terms": [
+   "water leak",
+   "muddy stream",
+   "pipe broken",
+   "water seepage",
+   "stream contaminated"
+  ],
+  "keyword": "leaking pipe",
+  "question": "How can I stop water from leaking into the stream?",
+  "spoken": "There's a pipe leaking into the stream and it's getting muddy",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "4. Animal Husbandry and Veterinary Science",
+  "topic": "a swollen, painful hoof",
+  "terms": [
+   "hoof abscess",
+   "hoof swelling",
+   "lameness"
+  ],
+  "keyword": "swollen hoof",
+  "question": "Why is my horse's hoof swollen?",
+  "spoken": "My horse's hoof is swollen and hurts",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "4. Animal Husbandry and Veterinary Science",
+  "topic": "It's when an animal is coughing and has a runny nose",
+  "terms": [
+   "respiratory infection*",
+   "cough and runny nose*",
+   "snot and cough*"
+  ],
+  "keyword": "coughing",
+  "question": "What should I do about my animal that is coughing and has a runny nose?",
+  "spoken": "My animal is coughing and it has a runny nose",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "abnormal uterine bleeding",
+  "terms": [
+   "abnormal uterine bleeding",
+   "menorrhagia",
+   "metrorrhagia",
+   "dysfunctional uterine bleeding"
+  ],
+  "keyword": "heavy period",
+  "question": "What is this heavy bleeding during my period?",
+  "spoken": "I'm having really heavy periods lately",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "breast tenderness",
+  "terms": [
+   "breast tenderness",
+   "mastalgia",
+   "tender breasts",
+   "lumpy breasts"
+  ],
+  "keyword": "sore breasts",
+  "question": "Why are my breasts sore?",
+  "spoken": "My breasts are really sore, what's happening?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "7. Reproduction, Pregnancy and Child Development",
+  "topic": "a procedure where a doctor inserts a needle to retrieve eggs from an ovary",
+  "terms": [
+   "egg retrieval",
+   "ovum retrieval"
+  ],
+  "keyword": "egg removal",
+  "question": "How do they get the eggs during fertility treatments?",
+  "spoken": "They need to take out the eggs for the fertility test",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "10. Mathematics",
+  "topic": "A number pattern where each term is the sum of the two preceding terms",
+  "terms": [
+   "Fibonacci sequence",
+   "Fibonacci numbers"
+  ],
+  "keyword": "number pattern",
+  "question": "How do you find the next number in a series where each term is the sum of the two preceding terms?",
+  "spoken": "How do I figure out the next number in a sequence where each number is the sum of the two before it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "10. Mathematics",
+  "topic": "A method to calculate the steepness of a line on a graph",
+  "terms": [
+   "slope",
+   "rise over run"
+  ],
+  "keyword": "steepness",
+  "question": "How do you calculate the steepness of a line on a graph?",
+  "spoken": "How do you figure out the steepness of a line on a graph?",
+  "decoyTopic": true,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "10. Mathematics",
+  "topic": "A type of proof that involves assuming the opposite of what you want to prove and showing it leads to a contradiction",
+  "terms": [
+   "proof by contradiction",
+   "contradiction method"
+  ],
+  "keyword": "proof contradiction",
+  "question": "How do you prove something by showing its opposite leads to a contradiction?",
+  "spoken": "How do you prove something by assuming the opposite and showing it doesn't work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "12. Chemistry",
+  "topic": "a liquid that fizzes and bubbles when mixed with water",
+  "terms": [
+   "carbonated water",
+   "carbon dioxide water",
+   "soda water",
+   "sparkling water"
+  ],
+  "keyword": "fizzy liquid",
+  "question": "What is this liquid that bubbles when mixed with water?",
+  "spoken": "This liquid makes bubbles when I pour it into water",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "12. Chemistry",
+  "topic": "a solid that dissolves in water and produces a bright color",
+  "terms": [
+   "chromate solution",
+   "potassium chromate",
+   "bright yellow",
+   "water soluble"
+  ],
+  "keyword": "bright solid",
+  "question": "What is this solid that produces a bright color when dissolved in water?",
+  "spoken": "This solid turns the water bright when I dissolve it",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "12. Chemistry",
+  "topic": "a solution that reacts with metal to form a layer of bubbles",
+  "terms": [
+   "metal reaction",
+   "bubbly solution",
+   "metallic surface",
+   "chemical reaction"
+  ],
+  "keyword": "bubble metal",
+  "question": "What is this solution that forms bubbles on metal?",
+  "spoken": "When I put this liquid on metal, it makes bubbles",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "A system where different species depend on each other for survival",
+  "terms": [
+   "food web",
+   "ecological relationships",
+   "species interactions",
+   "food chains",
+   "predator-prey"
+  ],
+  "keyword": "species relationship",
+  "question": "What is this system where different species depend on each other?",
+  "spoken": "It's how different animals and plants rely on each other to live",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "A condition where the immune system attacks the body",
+  "terms": [
+   "autoimmune disease",
+   "immune system malfunction",
+   "self-attack",
+   "chronic inflammation"
+  ],
+  "keyword": "immune attack",
+  "question": "What is this condition where the body's immune system attacks itself?",
+  "spoken": "It's when your body's defense system starts attacking you",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "A large flat rock with a distinct pattern of lines and grooves",
+  "terms": [
+   "jointed bedrock",
+   "bedrock jointing",
+   "bedrock pattern"
+  ],
+  "keyword": "lines rock",
+  "question": "What is this pattern of lines and grooves on a large flat rock?",
+  "spoken": "There's a big flat rock with lines and grooves, what is that?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "A tree with bark that has cracks and ridges running vertically up the trunk",
+  "terms": [
+   "furrowed bark",
+   "bark ridges",
+   "bark pattern"
+  ],
+  "keyword": "cracked bark",
+  "question": "What kind of tree has bark with vertical cracks and ridges?",
+  "spoken": "This tree has cracks and ridges running up the trunk, what kind of tree is it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "A hillside with layers of soil that are clearly visible and tilted at an angle",
+  "terms": [
+   "tilted strata",
+   "inclined layers",
+   "stratified hillside"
+  ],
+  "keyword": "tilted layers",
+  "question": "What causes layers of soil on a hillside to be tilted?",
+  "spoken": "The layers of soil on this hillside are tilted, what makes them do that?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "A celestial event where a planet passes between Earth and the Sun, causing it to appear as a small dot crossing the Sun's disk",
+  "terms": [
+   "transit",
+   "planet transit",
+   "Sun crossing"
+  ],
+  "keyword": "planet crossing Sun",
+  "question": "How can I see a planet as a small dot crossing the Sun's disk?",
+  "spoken": "How do I spot a planet passing in front of the Sun?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "A periodic light variation in a distant star",
+  "terms": [
+   "variable star",
+   "pulsating star",
+   "light curve*"
+  ],
+  "keyword": "light variation star",
+  "question": "What causes a star to periodically brighten and dim?",
+  "spoken": "There's a star that gets brighter and dimmer periodically",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "15. Astronomy and Timekeeping",
+  "topic": "a shadow that moves across the ground as the sun rises",
+  "terms": [
+   "sun shadow",
+   "sunlight shadow",
+   "shadows",
+   "solar shadow"
+  ],
+  "keyword": "shadow moves ground",
+  "question": "How does a shadow change throughout the day?",
+  "spoken": "I noticed the shadow of a tree moving across the ground as the sun rises",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "A flexible, waterproof sheet material",
+  "terms": [
+   "tarpaulin",
+   "tarps",
+   "plastic sheet",
+   "polyethylene sheet"
+  ],
+  "keyword": "flexible waterproof",
+  "question": "What is that thin, flexible, waterproof sheet?",
+  "spoken": "What is this thin, waterproof, flexible material",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "A rigid, metallic material",
+  "terms": [
+   "steel rod",
+   "aluminum bar",
+   "iron pipe",
+   "metal rod",
+   "metal bar",
+   "metal pipe"
+  ],
+  "keyword": "rigid metal",
+  "question": "What is that rigid, metallic bar?",
+  "spoken": "What is this rigid, metallic material",
+  "decoyTopic": true,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "16. Materials Science",
+  "topic": "A dense, fire-resistant clay",
+  "terms": [
+   "fire clay",
+   "refractory clay",
+   "ceramic clay",
+   "stoneware clay",
+   "firebrick clay",
+   "clay tile"
+  ],
+  "keyword": "dense clay",
+  "question": "What is that dense, fire-resistant clay?",
+  "spoken": "What is this dense, fire-resistant clay material",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "A large, flat, rectangular area where water collects and flows into a drain",
+  "terms": [
+   "catch basin",
+   "storm drain inlet",
+   "water collection area",
+   "drainage basin",
+   "street gutter"
+  ],
+  "keyword": "water collects",
+  "question": "How do I keep water from pooling in my driveway?",
+  "spoken": "There's a big puddle in my driveway, and it just keeps getting bigger",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "20. Energy Production and Storage",
+  "topic": "A device that uses the sun's heat to boil water and generate steam",
+  "terms": [
+   "solar thermal energy",
+   "thermal power generation",
+   "steam generation"
+  ],
+  "keyword": "solar powered steam",
+  "question": "How can I make steam using the sun's heat?",
+  "spoken": "I need to make steam using the sun",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "20. Energy Production and Storage",
+  "topic": "Mechanical Energy Storage",
+  "terms": [
+   "mechanical energy storage",
+   "mechanical storage",
+   "mechanical power storage"
+  ],
+  "keyword": "storing mechanical power",
+  "question": "How can I store mechanical energy?",
+  "spoken": "I want to store some mechanical energy",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "a technique to bend and cut flat metal sheets into three-dimensional shapes",
+  "terms": [
+   "sheet metal fabrication",
+   "metal bending",
+   "punching"
+  ],
+  "keyword": "bend metal sheets",
+  "question": "How do you make metal shapes from flat pieces?",
+  "spoken": "How do you form metal into shapes?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "23. Transportation and Logistics",
+  "topic": "A condition where a wagon's wheel is loose and keeps coming off",
+  "terms": [
+   "loose wheel",
+   "keeps coming off",
+   "wheel detachment",
+   "axle misalignment",
+   "tighten",
+   "wheel secure"
+  ],
+  "keyword": "wagon wheel loose",
+  "question": "How can I stop a wagon's wheel from coming loose and falling off?",
+  "spoken": "My wagon's wheel keeps coming loose and falling off.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "a system that routes messages through multiple points to reach a destination",
+  "terms": [
+   "packet switching*",
+   "routing*",
+   "data packet*"
+  ],
+  "keyword": "route messages",
+  "question": "How does a system route messages to a destination?",
+  "spoken": "I want to know how messages are routed to their destination",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "a method to send data using invisible light signals",
+  "terms": [
+   "LiFi",
+   "visible light communication",
+   "light-based data transmission"
+  ],
+  "keyword": "invisible light data",
+  "question": "How can light send information without being seen?",
+  "spoken": "How do they send data using light that can't be seen?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "24. Communications",
+  "topic": "voice communication",
+  "terms": [
+   "voice communication",
+   "talking over distance",
+   "voice transmission",
+   "voice calling"
+  ],
+  "keyword": "talk distance",
+  "question": "Can I talk to someone who is miles away?",
+  "spoken": "How can I talk to someone who is miles away?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "network protocol",
+  "terms": [
+   "network protocol",
+   "communication rules",
+   "data exchange"
+  ],
+  "keyword": "network rules",
+  "question": "What are the rules for devices to talk to each other over the internet?",
+  "spoken": "How do computers know how to talk to each other?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "file system",
+  "terms": [
+   "file system",
+   "directory structure",
+   "folder hierarchy"
+  ],
+  "keyword": "file structure",
+  "question": "How is a computer's storage organized?",
+  "spoken": "How does a computer organize files?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "25. Computer Science and Information Technology",
+  "topic": "algorithm optimization",
+  "terms": [
+   "algorithm optimization",
+   "faster code",
+   "speed up process"
+  ],
+  "keyword": "fast code",
+  "question": "How can you make a computer program run faster?",
+  "spoken": "How do you speed up a computer program?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "a system where judges interpret and apply laws",
+  "terms": [
+   "judicial system",
+   "court system",
+   "legal system",
+   "judiciary"
+  ],
+  "keyword": "judge laws apply",
+  "question": "How do judges interpret and apply laws?",
+  "spoken": "How do judges decide cases and enforce laws?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "a system where different branches limit each other's power",
+  "terms": [
+   "separation of powers",
+   "checks and balances"
+  ],
+  "keyword": "limit power branches",
+  "question": "How do different branches of government limit each other?",
+  "spoken": "How do the branches of government keep each other in check?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "27. Government, Law and Political Science",
+  "topic": "a system where citizens vote for representatives who make laws",
+  "terms": [
+   "citizens vote for representatives",
+   "representatives make laws"
+  ],
+  "keyword": "representatives vote",
+  "question": "How do citizens choose their leaders?",
+  "spoken": "How does voting for leaders work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "a situation where goods are limited and demand is high",
+  "terms": [
+   "scarcity",
+   "limited goods",
+   "high demand",
+   "supply shortage"
+  ],
+  "keyword": "not enough stuff",
+  "question": "what happens when there's not enough of something?",
+  "spoken": "there's not enough of this stuff, what should I do?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "28. Economics, Finance and Commerce",
+  "topic": "ability to pay debts with available income",
+  "terms": [
+   "ability to pay",
+   "income to debt ratio"
+  ],
+  "keyword": "can pay debts",
+  "question": "can I afford to pay my debts?",
+  "spoken": "can I pay my debts with my income?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "29. Education and Knowledge Transfer",
+  "topic": "Guiding a child through a math problem",
+  "terms": [
+   "math help",
+   "solve math problem",
+   "math homework"
+  ],
+  "keyword": "child math problem",
+  "question": "How can I help my child solve this math problem?",
+  "spoken": "How do I guide my kid through a math question?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "30. History and Archaeology",
+  "topic": "Ancient writing tablets",
+  "terms": [
+   "clay tablets",
+   "parchment scrolls",
+   "writing materials",
+   "message tablets",
+   "record-keeping"
+  ],
+  "keyword": "ancient tablets",
+  "question": "How did ancient people write messages?",
+  "spoken": "What did they use to write stuff back then?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "30. History and Archaeology",
+  "topic": "A large gathering place with remnants of ceremonial activities",
+  "terms": [
+   "gathering place*",
+   "ceremonial activity*"
+  ],
+  "keyword": "ceremonial place",
+  "question": "What is this old spot where people used to have big ceremonies?",
+  "spoken": "There's this old spot where people used to have big ceremonies, what is it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "30. History and Archaeology",
+  "topic": "A structure with large stones and intricate carvings",
+  "terms": [
+   "stone structure",
+   "intricate carvings",
+   "ancient monument"
+  ],
+  "keyword": "carved stones",
+  "question": "What's this structure with huge stones and detailed carvings?",
+  "spoken": "Hey, what's that place with big stones and fancy carvings?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "a belief in the inherent goodness of humanity",
+  "terms": [
+   "human goodness",
+   "innate goodness",
+   "positive human nature"
+  ],
+  "keyword": "inherent goodness",
+  "question": "What's the belief that all humans are good?",
+  "spoken": "What's the idea that people are inherently good?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "painting styles",
+  "terms": [
+   "realism",
+   "impressionism",
+   "abstract",
+   "expressionism",
+   "pointillism",
+   "fauvism",
+   "surrealism"
+  ],
+  "keyword": "color palette",
+  "question": "What are the main types of painting styles?",
+  "spoken": "I'm curious about different painting techniques and styles",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "34. Arts, Music and Cultural Heritage",
+  "topic": "photography angles",
+  "terms": [
+   "wide-angle",
+   "telephoto",
+   "macro",
+   "low-angle",
+   "bird's-eye view",
+   "dutch angle",
+   "rule of thirds"
+  ],
+  "keyword": "camera angles",
+  "question": "What are some common photography angles?",
+  "spoken": "I want to learn about different camera angles in photography",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "A map showing areas where there are lots of different kinds of plants",
+  "terms": [
+   "biodiversity",
+   "species richness",
+   "diverse flora",
+   "plant variety",
+   "vegetation diversity",
+   "ecological variety",
+   "rich ecosystem",
+   "natural diversity",
+   "biodiverse region"
+  ],
+  "keyword": "lots of plants",
+  "question": "Where can I find a map that shows where there are lots of different types of plants?",
+  "spoken": "I want a map that shows where there are many kinds of plants growing",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "A map showing areas where there are many different kinds of animals",
+  "terms": [
+   "wildlife abundance",
+   "animal variety",
+   "faunal richness",
+   "diverse fauna",
+   "ecological richness",
+   "wildlife diversity",
+   "rich animal life",
+   "natural abundance",
+   "biological variety"
+  ],
+  "keyword": "lots of animals",
+  "question": "Do you have a map that shows where there are many different types of animals?",
+  "spoken": "I need a map that shows where there are lots of different animals",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "36. Geographic and Environmental Reference Data",
+  "topic": "A map showing areas where trees grow well",
+  "terms": [
+   "forest growth",
+   "tree density",
+   "woodland abundance",
+   "healthy forests",
+   "lush forests",
+   "productive woodlands",
+   "rich forestation",
+   "ample trees",
+   "abundant woodlands"
+  ],
+  "keyword": "good tree growth",
+  "question": "How can I find a map that shows where trees grow well?",
+  "spoken": "I want a map that shows where trees grow really well",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "a chart for converting lengths",
+  "terms": [
+   "unit conversion",
+   "length units",
+   "metric conversion"
+  ],
+  "keyword": "length conversion",
+  "question": "How do I convert inches to centimeters?",
+  "spoken": "How do I change inches to centimeters?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "a table of material properties",
+  "terms": [
+   "material specs",
+   "physical properties",
+   "engineering materials"
+  ],
+  "keyword": "material properties",
+  "question": "What are the properties of steel?",
+  "spoken": "What's the strength of steel?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "37. Metrology, Standards and Technical Reference Materials",
+  "topic": "a guide for thread dimensions",
+  "terms": [
+   "thread specs",
+   "bolt sizes",
+   "fastener charts"
+  ],
+  "keyword": "thread size",
+  "question": "What's the standard for a bolt thread?",
+  "spoken": "What's the right size for a bolt thread?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "A material that can change its shape under a magnetic field",
+  "terms": [
+   "magnetorheological fluid",
+   "magnetorheological*"
+  ],
+  "keyword": "change shape magnetic",
+  "question": "How does a material change its shape when exposed to a magnetic field?",
+  "spoken": "What is that material that changes shape when you put a magnet near it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "A device that detects tiny amounts of light",
+  "terms": [
+   "photomultiplier tube",
+   "photomultiplier*"
+  ],
+  "keyword": "detects light tiny",
+  "question": "What device is used to detect extremely small amounts of light?",
+  "spoken": "I heard there's a device that can detect even the tiniest bit of light, what's that called?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "38. Advanced Science and Technology",
+  "topic": "A process to create very small structures",
+  "terms": [
+   "lithography",
+   "nanoimprint*"
+  ],
+  "keyword": "create small structures",
+  "question": "What process is used to create very small structures in manufacturing?",
+  "spoken": "How do they make those really tiny structures in semiconductor chips?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "A sticky substance that builds up on the stove and is hard to remove",
+  "terms": [
+   "cooking residue",
+   "stove residue",
+   "stove buildup"
+  ],
+  "keyword": "sticky stove",
+  "question": "How do I clean a very sticky surface on the stove?",
+  "spoken": "There's a sticky mess on my stove, how do I clean it?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "A technique to keep clothes from shrinking in the wash",
+  "terms": [
+   "shrinkage prevention",
+   "shrinkage control",
+   "preventing clothes from shrinking",
+   "controlling shrinkage in clothes",
+   "stop clothes from shrinking"
+  ],
+  "keyword": "shrinkage",
+  "question": "How can I stop my clothes from shrinking in the wash?",
+  "spoken": "What's a good way to prevent my clothes from shrinking?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "39. Domestic Life and Community Management",
+  "topic": "A way to organize family chores and responsibilities",
+  "terms": [
+   "chores organization",
+   "family responsibilities",
+   "task distribution",
+   "household duties",
+   "family duties"
+  ],
+  "keyword": "chores",
+  "question": "How do I organize family chores?",
+  "spoken": "How can we divide up the household chores fairly?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "a way to preserve old photographs from fading",
+  "terms": [
+   "photo preservation",
+   "photo fading",
+   "photographic preservation",
+   "photo restoration"
+  ],
+  "keyword": "preserve old photos",
+  "question": "How do I keep old photos from fading?",
+  "spoken": "I need to protect my old family photos from yellowing",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "a method to recover lost files from a damaged disk",
+  "terms": [
+   "file recovery",
+   "damaged disk recovery",
+   "recovered files"
+  ],
+  "keyword": "recover files",
+  "question": "Can I get my files back if my disk is damaged?",
+  "spoken": "My disk is damaged, can I recover the files?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "40. Knowledge Preservation and Information Infrastructure",
+  "topic": "a system to organize and find information quickly",
+  "terms": [
+   "information indexing",
+   "information retrieval system",
+   "quick information access"
+  ],
+  "keyword": "organize info",
+  "question": "How can I organize my information so I can find it quickly?",
+  "spoken": "I need to organize my files so I can find them fast",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-heat-related-illnesses",
+  "topic": "Heat edema",
+  "terms": [
+   "heat edema",
+   "swelling from heat"
+  ],
+  "keyword": "heat edema",
+  "question": "What is heat edema?",
+  "spoken": "What's heat edema?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-snakes",
+  "topic": "snake eggs",
+  "terms": [
+   "snake eggs",
+   "snake egg",
+   "snake hatchling",
+   "snake hatchlings",
+   "baby snake"
+  ],
+  "keyword": "snake eggs",
+  "question": "How do I handle snake eggs?",
+  "spoken": "I found some snake eggs, what do I do?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-niosh-venomous-snakes",
+  "topic": "snake tracks",
+  "terms": [
+   "snake tracks",
+   "snake track",
+   "snake prints",
+   "snake print",
+   "snake sign"
+  ],
+  "keyword": "snake tracks",
+  "question": "What are snake tracks and what do they look like?",
+  "spoken": "I see snake tracks, how do I know it's venomous?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-preventing-hypothermia",
+  "topic": "Chilblains",
+  "terms": [
+   "chilblains",
+   "chilblain*"
+  ],
+  "keyword": "chilblains",
+  "question": "What can I do to prevent chilblains?",
+  "spoken": "How do I keep from getting chilblains?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-preventing-frostbite",
+  "topic": "Frostnip",
+  "terms": [
+   "frostnip",
+   "early frostbite symptoms"
+  ],
+  "keyword": "frostnip",
+  "question": "What should I do if I have frostnip?",
+  "spoken": "How do I treat frostnip?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-preventing-frostbite",
+  "topic": "Immersion Hand",
+  "terms": [
+   "immersion hand",
+   "immersion hands",
+   "immersion hand*"
+  ],
+  "keyword": "immersion hand",
+  "question": "What is immersion hand and how do I prevent it?",
+  "spoken": "Tell me about immersion hand",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-carbon-monoxide-basics",
+  "topic": "Hydrogen sulfide",
+  "terms": [
+   "hydrogen sulfide",
+   "hydrogen sulfide poisoning",
+   "h2s"
+  ],
+  "keyword": "h2s",
+  "question": "What are the symptoms of hydrogen sulfide poisoning?",
+  "spoken": "Tell me about hydrogen sulfide poisoning",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-carbon-monoxide-basics",
+  "topic": "Sulfur dioxide",
+  "terms": [
+   "sulfur dioxide",
+   "sulfur dioxide poisoning"
+  ],
+  "keyword": "sulfur dioxide",
+  "question": "What should I do if I'm exposed to sulfur dioxide?",
+  "spoken": "Explain sulfur dioxide poisoning",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-potassium-iodide",
+  "topic": "Stable iodine crystals",
+  "terms": [
+   "stable iodine crystals",
+   "iodine crystals"
+  ],
+  "keyword": "iodine crystals",
+  "question": "How do I store iodine crystals safely?",
+  "spoken": "Can I use iodine crystals for radiation protection?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-potassium-iodide",
+  "topic": "Potassium Iodate",
+  "terms": [
+   "potassium iodate",
+   "iodate",
+   "kio3",
+   "iodate supplement"
+  ],
+  "keyword": "potassium iodate",
+  "question": "What is potassium iodate?",
+  "spoken": "What is potassium iodate?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-make-water-safe",
+  "topic": "UV water purifiers",
+  "terms": [
+   "UV water purifier",
+   "purifier*"
+  ],
+  "keyword": "UV* purifier*",
+  "question": "How do UV water purifiers work to make water safe?",
+  "spoken": "How does this UV purifier make water safe to drink?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-travel-high-altitudes",
+  "topic": "Preventing Altitude Sickness",
+  "terms": [
+   "altitude sickness prevention",
+   "AMS prevention",
+   "prevent altitude sickness"
+  ],
+  "keyword": "prevent altitude sickness",
+  "question": "How can you prevent altitude sickness?",
+  "spoken": "How do you prevent altitude sickness?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-head-injuries",
+  "topic": "brain swelling",
+  "terms": [
+   "brain swelling",
+   "brain edema",
+   "swollen brain"
+  ],
+  "keyword": "brain swelling",
+  "question": "What are the symptoms of brain swelling?",
+  "spoken": "What does brain swelling feel like?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-head-injuries",
+  "topic": "Epidural hematoma symptoms",
+  "terms": [
+   "epidural hematoma",
+   "epidural hematomas",
+   "subdural hematoma",
+   "subdural hematomas"
+  ],
+  "keyword": "epidural hematoma",
+  "question": "What are the symptoms of an epidural hematoma?",
+  "spoken": "How do you know if someone has an epidural hematoma?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "ready-build-a-kit",
+  "topic": "Multi-tool",
+  "terms": [
+   "multi-tool",
+   "survival multi-tool",
+   "pocket tool"
+  ],
+  "keyword": "multi-tool",
+  "question": "What multi-tool should I include in my emergency kit?",
+  "spoken": "I want to add a multi-tool to my emergency kit",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "ready-build-a-kit",
+  "topic": "Emergency Communication Kit",
+  "terms": [
+   "emergency communication",
+   "communication kit",
+   "emergency supplies communication"
+  ],
+  "keyword": "emergency communication",
+  "question": "What should I pack for emergency communication?",
+  "spoken": "What do I need for emergency communication?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nws-heat-illness",
+  "topic": "Heat fog",
+  "terms": [
+   "heat fog",
+   "fog"
+  ],
+  "keyword": "heat fog",
+  "question": "What is heat fog?",
+  "spoken": "What's heat fog?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nws-heat-illness",
+  "topic": "Heat Dizziness",
+  "terms": [
+   "heat dizziness",
+   "heat lightheadedness"
+  ],
+  "keyword": "heat dizziness",
+  "question": "What causes heat dizziness?",
+  "spoken": "What is heat dizziness?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "noaa-rip-current-safety",
+  "topic": "shore break",
+  "terms": [
+   "shore break",
+   "wave break"
+  ],
+  "keyword": "shore break",
+  "question": "What is a shore break?",
+  "spoken": "What is a shore break?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "noaa-rip-current-safety",
+  "topic": "wave push",
+  "terms": [
+   "wave push",
+   "wave push current"
+  ],
+  "keyword": "wave push",
+  "question": "What is wave push?",
+  "spoken": "What is wave push?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-romo-acute-mountain-sickness",
+  "topic": "High altitude headache",
+  "terms": [
+   "high altitude headache",
+   "altitude headache",
+   "HAH"
+  ],
+  "keyword": "altitude headache",
+  "question": "What is a high altitude headache?",
+  "spoken": "Tell me about high altitude headache",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-romo-acute-mountain-sickness",
+  "topic": "High altitude cough",
+  "terms": [
+   "high altitude cough",
+   "cough* at altitude",
+   "altitude cough"
+  ],
+  "keyword": "altitude cough",
+  "question": "What is high altitude cough?",
+  "spoken": "What's high altitude cough?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-7-ways-watch-wildlife",
+  "topic": "Wild and dangerous birds: keep your distance",
+  "terms": [
+   "wild birds",
+   "dangerous birds",
+   "keep distance"
+  ],
+  "keyword": "wild birds",
+  "question": "How do I stay safe from wild birds?",
+  "spoken": "What do I do if wild birds get too close?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-campfires",
+  "topic": "fire pan",
+  "terms": [
+   "fire pan",
+   "fire pan*"
+  ],
+  "keyword": "fire pan",
+  "question": "What is a fire pan and how do you use it?",
+  "spoken": "Can you show me how to use a fire pan?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-campfires",
+  "topic": "fire blanket",
+  "terms": [
+   "fire blanket",
+   "fire blanket*"
+  ],
+  "keyword": "fire blanket",
+  "question": "What is a fire blanket and how do you use it?",
+  "spoken": "Can you show me how to use a fire blanket?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-ozark-night-sky",
+  "topic": "Find west at night with the Cassiopeia",
+  "terms": [
+   "find west",
+   "cassiopeia"
+  ],
+  "keyword": "find west",
+  "question": "How do I find west at night using Cassiopeia?",
+  "spoken": "How do I find west at night with Cassiopeia?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-grca-summer-hike-smart",
+  "topic": "Heat Fatigue",
+  "terms": [
+   "heat fatigue",
+   "exhaustion from heat",
+   "heat tiredness"
+  ],
+  "keyword": "heat fatigue",
+  "question": "What is heat fatigue?",
+  "spoken": "Tell me about heat fatigue",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-dirty-bombs-faq",
+  "topic": "Radiation contamination duration",
+  "terms": [
+   "radiation contamination",
+   "contamination duration",
+   "how long does radiation stay",
+   "radiation stays",
+   "radiation contamination time"
+  ],
+  "keyword": "radiation contamination",
+  "question": "How long does radiation contamination last?",
+  "spoken": "How long does radiation stay on you?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-noca-food-storage-requirements",
+  "topic": "food locker",
+  "terms": [
+   "food locker",
+   "secure food storage",
+   "lockable food container"
+  ],
+  "keyword": "food locker",
+  "question": "What kind of food locker do I need?",
+  "spoken": "I need a food locker to keep animals out",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-yell-backcountry-safety",
+  "topic": "Insect nests near camp: how to avoid",
+  "terms": [
+   "insect nests",
+   "avoid insect nests",
+   "stay away from insect nests",
+   "insect nest avoidance"
+  ],
+  "keyword": "insect nests",
+  "question": "How do I avoid insect nests near my camp?",
+  "spoken": "I want to avoid those insect nests near my camp",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-yell-backcountry-safety",
+  "topic": "Bird droppings: how to clean up",
+  "terms": [
+   "bird droppings",
+   "clean up bird droppings",
+   "removing bird droppings",
+   "bird poop cleaning"
+  ],
+  "keyword": "bird droppings",
+  "question": "How do I clean up bird droppings safely?",
+  "spoken": "I need to clean up these bird droppings",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-grsm-faqs",
+  "topic": "insect repellent clothing",
+  "terms": [
+   "insect repellent cloth*",
+   "bug repellent cloth*"
+  ],
+  "keyword": "insect repellent clothing",
+  "question": "Do they have insect repellent clothes for camping?",
+  "spoken": "Should I wear insect repellent clothing in the park?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-grsm-faqs",
+  "topic": "insect sounds",
+  "terms": [
+   "insect sounds",
+   "insect noises",
+   "insect chirping",
+   "insect buzzing"
+  ],
+  "keyword": "insect sounds",
+  "question": "What do insect sounds sound like?",
+  "spoken": "How do insect sounds usually sound?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-jotr-faqs",
+  "topic": "wildcat",
+  "terms": [
+   "wildcat",
+   "bobcat",
+   "wild cat",
+   "jaguarundi",
+   "lynx",
+   "mountain lion kitten",
+   "small wildcat"
+  ],
+  "keyword": "wildcat",
+  "question": "What should I do if I see a wildcat in Joshua Tree?",
+  "spoken": "There's a wildcat near me at Joshua Tree, what do I do?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "Bilge Pump",
+  "terms": [
+   "bilge pump",
+   "marine pump",
+   "boat pump"
+  ],
+  "keyword": "bilge pump",
+  "question": "What is a bilge pump?",
+  "spoken": "What's a bilge pump and how does it work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "2. Water Resources and Sanitation",
+  "topic": "Water Purification Straw",
+  "terms": [
+   "water purification straw",
+   "filtration straw",
+   "straw filter"
+  ],
+  "keyword": "water purification straw",
+  "question": "How to use a water purification straw?",
+  "spoken": "How do I use a water purification straw?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "4. Animal Husbandry and Veterinary Science",
+  "topic": "Crop impaction in chickens",
+  "terms": [
+   "crop impaction",
+   "chicken crop",
+   "blocked crop"
+  ],
+  "keyword": "crop impaction",
+  "question": "How do I treat crop impaction in my chickens?",
+  "spoken": "My chicken has a blocked crop",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "4. Animal Husbandry and Veterinary Science",
+  "topic": "Calf Diphtheria",
+  "terms": [
+   "calf diphtheria",
+   "diphtheria"
+  ],
+  "keyword": "calf diphtheria",
+  "question": "What is calf diphtheria and how do I treat it?",
+  "spoken": "Tell me about calf diphtheria",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "4. Animal Husbandry and Veterinary Science",
+  "topic": "Canine Distemper",
+  "terms": [
+   "canine distemper",
+   "distemper"
+  ],
+  "keyword": "canine distemper",
+  "question": "How do I know if my dog has canine distemper?",
+  "spoken": "What is canine distemper?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Cerebral Palsy",
+  "terms": [
+   "cerebral palsy",
+   "CP",
+   "motor disorder"
+  ],
+  "keyword": "cerebral palsy",
+  "question": "How do I care for someone with cerebral palsy?",
+  "spoken": "I need help taking care of someone with cerebral palsy.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "6. Human Medicine and Healthcare",
+  "topic": "Osteoarthritis",
+  "terms": [
+   "osteoarthritis",
+   "joint pain",
+   "bone degeneration"
+  ],
+  "keyword": "osteoarthritis",
+  "question": "What is osteoarthritis?",
+  "spoken": "Can you explain osteoarthritis?",
+  "decoyTopic": true,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "Deforestation",
+  "terms": [
+   "deforestation",
+   "clearcutting",
+   "forest loss",
+   "tree cutting"
+  ],
+  "keyword": "deforestation",
+  "question": "What is deforestation?",
+  "spoken": "Can you explain what deforestation is?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "14. Earth and Environmental Sciences",
+  "topic": "Periglacial processes",
+  "terms": [
+   "periglacial processes",
+   "periglacial landforms"
+  ],
+  "keyword": "periglacial processes",
+  "question": "What are periglacial processes?",
+  "spoken": "Tell me about periglacial processes",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "19. Electrical and Electronic Engineering",
+  "topic": "Power supply regulation",
+  "terms": [
+   "power supply regulation",
+   "regulated power supply",
+   "power supply regulator"
+  ],
+  "keyword": "power supply regulation",
+  "question": "How does a regulated power supply work?",
+  "spoken": "How does a regulated power supply regulate voltage?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Pidgin Language",
+  "terms": [
+   "pidgin language",
+   "pidgin"
+  ],
+  "keyword": "pidgin",
+  "question": "What is a pidgin language?",
+  "spoken": "Tell me about pidgin languages",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "named",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Ancient Greek",
+  "terms": [
+   "ancient greek",
+   "greek ancient"
+  ],
+  "keyword": "ancient greek",
+  "question": "What is ancient Greek?",
+  "spoken": "Tell me about ancient Greek",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "1. Wilderness Survival and Emergency Preparedness",
+  "topic": "a small, round, yellowish flower with three petals that grows close to the ground",
+  "terms": [
+   "three-petaled flower",
+   "yellow wildflower",
+   "ground-hugging plant"
+  ],
+  "keyword": "yellow flower",
+  "question": "What is this small yellow flower?",
+  "spoken": "Hey, what is this tiny yellow flower on the ground?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "A type of plant that loses its leaves in winter",
+  "terms": [
+   "deciduous plant*"
+  ],
+  "keyword": "lose leaves",
+  "question": "What do you call a plant that loses its leaves every year?",
+  "spoken": "This plant loses its leaves every winter",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "A device used to dig holes in the ground",
+  "terms": [
+   "hand auger*"
+  ],
+  "keyword": "dig holes",
+  "question": "What tool do you use to dig holes in the soil?",
+  "spoken": "I need something to dig holes for planting trees",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "3. Agriculture and Horticulture",
+  "topic": "A way to grow crops without soil",
+  "terms": [
+   "soilless cultivation*"
+  ],
+  "keyword": "grow plants",
+  "question": "How can you grow plants without using soil?",
+  "spoken": "I want to grow plants without any soil",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "A condition where the skin around the mouth cracks and becomes painful",
+  "terms": [
+   "chapped lips",
+   "cracked lips",
+   "lips sore"
+  ],
+  "keyword": "cracked skin",
+  "question": "How can I heal the cracks around my mouth?",
+  "spoken": "My lips are all dry and cracking, what can I do?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "5. Food, Nutrition and Preservation",
+  "topic": "A condition where the skin around the mouth cracks and becomes painful",
+  "terms": [
+   "cracked mouth corners",
+   "angular cheilitis",
+   "skin cracks"
+  ],
+  "keyword": "cracked corners",
+  "question": "My mouth corners are cracked and painful, what's wrong?",
+  "spoken": "I have these painful cracks at the corners of my mouth, what could it be?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "9. Mental Health and Human Behavior",
+  "topic": "feeling stuck in negative thoughts",
+  "terms": [
+   "stuck in negative thoughts*",
+   "circular thinking*",
+   "repetitive worrying*",
+   "trapped in negativity*",
+   "negative cycle*"
+  ],
+  "keyword": "stuck in negativity",
+  "question": "How can I break out of negative thoughts when I feel stuck?",
+  "spoken": "I feel like I'm stuck in this negative thought loop and can't get out",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "13. Biology and Life Sciences",
+  "topic": "A tiny, hard-shelled creature that lives in water",
+  "terms": [
+   "clam",
+   "mussel",
+   "oyster",
+   "freshwater mussel"
+  ],
+  "keyword": "tiny shell",
+  "question": "What's this little creature with a hard shell?",
+  "spoken": "There's this small creature in the water with a hard shell",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "17. Mechanical Engineering",
+  "topic": "a device that measures electrical charge over time",
+  "terms": [
+   "ammeter*",
+   "current meter*"
+  ],
+  "keyword": "charge meter",
+  "question": "What's the name of the device that measures electrical charge over time?",
+  "spoken": "I'm looking for a device that measures electrical charge flowing through a circuit.",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "17. Mechanical Engineering",
+  "topic": "a part that stores energy in a spring",
+  "terms": [
+   "clock spring",
+   "watch spring",
+   "energy storage spring"
+  ],
+  "keyword": "spring energy",
+  "question": "What part stores energy in a spring?",
+  "spoken": "I need a part that stores energy in a spring",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "17. Mechanical Engineering",
+  "topic": "a mechanism to change the direction of a fluid flow",
+  "terms": [
+   "flow diverter",
+   "flow switch",
+   "flow direction changer"
+  ],
+  "keyword": "flow direction",
+  "question": "How can I change the direction of a fluid flow?",
+  "spoken": "I need a mechanism to change the direction of fluid flow",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "Settlement Cracks",
+  "terms": [
+   "building cracks",
+   "wall cracks",
+   "floor cracks",
+   "structural cracks",
+   "cracking wall"
+  ],
+  "keyword": "cracks in walls",
+  "question": "There are cracks in my walls, what should I do?",
+  "spoken": "The walls in my house have started to crack",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "18. Civil and Structural Engineering",
+  "topic": "A type of construction that uses wood to frame buildings",
+  "terms": [
+   "wooden frame",
+   "timber construction",
+   "building frame"
+  ],
+  "keyword": "wood frame",
+  "question": "How do I build a house with wood?",
+  "spoken": "I want to build a house and I heard I can use wood for the frame, how does that work?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "A machine that cuts metal with a rotating blade",
+  "terms": [
+   "milling machine",
+   "metal cutting",
+   "rotating tool"
+  ],
+  "keyword": "cut metal rotate",
+  "question": "What machine can I use to cut metal with a rotating blade?",
+  "spoken": "I need a machine that cuts metal with a spinning blade",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "21. Manufacturing and Industrial Production",
+  "topic": "A tool that uses a spinning bit to create holes in metal",
+  "terms": [
+   "drill bit",
+   "metal drilling",
+   "spinning tool"
+  ],
+  "keyword": "spin bit holes",
+  "question": "What tool can I use to create holes in metal using a spinning bit?",
+  "spoken": "I need to make holes in metal with a tool that has a spinning bit",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "22. Skilled Trades and Vocational Knowledge",
+  "topic": "A process to repair a torn fabric",
+  "terms": [
+   "fabric patching*",
+   "mending tear*",
+   "repair fabric*"
+  ],
+  "keyword": "repair torn fabric",
+  "question": "How can I fix a rip in cloth?",
+  "spoken": "I need to mend a hole in some fabric",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "22. Skilled Trades and Vocational Knowledge",
+  "topic": "A method to create a smooth surface on metal",
+  "terms": [
+   "metal polishing*",
+   "buffing wheel*",
+   "smoothing metal*"
+  ],
+  "keyword": "smooth metal surface",
+  "question": "How do I make metal shiny and smooth?",
+  "spoken": "I want to polish metal to make it shiny",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "22. Skilled Trades and Vocational Knowledge",
+  "topic": "Repairing a plumbing leak",
+  "terms": [
+   "plumbing leak repair",
+   "fix leak",
+   "plumbing repair"
+  ],
+  "keyword": "plumbing leak",
+  "question": "How do I fix a leak in a pipe?",
+  "spoken": "How do I stop water from leaking from a pipe?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "31. Philosophy, Ethics and Religion",
+  "topic": "Compact Cooking Utensils for Emergencies",
+  "terms": [
+   "portable cooking tools",
+   "emergency cooking kit",
+   "small cooking equipment",
+   "backcountry cookware"
+  ],
+  "keyword": "emergency cooking",
+  "question": "What tools help with cooking in a pinch?",
+  "spoken": "What are the best small cooking tools for emergencies?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "32. Literature and Written Culture",
+  "topic": "a story about a knight on a quest",
+  "terms": [
+   "knights",
+   "quests",
+   "chivalry",
+   "Arthurian legends"
+  ],
+  "keyword": "knight quest",
+  "question": "How do I write a story about a knight on a quest?",
+  "spoken": "I want to write a story about a knight on a quest",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Described topic",
+  "terms": [
+   "phonetic sounds",
+   "speech sounds",
+   "sound production"
+  ],
+  "keyword": "sounds",
+  "question": "What are the different sounds made when speaking?",
+  "spoken": "How do people make different sounds when they talk?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Described topic",
+  "terms": [
+   "word meaning",
+   "concept representation",
+   "semantic differences"
+  ],
+  "keyword": "meanings",
+  "question": "What do different words mean?",
+  "spoken": "What's the difference between how words mean things?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "33. Languages and Linguistics",
+  "topic": "Described topic",
+  "terms": [
+   "language learning",
+   "new language skills",
+   "acquiring languages"
+  ],
+  "keyword": "learning languages",
+  "question": "How do people learn a new language?",
+  "spoken": "How do you learn to speak a different language?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "A way to figure out what is causing something to happen",
+  "terms": [
+   "causal relationship",
+   "cause and effect",
+   "independent variable"
+  ],
+  "keyword": "figure out cause",
+  "question": "How do I figure out what's causing something?",
+  "spoken": "How do I figure out what's causing something to happen?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "a system to evaluate the reliability of evidence",
+  "terms": [
+   "evidence evaluation",
+   "evaluate evidence"
+  ],
+  "keyword": "reliable evidence",
+  "question": "How do I know if the evidence I collected is reliable?",
+  "spoken": "How do I check if my research evidence is good?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "described",
+  "domain": "35. Scientific Research and Methodology",
+  "topic": "a procedure to test if a new fertilizer makes plants grow faster",
+  "terms": [
+   "fertilizer effect on plant growth",
+   "plant growth rate with fertilizer",
+   "fertilizer vs control growth"
+  ],
+  "keyword": "test fertilizer effect",
+  "question": "How do I design an experiment to see if a new fertilizer helps plants grow faster?",
+  "spoken": "How do you test if a new fertilizer makes plants grow better?",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-radiation-get-inside",
+  "topic": "lock-doors",
+  "terms": [
+   "lock doors",
+   "secure doors"
+  ],
+  "keyword": "lock doors",
+  "question": "How do I lock and secure doors during a radiation emergency?",
+  "spoken": "How do I lock and secure doors?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-radiation-get-inside",
+  "topic": "seal-cracks",
+  "terms": [
+   "seal cracks",
+   "plugging gaps"
+  ],
+  "keyword": "seal cracks",
+  "question": "How do I seal cracks and gaps to protect against fallout?",
+  "spoken": "How do I seal cracks and gaps?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-sprains-strains",
+  "topic": "tendon strain",
+  "terms": [
+   "tendon strain",
+   "tendon sprain",
+   "strained tendon",
+   "tendon injury"
+  ],
+  "keyword": "tendon strain",
+  "question": "What is tendon strain?",
+  "spoken": "I think I have a tendon strain, what is that?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "medlineplus-sprains-strains",
+  "topic": "joint strain",
+  "terms": [
+   "joint strain",
+   "strained joint",
+   "joint injury"
+  ],
+  "keyword": "joint strain",
+  "question": "What causes joint strain?",
+  "spoken": "I think I have a strained joint, what causes that?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "fda-ki-faq",
+  "topic": "Sodium thiosulfate",
+  "terms": [
+   "sodium thiosulfate",
+   "antidote",
+   "radiation poisoning"
+  ],
+  "keyword": "sodium thiosulfate",
+  "question": "What is sodium thiosulfate used for in a radiation emergency?",
+  "spoken": "What's sodium thiosulfate used for in a radiation emergency?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "fda-ki-faq",
+  "topic": "Prussian blue",
+  "terms": [
+   "prussian blue",
+   "radiation treatment",
+   "iodine blocker"
+  ],
+  "keyword": "prussian blue",
+  "question": "What is prussian blue used for in a radiation emergency?",
+  "spoken": "What's prussian blue used for in a radiation emergency?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "cdc-dirty-bombs-faq",
+  "topic": "radiation dose",
+  "terms": [
+   "radiation dose",
+   "absorbed dose",
+   "dose equivalent"
+  ],
+  "keyword": "radiation dose",
+  "question": "how do you measure radiation dose?",
+  "spoken": "how do you measure radiation dose?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-jotr-faqs",
+  "topic": "Animal droppings: what to avoid",
+  "terms": [
+   "animal droppings",
+   "avoid animal waste",
+   "dropping signs"
+  ],
+  "keyword": "animal droppings",
+  "question": "What should I avoid when I see animal droppings?",
+  "spoken": "When I see animal droppings, what should I avoid?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ },
+ {
+  "kind": "sibling",
+  "near": "nps-seki-faqs",
+  "topic": "scary birds",
+  "terms": [
+   "scary birds",
+   "aggressive birds",
+   "large birds"
+  ],
+  "keyword": "scary birds",
+  "question": "How do I avoid scary birds?",
+  "spoken": "What should I do if I encounter scary birds?",
+  "domain": "",
+  "decoyTopic": false,
+  "writer": "qwen2.5-14b"
+ }
+]

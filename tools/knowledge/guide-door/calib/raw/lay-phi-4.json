@@ -1,0 +1,632 @@
+[
+ {
+  "page": "cdc-niosh-venomous-snakes",
+  "keyword": "venomous snakebite",
+  "question": "What should I do if bitten by a venomous snake at work?",
+  "spoken": "Hey, what do I do if a venomous snake bites me while I'm working?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-niosh-venomous-snakes",
+  "keyword": "snakebite treatment",
+  "question": "How should I handle a snakebite in a remote job site?",
+  "spoken": "What's the best way to treat a snakebite when I'm out in the field?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-niosh-venomous-spiders",
+  "keyword": "spider sting treatment",
+  "question": "How should I treat a spider sting?",
+  "spoken": "How do I take care of a spider sting?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "bee sting",
+  "question": "How do I treat a bee sting at home?",
+  "spoken": "Ugh, I got stung by a bee. How do I take care of this?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "scorpion sting treatment",
+  "question": "What are the steps to handle a scorpion sting?",
+  "spoken": "Hey, I think I got stung by a scorpion. What should I do now?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "snake after flood",
+  "question": "What should I do if I see a snake after a flood?",
+  "spoken": "I just got back from a flood, and I saw a snake. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "animals after disaster",
+  "question": "How can I protect myself from wildlife after a wildfire?",
+  "spoken": "What should I do if there are wild animals around after the fire?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-preventing-hypothermia",
+  "keyword": "signs of cold",
+  "question": "What should I look for if I think I'm getting too cold?",
+  "spoken": "What are the signs that I might be getting hypothermia?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-preventing-hypothermia",
+  "keyword": "stay warm outdoors",
+  "question": "What are some tips for staying warm when I'm outside in cold weather?",
+  "spoken": "How do I keep from getting too cold out here?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-preventing-frostbite",
+  "keyword": "keeping hands warm",
+  "question": "What are some tips to keep my hands from freezing during a snowstorm?",
+  "spoken": "How do I keep my hands from freezing in this cold?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-preventing-frostbite",
+  "keyword": "keeping feet warm",
+  "question": "What are the best ways to keep my feet warm in deep snow?",
+  "spoken": "How do I stop my feet from getting cold in the snow?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-potassium-iodide",
+  "keyword": "radiation emergency KI",
+  "question": "In case of a radiation emergency, who should take potassium iodide and how much?",
+  "spoken": "Is it true that potassium iodide helps in a radiation emergency? Who should take it?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-make-water-safe",
+  "keyword": "boil water emergency",
+  "question": "What's the best way to make sure my water is safe to drink during an emergency?",
+  "spoken": "Hey, I need to know how to boil water so it's safe to drink in an emergency.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-make-water-safe",
+  "keyword": "bleach for water",
+  "question": "Can I use household bleach to make my water safe, and if so, how much do I need?",
+  "spoken": "I heard bleach can make water safe, but how much do I use?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-emergency-water-supply",
+  "keyword": "finding water",
+  "question": "Where can I find water if my supply runs out?",
+  "spoken": "What else can I do to find water in an emergency?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "animal bite rabies",
+  "question": "What should I do if I'm bitten by a wild animal?",
+  "spoken": "Hey, what do I do if a wild animal bit me?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "dog rabies bite",
+  "question": "How can I prevent rabies after a dog bite?",
+  "spoken": "What steps should I take after being bitten by a dog to avoid rabies?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-treating-cholera",
+  "keyword": "home ORS recipe",
+  "question": "How can I make an ORS at home?",
+  "spoken": "Hey, how do I make that ORS drink at home?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-treating-cholera",
+  "keyword": "field diarrhea treatment",
+  "question": "What should I do if I have diarrhea while hiking?",
+  "spoken": "What do I do if I get diarrhea out in the woods?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-travel-high-altitudes",
+  "keyword": "altitude sickness symptoms",
+  "question": "What are the symptoms of altitude sickness?",
+  "spoken": "Hey, what are the symptoms of altitude sickness?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "CPR for adult",
+  "question": "How do I perform CPR on an adult?",
+  "spoken": "How do I do CPR for an adult?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "adult CPR steps",
+  "question": "What are the steps for doing CPR on an adult?",
+  "spoken": "Tell me the steps for adult CPR.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-head-injuries",
+  "keyword": "serious head injury",
+  "question": "How do I know if a head injury is serious?",
+  "spoken": "I'm worried about my friend, they hit their head. How will I know if it's serious?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-dehydration",
+  "keyword": "dehydrated symptoms",
+  "question": "What should I look for if I think I'm dehydrated?",
+  "spoken": "Hey, what are the signs that I might be dehydrated?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-dehydration",
+  "keyword": "home rehydration",
+  "question": "What ingredients do I need to make a homemade rehydration solution?",
+  "spoken": "Hey, how do I whip up some rehydration drink at home?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-diarrhea",
+  "keyword": "stomach upset",
+  "question": "What can I do for sudden stomach upset and diarrhea?",
+  "spoken": "Help, my stomach is all messed up and I'm running to the bathroom.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-diarrhea",
+  "keyword": "tummy trouble",
+  "question": "How do I handle severe diarrhea in the wilderness?",
+  "spoken": "I've got some bad tummy trouble and I need to know what to do.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-shock",
+  "keyword": "first aid shock",
+  "question": "What should I do if someone is experiencing shock?",
+  "spoken": "Ugh, my friend's really pale and weak, what's the first thing I should do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-spider-bites",
+  "keyword": "spider sting reaction",
+  "question": "What should I do if my skin is swelling after a spider bite?",
+  "spoken": "Uh oh, I think a spider bit me and now my skin is all puffy. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "strain treatment",
+  "question": "What are the steps to treat a muscle strain?",
+  "spoken": "How do I treat a pulled muscle?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "care sprained wrist",
+  "question": "What should I do if I've sprained my wrist?",
+  "spoken": "Help, my wrist is all twisted up. How should I take care of it?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-animal-bites",
+  "keyword": "rabies bite",
+  "question": "How can I tell if an animal bite might carry rabies?",
+  "spoken": "I got bit by a stray cat. How do I know if it has rabies?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-choking",
+  "keyword": "clear blocked airway",
+  "question": "How can I help clear a blocked airway for an adult?",
+  "spoken": "Oh no, he can't breathe! How do I clear his airway?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-choking",
+  "keyword": "adult choking help",
+  "question": "What are the steps to help someone who's choking?",
+  "spoken": "My friend suddenly can't breathe; what do I do if they're choking?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-eye-injuries",
+  "keyword": "help eye",
+  "question": "How can I help someone with an eye injury?",
+  "spoken": "My friend got poked in the eye. How do I help?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-build-a-kit",
+  "keyword": "FEMA go-kit",
+  "question": "Can you list the essential items for a FEMA-approved go-kit?",
+  "spoken": "I need to know what FEMA recommends for a basic emergency kit.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-water",
+  "keyword": "alternative water sources",
+  "question": "Where can I find water during an emergency?",
+  "spoken": "I'm worried about running out of water. What else can I use?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-water",
+  "keyword": "purifying water",
+  "question": "How do I make sure water is safe to drink during a power outage?",
+  "spoken": "How do I purify water if there's a power outage?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-food",
+  "keyword": "keeping food safe",
+  "question": "How do I store food safely during a disaster?",
+  "spoken": "How do I make sure my food stays safe when there's a disaster?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-food",
+  "keyword": "emergency food storage",
+  "question": "What are some non-perishable foods I should keep on hand for emergencies?",
+  "spoken": "Hey, what kind of food should I keep for emergencies?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-heat-illness",
+  "keyword": "heat exhaustion treatment",
+  "question": "What should I do if I start feeling very tired and dizzy in the heat?",
+  "spoken": "I'm feeling really tired and dizzy out here in the sun. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-heat-illness",
+  "keyword": "dizzy from heat",
+  "question": "What should I do if I feel dizzy and nauseous because of the heat?",
+  "spoken": "Hey, I'm feeling kind of dizzy and a bit sick in this heat. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "safe building lightning",
+  "question": "What should I do if there's lightning and I'm not near a building or vehicle?",
+  "spoken": "I'm outside and there's a storm coming. What's the safest way to handle lightning if there's a building close by?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "lightning storm",
+  "question": "How can I stay safe from lightning when I'm outdoors?",
+  "spoken": "There's a storm with lightning nearby, what should I do if I can get inside a building or car?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "noaa-rip-current-safety",
+  "keyword": "rescue rip current",
+  "question": "What steps should I take if I see someone caught in a rip current?",
+  "spoken": "I saw someone getting pulled out by a rip current. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "noaa-rip-current-safety",
+  "keyword": "safety rip currents",
+  "question": "What are the best safety practices for avoiding rip currents?",
+  "spoken": "How do I stay safe from rip currents while swimming?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-romo-acute-mountain-sickness",
+  "keyword": "severe nausea mountain",
+  "question": "What should I do if I'm feeling really nauseous and can't eat at high altitudes?",
+  "spoken": "I feel super sick to my stomach up here and can't eat anything. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-safe-river-crossings",
+  "keyword": "river crossings",
+  "question": "What are the safest ways to cross a river while hiking?",
+  "spoken": "How should I cross this river safely while hiking?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-safe-river-crossings",
+  "keyword": "river crossing safety",
+  "question": "How can I safely cross a river while I'm hiking?",
+  "spoken": "Hey, so how do I cross a river safely when I'm hiking?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "watching animals",
+  "question": "What are some safe ways to watch wildlife?",
+  "spoken": "Hey, what's the best way to watch animals without getting too close?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "wildlife distance",
+  "question": "How can I keep a safe distance from wild animals?",
+  "spoken": "I saw some deer near my tent. How do I keep my distance safely?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-campfires",
+  "keyword": "fire tinder",
+  "question": "What materials do I need for a campfire?",
+  "spoken": "I need to know what to gather for a campfire. What's the best tinder and kindling to use?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-campfires",
+  "keyword": "starting a fire",
+  "question": "What are some ways to start a campfire if I don't have matches or a lighter?",
+  "spoken": "Hey, how can I start a fire without matches or a lighter?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-olympic-wilderness-sanitation",
+  "keyword": "cat-hole latrine",
+  "question": "Where should I dig a cat-hole latrine in the wilderness?",
+  "spoken": "Hey, so I'm out here and need to know where to dig a hole for a bathroom. Any ideas?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-olympic-wilderness-sanitation",
+  "keyword": "boil water safety",
+  "question": "What's the safest way to treat water while camping?",
+  "spoken": "I've got some water to drink from a stream, but how do I know it's safe? What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-bear-safety-storing-food",
+  "keyword": "bear-proof food storage",
+  "question": "How do I keep my food safe from bears while camping?",
+  "spoken": "Hey, I need to know how to store my food so bears don't get into it at camp.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-ozark-night-sky",
+  "keyword": "night sky north",
+  "question": "How can I find north using the stars?",
+  "spoken": "Hey, I'm trying to figure out which way is north at night. Can you help?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-ozark-night-sky",
+  "keyword": "find north star",
+  "question": "What's the best way to locate the North Star?",
+  "spoken": "I'm hiking in the Ozarks and need to find north using the stars. How do I spot the North Star?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "separated hiking trip",
+  "question": "What if I get separated from my friends on a hike?",
+  "spoken": "Just in case I get separated from my friends on our hike, what should I know?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "lost, hiking",
+  "question": "What are the steps I should take if I realize I'm lost on a hiking trail?",
+  "spoken": "Oh no, I think I've gotten lost while hiking, what should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "fda-ki-faq",
+  "keyword": "potassium iodide KI",
+  "question": "What do I need to know about potassium iodide in an emergency?",
+  "spoken": "Hey, can you tell me about potassium iodide for emergencies?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "dirty bombs FAQ",
+  "question": "What should I do if there's a dirty bomb explosion nearby?",
+  "spoken": "Hey, what happens if there's a dirty bomb explosion? What do I need to know?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "radioactive fallout protection",
+  "question": "How can I protect myself from radioactive fallout if I'm not at home?",
+  "spoken": "What should I do to stay safe from radioactive fallout if I'm not at home?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-nuclear-blast-faq",
+  "keyword": "what shields fallout",
+  "question": "What things can protect me from radioactive fallout?",
+  "spoken": "I'm trying to figure out what can actually block radioactive fallout if it happens.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-nuclear-blast-faq",
+  "keyword": "nuclear blast safety",
+  "question": "What should I do immediately after a nuclear blast?",
+  "spoken": "Hey, what's the first thing I should do if there's a nuclear blast?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-rip-current-faqs",
+  "keyword": "survive rip current",
+  "question": "What are the best ways to stay safe if I'm caught in a rip current?",
+  "spoken": "What's the best way to stay safe if I get caught in a rip current?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "cold weather signs",
+  "question": "What are the warning signs if someone might have hypothermia?",
+  "spoken": "What should I look for if I think someone's getting cold and maybe frostbitten?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "treating frostbite",
+  "question": "How do I properly treat frostbite if I'm out in the cold?",
+  "spoken": "What's the best way to handle frostbite when it's super cold?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "snakebite",
+  "question": "What should I do if I get bitten by a snake while hiking?",
+  "spoken": "What do I do if I get bitten by a snake out here on the trail?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-yell-backcountry-safety",
+  "keyword": "animal safety yellowstone",
+  "question": "What precautions should I take to stay safe from wild animals in Yellowstone?",
+  "spoken": "Hey, how do I keep away from bears and stuff in Yellowstone?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-yell-backcountry-safety",
+  "keyword": "store food camp",
+  "question": "How do I properly store my food while camping in Yellowstone to prevent attracting animals?",
+  "spoken": "What's the best way to keep my snacks safe from animals at my campsite?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-jotr-faqs",
+  "keyword": "safety near wildlife",
+  "question": "What are the guidelines for safely interacting with wild animals during a hike?",
+  "spoken": "What should I do if I see a wild animal while hiking?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-jotr-faqs",
+  "keyword": "food storage animals",
+  "question": "What are the rules for keeping my food safe from animals in Joshua Tree?",
+  "spoken": "Hey, how do I make sure animals don't get into my food while I'm camping here?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "wildlife safety Sequoia",
+  "question": "What are the safety tips for encountering wild animals in Sequoia National Park?",
+  "spoken": "Hey, what should I know about keeping safe from animals while I'm in Sequoia?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "wild animals Lassen",
+  "question": "What should I do if I see a wild animal while hiking in Lassen Volcanic National Park?",
+  "spoken": "What's the best way to handle seeing wild animals while I'm hiking around Lassen?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-niosh-venomous-spiders",
+  "keyword": "spider work safety",
+  "question": "What should I do if I get bitten by a spider at work?",
+  "spoken": "What's the right way to handle a spider bite if it happens while I'm working?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "cdc-radiation-get-inside",
+  "keyword": "protect from fallout",
+  "question": "How do I keep safe inside my home during a radiation emergency?",
+  "spoken": "How can I make my house safe if there's fallout outside?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "allergy attack treatment",
+  "question": "How can I treat anaphylaxis?",
+  "spoken": "How do I handle an allergic reaction?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "severe allergy attack",
+  "question": "What should I do if my friend starts wheezing and gets hives after eating peanuts?",
+  "spoken": "Oh no, my friend just ate peanuts and is wheezing and has hives. What do I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-shock",
+  "keyword": "symptoms of shock",
+  "question": "What are the symptoms of shock?",
+  "spoken": "What are the signs someone is in shock?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "medlineplus-spider-bites",
+  "keyword": "swollen red mark",
+  "question": "What should I do if I have a swollen red mark that might be a spider bite?",
+  "spoken": "Um, my leg has this weird swollen red spot, and I think it might be from a spider. What should I do?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "ready-build-a-kit",
+  "keyword": "FEMA go-kit essentials",
+  "question": "What should I include in a go-kit according to FEMA?",
+  "spoken": "Hey, what's the best way to pack a go-kit for emergencies? I heard FEMA has some tips.",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-grca-summer-hike-smart",
+  "keyword": "heat exhaustion signs",
+  "question": "What should I look out for if I think I'm getting heat exhaustion while hiking?",
+  "spoken": "Hey, what are the signs of heat exhaustion when hiking?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-grca-summer-hike-smart",
+  "keyword": "summer hiking heat",
+  "question": "What are the signs of heat exhaustion during a summer hike?",
+  "spoken": "I think I might be getting overheated on this hike, what should I look out for?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "snake first aid",
+  "question": "What are the steps for first aid if I encounter a snakebite?",
+  "spoken": "Help, I think I got bitten by a snake. What should I do now?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-noca-food-storage-requirements",
+  "keyword": "wildlife-proofing food",
+  "question": "What are the rules for storing food in North Cascades?",
+  "spoken": "How do I make sure animals don't get into my food?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-grsm-faqs",
+  "keyword": "animal safety tips",
+  "question": "What are the best practices for avoiding dangerous animals while hiking in the Great Smoky Mountains?",
+  "spoken": "Hey, can you tell me how to keep safe from animals while hiking there?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-noca-faqs",
+  "keyword": "food storage camp",
+  "question": "What should I do to keep bears away from my food while camping?",
+  "spoken": "How do I keep bears from getting into my food while I'm camping?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "encountering wildlife Sequoia",
+  "question": "What should I do if I come across a deer on the trail in Sequoia National Park?",
+  "spoken": "Hey, what if I see a deer while I'm walking around in Sequoia National Park?",
+  "writer": "phi-4"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "animal encounters",
+  "question": "What are the guidelines for keeping wild animals away from my campsite at Lassen Volcanic NP?",
+  "spoken": "Hey, how do I keep animals from getting into my food while camping at Lassen?",
+  "writer": "phi-4"
+ }
+]

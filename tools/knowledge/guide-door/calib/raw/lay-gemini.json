@@ -1,0 +1,800 @@
+[
+ {
+  "page": "cdc-niosh-heat-related-illnesses",
+  "keyword": "overheated confused",
+  "question": "What do I do when my friend has been clearing brush in the sun all afternoon and starts talking nonsense with burning hot skin?",
+  "spoken": "Hey my buddy's been clearing brush out in the blazing sun for hours and now he's making no sense and feels burning hot, how do I cool him down fast?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-heat-related-illnesses",
+  "keyword": "dizzy sweating heat",
+  "question": "How should I help my wife after she got soaked in sweat, pale, and nauseous while hauling wood in the heat?",
+  "spoken": "My wife got super dizzy and sick to her stomach out here in the heat and she's dripping sweat, what should we do for her right now?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-venomous-snakes",
+  "keyword": "rattlesnake bite",
+  "question": "What should we do first after my coworker got bit on the hand by a rattlesnake while moving stacked lumber?",
+  "spoken": "Hey a guy working with me just got bit on the hand by a rattler under a lumber pile and it's already puffing up, what do we do right now?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-venomous-snakes",
+  "keyword": "suck snake poison",
+  "question": "Is it bad to tie a belt tight above a snakebite on the leg or cut it to suck the poison out?",
+  "spoken": "My brother got bit on the calf by a poisonous snake out on the ranch and my dad wants to tie a belt around his leg and cut it, should I stop him?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-venomous-spiders",
+  "keyword": "black spider bite",
+  "question": "What do I do after a shiny black spider with a red spot bit my finger inside an old work glove and made my stomach start cramping?",
+  "spoken": "A black spider with a red mark on it just bit me when I put my work gloves on in the shed and now my belly and back are cramping up, what should I do?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-venomous-spiders",
+  "keyword": "spider bite blister",
+  "question": "How do I treat a brown spider bite from cleaning out the barn yesterday now that it has a painful dark blister in the center?",
+  "spoken": "Something brown bit my arm while I was moving boxes in the barn yesterday and today there's an ugly purple blister sinking in the middle, how do I take care of it?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "wasp sting throat",
+  "question": "What do I do right now if my friend stepped on a yellowjacket nest while mowing and now has hives and trouble breathing?",
+  "spoken": "Hey my buddy just hit a wasp nest clearing brush and he's breaking out in hives and saying his throat feels tight, tell me fast what to do.",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-niosh-insects-scorpions",
+  "keyword": "remove bee stinger",
+  "question": "What is the right way to get a honeybee stinger out of my arm without squeezing more poison into my skin?",
+  "spoken": "I just got stung by a bee and the little stinger thing is still stuck in my arm, am I supposed to pull it with tweezers or scrape it off?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "flood debris snakebite",
+  "question": "What should we do while roads are washed out after a snake hiding in flood debris bit my husband on the ankle during storm cleanup?",
+  "spoken": "A snake hiding under wet branches in our flooded yard just bit my husband on the ankle and the road out is blocked, how do we take care of him?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-animals-after-disaster",
+  "keyword": "tie off snakebite",
+  "question": "Tell me what not to do after my neighbor got bit by a snake in his flooded garage and wants to tie a rag tight above it and pack it in ice.",
+  "spoken": "A water snake washed into my neighbor's garage during the hurricane and bit his arm, and he's trying to tie a rope tight above it and ice it, tell me why he shouldn't.",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-preventing-hypothermia",
+  "keyword": "stopped shivering",
+  "question": "What do we do when my friend fell into an icy creek an hour ago and has now stopped shivering and started acting clumsy and sleepy?",
+  "spoken": "My buddy tipped his canoe into freezing river water a while back and now he quit shivering and can barely talk straight or keep his eyes open, how do we warm him up?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-preventing-hypothermia",
+  "keyword": "soaked shivering cold",
+  "question": "What is the safest way to warm up my son in our tent after freezing rain soaked his clothes and left him shaking so hard his hands barely work?",
+  "spoken": "We got caught in cold rain on the trail and my kid is soaked through and shaking uncontrollably, what's the best way to get his body heat back up?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-preventing-frostbite",
+  "keyword": "waxy white fingers",
+  "question": "How do I safely thaw my fingertips after they turned waxy white, hard, and completely numb while I was fixing a snow chain?",
+  "spoken": "I had my gloves off working on the truck in the snow and now three of my fingers are dead white, stiff, and totally numb, how am I supposed to warm them up?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-preventing-frostbite",
+  "keyword": "rub frozen ears",
+  "question": "Will rubbing my brother's gray, numb ears or holding his face right by the wood stove hurt his skin after he came in from freezing wind?",
+  "spoken": "My brother's ears and nose turned grayish white out in the wind and he's rubbing them hard and leaning right over the hot wood stove, is that gonna damage his skin?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-carbon-monoxide-basics",
+  "keyword": "propane heater sick",
+  "question": "How do I help my camping partner who woke up throwing up, confused, and too weak to stand after we ran a propane heater inside our tent overnight?",
+  "spoken": "We left a little propane heater burning in the camper overnight and my buddy woke up puking and super confused, I pulled him outside into fresh air, what else do I do?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-carbon-monoxide-basics",
+  "keyword": "charcoal indoors dizzy",
+  "question": "Could hot charcoal coals we brought inside to warm the cabin during a snowstorm make my mom woozy with chest pain even when there is no smoke or smell?",
+  "spoken": "Our furnace died in the snowstorm so we used glowing charcoal coals in a pan since there wasn't any smoke, and now my mom's lightheaded with chest tightness, is that from the coals?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-potassium-iodide",
+  "keyword": "radiation iodine pills",
+  "question": "Should we swallow the radiation iodine pills in our emergency kit as soon as we hear about a nuclear plant leak, and will they make it safe to go outside?",
+  "spoken": "We just heard there's a problem at the nuclear plant downriver and I found iodine pills in our survival kit, do we take them right now and does that protect our whole body outside?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-potassium-iodide",
+  "keyword": "iodine pills baby",
+  "question": "How do I know how much of a radiation thyroid tablet is safe to give my baby compared to my elderly parents after officials tell our town to take them?",
+  "spoken": "The emergency broadcast told our county to take iodine tablets for the radiation, how do I figure out the right amount for a baby and do older folks over sixty even need them?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-radiation-get-inside",
+  "keyword": "nuclear blast alert",
+  "question": "If an alert on our phones says there was a nuclear explosion while we are out driving, should we try to drive out of town or run inside a building immediately?",
+  "spoken": "An emergency warning just went off saying there was a nuclear blast and we're sitting in our car right now, do we keep driving away or abandon the car and get inside a building?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-radiation-get-inside",
+  "keyword": "fallout no basement",
+  "question": "Where is the safest spot to hide from nuclear dust if our house has no basement, and what kind of walls block radiation best?",
+  "spoken": "Our house doesn't have a basement and there's a nuclear fallout warning, what's the safest room inside to stay away from the radiation and what materials actually block it?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-make-water-safe",
+  "keyword": "boil water time",
+  "question": "How many minutes do I really need to boil creek water up at our mountain camp so it is safe to drink without wasting our last fuel canister?",
+  "spoken": "We're running super low on stove fuel up here in the mountains, once a pot of stream water hits a rolling boil how many minutes do I have to keep it boiling?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-make-water-safe",
+  "keyword": "bleach drops gallon",
+  "question": "Tell me how many drops of plain household laundry bleach to mix into one gallon of water when we have no power or fuel to boil it.",
+  "spoken": "Our stove isn't working after the storm and all I've got is regular unscented bleach, how many drops go into a gallon jug of water to make it safe to drink?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-emergency-water-supply",
+  "keyword": "emergency water gallons",
+  "question": "How many gallons of drinking water should I store ahead of a hurricane for four adults and a dog to last several days?",
+  "spoken": "We're getting ready before the storm hits and there's four of us plus a dog in the house, how many gallons of water per day do we need to set aside?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-emergency-water-supply",
+  "keyword": "water heater drinking",
+  "question": "Where inside our house can we still find safe water to drink after an earthquake shut off the taps and we ran out of bottled water?",
+  "spoken": "The city water pipes broke after the quake and we're totally out of bottled water, how do you get safe drinking water out of a water heater or anywhere else indoors?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "bat in cabin",
+  "question": "What should we do after waking up with a bat flying inside our cabin when we can't tell if it bit our sleeping child?",
+  "spoken": "Hey, we woke up this morning with a bat flying around inside our cabin right over where our six year old was sleeping, and I don't see a mark on him, do we still need to worry about rabies?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-rabies-prevention",
+  "keyword": "raccoon bite",
+  "question": "How do we treat a bite right away after a raccoon stumbled into camp during the day acting strange and bit my brother's hand?",
+  "spoken": "A raccoon walked right into our campsite in broad daylight staggering around weird and bit my brother on the hand, how do I clean this and does he need shots?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-treating-cholera",
+  "keyword": "watery diarrhea",
+  "question": "How do I keep my husband alive when he has nonstop pale cloudy watery diarrhea after drinking bad well water in the flood?",
+  "spoken": "Ever since the flood my husband has been pouring pale cloudy watery poop every few minutes and he's getting super weak, tell me how to keep him alive right now.",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-treating-cholera",
+  "keyword": "salt sugar drink",
+  "question": "How to mix salt and sugar into clean water for someone losing fluids fast from severe watery diarrhea",
+  "spoken": "The roads are washed out and we have zero electrolyte packets left, how much salt and sugar am I supposed to stir into boiled water for someone with terrible watery diarrhea?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-travel-high-altitudes",
+  "keyword": "mountain headache nausea",
+  "question": "Should we hike back down tonight if my friend got a throbbing headache and nausea after climbing up to high camp?",
+  "spoken": "We climbed up past ten thousand feet today and now my friend has a splitting headache and feels too sick to eat dinner, can she sleep it off here or do we need to head down?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-travel-high-altitudes",
+  "keyword": "wet cough mountain",
+  "question": "Why is a hiker in our high mountain tent out of breath while lying flat and coughing up bubbly spit?",
+  "spoken": "One of the guys in our tent high up on the pass cannot catch his breath even lying still in his sleeping bag and his cough sounds wet and gurgly, what's happening to him?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "drowning cpr",
+  "question": "Should I blow air into the mouth of an unconscious man we pulled from the river or only push hard on his chest?",
+  "spoken": "We just dragged my friend out of the river and he's completely limp and not breathing, do I breathe into his mouth too or just push on his chest?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-cpr",
+  "keyword": "collapsed weird gasping",
+  "question": "Do I start CPR on a woman who fainted and won't wake up if she is only making strange snorting gasps?",
+  "spoken": "A lady in our group collapsed and won't answer when we shake her and she's just making these weird slow snorting gasps every ten seconds or so, should I start CPR?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "nut allergy epipen",
+  "question": "Should we use a camper's EpiPen right now after he accidentally ate nuts in trail mix and started wheezing with hives everywhere?",
+  "spoken": "One of the teens at camp ate trail mix with nuts by mistake and now he has red bumps all over and he's wheezing and dizzy, how do we jab his EpiPen?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-anaphylaxis",
+  "keyword": "allergy coming back",
+  "question": "Can we give a second allergy shot when wheezing starts up again twenty minutes after using the first one for fire ant stings?",
+  "spoken": "We used my brother's allergy injector about twenty minutes ago after fire ants bit him and he got better, but now his breathing is getting tight all over again, can we give another shot?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-head-injuries",
+  "keyword": "hit head vomiting",
+  "question": "How serious is it when someone banged his head on a creek rock an hour ago and now throws up and keeps asking the same question?",
+  "spoken": "My boyfriend slipped crossing a creek an hour ago and smacked his head, he walked fine at first but he just threw up and keeps asking me over and over where we are.",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-head-injuries",
+  "keyword": "head bump sleepy",
+  "question": "Is it dangerous to let my daughter fall asleep when she is super groggy after a heavy tree limb hit her head in the storm?",
+  "spoken": "A big branch came down in the wind and hit my daughter on the head and now she's acting really drowsy and can barely keep her eyes open, should I keep her awake?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-dehydration",
+  "keyword": "not peeing dizzy",
+  "question": "How dehydrated is my sister if she hasn't peed all day on a hot canyon hike and feels dizzy every time she stands up?",
+  "spoken": "We've been hiking in the sun since early morning and my sister hasn't peed once all day, her mouth is sticky dry and she gets lightheaded whenever she stands up.",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-dehydration",
+  "keyword": "dehydrated toddler signs",
+  "question": "What signs mean a toddler is dangerously dehydrated when her diaper stays dry for hours and she cries without tears?",
+  "spoken": "The power has been out in this heat wave for two days and my two year old hasn't wet a diaper all afternoon and cried with zero tears coming out, how bad is this?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-diarrhea",
+  "keyword": "backpacking bad diarrhea",
+  "question": "What to feed and give someone to drink when they get stomach cramps and runny diarrhea two days from the trailhead",
+  "spoken": "We're two days back in the woods and my hiking partner can't stop ducking into the bushes with cramps and watery poop, what should he eat and drink so we can hike out?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-diarrhea",
+  "keyword": "bloody poop fever",
+  "question": "Is it unsafe to take anti-diarrhea pills on a camping trip if I also have a fever and streaks of blood in my stool?",
+  "spoken": "I've had the runs all night in my tent and brought pills to stop it up, but I also feel feverish and saw red streaks of blood in it, should I avoid taking those pills?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-shock",
+  "keyword": "cold clammy",
+  "question": "Why did my friend turn ash gray, freezing cold, and sweaty after we bandaged a deep axe cut on his leg, and can he drink water?",
+  "spoken": "We got the bleeding slowed down after my buddy cut his leg bad with an axe, but now his skin is icy cold and sweaty and he keeps begging for water, can I let him drink?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-shock",
+  "keyword": "going into shock",
+  "question": "How do I position and treat someone going into shock with fast breathing and bluish lips after rolling a four-wheeler?",
+  "spoken": "My cousin rolled his four wheeler on the trail and I don't see much blood, but he's breathing crazy fast and acting restless and his lips look pale blue, how should I lay him down?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-spider-bites",
+  "keyword": "black spider cramps",
+  "question": "What should I do when my stomach and back muscles start cramping hard an hour after a shiny black spider bit my hand in a woodpile?",
+  "spoken": "Something shiny and black bit my finger when I grabbed firewood an hour ago and now my whole belly and lower back are cramping up tight and I'm sweating, what can I do?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-spider-bites",
+  "keyword": "purple spider blister",
+  "question": "How should I care for a spider bite on my thigh from an old hunting shed that turned into a dark purple blister overnight?",
+  "spoken": "I got bit on my leg sleeping in an old shed yesterday and today the center turned into a sunken dark purple blister with redness spreading out, how do I take care of it?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "rolled ankle",
+  "question": "How to wrap and treat a badly rolled ankle that puffed up like a golf ball on the trail",
+  "spoken": "I stepped wrong off a rock on the trail and rolled my ankle hard and the outside swelled right up, should I soak it in the cold creek and wrap it tonight?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-sprains-strains",
+  "keyword": "pulled lower back",
+  "question": "Should I use cold packs or a hot pad on the first day after pulling my lower back lifting heavy water jugs at the cabin?",
+  "spoken": "I yanked something in my lower back carrying five gallon water jugs up the cabin steps and can barely straighten up, do I put ice or heat on it today?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-animal-bites",
+  "keyword": "deep dog bite",
+  "question": "How do I wash out deep dog bite holes in my forearm and should I tape an animal bite shut or leave it open?",
+  "spoken": "A panicked dog bit deep tooth holes into my forearm during the storm and it's bleeding pretty good, how long do I rinse it and am I supposed to leave dog bites open?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-animal-bites",
+  "keyword": "cat bite",
+  "question": "How dangerous is it when my hand turns hot, red, and swollen stiff the day after a scared stray cat bit my knuckles?",
+  "spoken": "I tried pulling a scared cat out from under the porch yesterday and it sank its teeth into my hand, and today my fingers are puffed up red and throbbing hot, what should I do?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-choking",
+  "keyword": "food stuck throat",
+  "question": "How do I get food out when my friend is grabbing his throat at dinner and cannot talk or breathe?",
+  "spoken": "My buddy just got a piece of meat stuck in his throat and he can't cough or make a sound, how do I get it out?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-choking",
+  "keyword": "pregnant choking",
+  "question": "Where should I push to help my pregnant sister when she is choking so I don't hurt her belly?",
+  "spoken": "My pregnant sister is choking on her food right now, where am I supposed to press if I can't squeeze her stomach?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-eye-injuries",
+  "keyword": "bleach in eye",
+  "question": "How long do I need to rinse my eye out with water after splashing cleaning bleach into it?",
+  "spoken": "I just splashed bleach water into my left eye and it burns like crazy, how long do I hold it under running water?",
+  "writer": "gemini"
+ },
+ {
+  "page": "medlineplus-eye-injuries",
+  "keyword": "branch scratched eye",
+  "question": "What should I do after a pine branch snapped back on the trail and scratched my son's eye?",
+  "spoken": "A twig whipped back on the trail and poked my kid right in the eye, now it won't stop watering and he can't open it, should I cover it up?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-build-a-kit",
+  "keyword": "evacuation bag list",
+  "question": "Tell me what essential items to pack right now if a wildfire forces us to leave home tonight.",
+  "spoken": "There's a wildfire a few miles over the ridge and we might have to leave tonight, give me a list of what we need to throw in bags for the car.",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-build-a-kit",
+  "keyword": "storm supplies",
+  "question": "What basic gear and supplies should a family keep at home before an ice storm knocks out power for days?",
+  "spoken": "A bad ice storm is rolling in tomorrow and we could lose heat and electricity for three or four days, what supplies do I need to make sure are in the house?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-water",
+  "keyword": "water per person",
+  "question": "How many gallons of water do I need to store per person for each day the taps are off?",
+  "spoken": "Our water line might be shut off for a whole week after the storm, how many gallons a day should I set aside for each person in our house?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-water",
+  "keyword": "bleach drops water",
+  "question": "How many drops of plain unscented laundry bleach should I stir into a gallon of water to make it safe to drink?",
+  "spoken": "We don't have any way to heat water right now, how many drops of regular household bleach go into a one gallon jug so we can drink it safely?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-food",
+  "keyword": "blackout food list",
+  "question": "What kinds of groceries are best to stock up on if we lose power and have no working stove or fridge?",
+  "spoken": "I'm grabbing extra food at the store before storm season, what holds up best in the cupboard when you can't cook or keep anything cold?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-food",
+  "keyword": "fridge power out",
+  "question": "How many hours does food stay safe inside a closed refrigerator and freezer after the electricity goes out?",
+  "spoken": "Our power went out six hours ago and nobody has opened the fridge door yet, how long before the milk and meat inside go bad?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-radiation",
+  "keyword": "nuclear warning car",
+  "question": "Should I stay inside my car or run into a nearby brick building when an incoming nuclear alert goes off?",
+  "spoken": "My phone just went off with a nuclear attack warning while I'm out driving, does my car protect me at all or do I ditch it and run inside a solid building?",
+  "writer": "gemini"
+ },
+ {
+  "page": "ready-radiation",
+  "keyword": "radiation dust clothes",
+  "question": "How do we safely clean off my husband after he walked home from the blast with grey dust on his coat and hair?",
+  "spoken": "My husband was outside after the explosion and just got home with dust on his jacket and hair, should he strip at the door and take a shower right away?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-heat-illness",
+  "keyword": "hot dizzy vomiting",
+  "question": "What should I do for my hiking friend who turned pale, broke out in a cold sweat, and threw up on a hot trail?",
+  "spoken": "It's super hot on the trail and my friend looks pale and clammy and just threw up, can she still sip water in the shade or is she in real trouble?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-heat-illness",
+  "keyword": "sweating leg cramps",
+  "question": "What should I drink or do when my calves keep locking up in painful cramps after sweating in the sun all afternoon?",
+  "spoken": "I've been hauling brush in the heat for four hours and now both my legs and my stomach keep cramping up bad, do I need salt or just plain water?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "picnic shelter lightning",
+  "question": "Is an open-sided park pavilion safe during a thunderstorm, or do we need to get inside a building with walls?",
+  "spoken": "Thunder is rumbling right over the park, are we okay waiting under this open wooden picnic roof or do we have to run to a closed building?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-lightning-outdoors",
+  "keyword": "lightning in car",
+  "question": "Are we protected from lightning inside our truck as long as the windows are up and we don't touch metal?",
+  "spoken": "Lightning is hitting super close so we jumped in our car, are we actually safe inside here and is there anything in the car we shouldn't touch?",
+  "writer": "gemini"
+ },
+ {
+  "page": "noaa-rip-current-safety",
+  "keyword": "beach undertow signs",
+  "question": "How can I tell from the beach if that calm gap between the crashing waves is a current that pulls swimmers out?",
+  "spoken": "We're at an unguarded beach and there's a weird choppy gap where the waves aren't breaking, is that where the water pulls you out to sea?",
+  "writer": "gemini"
+ },
+ {
+  "page": "noaa-rip-current-safety",
+  "keyword": "pulled out ocean",
+  "question": "Which way should I yell for my friend to swim when an ocean current keeps dragging her away from the beach?",
+  "spoken": "My friend is stuck out past the waves swimming toward us and getting pulled backward, she's getting tired, which direction do I yell at her to swim to get out of it?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-romo-acute-mountain-sickness",
+  "keyword": "breathless high camp",
+  "question": "Do we need to hike down tonight if my friend is gasping for breath in his sleeping bag and coughing up bubbly spit?",
+  "spoken": "We're camped way up near timberline and my buddy can't catch his breath even lying still and his cough sounds wet and gurgly, do we have to take him down in the dark?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-romo-acute-mountain-sickness",
+  "keyword": "stumbling high trail",
+  "question": "What should we do right now if my brother started walking crooked like he is drunk and talking nonsense high on the pass?",
+  "spoken": "We're way up on a high pass and my brother keeps tripping over his feet and isn't making any sense when he talks, is the elevation messing with his brain?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-safe-river-crossings",
+  "keyword": "wade across creek",
+  "question": "How do we pick the safest spot along the bank to wade across a fast creek when the trail bridge is washed out?",
+  "spoken": "The wooden bridge on our trail got washed away and the creek is moving pretty fast, should we look for a wide flat spot to walk across or a narrow one?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-safe-river-crossings",
+  "keyword": "backpack stream",
+  "question": "Should I unbuckle my heavy backpack straps and keep my boots on before stepping into a rocky river?",
+  "spoken": "We're about to wade through a cold rocky river with big packs on, am I supposed to unclip my waist belt so it doesn't pull me under, and do I leave my boots on?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "bison near trail",
+  "question": "How should we back away without triggering a charge when a big bison stops eating by the path and stares right at us?",
+  "spoken": "A huge bison is standing right near our footpath and it just raised its tail and started staring at us, how do we get past or back away safely?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-7-ways-watch-wildlife",
+  "keyword": "squirrels camp snacks",
+  "question": "Show me how to pack up our camp snacks and dirty dishes so chipmunks, birds, and ants stop getting into everything.",
+  "spoken": "Squirrels and big blue jays already chewed open a bag of trail mix while our backs were turned, how do we seal up our camp food so little critters and bugs stay out?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-campfires",
+  "keyword": "fire without matches",
+  "question": "How else can we start a campfire when our lighter broke and we are out of matches?",
+  "spoken": "It's getting freezing at our campsite and our lighter just died and we're out of matches, is there another way to get a fire started with regular stuff in our gear?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-campfires",
+  "keyword": "logs wont light",
+  "question": "Why does my flame keep going out instead of lighting the thick firewood logs in the fire pit?",
+  "spoken": "I keep holding a flame right under these logs in the fire ring and nothing catches, what kind of small dry stuff do I need underneath first to actually get it burning?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-olympic-wilderness-sanitation",
+  "keyword": "boil creek water",
+  "question": "How long do I have to boil stream water on a camp stove to make sure it won't make us sick?",
+  "spoken": "We drank all our bottled water and I'm heating up a pot from the creek right now, how many minutes does it need to boil before it's safe for us to drink?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-olympic-wilderness-sanitation",
+  "keyword": "toilet paper camping",
+  "question": "What am I supposed to do with used toilet paper after going to the bathroom in a hole in the woods?",
+  "spoken": "There's no outhouse where we're camped and my kid just went in a hole we dug, do we bury the used toilet paper under the dirt or pack it out in a bag?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-bear-safety-storing-food",
+  "keyword": "toothpaste in tent",
+  "question": "Do I need to take toothpaste, lip balm, and empty snack wrappers out of my tent at night in bear country?",
+  "spoken": "We're already zipped inside our tent for the night and I just noticed my toothpaste, deodorant, and empty granola wrappers in my pack, will bears come after that smell if I leave it in here?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-bear-safety-storing-food",
+  "keyword": "hang food bags",
+  "question": "How do we stash or hang our food bags overnight in the woods when there is no metal bear locker at camp?",
+  "spoken": "We pitched camp out in the trees and there's no metal food box anywhere, how do we hang or store our food bags tonight so bears and mice can't reach them?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-ozark-night-sky",
+  "keyword": "find north stars",
+  "question": "How can we figure out which direction is north after dark just by looking up at the night sky?",
+  "spoken": "We stayed out on the river trail past dark without a working compass, the sky just cleared up so how do we use the stars to tell which way is north?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-ozark-night-sky",
+  "keyword": "big dipper north",
+  "question": "Which stars in the Big Dipper do I follow across the sky to spot the North Star?",
+  "spoken": "Okay I'm looking straight up at the Big Dipper right now, which edge of the scoop points over to the North Star so we get our bearings right?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grca-summer-hike-smart",
+  "keyword": "dizzy sweating hike",
+  "question": "What should I do right now for a friend who got pale, dizzy, and nauseous while sweating heavily on a hot trail?",
+  "spoken": "We're hiking uphill in blazing sun and my friend just sat down looking super pale and dizzy and feels like throwing up even though she's drenched in sweat, what do I do for her right now?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grca-summer-hike-smart",
+  "keyword": "confused hot hiker",
+  "question": "What do we do immediately when someone on a desert hike has burning hot skin and starts stumbling and talking nonsense?",
+  "spoken": "It feels like a hundred degrees down on this trail and my dad is stumbling around talking total gibberish and his skin feels burning hot, how do we cool him down fast enough to save him?",
+  "writer": "gemini"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "split up hiking",
+  "question": "What should I do first if I got separated from my hiking group on a mountain trail and nobody answers when I yell?",
+  "spoken": "I fell behind to fix my boot and must have taken a wrong fork from my friends and nobody yells back when I shout, what do I do right now so we don't wander even farther apart?",
+  "writer": "gemini"
+ },
+ {
+  "page": "usfs-if-you-get-lost",
+  "keyword": "lost after dark",
+  "question": "Tell me what to focus on first to make it safely through a cold night when I am lost in the forest with only a daypack.",
+  "spoken": "The sun is dropping behind the ridge and it's getting cold fast and I'm still lost out here with just a light daypack, I'm starting to panic so tell me what steps I take tonight.",
+  "writer": "gemini"
+ },
+ {
+  "page": "fda-ki-faq",
+  "keyword": "take iodine pills",
+  "question": "Should we swallow our emergency iodine pills as soon as we hear rumors of a radiation leak or wait for official instructions?",
+  "spoken": "People on the radio are talking about a radiation scare upstate and I grabbed our emergency packet of iodine pills, should we take them right now just in case or wait until health officials tell us to?",
+  "writer": "gemini"
+ },
+ {
+  "page": "fda-ki-faq",
+  "keyword": "iodine dose baby",
+  "question": "How much of an adult potassium iodide radiation tablet is safe to give to a baby and a small child?",
+  "spoken": "Authorities told our county to take potassium iodide and all we have in the cabinet are adult tablets, how do I split and mix the right dose for a four year old and a six month old baby?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-radiation-faq",
+  "keyword": "radiation alert",
+  "question": "Should we get inside our house right away or try to drive out of town when an emergency radiation alert goes off?",
+  "spoken": "An emergency broadcast just said there's a radiation release in our county and my husband wants to load up the car and try to flee, are we supposed to drive away or get inside the house and stay put?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-radiation-faq",
+  "keyword": "fallout mobile home",
+  "question": "Where should we shelter from radioactive fallout if we live in a mobile home or thin wooden house without a basement?",
+  "spoken": "We live in a thin walled trailer with no basement and officials are warning about radioactive fallout coming this way, what kind of building nearby will actually block radiation for us?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "dirty bomb iodine",
+  "question": "Do potassium iodide radiation tablets actually help protect us if the explosion across town was a dirty bomb?",
+  "spoken": "Police on the radio suspect that explosion across the city was a dirty bomb and our neighbor is passing around iodine pills in the hallway, do iodine pills even do anything for a dirty bomb?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-dirty-bombs-faq",
+  "keyword": "dirty bomb dust",
+  "question": "How do I avoid breathing radioactive dust and where should I run if I am out on foot near a dirty bomb blast?",
+  "spoken": "I'm out on the sidewalk three blocks from an explosion that alerts say might have radioactive stuff in it, should I hold my jacket over my nose and mouth and get inside the closest brick building right now?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-nuclear-blast-faq",
+  "keyword": "nuclear alert",
+  "question": "Where is the safest place inside a regular building to run to immediately when an incoming nuclear attack warning sounds?",
+  "spoken": "Our phones just went off screaming about an incoming nuclear attack and we only have a couple minutes, we don't have an underground bunker so where inside our building do we run right this second?",
+  "writer": "gemini"
+ },
+ {
+  "page": "cdc-nuclear-blast-faq",
+  "keyword": "nuclear blast fallout",
+  "question": "How many minutes do we have to get into underground shelter before fallout drops after a distant nuclear flash and shockwave?",
+  "spoken": "A blinding white flash lit up the horizon and a shockwave just blew out our living room window, how many minutes do we have to get into our neighbor's concrete basement before radioactive fallout starts coming down?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-rip-current-faqs",
+  "keyword": "swimmer pulled out",
+  "question": "How do I rescue a swimmer getting dragged out past the waves at an unguarded beach without drowning myself?",
+  "spoken": "My friend is panicking and getting pulled straight out past the waves at a remote beach with no lifeguard, should I throw him our floating cooler instead of swimming straight in after him so we don't both drown?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-rip-current-faqs",
+  "keyword": "beach drowning help",
+  "question": "What first aid do we give immediately to an unresponsive swimmer we just dragged out of an ocean current onto the sand?",
+  "spoken": "We just hauled a guy out of a strong surf current onto the beach and he's limp and not breathing normal after taking in water, there's no signal to call nine one one so what do we do first right here on the sand?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "numb white fingers",
+  "question": "Should I put my fingers under hot water or rub them after they turned completely numb and waxy white in freezing wind?",
+  "spoken": "I just got inside after changing a flat tire in bitter wind and my fingers have zero feeling and look pale white and waxy, should I run hot water on them or rub them to get the blood moving?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nws-cold-faqs",
+  "keyword": "stopped shivering cold",
+  "question": "What does it mean when someone stranded in freezing wind suddenly stops shivering and starts slurring his words and acting confused?",
+  "spoken": "Our truck broke down in subzero wind and my uncle was shivering hard twenty minutes ago, now he stopped shivering altogether and he's slurring his words and acting drowsy, is that dangerous body temperature drop?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "grand canyon water",
+  "question": "Once spring water starts bubbling on our stove in the Grand Canyon, how long should I keep boiling it before my kid drinks it?",
+  "spoken": "we had to scoop water out of a spring on our Grand Canyon hike and I'm heating it up right now, once it starts rolling how long do I keep it boiling so it's safe for my kid?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grca-hiking-faq",
+  "keyword": "snake bite help",
+  "question": "My husband got bit on the hand by a snake in the Grand Canyon and someone wants to tie his arm tight, so tell me what to do right now.",
+  "spoken": "my husband reached for his pack on a Grand Canyon trail and a snake bit his hand, somebody said to tie a strap tight around his arm but I'm scared that's wrong, what do I actually do?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-noca-food-storage-requirements",
+  "keyword": "north cascades food",
+  "question": "How are we supposed to store our food overnight at a North Cascades campsite when there isn't a metal bear box here?",
+  "spoken": "we just got to our campsite in the North Cascades and there's no metal locker here, we only packed regular stuff sacks so how do we store our food tonight?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-noca-food-storage-requirements",
+  "keyword": "keep critters out",
+  "question": "How do we stop birds and chipmunks from chewing into our food bags during the day at our North Cascades camp?",
+  "spoken": "we walked down to the river for ten minutes at our North Cascades site and birds and little chipmunks already chewed a hole in a snack bag, how do we keep critters and bugs out of our food?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-yell-backcountry-safety",
+  "keyword": "yellowstone bison distance",
+  "question": "How far away do we need to stay from bison when they are grazing right beside our hiking trail in Yellowstone?",
+  "spoken": "we're hiking in Yellowstone with our two kids and there's a massive bison standing right near the path ahead of us, how far back do we have to stay or should we turn around?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-yell-backcountry-safety",
+  "keyword": "grizzly safe distance",
+  "question": "How far back are you supposed to stay from a bear in Yellowstone when my friend keeps walking closer to the river for a photo?",
+  "spoken": "my friend spotted a bear down by the creek here in Yellowstone and keeps sneaking closer to take a picture, how many yards away do we need to stay so I can make him stop?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grsm-faqs",
+  "keyword": "smokies elk distance",
+  "question": "How much distance do we need to keep from a large male elk with antlers walking toward the edge of a meadow in Great Smoky Mountains?",
+  "spoken": "we stopped by a field in the Smoky Mountains to watch the elk and one big male with antlers keeps walking our direction, how far back do we need to stand so it doesn't charge us?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-grsm-faqs",
+  "keyword": "smokies food storage",
+  "question": "How do we lock up or hang our food bags overnight while camping in the Smokies so black bears and mice stay away?",
+  "spoken": "we're camping overnight in the Smokies with heavy bags of food and snacks, how are we supposed to hang or store everything tonight so bears and mice can't reach it?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-deva-faqs",
+  "keyword": "death valley rattlesnake",
+  "question": "How far back do we need to stay from a rattlesnake buzzing in the shade beside a boulder in a Death Valley canyon?",
+  "spoken": "hey we're hiking up a rocky wash in Death Valley and a snake just started rattling in the shade right ahead of us, how far away do we need to stay so it can't strike us?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-deva-faqs",
+  "keyword": "wild donkeys safe",
+  "question": "Is it dangerous to let my kids get near the wild burros that just walked right up to our car in Death Valley?",
+  "spoken": "three wild donkeys just walked right up to our car door here in Death Valley and my kids are begging to pet them, they act super tame but will they bite or kick if we don't stay back?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-jotr-faqs",
+  "keyword": "bighorn sheep distance",
+  "question": "How much space do we have to give bighorn sheep that we just spotted on the boulders right above where we are climbing in Joshua Tree?",
+  "spoken": "we're scrambling up some boulders in Joshua Tree and just noticed four bighorn sheep standing on the rocks above us, how far away do we have to stay or should we climb back down?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-jotr-faqs",
+  "keyword": "joshua tree wildlife",
+  "question": "Will the giant hairy spider crossing our path in Joshua Tree bite if my friend keeps crouching right next to it for a video?",
+  "spoken": "there's a huge hairy spider walking across the dirt trail here in Joshua Tree and my friend is crouching right down next to it with a camera, how far back should people stay from desert wildlife out here?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-noca-faqs",
+  "keyword": "mountain goat close",
+  "question": "Are mountain goats dangerous if one keeps walking right toward our sweaty backpacks on a rocky pass in the North Cascades?",
+  "spoken": "we stopped to rest at a high rocky pass in the North Cascades and a white mountain goat keeps walking closer to our sweaty backpacks, could it hurt us and how far back should we move?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-noca-faqs",
+  "keyword": "north cascades bears",
+  "question": "How far back do I need to move after spotting a bear walk out onto the narrow river gravel bar across from me in the North Cascades?",
+  "spoken": "I'm down by a river in the North Cascades and a bear just stepped out onto the gravel bar across the water from me, it hasn't run off, how much distance do I need to put between us?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "sequoia bear distance",
+  "question": "How far back do we actually need to stay when strangers are crowding near a black bear digging at a rotten log in Sequoia?",
+  "spoken": "there's a black bear tearing apart an old log near the path in Sequoia and tourists are walking right up close with their phones, it's making me nervous, how far away are we supposed to stay?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-seki-faqs",
+  "keyword": "mountain lion",
+  "question": "How do we back away safely without triggering a chase after spotting a mountain lion on the rocks beside our Kings Canyon trail at dusk?",
+  "spoken": "my wife and I are walking back near dark in Kings Canyon and just saw a big tan cat with a long tail watching from the rocks, we stopped cold, how do we keep away from it safely?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "lassen bear distance",
+  "question": "How far away do we need to move right now after a black bear walked out of the woods along the lakeshore toward us at Lassen?",
+  "spoken": "we're sitting down by one of the lakes at Lassen and a black bear just came out of the trees walking down the shoreline toward our stuff, how far back do we need to get?",
+  "writer": "gemini"
+ },
+ {
+  "page": "nps-lavo-faqs",
+  "keyword": "wild animals approaching",
+  "question": "Should we move back when striped squirrels climb onto our shoes and a big buck with antlers feeds in the bushes near us at Lassen?",
+  "spoken": "the little striped squirrels here at Lassen keep climbing right onto my son's shoes and there's a big buck with antlers in the bushes nearby too, how far back should we stay so nobody gets bit or charged?",
+  "writer": "gemini"
+ }
+]
