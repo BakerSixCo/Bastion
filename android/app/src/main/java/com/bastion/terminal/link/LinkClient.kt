@@ -4,9 +4,14 @@ import android.content.Context
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
+import com.bastion.terminal.security.DataKey
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import com.bastion.terminal.data.TextUtil
 import java.util.UUID
@@ -54,18 +59,30 @@ class LinkClient private constructor(private val app: Context) {
     }
 
     private val main = Handler(Looper.getMainLooper())
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private var starting: Job? = null
     private var tak: TakClient? = null
 
-    fun isSetUp(): Boolean = TakConfig.load(app) != null
+    fun isSetUp(): Boolean = TakConfig.exists(app)
 
     /** Connects if a TAK data package has been imported. Safe to call repeatedly. */
     fun start() {
-        if (tak != null) return
-        val cfg = TakConfig.load(app)
-        if (cfg == null) {
-            _state.value = LinkState("not_set_up")
-            return
+        if (tak != null || starting?.isActive == true) return
+        starting = scope.launch {
+            if (TakConfig.needsMigration(app)) _state.value = LinkState("encrypting", "Encrypting TAK files…")
+            val cfg = withContext(Dispatchers.IO) { runCatching { TakConfig.load(app) } }.getOrElse {
+                _state.value = LinkState("unavailable", "BASTION could not open the encrypted TAK files.")
+                return@launch
+            }
+            if (cfg == null) {
+                _state.value = LinkState("not_set_up")
+                return@launch
+            }
+            connect(cfg)
         }
+    }
+
+    private fun connect(cfg: TakConfig) {
         tak = TakClient(
             cfg,
             onState = { s, d -> main.post { if (tak != null) _state.value = LinkState(s, d) } },
@@ -78,6 +95,7 @@ class LinkClient private constructor(private val app: Context) {
     }
 
     fun stop() {
+        starting?.cancel()
         tak?.stop()
         tak = null
         main.removeCallbacks(pruner)
@@ -89,21 +107,18 @@ class LinkClient private constructor(private val app: Context) {
         val result = runCatching {
             val bytes = app.contentResolver.openInputStream(uri)?.use { TextUtil.readBounded(it, 2_000_000) }
                 ?: return@runCatching null
-            TakConfig.import(app, bytes.inputStream()).also { msg ->
-                // Keep the package so an ATAK-ready copy can be saved later.
-                if (msg.startsWith("Imported")) java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL).writeBytes(bytes)
-            }
+            TakConfig.import(app, bytes)
         }.getOrNull() ?: "Could not open the selected file (or it is too large to be a TAK data package)."
         withContext(Dispatchers.Main) { stop(); start() }
         result
     }
 
-    fun canExportForAtak(): Boolean = java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL).isFile
+    fun canExportForAtak(): Boolean = TakConfig.canExport(app)
 
     /** Saves an ATAK-importable copy of the imported package to [uri] (see [AtakPackage]). */
     suspend fun exportForAtak(uri: Uri): String = withContext(Dispatchers.IO) {
         runCatching {
-            val src = java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL)
+            val src = TakConfig.originalPackage(app) ?: return@withContext "No original TAK data package is available."
             app.contentResolver.openOutputStream(uri)!!.use { out -> src.inputStream().use { AtakPackage.repack(it, out) } }
             "Saved. To load it into ATAK on this phone, use “Send to ATAK” (ATAK 5.5's Import → Choose App does not accept .zip files)."
         }.getOrElse { "Could not save: ${it.message ?: it.javaClass.simpleName}" }
@@ -116,11 +131,15 @@ class LinkClient private constructor(private val app: Context) {
      */
     suspend fun sendToAtakIntent(): android.content.Intent? = withContext(Dispatchers.IO) {
         if (app.packageManager.getLaunchIntentForPackage(ATAK) == null) return@withContext null
-        val src = java.io.File(java.io.File(app.filesDir, "tak"), ORIGINAL)
-        if (!src.isFile) return@withContext null
-        val dir = java.io.File(app.cacheDir, "share").apply { mkdirs() }
-        val out = java.io.File(dir, "BASTION_ATAK_package.zip")
-        out.outputStream().use { o -> src.inputStream().use { AtakPackage.repack(it, o) } }
+        val key = DataKey.get(app)
+        val out = key.access {
+            val src = TakConfig.originalPackage(app) ?: return@access null
+            key.clearOpenCache()
+            val dir = java.io.File(app.cacheDir, "share").apply { mkdirs() }
+            java.io.File(dir, "BASTION_ATAK_package.zip").also { file ->
+                file.outputStream().use { o -> src.inputStream().use { AtakPackage.repack(it, o) } }
+            }
+        } ?: return@withContext null
         val uri = androidx.core.content.FileProvider.getUriForFile(app, app.packageName + ".files", out)
         android.content.Intent(android.content.Intent.ACTION_SEND)
             .setType("application/zip")
@@ -182,7 +201,6 @@ class LinkClient private constructor(private val app: Context) {
     companion object {
         private const val MAX_CHATS = 100
         private const val PRUNE_MS = 60_000L
-        private const val ORIGINAL = "original.zip"
         const val ATAK = "com.atakmap.app.civ"
 
         @Volatile private var inst: LinkClient? = null

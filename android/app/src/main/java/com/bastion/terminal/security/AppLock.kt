@@ -13,9 +13,13 @@ import android.util.Log
 import android.widget.Toast
 import androidx.core.content.edit
 import com.bastion.terminal.device.DeviceManager
+import com.bastion.terminal.guide.FlowSession
+import com.bastion.terminal.mesh.ApprovedRadios
+import com.bastion.terminal.mesh.MeshInbox
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.io.File
+import java.nio.file.Files
 import java.security.SecureRandom
 import javax.crypto.SecretKeyFactory
 import javax.crypto.spec.PBEKeySpec
@@ -27,16 +31,16 @@ import javax.crypto.spec.PBEKeySpec
  * - Wipe PIN: entered in the same box, it factory-resets a device-owner phone or
  *   deletes BASTION's private data and both PINs on an ordinary install.
  *
- * PINs are never stored: only salted PBKDF2 hashes. This is a lock on the
- * app, not disk encryption — Android's own storage encryption (screen lock)
- * is what protects the files at rest.
+ * PINs are never stored: only salted PBKDF2 hashes. A separate Android Keystore
+ * key protects the encrypted private stores and is removed on a BASTION-only wipe.
  */
 object AppLock {
-    enum class Result { OPEN, WIPED, RESET_REQUESTED, RESET_FAILED, WRONG, LOCKED_OUT }
+    enum class Result { OPEN, WIPED, RESET_REQUESTED, RESET_FAILED, WIPE_FAILED, WRONG, LOCKED_OUT }
 
     private const val PREFS = "lock"
     private const val ITERATIONS = 120_000
     private const val RESET_FAILED_EXTRA = "com.bastion.terminal.extra.WIPE_RESET_FAILED"
+    private const val PENDING_WIPE = "pending_wipe"
 
     private val session = PinSession()
     private val open = MutableStateFlow(false)
@@ -151,6 +155,7 @@ object AppLock {
     @Synchronized
     fun submit(c: Context, pin: String, now: Long = SystemClock.elapsedRealtime()): Result {
         val result = verify(c, pin, now, allowWipe = true)
+        if (result == Result.OPEN && hasPendingWipe(c)) return Result.WIPE_FAILED
         if (result == Result.OPEN) openSession()
         return if (result == Result.WIPED) wipe(c) else result
     }
@@ -203,22 +208,23 @@ object AppLock {
 
     /** Mesh messages timestamped at or before this are ignored (0 = never wiped). */
     fun wipedAt(c: Context): Long = prefs(c).getLong("wiped_at", 0L)
+    internal fun hasPendingWipe(c: Context): Boolean = prefs(c).contains(PENDING_WIPE)
 
     // Keep-lists make new private files and preferences eligible for deletion by default.
     val KEEP_FILE_DIRS = setOf("models")
     val KEEP_PREFS = setOf("local_ai")
 
+    private const val PRIVATE_ERASE =
+        "BASTION destroys the encryption key for its library, mesh inbox, casualty log, TAK files and approved radios. " +
+            "It deletes private data, both PINs and BASTION's docs folders on phone storage and the SD card. " +
+            "Meshtastic, ATAK and Kiwix data and shared reference files (ZIMs, maps, speech and embedding models, " +
+            "the kit and the AI model) are kept. Shared reference files are unencrypted by BASTION."
+
     internal fun wipeDescription(deviceOwner: Boolean): String = if (deviceOwner) {
         "The wipe PIN factory-resets this phone, erasing internal data including BASTION, Meshtastic, ATAK and Kiwix. " +
             "It deletes BASTION's docs folders from phone storage and the SD card. Reference files on the SD card, " +
-            "including ZIMs and maps, are kept. If the reset fails, BASTION deletes its private data and both PINs. " +
-            "Companion apps' data, the AI model and reference files are then kept, and deleted files may still be " +
-            "recoverable from flash storage."
-    } else {
-        "The wipe PIN deletes BASTION's private data, both PINs and BASTION's docs folders on phone storage and " +
-            "the SD card. Meshtastic, ATAK and Kiwix data, the AI model and offline reference files such as ZIMs " +
-            "and maps are kept. Deleted files may still be recoverable from flash storage."
-    }
+            "including ZIMs and maps, are kept. If the reset fails, the BASTION-only wipe runs. $PRIVATE_ERASE"
+    } else PRIVATE_ERASE
 
     /** Deletes document import folders on every available app media volume. */
     internal fun deleteMediaDocs(volumes: Iterable<File?>): Boolean {
@@ -229,15 +235,12 @@ object AppLock {
         return allDeleted
     }
 
-    @Suppress("DEPRECATION") // The import path still uses externalMediaDirs, including removable volumes.
     private fun wipe(c: Context): Result {
         val app = c.applicationContext
-        if (!deleteMediaDocs(app.externalMediaDirs.asList())) {
-            Log.w("BastionLock", "Could not remove every BASTION document import folder")
-        }
         val owner = DeviceManager.isOwner(app)
-        if (owner) {
+        if (owner && !hasPendingWipe(app)) {
             try {
+                deleteDocs(app)
                 DeviceManager.requestFactoryReset(app)
                 return Result.RESET_REQUESTED
             } catch (e: Exception) {
@@ -245,10 +248,42 @@ object AppLock {
             }
         }
 
-        // Replace the PINs, salt and throttle together. Reject notifications posted before this wipe.
-        replaceLockPrefs(prefs(app), System.currentTimeMillis())
-        app.databaseList().forEach { app.deleteDatabase(it) }
-        app.filesDir.listFiles()?.filterNot { it.name in KEEP_FILE_DIRS }?.forEach { it.deleteRecursively() }
+        return try {
+            val lockPrefs = prefs(app)
+            val cutoff = lockPrefs.getLong(PENDING_WIPE, System.currentTimeMillis())
+            check(lockPrefs.edit().putLong(PENDING_WIPE, cutoff).commit())
+            cryptoErase(
+                deleteKey = { DataKey.get(app).forget() },
+                deleteData = { deletePrivateData(app) },
+            )
+            // Replace both PINs only after erasing storage. Reject notifications from before the wipe.
+            replaceLockPrefs(lockPrefs, cutoff)
+            if (owner) Result.RESET_FAILED else Result.WIPED
+        } catch (_: Exception) {
+            Log.w("BastionLock", "Could not complete the BASTION-only wipe")
+            Result.WIPE_FAILED
+        }
+    }
+
+    internal fun cryptoErase(deleteKey: () -> Unit, deleteData: () -> Unit) {
+        deleteKey()
+        deleteData()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun deleteDocs(app: Context) {
+        if (!deleteMediaDocs(app.externalMediaDirs.asList())) {
+            Log.w("BastionLock", "Could not remove every BASTION document import folder")
+        }
+    }
+
+    private fun deletePrivateData(app: Context) {
+        deleteDocs(app)
+        app.databaseList().forEach { name ->
+            app.deleteDatabase(name)
+            Files.deleteIfExists(app.getDatabasePath(name).toPath())
+        }
+        app.filesDir.listFiles()?.filterNot { it.name in KEEP_FILE_DIRS }?.forEach { check(it.deleteRecursively()) }
         File(app.applicationInfo.dataDir, "shared_prefs").list()?.asSequence()
             ?.map { it.removeSuffix(".bak") }
             ?.filter { it.endsWith(".xml") }
@@ -259,16 +294,12 @@ object AppLock {
                 app.getSharedPreferences(name, Context.MODE_PRIVATE).edit(commit = true) { clear() }
                 app.deleteSharedPreferences(name)
             }
-        app.cacheDir.listFiles()?.forEach { it.deleteRecursively() }
-        return if (owner) Result.RESET_FAILED else Result.WIPED
+        app.cacheDir.listFiles()?.forEach { check(it.deleteRecursively()) }
+        app.noBackupFilesDir.listFiles()?.forEach { check(it.deleteRecursively()) }
     }
 
     internal fun replaceLockPrefs(prefs: SharedPreferences, cutoff: Long) {
-        prefs.edit(commit = true) {
-            clear()
-            putLong("wiped_at", cutoff)
-            putBoolean("open_once", true)
-        }
+        check(prefs.edit().clear().putLong("wiped_at", cutoff).putBoolean("open_once", true).commit())
     }
 
     /** Restart to discard open database handles and in-memory copies of wiped data. */
@@ -287,6 +318,21 @@ object AppLock {
     fun needsPin(c: Context): Boolean {
         checkSession()
         val p = prefs(c)
+        if (hasPendingWipe(c)) {
+            when (wipe(c)) {
+                Result.WIPED -> restartAfterWipe(c)
+                Result.RESET_FAILED -> restartAfterWipe(c, resetFailed = true)
+                else -> Unit
+            }
+            return true
+        }
+        DataKey.smallStoreIo.execute {
+            runCatching { DataKey.get(c).clearOpenCache() }
+                .onFailure { Log.w("BastionLock", "Could not clear temporary private files") }
+        }
+        ApprovedRadios.get(c)
+        FlowSession.prepare(c)
+        MeshInbox.prepare(c)
         if (p.getBoolean("open_once", false)) {
             p.edit(commit = true) { remove("open_once") }
             // Display the notice from the restarted process so it survives the old process exiting.

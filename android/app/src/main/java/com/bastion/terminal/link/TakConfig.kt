@@ -1,8 +1,13 @@
 package com.bastion.terminal.link
 
 import android.content.Context
+import android.util.Base64
+import com.bastion.terminal.data.TextUtil
+import com.bastion.terminal.security.DataKey
 import java.io.File
 import java.io.InputStream
+import java.io.ByteArrayOutputStream
+import java.nio.file.Files
 import java.util.Properties
 import java.util.zip.ZipInputStream
 
@@ -11,11 +16,25 @@ import java.util.zip.ZipInputStream
  * (.zip: a .pref with the address and certificate passwords, a client
  * certificate, a trust certificate). Kept in BASTION's private storage only.
  */
-class TakConfig(val host: String, val port: Int, val clientP12: File, val trustP12: File,
-                val clientPassword: String, val trustPassword: String) {
+class TakConfig(
+    val host: String, val port: Int, val clientP12: Certificate, val trustP12: Certificate,
+    val clientPassword: String, val trustPassword: String,
+) {
+    class Certificate internal constructor(private val bytes: ByteArray) {
+        fun inputStream(): InputStream = bytes.inputStream()
+    }
 
     companion object {
-        private fun dir(ctx: Context) = File(ctx.filesDir, "tak").apply { mkdirs() }
+        private const val PURPOSE = "TAK data package"
+        private const val MAX_PACKAGE_BYTES = 2_000_000
+        private fun dir(ctx: Context) = File(ctx.filesDir, "tak")
+        private fun encrypted(ctx: Context) = File(dir(ctx), "config.properties.enc")
+        private fun legacy(ctx: Context) = File(dir(ctx), "config.properties")
+        private fun original(ctx: Context) = File(dir(ctx), "original.zip")
+
+        internal fun exists(ctx: Context): Boolean = encrypted(ctx).isFile || legacy(ctx).isFile
+        internal fun needsMigration(ctx: Context): Boolean = legacy(ctx).isFile || original(ctx).isFile
+        internal fun canExport(ctx: Context): Boolean = original(ctx).isFile || encrypted(ctx).isFile
 
         /** Loopback only: BASTION's one network use is this phone's Meshtastic app, nothing else. */
         fun requireLoopback(host: String) {
@@ -24,31 +43,70 @@ class TakConfig(val host: String, val port: Int, val clientP12: File, val trustP
             }
         }
 
-        fun load(ctx: Context): TakConfig? {
-            val d = dir(ctx)
-            val f = File(d, "config.properties")
-            if (!f.isFile) return null
-            val p = Properties().apply { f.inputStream().use(::load) }
-            val host = p.getProperty("host") ?: return null
-            return runCatching {
-                requireLoopback(host)
-                TakConfig(host, p.getProperty("port").toInt(), File(d, "client.p12"), File(d, "truststore.p12"),
-                    p.getProperty("clientPassword"), p.getProperty("trustPassword"))
-            }.getOrNull()?.takeIf { it.clientP12.isFile && it.trustP12.isFile }
+        fun load(ctx: Context): TakConfig? = read(ctx)?.let { props ->
+            val host = props.getProperty("host")
+            requireLoopback(host)
+            TakConfig(
+                host, props.getProperty("port").toInt(),
+                Certificate(props.bytes("client")), Certificate(props.bytes("trust")),
+                props.getProperty("clientPassword"), props.getProperty("trustPassword"),
+            )
+        }
+
+        internal fun originalPackage(ctx: Context): ByteArray? =
+            read(ctx)?.getProperty("original")?.let { Base64.decode(it, Base64.NO_WRAP) }
+
+        private fun Properties.bytes(name: String): ByteArray = Base64.decode(getProperty(name), Base64.NO_WRAP)
+        private fun Properties.putBytes(name: String, data: ByteArray) {
+            setProperty(name, Base64.encodeToString(data, Base64.NO_WRAP))
+        }
+
+        private fun write(ctx: Context, props: Properties) {
+            val output = ByteArrayOutputStream()
+            props.store(output, null)
+            DataKey.get(ctx).write(encrypted(ctx), PURPOSE, output.toByteArray())
+        }
+
+        /** The whole package publishes at once, so a stop cannot mix certificates from two imports. */
+        private fun read(ctx: Context): Properties? = DataKey.get(ctx).access {
+            val dir = dir(ctx)
+            val legacy = legacy(ctx)
+            val props = when {
+                encrypted(ctx).isFile -> Properties().apply {
+                    DataKey.get(ctx).read(encrypted(ctx), PURPOSE).inputStream().use(::load)
+                }
+                legacy.isFile -> Properties().apply {
+                    legacy.inputStream().use(::load)
+                    putBytes("client", File(dir, "client.p12").readBytes())
+                    putBytes("trust", File(dir, "truststore.p12").readBytes())
+                    if (original(ctx).isFile) putBytes("original", original(ctx).readBytes())
+                    write(ctx, this)
+                }
+                // An interrupted old import can leave certificates without a configuration.
+                else -> null
+            }
+            deleteLegacy(ctx)
+            props
+        }
+
+        private fun deleteLegacy(ctx: Context) {
+            for (name in listOf("config.properties", "client.p12", "truststore.p12", "original.zip")) {
+                Files.deleteIfExists(File(dir(ctx), name).toPath())
+            }
         }
 
         /** Imports a data package. Returns a plain-words result; throws nothing. */
-        fun import(ctx: Context, zip: InputStream): String = try {
+        fun import(ctx: Context, zip: ByteArray): String = try {
             var pref: String? = null
             val files = HashMap<String, ByteArray>()
-            ZipInputStream(zip).use { z ->
+            ZipInputStream(zip.inputStream()).use { z ->
                 var total = 0
                 while (true) {
                     val e = z.nextEntry ?: break
                     if (e.isDirectory) continue
-                    val bytes = z.readBytes()
+                    val bytes = TextUtil.readBounded(z, (MAX_PACKAGE_BYTES - total).toLong())
+                        ?: error("package is too large to be a TAK data package")
                     total += bytes.size
-                    require(total < 2_000_000) { "package is too large to be a TAK data package" }
                     val name = e.name.substringAfterLast('/')
                     if (name.endsWith(".pref")) pref = String(bytes, Charsets.UTF_8) else files[name] = bytes
                 }
@@ -65,20 +123,29 @@ class TakConfig(val host: String, val port: Int, val clientP12: File, val trustP
                 ?: error("client certificate missing from the package")
             val trust = files[(entry("caLocation") ?: "truststore.p12").substringAfterLast('/')]
                 ?: error("trust certificate missing from the package")
-            val d = dir(ctx)
-            File(d, "client.p12").writeBytes(client)
-            File(d, "truststore.p12").writeBytes(trust)
-            Properties().apply {
-                setProperty("host", host); setProperty("port", port.toString())
-                setProperty("clientPassword", entry("clientPassword").orEmpty())
-                setProperty("trustPassword", entry("caPassword").orEmpty())
-            }.let { p -> File(d, "config.properties").outputStream().use { p.store(it, null) } }
+            DataKey.get(ctx).access {
+                write(ctx, Properties().apply {
+                    setProperty("host", host)
+                    setProperty("port", port.toString())
+                    setProperty("clientPassword", entry("clientPassword").orEmpty())
+                    setProperty("trustPassword", entry("caPassword").orEmpty())
+                    putBytes("client", client)
+                    putBytes("trust", trust)
+                    putBytes("original", zip)
+                })
+                deleteLegacy(ctx)
+            }
             "Imported. Connecting to $host:$port."
         } catch (t: Throwable) {
             "Could not import: ${t.message ?: t.javaClass.simpleName}"
         }
 
-        fun clear(ctx: Context) { dir(ctx).listFiles()?.forEach { it.delete() } }
+        fun clear(ctx: Context) = DataKey.get(ctx).access {
+            // Remove legacy first so a partially completed forget cannot restore it.
+            deleteLegacy(ctx)
+            Files.deleteIfExists(encrypted(ctx).toPath())
+            File(ctx.cacheDir, "share/BASTION_ATAK_package.zip").delete()
+        }
     }
 }
 

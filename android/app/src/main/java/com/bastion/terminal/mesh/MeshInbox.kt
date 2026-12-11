@@ -5,16 +5,23 @@ import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Context
 import android.database.Cursor
-import android.database.sqlite.SQLiteDatabase
-import android.database.sqlite.SQLiteOpenHelper
 import android.provider.Settings
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
+import android.util.Log
 import androidx.core.app.NotificationCompat
+import com.bastion.terminal.security.AppLock
+import com.bastion.terminal.security.DataKey
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import net.zetetic.database.sqlcipher.SQLiteDatabase
+import net.zetetic.database.sqlcipher.SQLiteOpenHelper
 
 /** One received mesh text, as the Meshtastic app announced it. */
 data class MeshMessage(
@@ -23,7 +30,7 @@ data class MeshMessage(
 )
 
 /**
- * Local store of received mesh messages (app-private SQLite; never leaves the
+ * Local store of received mesh messages (SQLCipher; never leaves the
  * phone). Filled by [MeshInboxService] from the Meshtastic app's message
  * notifications.
  */
@@ -32,7 +39,32 @@ class MeshInbox private constructor(app: Context) {
     /** The newest message id the user has seen in the Mesh tab (ids only grow: AUTOINCREMENT). Erased by the wipe. */
     private val seen = app.getSharedPreferences("mesh_seen", Context.MODE_PRIVATE)
 
-    private val helper = object : SQLiteOpenHelper(app, "mesh.db", null, 2) {
+    private val dataKey = DataKey.get(app)
+    private val helper by lazy {
+        val key = dataKey.databaseKey()
+        val plain = app.getDatabasePath("mesh.db")
+        if (plain.exists()) _encryptionStatus.value = "Encrypting the mesh inbox…"
+        try {
+            DataKey.migrateDatabase(plain, app.getDatabasePath("mesh.db.enc"), key) { publish ->
+                dataKey.access(publish)
+            }
+            _encryptionStatus.value = ""
+            newHelper(app, key)
+        } catch (e: Exception) {
+            _encryptionStatus.value = "Could not encrypt the mesh inbox. BASTION will retry on the next access."
+            throw e
+        }
+    }
+
+    private val db: SQLiteDatabase
+        get() {
+            val openHelper = helper
+            return dataKey.access { openHelper.writableDatabase }
+        }
+
+    private fun newHelper(app: Context, key: ByteArray) = object : SQLiteOpenHelper(
+        app, "mesh.db.enc", key, null, 2, 0, DataKey.preserveDatabase, null, false,
+    ) {
         override fun onCreate(db: SQLiteDatabase) {
             db.execSQL(
                 "CREATE TABLE messages (id INTEGER PRIMARY KEY AUTOINCREMENT, time INTEGER NOT NULL, " +
@@ -53,7 +85,7 @@ class MeshInbox private constructor(app: Context) {
     /** Inserts if new (same time + sender + text is the same message re-announced). */
     fun add(time: Long, sender: String, channel: String, text: String, direct: Boolean = false): Boolean {
         if (text.isBlank()) return false
-        val row = helper.writableDatabase.insertWithOnConflict(
+        val row = db.insertWithOnConflict(
             "messages", null,
             ContentValues().apply {
                 put("time", time); put("sender", sender); put("channel", channel); put("text", text)
@@ -61,12 +93,12 @@ class MeshInbox private constructor(app: Context) {
             },
             SQLiteDatabase.CONFLICT_IGNORE,
         )
-        if (row >= 0) _changes.value = _changes.value + 1
+        if (row >= 0) _changes.update { it + 1 }
         return row >= 0
     }
 
     suspend fun recent(limit: Int = 100): List<MeshMessage> = withContext(Dispatchers.IO) {
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT id,time,sender,channel,text,direct FROM messages ORDER BY time DESC, id DESC LIMIT $limit", null,
         ).use { c ->
             buildList { while (c.moveToNext()) add(c.toMessage()) }
@@ -76,7 +108,7 @@ class MeshInbox private constructor(app: Context) {
     /** Messages that arrived since the Mesh tab was last open: how many, and the newest of them (for Home). */
     suspend fun unread(): Pair<Int, MeshMessage?> = withContext(Dispatchers.IO) {
         val after = arrayOf(seen.getLong("id", 0L).toString())
-        val db = helper.readableDatabase
+        val db = this@MeshInbox.db
         val n = db.rawQuery("SELECT COUNT(*) FROM messages WHERE id > ?", after).use { c -> if (c.moveToFirst()) c.getInt(0) else 0 }
         val newest = if (n == 0) null else db.rawQuery(
             "SELECT id,time,sender,channel,text,direct FROM messages WHERE id > ? ORDER BY time DESC, id DESC LIMIT 1", after,
@@ -89,22 +121,36 @@ class MeshInbox private constructor(app: Context) {
 
     /** The Mesh tab is open: every message so far counts as seen. */
     suspend fun markSeen() = withContext(Dispatchers.IO) {
-        val max = helper.readableDatabase.rawQuery("SELECT MAX(id) FROM messages", null).use { c -> if (c.moveToFirst()) c.getLong(0) else 0L }
+        val max = db.rawQuery("SELECT MAX(id) FROM messages", null).use { c -> if (c.moveToFirst()) c.getLong(0) else 0L }
         if (max > seen.getLong("id", 0L)) {
             seen.edit().putLong("id", max).apply()
-            _changes.value = _changes.value + 1
+            _changes.update { it + 1 }
         }
     }
 
     suspend fun clear() = withContext(Dispatchers.IO) {
-        helper.writableDatabase.delete("messages", null, null)
-        _changes.value = _changes.value + 1
+        db.delete("messages", null, null)
+        _changes.update { it + 1 }
     }
 
     companion object {
+        private val _encryptionStatus = MutableStateFlow("")
+        internal val encryptionStatus: StateFlow<String> = _encryptionStatus
         @Volatile private var inst: MeshInbox? = null
         fun get(context: Context): MeshInbox =
             inst ?: synchronized(this) { inst ?: MeshInbox(context.applicationContext).also { inst = it } }
+
+        internal fun prepare(context: Context) {
+            val app = context.applicationContext
+            if (app.getDatabasePath("mesh.db").isFile) {
+                inboxIo.launch {
+                    runCatching { get(app).db }
+                        .onFailure { Log.w("MeshInbox", "Could not prepare the encrypted inbox") }
+                }
+            }
+        }
+
+        internal val inboxIo = CoroutineScope(SupervisorJob() + Dispatchers.IO.limitedParallelism(1))
 
         /**
          * Asks Android to (re)connect the inbox reader. After the app is updated or
@@ -181,7 +227,9 @@ class MeshInboxService : NotificationListenerService() {
         val current = targetsFor(sbn)
         if (current.isEmpty()) targets.remove(sbn.key) else targets[sbn.key] = current
         publishTargets()
-        ingest(sbn)
+        MeshInbox.inboxIo.launch {
+            runCatching { ingest(sbn) }.onFailure { Log.w("MeshInbox", "Could not store the notification") }
+        }
     }
 
     override fun onNotificationRemoved(sbn: StatusBarNotification) {
@@ -250,7 +298,7 @@ class MeshInboxService : NotificationListenerService() {
         val auto = MeshAutoResponder.isEnabled(this)
         // Meshtastic's own direct-reply action (the one with a text input), if offered.
         val reply = MeshReply.action(n)
-        val wipedAt = com.bastion.terminal.security.AppLock.wipedAt(this)
+        val wipedAt = AppLock.wipedAt(this)
         for (m in style.messages) {
             val text = m.text?.toString() ?: continue
             if (m.timestamp <= wipedAt) continue // received before a wipe: never bring it back

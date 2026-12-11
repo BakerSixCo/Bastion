@@ -1,17 +1,21 @@
 package com.bastion.terminal.guide
 
 import android.content.Context
+import android.util.Log
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.bastion.terminal.security.DataKey
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
+import java.nio.file.Files
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import java.util.concurrent.Future
 
 /** One line of the casualty log: what was done or found, and when (docs/field-guide-design.md §4). */
 data class LogEntry(val timeMs: Long, val flowId: String, val nodeId: String, val text: String, val test: Boolean = false)
@@ -23,33 +27,49 @@ interface LogStore {
 }
 
 /**
- * The casualty log on the phone: files/guide/log.json. Private data: the files dir is erased by the
- * wipe PIN (security/AppLock keeps only KEEP_FILE_DIRS = models), and backups are off.
+ * The casualty log on the phone, encrypted before writing it to files/guide.
  */
-class CasualtyLog(private val file: File) : LogStore {
-    override fun load(): List<LogEntry> = runCatching {
-        if (!file.isFile) return emptyList()
-        val a = JSONObject(file.readText()).getJSONArray("entries")
-        (0 until a.length()).map { i ->
-            val o = a.getJSONObject(i)
-            LogEntry(o.getLong("t"), o.optString("flow"), o.optString("node"), o.optString("text"), o.optBoolean("test"))
+internal class CasualtyLog(app: Context) : LogStore {
+    private val key = DataKey.get(app)
+    private val plain = File(File(app.filesDir, DIR), "log.json")
+    private val legacyTmp = File(plain.path + ".tmp")
+    private val encrypted = DataKey.encryptedFile(plain)
+
+    override fun load(): List<LogEntry> = key.access {
+        val entries = when {
+            encrypted.isFile -> decode(key.read(encrypted, PURPOSE).decodeToString())
+            plain.isFile -> decode(plain.readText()).also(::save)
+            legacyTmp.isFile -> decode(legacyTmp.readText()).also(::save)
+            else -> emptyList()
         }
-    }.getOrDefault(emptyList())
+        Files.deleteIfExists(plain.toPath())
+        Files.deleteIfExists(legacyTmp.toPath())
+        entries
+    }
 
     override fun save(entries: List<LogEntry>) {
-        val a = JSONArray()
-        entries.forEach { e ->
-            a.put(JSONObject().put("t", e.timeMs).put("flow", e.flowId).put("node", e.nodeId).put("text", e.text).put("test", e.test))
-        }
-        file.parentFile?.mkdirs()
-        val tmp = File(file.path + ".tmp")
-        tmp.writeText(JSONObject().put("entries", a).toString())
-        if (!tmp.renameTo(file)) { file.delete(); tmp.renameTo(file) }
+        key.write(encrypted, PURPOSE, encode(entries).encodeToByteArray())
     }
 
     companion object {
         const val DIR = "guide"
-        fun of(context: Context) = CasualtyLog(File(File(context.applicationContext.filesDir, DIR), "log.json"))
+        private const val PURPOSE = "casualty log"
+
+        internal fun decode(json: String): List<LogEntry> {
+            val a = JSONObject(json).getJSONArray("entries")
+            return List(a.length()) { i ->
+                val o = a.getJSONObject(i)
+                LogEntry(o.getLong("t"), o.optString("flow"), o.optString("node"), o.optString("text"), o.optBoolean("test"))
+            }
+        }
+
+        internal fun encode(entries: List<LogEntry>): String {
+            val a = JSONArray()
+            entries.forEach { e ->
+                a.put(JSONObject().put("t", e.timeMs).put("flow", e.flowId).put("node", e.nodeId).put("text", e.text).put("test", e.test))
+            }
+            return JSONObject().put("entries", a).toString()
+        }
     }
 }
 
@@ -62,12 +82,13 @@ class FlowSession(
     private val store: LogStore,
     private val clock: () -> Long = System::currentTimeMillis,
     private val zone: TimeZone = TimeZone.getDefault(),
+    initialLog: List<LogEntry> = store.load(),
 ) {
     var flow by mutableStateOf<Flow?>(null); private set
     var currentId by mutableStateOf<String?>(null); private set
     private val history = ArrayDeque<String>()
     var depth by mutableStateOf(0); private set   // history size, observable
-    val log = mutableStateListOf<LogEntry>().apply { addAll(store.load()) }
+    val log = mutableStateListOf<LogEntry>().apply { addAll(initialLog) }
 
     val node: Node? get() = currentId?.let { flow?.nodes?.get(it) }
     val canBack: Boolean get() = depth > 0
@@ -146,8 +167,31 @@ class FlowSession(
     }
 
     companion object {
+        private var prepared: Future<Pair<LogStore, List<LogEntry>>>? = null
         @Volatile private var inst: FlowSession? = null
+
+        @Synchronized
+        internal fun prepare(context: Context): Future<Pair<LogStore, List<LogEntry>>> {
+            val app = context.applicationContext
+            return prepared ?: DataKey.smallStoreIo.submit<Pair<LogStore, List<LogEntry>>> {
+                val store = CasualtyLog(app)
+                val entries = store.load()
+                store to entries
+            }.also { prepared = it }
+        }
+
         fun get(context: Context): FlowSession =
-            inst ?: synchronized(this) { inst ?: FlowSession(CasualtyLog.of(context)).also { inst = it } }
+            inst ?: synchronized(this) {
+                inst ?: run {
+                    val (store, entries) = runCatching { prepare(context).get() }.getOrElse {
+                        Log.w("CasualtyLog", "Could not open the encrypted casualty log")
+                        object : LogStore {
+                            override fun load() = emptyList<LogEntry>()
+                            override fun save(entries: List<LogEntry>) = Unit
+                        } to emptyList()
+                    }
+                    FlowSession(store, initialLog = entries).also { inst = it }
+                }
+            }
     }
 }

@@ -17,9 +17,11 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -28,7 +30,12 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.bastion.terminal.device.DeviceManager
+import com.bastion.terminal.data.LibraryStore
+import com.bastion.terminal.mesh.MeshInbox
 import com.bastion.terminal.security.AppLock
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @Composable
 private fun PinField(value: String, onChange: (String) -> Unit, label: String) {
@@ -51,31 +58,53 @@ fun LockScreen() {
     var pin by remember { mutableStateOf("") }
     var note by remember { mutableStateOf<String?>(null) }
     var resetRequested by remember { mutableStateOf(false) }
+    var submitting by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val libraryStatus by remember { LibraryStore.get(ctx) }.bulkStatus.collectAsState()
+    val inboxStatus by MeshInbox.encryptionStatus.collectAsState()
     Column(
         Modifier.fillMaxSize().padding(32.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
     ) {
         Text("BASTION", style = MaterialTheme.typography.headlineLarge)
+        if (libraryStatus.startsWith("Encrypting ") || libraryStatus.startsWith("Could not open the encrypted ")) {
+            Text(libraryStatus, style = MaterialTheme.typography.bodySmall)
+        }
+        if (inboxStatus.isNotEmpty()) Text(inboxStatus, style = MaterialTheme.typography.bodySmall)
         if (resetRequested) {
             Text("Factory reset requested.")
         } else {
-            PinField(pin, { pin = it; note = null }, "PIN")
+            PinField(pin, { if (!submitting) { pin = it; note = null } }, "PIN")
             Button(
-                enabled = pin.length >= 4,
+                enabled = pin.length >= 4 && !submitting,
                 onClick = {
-                    when (AppLock.submit(ctx, pin)) {
-                        AppLock.Result.OPEN -> Unit
-                        AppLock.Result.WIPED -> AppLock.restartAfterWipe(ctx)
-                        AppLock.Result.RESET_FAILED -> AppLock.restartAfterWipe(ctx, resetFailed = true)
-                        AppLock.Result.RESET_REQUESTED -> {
-                            pin = ""
-                            note = null
-                            resetRequested = true
+                    submitting = true
+                    val submitted = pin
+                    scope.launch {
+                        val result = withContext(Dispatchers.IO) {
+                            AppLock.submit(ctx, submitted).also {
+                                // A successful wipe must restart even if the lock screen is disposed during it.
+                                if (it == AppLock.Result.WIPED || it == AppLock.Result.RESET_FAILED) {
+                                    withContext(Dispatchers.Main + kotlinx.coroutines.NonCancellable) {
+                                        AppLock.restartAfterWipe(ctx, resetFailed = it == AppLock.Result.RESET_FAILED)
+                                    }
+                                }
+                            }
                         }
-                        AppLock.Result.WRONG, AppLock.Result.LOCKED_OUT -> {
-                            pin = ""
-                            val seconds = AppLock.lockedForSeconds(ctx)
-                            note = if (seconds > 0) "Too many tries. Wait $seconds s." else "Wrong PIN."
+                        submitting = false
+                        pin = ""
+                        when (result) {
+                            AppLock.Result.OPEN, AppLock.Result.WIPED, AppLock.Result.RESET_FAILED -> Unit
+                            AppLock.Result.WIPE_FAILED ->
+                                note = "BASTION could not finish the wipe. Enter the wipe PIN again to retry."
+                            AppLock.Result.RESET_REQUESTED -> {
+                                note = null
+                                resetRequested = true
+                            }
+                            AppLock.Result.WRONG, AppLock.Result.LOCKED_OUT -> {
+                                val seconds = AppLock.lockedForSeconds(ctx)
+                                note = if (seconds > 0) "Too many tries. Wait $seconds s." else "Wrong PIN."
+                            }
                         }
                     }
                 },
@@ -93,6 +122,7 @@ fun SecurityCard() {
     val hasApp = remember(tick) { AppLock.hasAppPin(ctx) }
     val hasWipe = remember(tick) { AppLock.hasWipePin(ctx) }
     val wipeDescription = AppLock.wipeDescription(DeviceManager.isOwner(ctx))
+    val inboxStatus by MeshInbox.encryptionStatus.collectAsState()
     var dialog by remember { mutableStateOf<String?>(null) } // "app" | "wipe" | "remove"
     var message by remember { mutableStateOf<String?>(null) }
 
@@ -105,6 +135,7 @@ fun SecurityCard() {
                 style = MaterialTheme.typography.bodyMedium,
             )
             if (hasWipe) Text(wipeDescription, style = MaterialTheme.typography.bodyMedium)
+            if (inboxStatus.isNotEmpty()) Text(inboxStatus, style = MaterialTheme.typography.bodySmall)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(onClick = { message = null; dialog = "app" }) { Text(if (hasApp) "Change PIN" else "Set PIN") }
                 if (hasApp) OutlinedButton(onClick = { message = null; dialog = "wipe" }) {

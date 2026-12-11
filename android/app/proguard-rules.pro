@@ -21,3 +21,4 @@
 -keepclassmembers class * extends com.sun.jna.** { public *; }
 -keep class org.vosk.** { *; }
 -dontwarn java.awt.**
+-keep class net.zetetic.database.** { *; }

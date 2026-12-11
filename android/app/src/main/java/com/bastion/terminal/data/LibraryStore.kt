@@ -4,14 +4,13 @@ import android.annotation.SuppressLint
 
 import android.content.ContentValues
 import android.content.Context
-import android.database.sqlite.SQLiteDatabase
-import android.database.sqlite.SQLiteOpenHelper
 import android.net.Uri
 import android.provider.OpenableColumns
 import android.util.Log
 import com.bastion.terminal.ai.SourceTier
 import com.bastion.terminal.kiwix.ZimInfo
 import com.bastion.terminal.kiwix.ZimLibrary
+import com.bastion.terminal.security.DataKey
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
@@ -19,6 +18,8 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import net.zetetic.database.sqlcipher.SQLiteDatabase
+import net.zetetic.database.sqlcipher.SQLiteOpenHelper
 import org.json.JSONArray
 import java.io.File
 import java.security.MessageDigest
@@ -58,8 +59,8 @@ sealed class ImportResult {
 }
 
 /**
- * Local document store: original bytes under files/library/, extracted text
- * and metadata in SQLite with an FTS4 index. Everything on-device; all public
+ * Local document store: encrypted originals and extracted text under files/library/,
+ * with metadata and FTS4 indexes in SQLCipher. Everything on-device; database
  * functions are suspend and run on Dispatchers.IO.
  */
 class LibraryStore private constructor(
@@ -87,7 +88,39 @@ class LibraryStore private constructor(
 
     internal suspend fun listHistoricFilenames(): Set<String>? = withContext(Dispatchers.IO) { historicFilenames }
 
-    private val helper = object : SQLiteOpenHelper(app, dbName, null, DB_VERSION) {
+    private val dataKey = DataKey.get(app)
+    private val encryptedDbName = dbName + ".enc"
+    private val helper by lazy {
+        val key = dataKey.databaseKey()
+        val plainDb = app.getDatabasePath(dbName)
+        val pendingFiles = libDir().listFiles { f -> f.isFile && (f.extension == "orig" || f.extension == "txt") }
+            .orEmpty()
+        try {
+            if (plainDb.exists()) bulkStatus.value = "Encrypting the library search index…"
+            DataKey.migrateDatabase(plainDb, app.getDatabasePath(encryptedDbName), key) { publish ->
+                dataKey.access(publish)
+            }
+            pendingFiles.forEachIndexed { i, file ->
+                bulkStatus.value = "Encrypting library files (${i + 1} of ${pendingFiles.size})…"
+                dataKey.migrateStream(file, filePurpose(file))
+            }
+            bulkStatus.value = ""
+            newHelper(key)
+        } catch (e: Exception) {
+            bulkStatus.value = "Could not encrypt the library. BASTION will retry when the library is opened again."
+            throw e
+        }
+    }
+
+    private val db: SQLiteDatabase
+        get() {
+            val openHelper = helper
+            return dataKey.access { openHelper.writableDatabase }
+        }
+
+    private fun newHelper(key: ByteArray) = object : SQLiteOpenHelper(
+        app, encryptedDbName, key, null, DB_VERSION, 0, DataKey.preserveDatabase, null, false,
+    ) {
         init {
             // Write-ahead logging: readers (Library list, search, Settings count, Ask) keep working while an import
             // holds a long write transaction. Without it Android gives the database one connection, and the screens
@@ -116,8 +149,8 @@ class LibraryStore private constructor(
                     buildList { while (c.moveToNext()) add(c.getLong(0)) }
                 }
                 for (id in ids) {
-                    val txt = File(libDir(), "$id.txt").takeIf { it.isFile } ?: File(libDir(), "$id.orig")
-                    if (txt.isFile) insertChunks(db, id, String(txt.readBytes(), Charsets.UTF_8))
+                    val text = readLibraryText(id)
+                    if (text != null) insertChunks(db, id, text)
                 }
             }
             // v2 → v3: packs. Existing documents stay in the general library (pack_id NULL).
@@ -184,6 +217,24 @@ class LibraryStore private constructor(
 
     private fun libDir(): File = File(app.filesDir, libSubdir).apply { mkdirs() }
 
+    private fun filePurpose(plain: File) = "$libSubdir/${plain.name}"
+
+    private fun readLibraryText(id: Long): String? {
+        for (ext in listOf("txt", "orig")) {
+            val plain = File(libDir(), "$id.$ext")
+            val encrypted = DataKey.encryptedFile(plain)
+            if (encrypted.isFile) {
+                return dataKey.readStream(encrypted, filePurpose(plain)).bufferedReader(Charsets.UTF_8).use { it.readText() }
+            }
+        }
+        return null
+    }
+
+    private fun writeLibraryFile(id: Long, ext: String, bytes: ByteArray) {
+        val plain = File(libDir(), "$id.$ext")
+        bytes.inputStream().use { dataKey.writeStream(DataKey.encryptedFile(plain), filePurpose(plain), it) }
+    }
+
     suspend fun importFromUri(uri: Uri, packId: Long? = null): ImportResult = withContext(Dispatchers.IO) {
         val resolver = app.contentResolver
         var name = "document.txt"
@@ -242,7 +293,7 @@ class LibraryStore private constructor(
 
     private data class IndexedBundle(val id: Long, val title: String, val name: String, val archive: String, val sha: String)
 
-    private fun indexedBundles(): List<IndexedBundle> = helper.readableDatabase.rawQuery(
+    private fun indexedBundles(): List<IndexedBundle> = db.rawQuery(
         "SELECT id,title,filename,provenance,sha256 FROM docs WHERE provenance LIKE ?",
         arrayOf("From “%"),
     ).use { cursor ->
@@ -268,6 +319,14 @@ class LibraryStore private constructor(
      */
     suspend fun importKit(zims: ZimLibrary) = withContext(Dispatchers.IO) {
         bulkLock.withLock {
+            // Report a migration/open error through bulkStatus without starting a plaintext fallback.
+            try {
+                db
+            } catch (e: Exception) {
+                Log.w("BastionLibrary", "The encrypted library is unavailable", e)
+                bulkStatus.value = "Could not open the encrypted library."
+                return@withLock
+            }
             var added = 0
             val problems = ArrayList<String>()
             val excluded = runCatching {
@@ -400,7 +459,7 @@ class LibraryStore private constructor(
                     emptySet()
                 }
             }
-            val superseded = if (retired.isEmpty()) emptyList() else helper.readableDatabase.rawQuery(
+            val superseded = if (retired.isEmpty()) emptyList() else db.rawQuery(
                 "SELECT id, sha256, provenance FROM docs", null,
             ).use { c ->
                 buildList { while (c.moveToNext()) if (c.getString(1) in retired && KitRetired.fromKit(c.getString(2))) add(c.getLong(0)) }
@@ -438,7 +497,7 @@ class LibraryStore private constructor(
             DocTitle.pick(if (extracted.kind == DocExtract.Kind.PDF) pdfTitle else null, text, base.substringAfterLast('/'))
         } else base
         if (excludeTitle?.invoke(title, sha) == true) return ImportResult.Rejected("$EXCLUDED_TITLE$sha\n$title")
-        val db = helper.writableDatabase
+        val db = this@LibraryStore.db
         db.rawQuery("SELECT id FROM docs WHERE sha256=?", arrayOf(sha)).use {
             if (it.moveToFirst()) return ImportResult.Rejected("Already in the library (identical content).")
         }
@@ -469,9 +528,9 @@ class LibraryStore private constructor(
             })
             insertChunks(db, id, text)
             // A kit PDF stays where it came from (the docs folder or its reference); only its text is kept here.
-            if (!bulk || extracted.kind == DocExtract.Kind.TEXT) File(libDir(), "$id.orig").writeBytes(bytes)
+            if (!bulk || extracted.kind == DocExtract.Kind.TEXT) writeLibraryFile(id, "orig", bytes)
             // Extracted text for the reader (PDF/EPUB originals aren't readable as text).
-            if (extracted.kind != DocExtract.Kind.TEXT) File(libDir(), "$id.txt").writeText(text)
+            if (extracted.kind != DocExtract.Kind.TEXT) writeLibraryFile(id, "txt", text.encodeToByteArray())
             db.setTransactionSuccessful()
         } finally {
             db.endTransaction()
@@ -481,7 +540,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun listDocs(): List<DocMeta> = withContext(Dispatchers.IO) {
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT id,title,filename,imported_at,size_bytes,provenance,pack_id FROM docs ORDER BY imported_at DESC",
             null
         ).use { c ->
@@ -506,7 +565,7 @@ class LibraryStore private constructor(
             val g = com.bastion.terminal.ai.Grounding
             val match = g.keywordQuery(question) ?: return@withContext emptyList()
             val terms = g.keyTerms(question)
-            val db = helper.readableDatabase
+            val db = this@LibraryStore.db
             val lengths = HashMap<Long, Int>()
             // Phase 1: score candidates from matchinfo only (no passage text loaded).
             val scored = try {
@@ -554,7 +613,7 @@ class LibraryStore private constructor(
         val g = com.bastion.terminal.ai.Grounding
         val terms = g.keyTerms(question)
         val match = g.keywordQuery(question) ?: return@withContext "(no terms)"
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT matchinfo(chunk_fts, 'pcnalx') FROM chunk_fts WHERE chunk_fts MATCH ? LIMIT 1",
             arrayOf(match),
         ).use { c ->
@@ -571,7 +630,7 @@ class LibraryStore private constructor(
             "snippet(doc_fts, '${TextUtil.MARK_START}', '${TextUtil.MARK_END}', ' … ', -1, 40) " +
             "FROM doc_fts f JOIN docs d ON d.id = f.docid WHERE doc_fts MATCH ? LIMIT 50"
         try {
-            helper.readableDatabase.rawQuery(sql, arrayOf(match)).use { c ->
+            db.rawQuery(sql, arrayOf(match)).use { c ->
                 buildList {
                     while (c.moveToNext()) add(SearchHit(c.getLong(0), c.getString(1), c.getString(2)))
                 }
@@ -588,19 +647,17 @@ class LibraryStore private constructor(
      * 2026-11-21 with a 20 MB import). The DB path is only a fallback.
      */
     suspend fun docText(id: Long): String? = withContext(Dispatchers.IO) {
-        val txt = File(libDir(), "$id.txt")
-        if (txt.isFile) return@withContext txt.readText()
-        val orig = File(libDir(), "$id.orig")
-        if (orig.isFile) return@withContext String(orig.readBytes(), Charsets.UTF_8)
+        val database = db // Finish legacy migration before looking for the encrypted files.
+        readLibraryText(id)?.let { return@withContext it }
         runCatching {
-            helper.readableDatabase.rawQuery(
+            database.rawQuery(
                 "SELECT content FROM doc_fts WHERE docid=?", arrayOf(id.toString())
             ).use { c -> if (c.moveToFirst()) c.getString(0) else null }
         }.getOrNull()
     }
 
     /**
-     * The original PDF behind document [id], to show its pages ("Show original page"), with the digest it was indexed
+     * The location of the original PDF behind document [id], with the digest it was indexed
      * from: a kit PDF in a docs folder (or its reference subfolder), or the preserved original of a PDF imported with
      * the file picker. Null for other documents (notes, text, PDFs read from inside a ZIM bundle) or a missing file.
      * The library's passages carry no page data yet, so the page is 1 and there are no boxes to highlight.
@@ -610,7 +667,7 @@ class LibraryStore private constructor(
         var size = 0L
         var sha = ""
         var provenance = ""
-        val known = helper.readableDatabase.rawQuery(
+        val known = db.rawQuery(
             "SELECT filename,size_bytes,sha256,provenance FROM docs WHERE id=?", arrayOf(id.toString()),
         ).use { c ->
             c.moveToFirst().also {
@@ -628,13 +685,32 @@ class LibraryStore private constructor(
         val file = when {
             provenance.startsWith(DOCS_PROVENANCE) -> inKit(null)
             provenance.startsWith(SourceTier.REFERENCE_DOCS_PROVENANCE) -> inKit(REFERENCE_DIR)
-            else -> File(libDir(), "$id.orig").takeIf { it.isFile }
+            else -> DataKey.encryptedFile(File(libDir(), "$id.orig")).takeIf { it.isFile }
         } ?: return@withContext null
         PageTarget(file, sha, page = 1)
     }
 
+    /** Lease a real PDF only for as long as the viewer is using it, including on cancellation. */
+    internal suspend fun <T> withOriginalPage(id: Long, view: suspend (PageTarget?) -> T): T {
+        val source = originalPage(id)
+        if (source == null || source.path.parentFile != libDir()) return view(source)
+        var copy: File? = null
+        return try {
+            val target = withContext(Dispatchers.IO) {
+                val plain = File(libDir(), "$id.orig")
+                dataKey.openCopy(source.path, filePurpose(plain)).let {
+                    copy = it
+                    source.copy(path = it)
+                }
+            }
+            view(target)
+        } finally {
+            copy?.let(dataKey::closeCopy)
+        }
+    }
+
     suspend fun docMeta(id: Long): DocMeta? = withContext(Dispatchers.IO) {
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT id,title,filename,imported_at,size_bytes,provenance,pack_id FROM docs WHERE id=?",
             arrayOf(id.toString())
         ).use { c ->
@@ -673,7 +749,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun listPacks(): List<Pack> = withContext(Dispatchers.IO) {
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT p.id, p.name, p.kind, p.in_ask, p.mesh_ok, (SELECT COUNT(*) FROM docs d WHERE d.pack_id = p.id) " +
                 "FROM packs p ORDER BY p.created_at DESC", null,
         ).use { c ->
@@ -682,7 +758,7 @@ class LibraryStore private constructor(
     }
 
     suspend fun createPack(name: String, kind: String): Long = withContext(Dispatchers.IO) {
-        helper.writableDatabase.insertOrThrow("packs", null, ContentValues().apply {
+        db.insertOrThrow("packs", null, ContentValues().apply {
             put("name", name.trim().take(60)); put("kind", kind); put("created_at", System.currentTimeMillis())
         }).also { changeCounter.value = changeCounter.value + 1 }
     }
@@ -692,16 +768,16 @@ class LibraryStore private constructor(
             inAsk?.let { put("in_ask", if (it) 1 else 0) }
             meshOk?.let { put("mesh_ok", if (it) 1 else 0) }
         }
-        if (v.size() > 0) helper.writableDatabase.update("packs", v, "id=?", arrayOf(id.toString()))
+        if (v.size() > 0) db.update("packs", v, "id=?", arrayOf(id.toString()))
         changeCounter.value = changeCounter.value + 1
     }
 
     /** Deletes the pack **and its documents** (a plan and its contents go together). */
     suspend fun deletePack(id: Long) = withContext(Dispatchers.IO) {
-        val ids = helper.readableDatabase.rawQuery("SELECT id FROM docs WHERE pack_id=?", arrayOf(id.toString()))
+        val ids = db.rawQuery("SELECT id FROM docs WHERE pack_id=?", arrayOf(id.toString()))
             .use { c -> buildList { while (c.moveToNext()) add(c.getLong(0)) } }
         ids.forEach { deleteDocLocked(it) }
-        helper.writableDatabase.delete("packs", "id=?", arrayOf(id.toString()))
+        db.delete("packs", "id=?", arrayOf(id.toString()))
         changeCounter.value = changeCounter.value + 1
     }
 
@@ -711,7 +787,7 @@ class LibraryStore private constructor(
     }
 
     private fun deleteDocLocked(id: Long) {
-        val db = helper.writableDatabase
+        val db = this@LibraryStore.db
         db.beginTransaction()
         try {
             db.execSQL("DELETE FROM chunk_fts WHERE docid IN (SELECT id FROM chunks WHERE doc_id=?)", arrayOf(id))
@@ -722,8 +798,8 @@ class LibraryStore private constructor(
         } finally {
             db.endTransaction()
         }
-        File(libDir(), "$id.orig").delete()
-        File(libDir(), "$id.txt").delete()
+        DataKey.encryptedFile(File(libDir(), "$id.orig")).delete()
+        DataKey.encryptedFile(File(libDir(), "$id.txt")).delete()
     }
 
     /**
@@ -742,7 +818,7 @@ class LibraryStore private constructor(
         }
 
     suspend fun stats(): Pair<Int, Long> = withContext(Dispatchers.IO) {
-        helper.readableDatabase.rawQuery(
+        db.rawQuery(
             "SELECT COUNT(*), COALESCE(SUM(size_bytes),0) FROM docs", null
         ).use { c -> if (c.moveToFirst()) c.getInt(0) to c.getLong(1) else 0 to 0L }
     }
@@ -778,6 +854,7 @@ class LibraryStore private constructor(
         internal fun isolated(context: Context, name: String): LibraryStore {
             val app = context.applicationContext
             app.deleteDatabase("$name.db")
+            app.deleteDatabase("$name.db.enc")
             File(app.filesDir, "$name-library").deleteRecursively()
             return LibraryStore(app, "$name.db", "$name-library")
         }
