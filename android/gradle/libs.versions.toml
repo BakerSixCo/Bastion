@@ -32,6 +32,8 @@ okhttp = "4.12.0"
 sqlcipher = "4.21.0"
 # Keyset + file encryption for wipe-3 (the 11-30 spec: "Keystore directly, optionally Tink"); Apache-2.0.
 tink = "1.24.0"
+# SQLCipher's SQLiteOpenHelper implements androidx.sqlite types, which it publishes runtime-only (wipe-3).
+androidxSqlite = "2.7.0"
 
 [libraries]
 pdfbox-android = { group = "com.tom-roush", name = "pdfbox-android", version.ref = "pdfbox" }
@@ -63,6 +65,7 @@ maplibre-android = { group = "org.maplibre.gl", name = "android-sdk", version.re
 okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
 sqlcipher-android = { group = "net.zetetic", name = "sqlcipher-android", version.ref = "sqlcipher" }
 tink-android = { group = "com.google.crypto.tink", name = "tink-android", version.ref = "tink" }
+androidx-sqlite = { group = "androidx.sqlite", name = "sqlite", version.ref = "androidxSqlite" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

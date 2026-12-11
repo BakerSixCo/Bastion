@@ -57,6 +57,14 @@ class ApprovedRadios private constructor(private val app: Application) {
         }
     }
 
+    /**
+     * Off the main thread only: waits until the approvals queued before this call are loaded or saved, so a question
+     * that arrives just after BASTION starts is checked against the real list, not the empty one (Claude 12-10).
+     */
+    internal fun awaitQueued(timeoutMs: Long = 5_000) {
+        runCatching { DataKey.smallStoreIo.submit {}.get(timeoutMs, java.util.concurrent.TimeUnit.MILLISECONDS) }
+    }
+
     private fun enqueue(block: () -> Unit) = DataKey.smallStoreIo.execute {
         runCatching(block).onFailure { Log.w("ApprovedRadios", "Could not read or save radio approvals") }
     }

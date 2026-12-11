@@ -215,8 +215,10 @@ object AppLock {
     val KEEP_PREFS = setOf("local_ai")
 
     private const val PRIVATE_ERASE =
-        "BASTION destroys the encryption key for its library, mesh inbox, casualty log, TAK files and approved radios. " +
-            "It deletes private data, both PINs and BASTION's docs folders on phone storage and the SD card. " +
+        "BASTION destroys the encryption key for its library, mesh inbox, casualty log, TAK files and approved radios, " +
+            "so their encrypted copies cannot be read. It deletes its other private data, both PINs and BASTION's docs " +
+            "folders on phone storage and the SD card. Files that are deleted rather than encrypted, such as the docs " +
+            "folders and copies made before encryption, may still be recoverable from flash storage. " +
             "Meshtastic, ATAK and Kiwix data and shared reference files (ZIMs, maps, speech and embedding models, " +
             "the kit and the AI model) are kept. Shared reference files are unencrypted by BASTION."
 

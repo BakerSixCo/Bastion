@@ -149,6 +149,7 @@ dependencies {
     implementation(libs.jna) { artifact { type = "aar" } }
     implementation(libs.sqlcipher.android)
     implementation(libs.tink.android)
+    implementation(libs.androidx.sqlite)
     // MapLibre spike (gap plan 2): debug builds only, so release APKs are unchanged until the renderer gate passes.
     debugImplementation(libs.maplibre.android)
     debugImplementation(libs.okhttp) // MapLibre's own HTTP client, named only to switch it off (map/MapLibreHost)

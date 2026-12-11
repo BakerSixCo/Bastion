@@ -172,7 +172,7 @@ fun EmergencyScreen(approvedOnly: Boolean = false, onClose: () -> Unit, onGuideT
             tests.forEach { f -> FlowButton(f) { session.open(f) } }
         }
         if (!approvedOnly) OutlinedButton(onClick = { showLog = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
-            Text("Casualty log (${session.log.size})", fontSize = 20.sp)
+            Text("Casualty log (${session.log.size})" + if (session.logSaved) "" else " — not saved", fontSize = 20.sp)
         }
         if (!approvedOnly && l.rejected.isNotEmpty()) {
             Text("Refused (failed the checks, not shown):", color = MaterialTheme.colorScheme.error)
@@ -332,8 +332,13 @@ private fun LogView(session: FlowSession, test: Boolean, onClose: () -> Unit) {
             session.log.forEach { e ->
                 Text(session.hhmm(e.timeMs) + "  " + (if (e.test) "[TEST] " else "") + e.text, fontSize = 18.sp)
             }
-            Text("Kept on this phone only; erased by the wipe PIN.", style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (session.logSaved) {
+                Text("Kept on this phone only; erased by the wipe PIN.", style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else {
+                Text("Not saved: BASTION could not open or write its encrypted casualty log. These entries are lost " +
+                    "when BASTION closes.", color = MaterialTheme.colorScheme.error)
+            }
         }
         if (session.log.isNotEmpty()) OutlinedButton(
             onClick = { if (confirmClear) { session.clearLog(); confirmClear = false } else confirmClear = true },

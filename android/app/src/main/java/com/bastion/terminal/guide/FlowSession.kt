@@ -83,7 +83,10 @@ class FlowSession(
     private val clock: () -> Long = System::currentTimeMillis,
     private val zone: TimeZone = TimeZone.getDefault(),
     initialLog: List<LogEntry> = store.load(),
+    private val logAvailable: Boolean = true,
 ) {
+    /** False when the encrypted casualty log could not be opened or the last save failed: the screen says so. */
+    var logSaved by mutableStateOf(logAvailable); private set
     var flow by mutableStateOf<Flow?>(null); private set
     var currentId by mutableStateOf<String?>(null); private set
     private val history = ArrayDeque<String>()
@@ -150,7 +153,12 @@ class FlowSession(
     /** A tool event worth keeping (timer ran out, metronome started). */
     fun note(text: String) = add(currentId ?: "", text)
 
-    fun clearLog() { log.clear(); store.save(emptyList()) }
+    fun clearLog() { log.clear(); persist(emptyList()) }
+
+    private fun persist(entries: List<LogEntry>) {
+        if (!logAvailable) return
+        logSaved = runCatching { store.save(entries) }.isSuccess
+    }
 
     fun hhmm(ms: Long): String = SimpleDateFormat("HH:mm", Locale.US).apply { timeZone = zone }.format(Date(ms))
 
@@ -163,7 +171,7 @@ class FlowSession(
     private fun add(nodeId: String, text: String) {
         val f = flow ?: return
         log += LogEntry(clock(), f.id, nodeId, text, f.test)
-        store.save(log.toList())
+        persist(log.toList())
     }
 
     companion object {
@@ -183,14 +191,15 @@ class FlowSession(
         fun get(context: Context): FlowSession =
             inst ?: synchronized(this) {
                 inst ?: run {
-                    val (store, entries) = runCatching { prepare(context).get() }.getOrElse {
-                        Log.w("CasualtyLog", "Could not open the encrypted casualty log")
-                        object : LogStore {
-                            override fun load() = emptyList<LogEntry>()
-                            override fun save(entries: List<LogEntry>) = Unit
-                        } to emptyList()
+                    val opened = runCatching { prepare(context).get() }
+                        .onFailure { Log.w("CasualtyLog", "Could not open the encrypted casualty log") }.getOrNull()
+                    // Without the encrypted log, entries stay in memory only and the screen says they are not saved.
+                    val store = opened?.first ?: object : LogStore {
+                        override fun load() = emptyList<LogEntry>()
+                        override fun save(entries: List<LogEntry>) = Unit
                     }
-                    FlowSession(store, initialLog = entries).also { inst = it }
+                    FlowSession(store, initialLog = opened?.second.orEmpty(), logAvailable = opened != null)
+                        .also { inst = it }
                 }
             }
     }

@@ -133,7 +133,8 @@ object MeshAutoResponder {
         rawNodeId: String? = null, shortcutId: String? = null,
     ) {
         val command = commandIn(msg.text) ?: return
-        val radios by lazy { ApprovedRadios.get(context) }
+        // Called on the inbox's background thread; approvals load in the background after a cold start.
+        val radios by lazy { ApprovedRadios.get(context).also { it.awaitQueued() } }
         val decision = MeshAuth.offer(
             command, msg.direct, isPublicChannel(msg.channel), rawNodeId, shortcutId,
             publicAllowed = { publicAllowed(context) },

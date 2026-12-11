@@ -33,6 +33,26 @@ class FlowSessionTest {
         s.next(); assertEquals("e", s.currentId)   // an end goes nowhere
     }
 
+    /** A casualty log that cannot be written is shown as not saved, never dropped silently (Claude 12-10, wipe-3). */
+    @Test fun aFailedSaveIsShownNotSwallowed() {
+        var failing = true
+        val flaky = object : LogStore {
+            override fun load() = emptyList<LogEntry>()
+            override fun save(entries: List<LogEntry>) { if (failing) error("keystore unavailable") }
+        }
+        val s = FlowSession(flaky, clock = { now }, zone = TimeZone.getTimeZone("UTC"))
+        assertTrue(s.logSaved)
+        s.open(FakeFlows.flow())
+        assertFalse(s.logSaved); assertEquals(1, s.log.size)   // kept on screen, marked not saved
+        failing = false
+        s.answer(0)
+        assertTrue(s.logSaved)
+
+        val unopened = FlowSession(MemStore(), clock = { now }, initialLog = emptyList(), logAvailable = false)
+        unopened.open(FakeFlows.flow())
+        assertFalse(unopened.logSaved); assertEquals(1, unopened.log.size)
+    }
+
     @Test fun wrongKindOfMoveIsIgnored() {
         val s = session(); s.open(FakeFlows.flow())
         s.next(); assertEquals("q", s.currentId)        // a question needs an answer

@@ -67,7 +67,10 @@ class WipePolicyTest {
         assertTrue(ordinary.contains("Shared reference files are unencrypted by BASTION"))
         assertTrue(ordinary.contains("destroys the encryption key"))
         assertTrue(ordinary.contains("library, mesh inbox, casualty log, TAK files and approved radios"))
-        assertFalse(ordinary.contains("recoverable from flash storage"))
+        // Crypto-erase covers the encrypted stores only; plainly deleted files keep the flash caveat (Claude 12-10).
+        assertFalse(ordinary.contains("encrypted copies may still be recoverable"))
+        assertTrue(ordinary.contains("deleted rather than encrypted, such as the docs folders and copies made before " +
+            "encryption, may still be recoverable from flash storage"))
 
         val owner = AppLock.wipeDescription(deviceOwner = true)
         assertTrue(owner.contains("factory-resets this phone, erasing internal data including BASTION, Meshtastic, ATAK and Kiwix"))
