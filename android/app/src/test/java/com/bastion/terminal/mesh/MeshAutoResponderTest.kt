@@ -34,26 +34,26 @@ class MeshAutoResponderTest {
             "warnings":["$warning"],"quotes":[],"radio":["$first","$warning"]}]}
             """.trimIndent(),
         )
-        val parts = MeshAutoResponder.answerFor("  HOW do I sort the   practice glyphs? ", cards)
-        assertEquals(listOf("BASTION: Practice glyphs 1. $first 2. $warning"), parts)
-        assertTrue(parts.all { MeshBridge.byteLength(it) <= 200 })
+        val text = MeshAutoResponder.answerFor("  HOW do I sort the   practice glyphs? ", cards)
+        assertEquals("BASTION: Practice glyphs 1. $first 2. $warning", text)
+        assertTrue(MeshBridge.byteLength(text) <= MeshBridge.MAX_BYTES)
     }
 
     @Test
     fun matchedCardWithoutAValidRadioVersionGetsTheExactNotice() = runBlocking {
-        assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, listOf(card.copy(radio = emptyList()))))
+        assertEquals(unavailable, MeshAutoResponder.answerFor(question, listOf(card.copy(radio = emptyList()))))
         val extra = card.copy(radio = listOf(first, "An unapproved imaginary step."))
-        assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, listOf(extra)))
+        assertEquals(unavailable, MeshAutoResponder.answerFor(question, listOf(extra)))
         val legacy = CardStore.parse(
             """{"cards":[{"id":"old-fake","kind":"protocol","title":"Practice glyphs",
                 "asks":["$question"],"answer":["$first"],"quotes":[]}]}""",
         )
-        assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, legacy))
+        assertEquals(unavailable, MeshAutoResponder.answerFor(question, legacy))
     }
 
     @Test
     fun unmatchedQuestionsGetTheExactNoticeWithNoModelOrLibrary() = runBlocking {
-        val notice = listOf("BASTION: Not covered by radio.")
+        val notice = "BASTION: Not covered by radio."
         assertEquals(notice, MeshAutoResponder.answerFor("should I discard the practice glyphs", listOf(card)))
         assertEquals(notice, MeshAutoResponder.answerFor(question, emptyList()))
     }
@@ -85,7 +85,7 @@ class MeshAutoResponderTest {
     fun aSpellingSlipIsNeverConfirmedWithoutTheAskerPicking() = runBlocking {
         // No model confirms a near miss (owner 2026-12-07): a lone weakly ranked card is not covered.
         val glimmer = card.copy(title = "Glimmer sigils", asks = listOf("sort glimmer sigils"))
-        assertEquals(listOf("BASTION: Not covered by radio."), MeshAutoResponder.answerFor("sort glimer sigils", listOf(glimmer)))
+        assertEquals("BASTION: Not covered by radio.", MeshAutoResponder.answerFor("sort glimer sigils", listOf(glimmer)))
     }
 
     @Test
@@ -133,18 +133,17 @@ class MeshAutoResponderTest {
         val shortlist = CardRouter.candidates(question, cards)
             .filter { CardRouter.subjectMatches(question, it) }
         assertEquals(2, shortlist.size)
-        val parts = MeshAutoResponder.answerFor(question, cards)
-        assertEquals(1, parts.size)
-        assertTrue(parts.single().startsWith("BASTION: Not sure which. Send one: "))
-        assertTrue("?Practice glyphs" in parts.single() && "?Classroom glyphs" in parts.single())
-        assertFalse("Paper moons" in parts.single())
+        val text = MeshAutoResponder.answerFor(question, cards)
+        assertTrue(text.startsWith("BASTION: Not sure which. Send one: "))
+        assertTrue("?Practice glyphs" in text && "?Classroom glyphs" in text)
+        assertFalse("Paper moons" in text)
     }
 
     @Test
     fun closeCardsOfferTheMenuAndAnExactTitleIsFound() = runBlocking {
         val other = card.copy(id = "other-fake", title = "Classroom glyphs")
         val cards = listOf(card, other)
-        val expected = listOf("BASTION: Not sure which. Send one: ?Practice glyphs / ?Classroom glyphs")
+        val expected = "BASTION: Not sure which. Send one: ?Practice glyphs / ?Classroom glyphs"
         assertEquals(expected, MeshAutoResponder.answerFor("sort practice glyphs", cards))
         assertEquals(CardMatch.Found(other), MeshAutoResponder.matchCard("Classroom glyphs", cards))
     }
@@ -154,48 +153,36 @@ class MeshAutoResponderTest {
         val cards = (1..4).map { i ->
             card.copy(id = "fake-$i", title = "$i" + "é".repeat(34))
         }
-        val parts = MeshAutoResponder.answerFor(question, cards)
+        val text = MeshAutoResponder.answerFor(question, cards)
         val expected = "BASTION: Not sure which. Send one: " +
             cards.take(2).joinToString(" / ") { "?${it.title}" }
-        assertEquals(listOf(expected), parts)
-        assertTrue(MeshBridge.byteLength(parts.single()) <= 200)
+        assertEquals(expected, text)
+        assertTrue(MeshBridge.byteLength(text) <= MeshBridge.MAX_BYTES)
     }
 
     @Test
-    fun multipartUnavailableNoticeIsNumbered() = runBlocking {
+    fun oversizedTitleGetsTheFixedUntitledNotice() = runBlocking {
         val title = "X".repeat(130)
-        val parts = MeshAutoResponder.answerFor(question, listOf(card.copy(title = title, radio = emptyList())))
-        assertEquals(2, parts.size)
-        parts.forEachIndexed { index, text -> assertTrue(text.startsWith("BASTION ${index + 1}/2: ")) }
-        assertTrue(parts.all { MeshBridge.byteLength(it) <= 200 })
+        val text = MeshAutoResponder.answerFor(question, listOf(card.copy(title = title, radio = emptyList())))
         assertEquals(
-            "Not available by radio: $title. Too long to send safely. Get to someone with BASTION or medical help.",
-            parts.joinToString(" ") { it.substringAfter(": ") },
+            "BASTION: Not available by radio. Too long to send safely. Get to someone with BASTION or medical help.",
+            text,
         )
+        assertTrue(MeshBridge.byteLength(text) <= MeshBridge.MAX_BYTES)
     }
 
     @Test
-    fun byteBudgetUsesTheRealPrefixAndAppliesToTheEntireReply() = runBlocking {
+    fun cardExactlyAtTheUtf8LimitFitsAndOneByteOverGetsTheNotice() = runBlocking {
         val line = "é".repeat(91) + "x"
         val short = card.copy(title = "Demo", answer = listOf(line), radio = listOf(line))
-        val onePart = MeshAutoResponder.answerFor(question, listOf(short))
-        assertEquals(listOf("BASTION: Demo 1. $line"), onePart)
-        assertEquals(200, MeshBridge.byteLength(onePart.single()))
+        val text = MeshAutoResponder.answerFor(question, listOf(short))
+        assertEquals("BASTION: Demo 1. $line", text)
+        assertEquals(MeshBridge.MAX_BYTES, MeshBridge.byteLength(text))
 
-        val ordered = (1..4).map { n -> "$n" + "é".repeat(88) + "." }
-        val four = card.copy(title = "Demo", answer = ordered, radio = ordered)
-        val parts = MeshAutoResponder.answerFor(question, listOf(four))
-        assertEquals(4, parts.size)
-        assertTrue(parts.all { MeshBridge.byteLength(it) <= 200 })
-        assertEquals(
-            "Demo " + ordered.mapIndexed { i, text -> "${i + 1}. $text" }.joinToString(" "),
-            parts.joinToString(" ") { it.substringAfter(": ") },
-        )
-        val tooMany = card.copy(answer = ordered, radio = ordered + ordered.first())
-        assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, listOf(tooMany)))
-        val tooLong = "🚀".repeat(60)
-        val unbreakable = card.copy(answer = listOf(tooLong), radio = listOf(tooLong))
-        assertEquals(listOf(unavailable), MeshAutoResponder.answerFor(question, listOf(unbreakable)))
+        val longerLine = line + "y"
+        assertEquals(MeshBridge.MAX_BYTES + 1, MeshBridge.byteLength("BASTION: Demo 1. $longerLine"))
+        val overLimit = short.copy(answer = listOf(longerLine), radio = listOf(longerLine))
+        assertEquals(unavailable.replace(card.title, short.title), MeshAutoResponder.answerFor(question, listOf(overLimit)))
     }
 
     @Test
