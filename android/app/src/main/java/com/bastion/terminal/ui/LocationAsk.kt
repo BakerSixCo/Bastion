@@ -85,12 +85,7 @@ internal fun rememberLocationAsk(onGranted: () -> Unit = {}): LocationAsk {
     return LocationAsk(blocked) {
         if (check()) {
             blocked = true
-            runCatching {
-                ctx.startActivity(
-                    Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", ctx.packageName, null))
-                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-                )
-            }
+            openSettingsPage(ctx, Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", ctx.packageName, null)))
         } else {
             launcher.launch(LocationPermission.ASK)
         }
@@ -110,8 +105,17 @@ internal fun rememberGpsReading(source: LocationSource): GpsReading {
 }
 
 internal fun openLocationSettings(context: Context) {
+    openSettingsPage(context, Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS))
+}
+
+/**
+ * Opens one Android settings page inside BASTION's own task: kiosk mode keeps Settings off the lock-task list
+ * (harden-1), and a locked task may start another app's activity only within itself. Back returns to BASTION.
+ */
+internal fun openSettingsPage(context: Context, intent: Intent) {
     runCatching {
-        context.startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        val activity = context.findActivity()
+        if (activity != null) activity.startActivity(intent) else context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     }
 }
 

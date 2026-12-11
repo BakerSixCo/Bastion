@@ -58,9 +58,23 @@ object AppLock {
         handler.removeCallbacks(expiry)
     }
 
+    /** Turn-by-turn or trail guidance on screen: the idle timeout waits. Leaving BASTION still locks it. */
+    @Volatile private var guiding = false
+
+    /**
+     * The 5-minute idle lock must not cover directions while the user drives or walks without touching the screen
+     * (Lane A integration review 12-10; navigation apps stay visible over the lock screen for the same reason).
+     */
+    @Synchronized
+    fun setGuiding(on: Boolean) {
+        guiding = on
+        checkSession()
+    }
+
     @Synchronized
     fun checkSession() {
         if (!open.value) return
+        if (guiding) session.open(SystemClock.elapsedRealtime())
         val remaining = session.remaining(SystemClock.elapsedRealtime())
         if (remaining == 0L) lockSession() else {
             handler.removeCallbacks(expiry)

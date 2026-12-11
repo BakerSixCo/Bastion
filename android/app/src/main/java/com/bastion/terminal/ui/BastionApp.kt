@@ -78,6 +78,13 @@ fun BastionApp() {
         rootView.keepScreenOn = routeSession.navigating
         onDispose { rootView.keepScreenOn = false }
     }
+    // Directions on screen hold off the idle lock (not the lock on leaving BASTION).
+    val trail by remember { com.bastion.terminal.nav.TrailSession.get(ctx) }.state.collectAsState()
+    val guiding = routeSession.navigating || trail.mode == com.bastion.terminal.nav.TrailSession.Mode.RETRACING
+    androidx.compose.runtime.DisposableEffect(guiding) {
+        AppLock.setGuiding(guiding)
+        onDispose { AppLock.setGuiding(false) }
+    }
 
     // Restore the library and keep the mesh running even before the user unlocks.
     LaunchedEffect(Unit) {
