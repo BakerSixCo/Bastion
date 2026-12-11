@@ -28,6 +28,11 @@ title, so it can pick one no page covers). The other writers' kept rows count as
     python -I tools/gpu/with_llama_server.py --model tools/kit/pc-eval/models/phi-4-Q4_K.gguf --alias phi-4 \
         --ctx 16384 -- tools/.venv-docling/Scripts/python.exe -I \
         tools/knowledge/source-pilot/guide-challenge/qwen_writer.py --set-name guide-door-calib --model phi-4 --parts AB
+
+guide-challenge-5 (sealed; .sealed/raw-5/, state and requests under .sealed/raw-5/work/): the same per-writer files and
+kinds, parts A, B and C, with the set's own targets (kindKeep per domain or page, 3 situations per page, details 1 per
+page in a seeded page order until 25 a family). One first pass and one --topup pass per part, as fixed in the set's
+entry.
 """
 import argparse
 import collections
@@ -454,7 +459,11 @@ class Run:
         system, static = brief_prompt(part), static_names()
         short = [(s.get("kind"), s["group"]) for s in st["short"]]
         self.log(f"top-up {passes} of part {part}: {len(short)} short groups, part kept {st['kept']}")
+        cap = gc.SETS[SET_NAME].get("detailPerFamily") if part == "C" else None
         for i, (kind, key) in enumerate(short, 1):
+            if cap and len(self.state["rows"]["C"]) >= cap:
+                self.log(f"C top-up: the cap of {cap} is kept")
+                break
             if kind:                    # part A by kind: a domain (named, described) or a page (sibling)
                 where = "near" if kind == "sibling" else "domain"
                 have = [r for r in self.state["rows"][part] if r.get("kind") == kind and r.get(where) == key]
@@ -484,6 +493,9 @@ class Run:
         self.log(f"start: parts {''.join(parts)}, {len(doms)} domains, {len(pages)} pages, {len(static)} excluded "
                  f"topic names, {len(self.checks.excluded_terms)} excluded terms, {len(self.checks.excluded_text)} "
                  f"excluded wordings, resumed groups {len(self.state['done'])}")
+        cap = gc.SETS[SET_NAME].get("detailPerFamily")
+        if cap:                         # details: pages in a seeded order per writer, until the family's cap
+            groups["C"] = detail_order(groups["C"], self.args.model)
         for part in parts:
             system = brief_prompt(part)
             if kinds and part == "A":
@@ -491,6 +503,9 @@ class Run:
             else:
                 todo = [(None, k, g) for k, g in groups[part] if f"{part}|{k}" not in self.state["done"]][:limit or None]
             for i, (kind, key, group) in enumerate(todo, 1):
+                if part == "C" and cap and len(self.state["rows"]["C"]) >= cap:
+                    self.log(f"C: the cap of {cap} is kept; {len(todo) - i + 1} pages not asked")
+                    break
                 n = self.group(part, key, group, system, static, kind=kind)
                 self.state["done"].append(f"A|{kind}|{key}" if kind else f"{part}|{key}")
                 self.save()
@@ -513,6 +528,15 @@ class Run:
         self.log_path.with_name(self.log_path.stem + "-summary.json").write_text(json.dumps(summary, indent=1) + "\n",
                                                                                  encoding="utf-8")
         self.log("done: " + json.dumps({k: summary[k] for k in ("kept", "decoyTopic", "detailKinds", "domainsKept")}))
+
+
+def detail_order(groups, model):
+    """A set with detailPerFamily: the pages in an order seeded by the set and the writer, so each family's capped
+    details spread over different pages."""
+    import random
+    groups = list(groups)
+    random.Random(f"{gc.SEED}|detail|{model}").shuffle(groups)
+    return groups
 
 
 def static_names():
@@ -579,6 +603,10 @@ def main():
     cfg = gc.use_set(SET_NAME)
     if cfg.get("layPerPage"):               # a set's own part B target (guide-challenge-4: 5); others keep PLAN's
         PLAN["B"] = dict(PLAN["B"], target=cfg["layPerPage"])
+    for kind, keep in (cfg.get("kindKeep") or {}).items():    # guide-challenge-5: kept per domain or page, by kind
+        KIND_PLAN[kind] = dict(KIND_PLAN[kind], target=keep)
+    if cfg.get("detailPerPage"):            # guide-challenge-5: 1 per page, pages in a seeded order, up to a cap
+        PLAN["C"] = dict(PLAN["C"], target=cfg["detailPerPage"])
     a.out = a.out or str(PILOT / cfg["raw"])
     a.log = a.log or str(OUT_DIR / (f"{SET_NAME}-{a.model}-writer.log" if cfg.get("perWriterFiles")
                                     else f"{SET_NAME}-writer.log"))

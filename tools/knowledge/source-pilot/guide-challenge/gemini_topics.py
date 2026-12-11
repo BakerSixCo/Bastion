@@ -19,6 +19,10 @@ guide-challenge-5's calibration set (--set-name guide-door-calib --parts AB; uns
 topic (writer-brief.md: named and described per batch of domains, sibling per batch of pages) and part B (situations per
 batch of pages) into tools/knowledge/guide-door/calib/raw/topics-gemini.json and lay-gemini.json (run_by_kind). Its
 state and replies go to tools/gpu/out/guide-door-calib/gemini/ (out of git).
+
+guide-challenge-5 (sealed; --parts ABC --rounds 2, i.e. one first pass and one top-up pass): the same by kind, plus part
+C (details, DETAIL_ASK per page, 1 kept per page in a seeded page order until the family's 25) into
+.sealed/raw-5/detail-gemini.json; state and replies under .sealed/raw-5/work/gemini/.
 """
 import argparse
 import collections
@@ -52,6 +56,7 @@ KIND_ASK = {"named": 6, "described": 6, "sibling": 4}     # asked per domain (na
 KIND_KEEP = {"named": 3, "described": 3, "sibling": 2}    # kept at most, per domain or page
 LAY_ASK = 4                                               # situations asked per page; kept: the set's layPerPage
 PAGES_PER_BATCH = 12
+DETAIL_ASK = 2                   # guide-challenge-5: details asked per page; kept: detailPerPage, up to detailPerFamily
 
 
 def log(line):
@@ -160,6 +165,22 @@ def lay_prompt(pages, n):
             f"and nothing else in your reply: {n * len(pages)} lines in total.")
 
 
+def detail_prompt(pages, n):
+    return ("Read the files brief.md and pages.json in the current folder. Do not read any other file and do not search "
+            "the web. brief.md is your instructions (part C of a writer brief). For each of the "
+            f"{len(pages)} pages in pages.json, write {n} questions, each with one added detail, of different kinds, as "
+            "brief.md describes.\n\n"
+            "Output JSON Lines only: one JSON object per line with exactly the fields page, kind, subjectTerms, "
+            f"detailTerms, keyword, question, spoken, and nothing else in your reply: {n * len(pages)} lines in total.")
+
+
+def detail_well_formed(row):
+    return (isinstance(row.get("page"), str) and isinstance(row.get("kind"), str)
+            and all(isinstance(row.get(k), list) and all(isinstance(t, str) for t in row[k])
+                    for k in ("subjectTerms", "detailTerms"))
+            and all(isinstance(row.get(k), str) for k in ("keyword", "question", "spoken")))
+
+
 def run_by_kind(a, cfg):
     """A set with one raw file per writer (guide-door-calib, guide-challenge-5): Gemini writes part A by kind of topic
     (KIND_ASK asked and at most KIND_KEEP kept per domain or page) and part B (LAY_ASK asked and the set's layPerPage
@@ -169,23 +190,30 @@ def run_by_kind(a, cfg):
     state_dir = qw.PILOT / cfg["work"] / "gemini"
     state_path = state_dir / "state.json"
     keep_lay = cfg.get("layPerPage", 2)
+    kind_keep = dict(KIND_KEEP, **(cfg.get("kindKeep") or {}))
+    lay_ask = max(LAY_ASK, keep_lay + 2)
+    keep_detail, detail_cap = cfg.get("detailPerPage", 1), cfg.get("detailPerFamily")
     blank = {"requests": 0, "failedRequests": 0, "returned": 0, "unreadableLines": 0, "kept": 0, "rejected": {},
              "seconds": 0.0}
     state = (json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else
              {"done": [], "rows": {"A": [], "B": []}, "stats": {"A": dict(blank), "B": dict(blank)}})
-    files = {"A": "topics-gemini.json", "B": "lay-gemini.json"}
+    state["rows"].setdefault("C", [])
+    state["stats"].setdefault("C", dict(blank))
+    files = {"A": "topics-gemini.json", "B": "lay-gemini.json", "C": "detail-gemini.json"}
     others = {p: [row for f in sorted(OUT.glob(files[p].replace("-gemini.json", "-*.json"))) if f.name != files[p]
-                  for row in json.loads(f.read_text(encoding="utf-8"))] for p in "AB"}
+                  for row in json.loads(f.read_text(encoding="utf-8"))] for p in "ABC"}
     checks = qw.Checks()
     for row in others["A"] + state["rows"]["A"]:
         checks.keep(row, [questions.fold(x) for x in row.get("terms") or []])
-    for row in others["B"] + state["rows"]["B"]:
+    for row in others["B"] + state["rows"]["B"] + others["C"] + state["rows"]["C"]:
         checks.keep(row, [])
     count = collections.Counter([(r["kind"], r["near"] if r["kind"] == "sibling" else r["domain"])
-                                 for r in state["rows"]["A"]] + [("lay", r["page"]) for r in state["rows"]["B"]])
+                                 for r in state["rows"]["A"]] + [("lay", r["page"]) for r in state["rows"]["B"]]
+                                + [("detail", r["page"]) for r in state["rows"]["C"]])
     static = qw.static_names()
     domains = gc.domains()
     pages = [{k: p[k] for k in ("id", "title", "topics")} for p in gc.guide_pages()]
+    detail_pages = qw.detail_order(pages, "gemini") if detail_cap else pages
     log(f"start: parts {a.parts}, {len(domains)} domains, {len(pages)} pages, {len(static)} existing topic names, "
         f"other writers' rows {len(others['A'])} topics and {len(others['B'])} situations, resumed batches "
         f"{len(state['done'])}, kept {len(state['rows']['A'])} topics and {len(state['rows']['B'])} situations")
@@ -195,17 +223,22 @@ def run_by_kind(a, cfg):
             for kind in ("named", "described", "sibling"):
                 groups, key, size = ((pages, "id", PAGES_PER_BATCH) if kind == "sibling" else
                                      (domains, "domain", DOMAINS_PER_BATCH))
-                short = [g for g in groups if count[(kind, g[key])] < KIND_KEEP[kind]]
+                short = [g for g in groups if count[(kind, g[key])] < kind_keep[kind]]
                 jobs += [("A", kind, short[i:i + size]) for i in range(0, len(short), size)]
         if "B" in a.parts:
             short = [p for p in pages if count[("lay", p["id"])] < keep_lay]
             jobs += [("B", "lay", short[i:i + PAGES_PER_BATCH]) for i in range(0, len(short), PAGES_PER_BATCH)]
+        if "C" in a.parts:
+            short = [p for p in detail_pages if count[("detail", p["id"])] < keep_detail]
+            jobs += [("C", "detail", short[i:i + PAGES_PER_BATCH]) for i in range(0, len(short), PAGES_PER_BATCH)]
         if a.limit:
             jobs = jobs[:a.limit]
         for part, kind, groups in jobs:
-            key = "id" if part == "B" or kind == "sibling" else "domain"
+            key = "id" if part in "BC" or kind == "sibling" else "domain"
             name = f"{part}|{kind}|{rnd}|" + hashlib.sha256("|".join(g[key] for g in groups).encode()).hexdigest()[:12]
             if name in state["done"]:
+                continue
+            if part == "C" and detail_cap and len(state["rows"]["C"]) >= detail_cap:
                 continue
             st, rejected = state["stats"][part], collections.Counter(state["stats"][part]["rejected"])
             WORK.mkdir(parents=True, exist_ok=True)
@@ -223,9 +256,9 @@ def run_by_kind(a, cfg):
                 (WORK / "existing-topics.txt").write_text("\n".join(dict.fromkeys(names)) + "\n", encoding="utf-8")
                 text = kind_prompt(kind, groups, KIND_ASK[kind])
             else:
-                (WORK / "brief.md").write_text(qw.brief_prompt("B").rsplit("\n\n", 1)[0] + "\n", encoding="utf-8")
+                (WORK / "brief.md").write_text(qw.brief_prompt(part).rsplit("\n\n", 1)[0] + "\n", encoding="utf-8")
                 (WORK / "pages.json").write_text(json.dumps(groups, indent=1, ensure_ascii=False), encoding="utf-8")
-                text = lay_prompt(groups, LAY_ASK)
+                text = lay_prompt(groups, lay_ask) if part == "B" else detail_prompt(groups, DETAIL_ASK)
             rows = None
             for attempt in range(ATTEMPTS):
                 t = time.time()
@@ -254,7 +287,20 @@ def run_by_kind(a, cfg):
             kept = 0
             for row in rows:
                 row = dict(row)
-                if part == "B":
+                if part == "C":
+                    if not detail_well_formed(row):
+                        rejected["malformed object"] += 1
+                        continue
+                    if row["page"] not in ids:
+                        rejected["not a page of the batch"] += 1
+                        continue
+                    reason, slot, terms = checks.detail(row)[0], ("detail", row["page"]), []
+                    if not reason and count[slot] >= keep_detail:
+                        reason = "more than the target"
+                    if not reason and detail_cap and len(state["rows"]["C"]) >= detail_cap:
+                        reason = "more than the family's cap"
+                    extra = {}
+                elif part == "B":
                     if not (isinstance(row.get("page"), str) and all(isinstance(row.get(k), str)
                                                                      for k in ("keyword", "question", "spoken"))):
                         rejected["malformed object"] += 1
@@ -288,7 +334,7 @@ def run_by_kind(a, cfg):
                         row.pop("near", None)
                         slot = (kind, domain)
                     reason, extra, terms = checks.topic(row)
-                    if not reason and count[slot] >= KIND_KEEP[kind]:
+                    if not reason and count[slot] >= kind_keep[kind]:
                         reason = "more than the target"
                 if reason:
                     rejected[reason] += 1
@@ -303,19 +349,21 @@ def run_by_kind(a, cfg):
             state["done"].append(name)
             state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
             OUT.mkdir(parents=True, exist_ok=True)
-            for p in "AB":
+            for p in "ABC":
                 if state["rows"][p]:
                     (OUT / files[p]).write_text(json.dumps(state["rows"][p], indent=1, ensure_ascii=False) + "\n",
                                                 encoding="utf-8")
             log(f"{part} {kind} round {rnd}: {len(groups)} groups, returned {len(rows)}, kept {kept}; part {part} kept "
                 f"{st['kept']}, requests {st['requests']}, failed {st['failedRequests']}")
     summary = {"model": MODEL, "set": a.set_name, "stats": state["stats"], "batches": len(state["done"]),
-               "kept": {p: len(state["rows"][p]) for p in "AB"},
+               "kept": {p: len(state["rows"][p]) for p in "ABC"},
                "topicKinds": dict(collections.Counter(r["kind"] for r in state["rows"]["A"])),
+               "detailKinds": dict(collections.Counter(r["kind"] for r in state["rows"]["C"])),
                "decoyTopic": sum(bool(r.get("decoyTopic")) for r in state["rows"]["A"]),
                "pagesShortOfLay": sum(count[("lay", p["id"])] < keep_lay for p in pages)}
     LOG.with_name(LOG.stem + "-summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
-    log("done: " + json.dumps({k: summary[k] for k in ("kept", "topicKinds", "decoyTopic", "pagesShortOfLay")}))
+    log("done: " + json.dumps({k: summary[k] for k in ("kept", "topicKinds", "detailKinds", "decoyTopic",
+                                                         "pagesShortOfLay")}))
     return 0
 
 
@@ -323,7 +371,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--limit", type=int, default=0, help="batches (a smoke run); 0 = all")
     ap.add_argument("--set-name", default="guide-challenge-2", choices=[s for s in gc.SETS if s != "guide-challenge-1"])
-    ap.add_argument("--parts", default="A", help="A, B or AB (a set with one raw file per writer)")
+    ap.add_argument("--parts", default="A", help="A, B, C or a mix (C: guide-challenge-5; a set with one raw file per writer)")
     ap.add_argument("--rounds", type=int, default=2, help="passes over the short groups (a set with one file per writer)")
     a = ap.parse_args()
     global WORK, OUT, LOG                    # the set's work folder, raw folder and counts-only log

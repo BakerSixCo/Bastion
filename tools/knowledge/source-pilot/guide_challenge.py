@@ -86,6 +86,20 @@ SETS = {
                          "freshSlots": True, "decoys": True, "layPerPage": 2, "audited": False, "sealed": False,
                          "topicKinds": True, "excludeDev": True, "perWriterFiles": True,
                          "work": "../../gpu/out/guide-door-calib"},
+    # guide-challenge-5 (plan and its amendment 12-10): the door's sealed set. Three writer families in their own raw
+    # files, every part; uncovered topics by kind (kindKeep kept per domain for named and described, per page for
+    # sibling: at most 80 + 80 + 57 = 217 a family against the plan's 200, at least half hard); 3 lay units per page
+    # per family; details 1 per page in a seeded page order until 25 a family. Stopping rule (fixed before writing):
+    # one first pass and one top-up pass per family and part. Calibration and every earlier set are excluded; the
+    # writers' state and replies stay under .sealed/ (raw-5/work/).
+    "guide-challenge-5": {"seed": "guide-challenge-5 2026-12-10", "set": ".sealed/guide-challenge-5.jsonl",
+                          "raw": ".sealed/raw-5", "manifest": "guide-challenge-5-manifest.json",
+                          "freeze": "guide-challenge-5-freeze.json", "plan": "docs/chatgpt-tasks/guide-challenge-5-plan.md",
+                          "excludeRaw": ["guide-challenge/pilot-raw", ".sealed/raw", ".sealed/raw-2", ".sealed/raw-3",
+                                         ".sealed/raw-4", "../guide-door/calib/raw"],
+                          "freshSlots": True, "decoys": True, "layPerPage": 3, "topicKinds": True, "excludeDev": True,
+                          "perWriterFiles": True, "kindKeep": {"named": 2, "described": 2, "sibling": 1},
+                          "detailPerPage": 1, "detailPerFamily": 25, "work": ".sealed/raw-5/work"},
 }
 SET_NAME = "guide-challenge-1"
 TOPIC_KINDS = ("named", "sibling", "described")     # guide-challenge-5: uncovered topics by kind (plan, calibration)
