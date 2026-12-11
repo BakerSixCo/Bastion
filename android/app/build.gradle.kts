@@ -6,6 +6,28 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+abstract class BundleKitManifest : DefaultTask() {
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.NONE)
+    abstract val manifest: RegularFileProperty
+
+    @get:OutputDirectory
+    abstract val assets: DirectoryProperty
+
+    @TaskAction
+    fun bundle() {
+        manifest.get().asFile.copyTo(assets.file("kit-manifest.json").get().asFile, overwrite = true)
+    }
+}
+
+androidComponents.onVariants { variant ->
+    val bundle = tasks.register<BundleKitManifest>("bundle${variant.name.replaceFirstChar { it.uppercaseChar() }}KitManifest") {
+        manifest.set(rootProject.layout.projectDirectory.file("../tools/kit-manifest.json"))
+        assets.set(layout.buildDirectory.dir("generated/kit-manifest/${variant.name}"))
+    }
+    variant.sources.assets?.addGeneratedSourceDirectory(bundle, BundleKitManifest::assets)
+}
+
 /** Minutes since 1970 of HEAD's commit (versionCode), or 1 when git is not available. */
 val commitMinutes: Int = runCatching {
     providers.exec { commandLine("git", "log", "-1", "--format=%ct") }.standardOutput.asText.get().trim().toLong().div(60).toInt()

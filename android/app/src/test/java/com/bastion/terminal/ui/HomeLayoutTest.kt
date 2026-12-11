@@ -62,17 +62,17 @@ class HomeLayoutTest {
     @Test
     fun settingsHoldsSetupAndAsksThePinForTheDeviceManager() {
         val settings = read("ui/SettingsScreen.kt")
-        listOf("SetupCard(", "LocalAiCard()", "ZimCard()", "SecurityCard()", "ScreenCard()", "DeviceCard()", "AboutCard()",
+        listOf("SetupCard(", "LocalAiCard()", "ZimCard()", "SecurityCard()", "ScreenCard()", "DeviceCard(", "AboutCard()",
             "Text(\"Phone settings\")").forEach { assertTrue("Settings must contain $it", it in settings) }
         val gate = settings.substring(settings.indexOf("AdminGate {"), settings.indexOf("Section(\"Storage\")"))
-        assertTrue("device-manager controls sit behind the PIN gate", "DeviceCard()" in gate)
+        assertTrue("device-manager controls sit behind the PIN gate", "DeviceCard(" in gate)
         assertTrue("the gate never wipes", "AppLock.confirm(ctx, pin)" in settings && "AppLock.submit" !in settings)
         assertTrue("without an app PIN, the phone's screen lock guards it",
             "AdminGateKind.of(com.bastion.terminal.security.AppLock.hasAppPin(ctx), screenLockSet(ctx))" in settings &&
                 "DEVICE_CREDENTIAL" in settings)
         assertTrue("the Settings title is a heading", "title = { Text(\"Settings\", Modifier.semantics { heading() }) }" in settings)
         assertFalse("only one thing is called Settings", Regex("""Text\("Settings"\)""").findAll(settings).count() > 1)
-        val phone = settings.substring(settings.indexOf("private fun PhoneSettingsCard()"))
+        val phone = settings.substring(settings.indexOf("private fun PhoneSettingsCard("))
         assertTrue("Phone settings is said to be Android's, in its own section",
             "Section(\"Phone\")" in settings && "Android's own settings" in phone.substringBefore("private val KIT_NAMES"))
         listOf("ui/SettingsScreen.kt", "ui/DeviceCard.kt", "ui/LockUi.kt", "ui/SetupGuide.kt").forEach {

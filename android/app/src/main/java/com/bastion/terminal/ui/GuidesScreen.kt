@@ -668,6 +668,7 @@ private fun LibrarySearch(
     onOpen: (Long, String) -> Unit,
     onOpenZim: (zimFile: String, path: String, query: String) -> Unit,
 ) {
+    SecureScreen()
     BackHandler(onBack = onClose)
     Column(modifier.fillMaxSize()) {
         Row(Modifier.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {

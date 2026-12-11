@@ -71,6 +71,7 @@ import com.bastion.terminal.data.TextUtil
 @Composable
 fun SettingsScreen(onClose: () -> Unit) {
     val ctx = LocalContext.current
+    var kiosk by remember { mutableStateOf(DeviceManager.isOwner(ctx) && Kiosk.isOn(ctx)) }
     val setup = rememberSetupStatus()
     var showGuide by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
     var showPhoneCheck by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
@@ -155,11 +156,11 @@ fun SettingsScreen(onClose: () -> Unit) {
             AppsSettingsCard()
 
             Section("Phone")
-            PhoneSettingsCard()
+            PhoneSettingsCard(kiosk)
 
             Section("Device manager")
             AdminGate {
-                DeviceCard()
+                DeviceCard(onKioskChanged = { kiosk = it })
                 OutlinedButton(onClick = { showPhoneCheck = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Phone check") }
             }
 
@@ -220,7 +221,7 @@ private fun AdminGate(content: @Composable () -> Unit) {
             note = when (com.bastion.terminal.security.AppLock.confirm(ctx, pin)) {
                 com.bastion.terminal.security.AppLock.Result.OPEN -> { open = true; null }
                 com.bastion.terminal.security.AppLock.Result.LOCKED_OUT ->
-                    "Too many wrong tries. Wait ${com.bastion.terminal.security.AppLock.lockedForSeconds()} s."
+                    "Too many wrong tries. Wait ${com.bastion.terminal.security.AppLock.lockedForSeconds(ctx)} s."
                 else -> "Wrong PIN."
             }
             pin = ""
@@ -362,29 +363,36 @@ private fun AppsSettingsCard() {
  * BASTION's settings (owner 12-01; Nielsen's consistency heuristic: one name per thing).
  */
 @Composable
-private fun PhoneSettingsCard() {
+private fun PhoneSettingsCard(kiosk: Boolean) {
     val ctx = LocalContext.current
     var note by remember { mutableStateOf<String?>(null) }
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(
-                "Wi-Fi, Bluetooth, display and sound are in Android's own settings, outside BASTION. " +
-                    "BASTION's settings are this screen.",
+                if (kiosk) "Pair a Bluetooth radio through Android's own settings."
+                else "Wi-Fi, Bluetooth, display and sound are in Android's own settings, outside BASTION.",
                 style = MaterialTheme.typography.bodyMedium,
             )
             OutlinedButton(
                 modifier = Modifier.heightIn(min = 48.dp),
                 onClick = {
                     note = try {
-                        ctx.startActivity(Intent(android.provider.Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                        val intent = Intent(com.bastion.terminal.device.KioskPolicy.phoneSettingsAction(kiosk))
+                        if (kiosk) {
+                            intent.setPackage(com.bastion.terminal.device.KioskPolicy.SETTINGS_PACKAGE)
+                            val activity = ctx.findActivity() ?: throw ActivityNotFoundException()
+                            activity.startActivity(intent)
+                        } else {
+                            ctx.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                        }
                         null
                     } catch (_: ActivityNotFoundException) {
-                        "This phone has no settings app."
+                        if (kiosk) "Pair your radio in Meshtastic → Connection." else "This phone has no settings app."
                     } catch (_: SecurityException) {
-                        "This phone has no settings app."
+                        if (kiosk) "Pair your radio in Meshtastic → Connection." else "Could not open phone settings."
                     }
                 },
-            ) { Text("Phone settings") }
+            ) { if (kiosk) Text("Pair Bluetooth radio") else Text("Phone settings") }
             note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
         }
     }

@@ -41,13 +41,21 @@ object Kiosk {
     fun sync(activity: Activity) {
         if (!DeviceManager.isOwner(activity)) return
         DeviceManager.refreshKiosk(activity)
-        runCatching { if (isOn(activity)) activity.startLockTask() else activity.stopLockTask() }
+        runCatching {
+            if (isOn(activity)) {
+                DeviceManager.applyKioskRestrictions(activity, enabled = true)
+                activity.startLockTask()
+            } else {
+                activity.stopLockTask()
+                DeviceManager.applyKioskRestrictions(activity, enabled = false)
+            }
+        }.onFailure { android.util.Log.w("BastionDevice", "Could not apply kiosk mode", it) }
     }
 }
 
 /** Home card: what BASTION controls on this phone, in plain words. */
 @Composable
-fun DeviceCard() {
+fun DeviceCard(onKioskChanged: (Boolean) -> Unit) {
     val ctx = LocalContext.current
     var tick by remember { mutableIntStateOf(0) }
     val owner = remember(tick) { DeviceManager.isOwner(ctx) }
@@ -93,7 +101,8 @@ fun DeviceCard() {
                     Column(Modifier.weight(1f)) {
                         Text("Lock phone to BASTION", style = MaterialTheme.typography.titleSmall)
                         Text(
-                            "Only BASTION, its companion apps, Phone, Messages, Settings, the file picker and apps you add can be opened.",
+                            "Keeps BASTION, companion apps, Phone, Messages, the file picker and apps you add available. " +
+                                "Blocks factory reset in Settings, safe boot, adding users and USB file transfer.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -101,7 +110,8 @@ fun DeviceCard() {
                     Switch(checked = kiosk, onCheckedChange = {
                         kiosk = it
                         Kiosk.set(ctx, it)
-                        (ctx as? Activity)?.let(Kiosk::sync)
+                        ctx.findActivity()?.let(Kiosk::sync)
+                        onKioskChanged(it)
                     })
                 }
                 var hide by remember(tick) { mutableStateOf(DeviceManager.hiddenApps(ctx).isNotEmpty()) }
@@ -134,6 +144,7 @@ fun DeviceCard() {
             TextButton(onClick = {
                 confirmRelease = false
                 Kiosk.set(ctx, false)
+                onKioskChanged(false)
                 (ctx as? Activity)?.let { runCatching { it.stopLockTask() } }
                 lines = listOf(DeviceManager.release(ctx)); tick++
             }) { Text("Stop managing") }

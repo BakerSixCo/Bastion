@@ -35,6 +35,7 @@ fun MeshComposeDialog(initial: String, onDismiss: () -> Unit) {
     val bytes = MeshBridge.byteLength(text)
     val tooLong = bytes > MeshBridge.MAX_BYTES
     AlertDialog(
+        properties = androidx.compose.ui.window.DialogProperties(securePolicy = androidx.compose.ui.window.SecureFlagPolicy.SecureOn),
         onDismissRequest = onDismiss,
         title = { Text("Mesh message") },
         text = {

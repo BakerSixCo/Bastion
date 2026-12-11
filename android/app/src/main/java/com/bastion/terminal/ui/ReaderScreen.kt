@@ -41,8 +41,9 @@ private const val MAX_DISPLAY_CHARS = 400_000
 fun ReaderScreen(docId: Long, query: String, onClose: () -> Unit) {
     val ctx = LocalContext.current
     val store = remember { LibraryStore.get(ctx) }
-    var meta by remember { mutableStateOf<DocMeta?>(null) }
-    var text by remember { mutableStateOf<String?>(null) }
+    var meta by remember(docId) { mutableStateOf<DocMeta?>(null) }
+    var text by remember(docId) { mutableStateOf<String?>(null) }
+    SecureScreen(enabled = meta?.isNote != false)
     var original by remember(docId) { mutableStateOf<PageTarget?>(null) }
     var showOriginal by rememberSaveable(docId) { mutableStateOf(false) }
     LaunchedEffect(docId) {

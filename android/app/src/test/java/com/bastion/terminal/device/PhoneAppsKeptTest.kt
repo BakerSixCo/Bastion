@@ -56,8 +56,8 @@ class PhoneAppsKeptTest {
         val apps = read("ui/AppsGrid.kt")
         assertTrue("Phone tile opens the dialer", "Intent(Intent.ACTION_DIAL)" in apps)
         assertTrue("Messages tile opens the messaging app", "Intent.CATEGORY_APP_MESSAGING" in apps)
-        assertTrue("Phone settings opens Android Settings, from BASTION Settings",
-            "Settings.ACTION_SETTINGS" in read("ui/SettingsScreen.kt") && "Text(\"Phone settings\")" in read("ui/SettingsScreen.kt"))
+        assertTrue("Phone settings uses the kiosk-aware action",
+            "KioskPolicy.phoneSettingsAction(kiosk)" in read("ui/SettingsScreen.kt") && "Text(\"Phone settings\")" in read("ui/SettingsScreen.kt"))
         val manifest = read("AndroidManifest.xml")
         assertTrue("manifest must query DIAL and SENDTO smsto", "android.intent.action.DIAL" in manifest && "smsto" in manifest)
     }

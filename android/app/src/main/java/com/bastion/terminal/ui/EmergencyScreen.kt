@@ -318,6 +318,7 @@ private fun SourceDialog(flow: Flow, n: Node, onDismiss: () -> Unit) {
 
 @Composable
 private fun LogView(session: FlowSession, test: Boolean, onClose: () -> Unit) {
+    SecureScreen()
     var confirmClear by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize()) {
         if (test) TestBanner()
