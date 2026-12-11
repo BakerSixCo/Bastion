@@ -1,7 +1,7 @@
 ---
 id: gps-off-1
 lane: A
-status: ready
+status: done  # blessed 12-10 (Claude): merged 0bdd26d6; Location off/on and settings-in-task checked on emulator
 order: 2
 branch: chatgpt/gps-off-1
 updated: 2026-12-10 06:10

@@ -1,7 +1,7 @@
 ---
 id: one-message-1
 lane: A
-status: ready
+status: done  # blessed 12-10 (Claude): merged 0bdd26d6 with gps-off-1 and harden-1; JVM 546/0 failures on PC
 order: 1
 branch: chatgpt/one-message-1
 updated: 2026-12-10 06:10

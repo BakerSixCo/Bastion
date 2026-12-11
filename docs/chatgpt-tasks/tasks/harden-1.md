@@ -1,7 +1,7 @@
 ---
 id: harden-1
 lane: A
-status: ready
+status: done  # blessed 12-10 (Claude): merged 0bdd26d6 with idle-lock hold during directions; kiosk and PIN device checks wait for a clean AVD
 order: 3
 branch: chatgpt/harden-1
 updated: 2026-12-10 06:10

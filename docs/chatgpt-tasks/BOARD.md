@@ -9,10 +9,9 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 1 | [one-message-1: enforce one whole message per radio answer in code (Claude 11-30)](tasks/one-message-1.md) | ready | `chatgpt/one-message-1` |
-| 2 | [gps-off-1: say plainly when Location is off (found on the Galaxy S24+, Claude 11-30)](tasks/gps-off-1.md) | ready | `chatgpt/gps-off-1` |
-| 3 | [harden-1: phone hardening that needs no owner decision (design audit items 6, 15, Claude 11-30)](tasks/harden-1.md) | ready | `chatgpt/harden-1` |
-| 4 | [wipe-2: a wipe that really erases (owner decision 11-30)](tasks/wipe-2.md) | ready | `chatgpt/wipe-2` |
+| 4 | [wipe-2: a wipe that really erases, stage 1 (owner decision 11-30)](tasks/wipe-2.md) | fix | `chatgpt/wipe-2b` |
+
+- Blocked: [wipe-3](tasks/wipe-3.md)
 
 ## Lane C
 
@@ -25,4 +24,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 
-Done: 27 task files (status `done`).
+Done: 30 task files (status `done`).
