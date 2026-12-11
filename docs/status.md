@@ -71,9 +71,25 @@ first start and can be resumed. Lane A wrote it; Claude reviewed it and fixed it
   Tuning: a 16 MB page cache and memory security off, on every connection. Library search reads whole documents for
   its snippets, which is where the encryption cost shows.
 - **Tested on the PC:** 555 JVM tests, lint, and the release build.
+- **Release build (R8), tested on emulator (12-11, new clean AVD `Bastion_Clean`):**
+  - The pre-wipe-3 release build was installed first and given a ZIM and two documents. It was then updated to the
+    wipe-3 release build, keeping its data.
+  - SQLCipher loaded and keyed. Both documents were still listed and searchable after the migration.
+  - `release-smoke.ps1` passed: ZIM search, PDF import, and library search finding the new PDF with no AI answer.
+    The script was out of date: it opened the Ask tab, which Guides replaced on 12-07, and it read queries from the
+    log, which release builds do not write. It now opens library search from Guides and reads result counts and the
+    screen.
+- **S24+ (owner "Yes", 12-11):**
+  - Before the update, library + reference search took 2.3–3.7 s (median about 2.6 s, 6 searches); the library held
+    2,048 documents.
+  - The wipe-3 release build installed as an update. adb lost the phone as soon as BASTION started. BASTION is the
+    phone's device owner, and in release builds kiosk mode turns off USB debugging (harden-1, merged 12-10). That
+    hardening's device-owner checks had not been run, and I did not flag it before installing.
+  - The kiosk switch did not say it turns off USB debugging. It now says so, and `phone-check.ps1` gives that hint
+    when it finds no phone.
+  - Migration and search speed on the S24+ are not yet verified: they wait until the owner turns kiosk mode off and
+    USB debugging back on.
 - **Not tested:**
-  - the R8 release smoke test: it needs a second emulator, and there was not enough RAM or disk;
-  - speed and migration on the S24+;
   - the wipe itself on a device (it is never run in an instrumented test);
   - recovery from physical flash.
 

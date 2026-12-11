@@ -104,7 +104,14 @@ fun DeviceCard(onKioskChanged: (Boolean) -> Unit) {
                         Text("Lock phone to BASTION", style = MaterialTheme.typography.titleSmall)
                         Text(
                             "Keeps BASTION, companion apps, Phone, Messages, the file picker and apps you add available. " +
-                                "Blocks factory reset in Settings, safe boot, adding users and USB file transfer.",
+                                // Release builds also block USB debugging (KioskPolicy); seen on the S24+ 12-11, unsaid.
+                                if (com.bastion.terminal.BuildConfig.DEBUG) {
+                                    "Blocks factory reset in Settings, safe boot, adding users and USB file transfer."
+                                } else {
+                                    "Blocks factory reset in Settings, safe boot, adding users, USB file transfer and USB " +
+                                        "debugging. Turning this off allows them again; USB debugging must then be turned " +
+                                        "back on in Developer options."
+                                },
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )

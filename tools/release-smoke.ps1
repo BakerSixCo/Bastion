@@ -231,28 +231,46 @@ function Read-Log([string]$Marker) {
     return $log.Substring($pos + $Marker.Length)
 }
 
+function Open-LibrarySearch {
+    # Guides replaced the Ask tab (owner 12-07): library + reference passage search opens from Guides with
+    # "Search the library", and stays open when Guides is reopened (found 12-11, the old script waited for "Ask").
+    Tap-Node (Wait-Node '^Guides$' -Attempts 10)
+    Start-Sleep -Milliseconds 600
+    if ($null -ne (Find-Node (Get-Tree) '^Search library$' $package)) { return }
+    # The full guide list has the button only at its end; a topic no guide covers shows it at once.
+    try { Set-Input 'zzqxv'; Hide-Keyboard } catch {}
+    for ($i = 0; $i -lt 30; $i++) {
+        $tree = Get-Tree
+        if ($null -ne (Find-Node $tree '^Search library$' $package)) { return }
+        $button = Find-Node $tree '^Search the library$' $package
+        if ($null -ne $button) { Tap-Node $button; Start-Sleep -Milliseconds 800 } else { Swipe-Up }
+    }
+    throw 'Library search did not open from Guides.'
+}
+
 function Get-Preflight {
     # Shared media is a confirmation of presence. App state also covers other volumes
     # and the app-private fallback directories.
     $zimPath = "/sdcard/Android/media/$package/zim"
     $media = Invoke-Adb shell "if [ -d '$zimPath' ]; then ls -1 '$zimPath'; fi"
     $zimFiles = @($media -split "`n" | Where-Object { $_ -match '(?i)\.zim$' })
-    for ($i = 0; $i -lt 12; $i++) {
-        $tree = Get-Tree
-        $intro = Find-Node $tree 'No offline reference \(ZIM\)|Offline reference searched too:|Offline reference unavailable:' $package
-        if ($null -eq $intro) { continue }
-        $text = $intro.GetAttribute('text')
-        if ($text -match 'No offline reference' -and ($zimFiles.Count -gt 0 -or $i -lt 2)) { continue }
-        $zim = if ($text -match 'Offline reference searched too:') { 'ready' }
-               elseif ($text -match 'No offline reference') { 'absent' }
-               else { 'failed' }
-        $model = if ($text -match 'Local AI is not installed\.') { 'absent' }
-                 elseif ($text -match 'Local AI failed:') { 'failed' }
-                 elseif ($text -match 'A model is being imported') { 'importing' }
-                 else { 'present' }
-        return [pscustomobject]@{ Zim = $zim; Model = $model; Text = $text }
+    # A ready reference says nothing (owner 12-03); the search button names it, and is disabled until a query is
+    # typed, so these checks read text from any node. The ZIM notice shares one text block with the release warning.
+    # A phone with many ZIMs takes a while.
+    for ($i = 0; $i -lt 40; $i++) {
+        $texts = @((Get-Tree).SelectNodes('//node') | Where-Object { $_.GetAttribute('package') -eq $package } |
+            ForEach-Object { $_.GetAttribute('text') })
+        $zim = if ($texts -match '^Search library \+ reference$') { 'ready' }
+               elseif ($texts -match 'Offline reference unavailable:') { 'failed' }
+               elseif (($texts -match 'No offline reference \(ZIM\)') -and $zimFiles.Count -eq 0 -and $i -ge 2) { 'absent' }
+               else { $null }
+        if ($null -eq $zim) { Start-Sleep -Seconds 1; continue }
+        # Release builds have no chat model (AiAnswerPolicy, owner 12-07) and show one fixed warning instead.
+        $model = if ($texts -match '^Confirm with a doctor or specialist') { 'none (release policy)' }
+                 else { 'UNEXPECTED: AI intro shown' }
+        return [pscustomobject]@{ Zim = $zim; Model = $model }
     }
-    throw 'The Ask page did not resolve the ZIM/model preconditions.'
+    throw 'Library search did not resolve the ZIM precondition.'
 }
 
 function Invoke-ZimCheck([string]$State) {
@@ -268,8 +286,9 @@ function Invoke-ZimCheck([string]$State) {
     $marker = Begin-Log 'zim'
     Tap-Node $search
     for ($i = 0; $i -lt 30; $i++) {
+        # Release builds log counts and times only, never the query or file (SearchDiagnostics).
         $line = (Read-Log $marker) -split "`n" | Where-Object {
-            $_ -match 'BastionZim.*query=\[.*\].*zim=.*\.zim results=[1-9][0-9]*\s*$'
+            $_ -match 'BastionZim.*full-text search results=[1-9][0-9]* elapsedMs=\d+'
         } | Select-Object -First 1
         if ($line) {
             [void](Wait-Node '^Sources \(' -Attempts 7 -Scroll)
@@ -335,22 +354,26 @@ function Invoke-AiCheck([string]$State) {
     # not exercised here (release uses the model only for card tie-breaks on 12 GB+ phones); say so in the report.
     if ($script:Checks.PDF -ne 'PASS') { throw 'The fixture passage was not established by the PDF check.' }
     Tap-Node (Wait-Node '^.*Back$' -Attempts 5)
-    Tap-Node (Wait-Node '^Ask$')
+    Open-LibrarySearch
     Set-Input "What is $fixtureMarker about"
     Hide-Keyboard
-    $search = Wait-Node '^Search library(?: \+ reference)?$'
+    # The screen's heading is also "Search library": with a ZIM the button's text is unique; without one, the button
+    # is the later of the two nodes.
+    $search = if ($script:Checks.ZIM -eq 'PASS') { Wait-Node '^Search library \+ reference$' }
+              else { @((Get-Tree).SelectNodes('//node') | Where-Object { $_.GetAttribute('text') -eq 'Search library' -and
+                  $_.GetAttribute('enabled') -eq 'true' })[-1] }
+    if ($null -eq $search) { throw 'The library search button was not found.' }
     $retrievalMarker = Begin-Log 'ai-search'
     Tap-Node $search
-    $fixtureRetrieved = $false
-    for ($i = 0; $i -lt 30; $i++) {
-        $log = Read-Log $retrievalMarker
-        if ($log -match ('BastionAI.*retrieved .*release-smoke-' + $runId)) {
-            $fixtureRetrieved = $true
-            break
-        }
-        Start-Sleep -Seconds 1
+    $searched = $null
+    for ($i = 0; $i -lt 30 -and -not $searched; $i++) {
+        $searched = (Read-Log $retrievalMarker) -split "`n" | Where-Object { $_ -match 'BastionAI.*search results=[1-9][0-9]* elapsedMs=\d+' } |
+            Select-Object -First 1
+        if (-not $searched) { Start-Sleep -Seconds 1 }
     }
-    if (-not $fixtureRetrieved) { throw 'The current Ask search did not retrieve the PDF imported by this run.' }
+    if (-not $searched) { throw 'The library search logged no results.' }
+    # The query is not logged in release: the source list on screen must name this run's PDF.
+    [void](Wait-Node ('release-smoke-' + $runId) -Attempts 8 -Scroll)
     [void](Wait-Node '^No verified answers? (on this phone yet|for this yet)\. Read the sources below\.$' -Attempts 6 -Scroll)
     $generate = $null
     try { $generate = Find-Node (Get-Tree) '^Answer from these sources$' $package } catch {}
@@ -434,11 +457,14 @@ try {
     $start = Invoke-Adb shell am start -W -n "$package/.MainActivity"
     if ($start -notmatch '(?im)^Status:\s+ok') { throw "BASTION launch did not complete: $start" }
     Write-Host "[$script:TargetLabel] LAUNCH Status: ok"
-    $destination = Wait-Node '^Ask$|^(?:Enter (?:your )?)?PIN$' -Attempts 12
+    $destination = Wait-Node '^Guides$|^(?:Enter (?:your )?)?PIN$|^I agree$' -Attempts 12
     if ($destination.GetAttribute('text') -match 'PIN' -or $destination.GetAttribute('content-desc') -match 'PIN') {
         throw 'BASTION is locked. Open it normally before running the smoke test.'
     }
-    Tap-Node $destination
+    if ($destination.GetAttribute('text') -eq 'I agree') {
+        throw 'BASTION shows its terms. Read and accept them on the phone before running the smoke test.'
+    }
+    Open-LibrarySearch
     $preflight = Get-Preflight
     Write-Host "[$script:TargetLabel] PREFLIGHT ZIM=$($preflight.Zim), model=$($preflight.Model)"
     [void](Save-Screen 'preflight')

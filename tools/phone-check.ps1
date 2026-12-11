@@ -30,7 +30,9 @@ function Check([string]$name, [bool]$ok, [string]$detail, [string]$found = '') {
 function Info([string]$name, [string]$detail) { Write-Host "[INFO] $name - $detail" }
 
 $abi = A shell getprop ro.product.cpu.abi
-if (-not $abi) { throw 'No device found. Connect the phone with USB debugging on.' }
+# A release build in kiosk mode on a device-owner phone turns USB debugging off (KioskPolicy, harden-1): seen on the
+# S24+ 12-11, adb lost the phone the moment BASTION started after an update.
+if (-not $abi) { throw 'No device found. Connect the phone with USB debugging on. If BASTION is in kiosk mode (release build), turn kiosk mode off in BASTION first, then turn USB debugging back on in Developer options.' }
 $model = A shell getprop ro.product.model
 $sdk = [int](A shell getprop ro.build.version.sdk)
 Info 'Phone' "$model, Android $(A shell getprop ro.build.version.release) (SDK $sdk), $abi"
