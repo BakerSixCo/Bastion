@@ -1,0 +1,86 @@
+{
+ "about": "Frozen before guide-challenge-5 is opened, once (docs/chatgpt-tasks/guide-challenge-5-plan.md). guide_challenge.py --set-name guide-challenge-5 measure --open reads it only while this file is committed and unmodified and every pin holds. No holdout is opened with this set.",
+ "frozenOn": "2026-12-11",
+ "primary": "tools/knowledge/source-pilot/guide_door.py:candidate (revised, plus door 2 where the hybrid lists nothing: guide_door.CHOSEN, rule O at theta 0.30, at most one page, the hybrid's unknown words; Search(keep=False).half(), float16 vectors as the phone stores them; EmbeddingGemma 2 on LiteRT-LM 0.19.1, CPU)",
+ "final": {
+  "low": 0.63,
+  "high": 0.72,
+  "common": 0.2,
+  "min_score": 0.0,
+  "margin": -0.02,
+  "tau": null,
+  "fuse": 5
+ },
+ "goldenParity": "578/578 cases of guides-hybrid-golden.json listed identically by the hybrid candidate at freeze",
+ "candidates": {
+  "door": "tools/knowledge/source-pilot/guide_door.py:candidate",
+  "revised": "tools/knowledge/source-pilot/guide_tags.py:revised_candidate (the phone's search now, 12-09)",
+  "hybrid": "tools/knowledge/source-pilot/guide_hybrid.py:candidate (names-only meaning search; reported)"
+ },
+ "decision": [
+  "1. door replaces revised on the phone if, against revised on this set, paired by unit, all four hold: (1) more lay units pass, with an exact one-sided McNemar p < 0.05; (2) uncovered not-honest units have a one-sided 95% upper bound <= 5% (the standing bar); (3) uncovered honest is at least revised's minus 1% of the uncovered units, rounded down; (4) detail is at least revised's minus 2 units. It then needs a JVM golden test, an emulator parity check, and the owner's OK for the S24+.",
+  "2. Otherwise the phone keeps revised.",
+  "3. Reported, with no bar: each part by writer family; uncovered by kind (named, sibling, described); per shape and misspelled; nothing listed; the discordant units. Nothing is retuned; the set is spent once opened."
+ ],
+ "pins": {
+  "guide_tags.py": "a96f69027deea7f3765ed3f21ed7ec44208b969dfe96c7d5fe1b55cf050712fe",
+  "guide_hybrid.py": "4f8dd7ffcf03d096c56d71d6dd5e10a36d631c7ad204d63764bc62004436f7e6",
+  "guide_v2.py": "d491460e727185ead2cf70a0eb619df1ec87c447768964e34539c482afdd063d",
+  "guide_test.py": "8dcc8e9d69d8470bfac06cc12aec3b9730ad3c030021e8a925f739580c8c4f0f",
+  "guide_honest.py": "9e5b3abb0e2ffb284fe688c19e5319a19c97a088656b49759b851b107886358e",
+  "guide_challenge.py": "c4b3d60da55ce63bc20236207d5ef9fdbddc4fd950c7aca59b7a2fd71b09a7e4",
+  "questions.py": "5ba1144e683386c431fc58d3f1d716715812ffb5cbafaa52be0b8a7e54bc16c1",
+  "matcher.py": "419b147ca211d25f8f183e8d85906c6e67d863f9f27c673e5a37a14e059b8237",
+  "measure.py": "0b109636102bf4eeecf0949250dfce62d2460f76f7c0a5c908dad4afb46ed310",
+  "register.json": "7139f79679b2436859d8dd40d4dd36742093ded7f060f4df2137dbc33a163a26",
+  "guide-tags/tags.json": "c69c1ac14c870622687c17a3515a4975d344096b5e703ea396c60ae454443296",
+  "guide-tags/decoys.json": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb",
+  "guides-vectors.bin": "99045504f1f002a7ded338d5c162b9cf89728ca016151a7cbdef38f14733d2b2",
+  "snowballstemmer": "3.0.1",
+  "litert-lm": "0.19.1",
+  "lxml": "6.2.1",
+  "html5lib": "1.1",
+  "numpy": "2.5.5",
+  "embeddinggemma-2-740m.litertlm": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
+  "library-html": "ac861af5f48a7d87ac9f4af591f2b1c5b66929669d335fc84b006b1a9a0a4dc4",
+  "guide_door.py": "ed625f9890f1f3a558c85a7410acb6238b23538389faa6d201dcb643b8a68cb1",
+  "test_door.py": "c89a5c81d8ec0b748ac08672ce2138859a6260818d2954871d746f5fd4ff43e8",
+  "test_honest.py": "e8dc679b0f390ba8ae5f54cabd564a4751ed5d6590827c63f34352e89ec20678",
+  "guide-door/calibration.json": "d61aed718d2f85c6f6305fdc9803caf126767ecb52abcbbbe87be7403f1264b8"
+ },
+ "set": {
+  "file": ".sealed/guide-challenge-5.jsonl",
+  "sha256": "57da0040e114cdae1abbadf3f9236dc48c8fa757201c0b9e0c009baea7395f4d"
+ },
+ "bars": {
+  "uncovered": "door: a one-sided 95% Clopper-Pearson upper bound on not-honest units (honest: nothing listed, or a word of the topic's key terms named as in no guide, on every written shape) of at most 5%; honest at least revised's minus 1% of the uncovered units, rounded down; nothing listed reported",
+  "lay": "a right page (the target, or a page sharing a register topic) in the first 5 on every written shape; more units than revised with an exact one-sided McNemar p < 0.05",
+  "detail": "a heldBy page in the first 5 on every written shape; at least revised's minus 2 units",
+  "misspelled": "reported, no bar"
+ },
+ "results": "tools/knowledge/source-pilot/guide-challenge-5/results.json",
+ "label": "tested on the PC",
+ "chosen": {
+  "rule": "O",
+  "threshold": [
+   0.3
+  ]
+ },
+ "tests": {
+  "test_honest.py": "passed at freeze (OK)",
+  "test_door.py": "passed at freeze (OK)"
+ },
+ "power": {
+  "layUnits": 420,
+  "better": 5,
+  "heldOutRate": 0.0369,
+  "powerAtHeldOutRate": 0.9995,
+  "externalRate": 0.0134,
+  "externalGain": [
+   7,
+   524
+  ],
+  "powerAtExternalRate": 0.6611,
+  "note": "chance of at least 5 better lay units (exact one-sided McNemar p = 0.031 with 0 worse) at the set's actual lay size; reported before opening, no bar (amendment 12-10)"
+ }
+}

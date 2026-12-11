@@ -1,0 +1,173 @@
+{
+ "plan": "docs/chatgpt-tasks/guide-challenge-5-plan.md",
+ "set": {
+  "file": ".sealed/guide-challenge-5.jsonl",
+  "sha256": "57da0040e114cdae1abbadf3f9236dc48c8fa757201c0b9e0c009baea7395f4d",
+  "lines": 3592,
+  "sealed": true
+ },
+ "seed": "guide-challenge-5 2026-12-10",
+ "registerPagesChecked": 64,
+ "briefs": {
+  "auditor-brief.md": "814920cc560d1e9884fce7c77210386fb798f08a0fac4f27883fe09108e92e2e",
+  "writer-brief.md": "12e11b32801e759611ec53a783f8ecd8f99be3b85acf24ae8e5500dad57b4ecc"
+ },
+ "raw": {
+  "audit-1.json": "ca3339653a4735d56a03fc52d5bb8fcf6dce64edad79c247511f81d6a461c074",
+  "audit-2.json": "50eb2b126f03dea1c2a3cc2c606617c9cea54df007af8fbc4497d0a217d34481",
+  "audit-questions-1.json": "3777896eecd9f49f52e63666e44e7b6b7e7010763d7443a5b6310252fd09b4fe",
+  "audit-questions-2.json": "abf2f53936d0f804c7e9190837c678a12df52758f247e579026f7b67c1847981",
+  "detail-gemini.json": "7fc654b127bf5bce08a40bf8b0db4aa047fc8b078924ab4ad79a59a0389cf4ff",
+  "detail-phi-4.json": "925308a2842006c65b8a162da21fd048ec4518f9a76f3893839edbbf038fcea3",
+  "detail-qwen2.5-14b.json": "654bc52ca17d4d6cad9664f103379566c3d3f42b70654fb089e2a4a38ff47769",
+  "lay-gemini.json": "a63d5a89e73f234ab398dccd40fc85e2a874837c08591adc4a7557cc6cd01e1e",
+  "lay-phi-4.json": "1e97f937660e7949c94e4e100f5d7036e690cc02ea21e09374f5a76fd2647afd",
+  "lay-qwen2.5-14b.json": "d006edce9e0f3fad17f9140a58688f3613f0959892a7a146cf08c6a8b21dfba9",
+  "topics-gemini.json": "32e9ba96450a40c639da57882a99e0e598cc8ed6f7a464844a15a3c43e19f3b9",
+  "topics-phi-4.json": "2e0516e23e968cfee2f3e6b704bab459ef201f7d9b61b498bbfdf73ff4c7172f",
+  "topics-qwen2.5-14b.json": "05e7abd99194b6b3a09a88f1c16d0e4ca17191993dd3b7ff35345528548c10e3"
+ },
+ "counts": {
+  "uncovered": {
+   "units": 403,
+   "items": 1612,
+   "byShape": {
+    "keyword": 403,
+    "question": 403,
+    "spoken": 403,
+    "misspelled": 403
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 200,
+    "phi-4": 92,
+    "qwen2.5-14b": 111
+   },
+   "byDomain": {
+    "1": 7,
+    "2": 4,
+    "3": 10,
+    "4": 6,
+    "5": 11,
+    "6": 6,
+    "7": 10,
+    "8": 6,
+    "9": 10,
+    "10": 12,
+    "11": 6,
+    "12": 8,
+    "13": 11,
+    "14": 11,
+    "15": 8,
+    "16": 8,
+    "17": 10,
+    "18": 10,
+    "19": 8,
+    "20": 8,
+    "21": 9,
+    "22": 9,
+    "23": 12,
+    "24": 11,
+    "25": 11,
+    "26": 6,
+    "27": 8,
+    "28": 11,
+    "29": 10,
+    "30": 12,
+    "31": 5,
+    "32": 8,
+    "33": 9,
+    "34": 8,
+    "35": 8,
+    "36": 10,
+    "37": 9,
+    "38": 9,
+    "39": 8,
+    "40": 7,
+    "": 53
+   },
+   "decoyTopic": 1,
+   "byKind": {
+    "named": 170,
+    "described": 180,
+    "sibling": 53
+   },
+   "byWriterAndKind": {
+    "gemini/described": 79,
+    "gemini/named": 80,
+    "gemini/sibling": 41,
+    "phi-4/described": 49,
+    "phi-4/named": 39,
+    "phi-4/sibling": 4,
+    "qwen2.5-14b/described": 52,
+    "qwen2.5-14b/named": 51,
+    "qwen2.5-14b/sibling": 8
+   }
+  },
+  "lay": {
+   "units": 420,
+   "items": 1680,
+   "byShape": {
+    "keyword": 420,
+    "question": 420,
+    "spoken": 420,
+    "misspelled": 420
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 171,
+    "phi-4": 147,
+    "qwen2.5-14b": 102
+   }
+  },
+  "detail": {
+   "units": 75,
+   "items": 300,
+   "byShape": {
+    "keyword": 75,
+    "question": 75,
+    "spoken": 75,
+    "misspelled": 75
+   },
+   "noTypo": 0,
+   "byWriter": {
+    "gemini": 25,
+    "phi-4": 25,
+    "qwen2.5-14b": 25
+   },
+   "byKind": {
+    "medicine": 25,
+    "place": 11,
+    "gear": 11,
+    "condition": 15,
+    "population": 10,
+    "symptom": 3
+   }
+  },
+  "droppedByWriter": {
+   "gemini": {
+    "uncovered: the auditor found a page": 16
+   },
+   "phi-4": {
+    "lay: the auditor picked no right page": 1,
+    "uncovered: the auditor found a page": 10
+   },
+   "qwen2.5-14b": {
+    "lay: same wording as another unit or the pilot": 1,
+    "uncovered: overlaps an earlier topic": 2,
+    "uncovered: the auditor found a page": 13
+   }
+  }
+ },
+ "dropped": {
+  "lay: same wording as another unit or the pilot": 1,
+  "lay: the auditor picked no right page": 1,
+  "uncovered: overlaps an earlier topic": 2,
+  "uncovered: the auditor found a page": 39
+ },
+ "writer": {
+  "gemini_topics.py": "e18f15b539ec5d999d05508e06919dea48abae29e5fe6db5f5fe358711408aaf",
+  "qwen_writer.py": "059fbb3cf8ff057724616254bf777cafb7146d3696114678df4d17e19bd0328f"
+ },
+ "decoys": "68dac81f2852d2fda368122afcd0d76d72ba76972886e7a4a324ed37f99c7abb"
+}
