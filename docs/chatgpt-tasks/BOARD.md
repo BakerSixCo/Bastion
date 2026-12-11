@@ -9,9 +9,7 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 | # | Task | Status | Branch |
 |---|---|---|---|
-| 4 | [wipe-2: a wipe that really erases, stage 1 (owner decision 11-30)](tasks/wipe-2.md) | fix | `chatgpt/wipe-2b` |
-
-- Blocked: [wipe-3](tasks/wipe-3.md): needs owner OK to add SQLCipher for Android (new pinned dependency)
+| 5 | [wipe-3: crypto-erase on ordinary installs (stage 2 of the 11-30 wipe decision)](tasks/wipe-3.md) | ready | `chatgpt/wipe-3` |
 
 ## Lane C
 
@@ -24,4 +22,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 
-Done: 30 task files (status `done`).
+Done: 31 task files (status `done`).

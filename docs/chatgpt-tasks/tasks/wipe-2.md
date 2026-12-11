@@ -1,7 +1,7 @@
 ---
 id: wipe-2
 lane: A
-status: fix
+status: done  # blessed 12-10 (Claude): merged 990fd246; JVM on PC; device-owner reset and wording wait for a clean AVD
 order: 4
 branch: chatgpt/wipe-2b
 updated: 2026-12-10 17:50

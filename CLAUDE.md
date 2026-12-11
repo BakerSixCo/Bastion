@@ -115,7 +115,9 @@ versions.
 
 Also pinned (12-01, owner-approved): `org.meshtastic:protobufs-jvm` 2.8.2 (the Android build needs compileSdk 37),
 `usb-serial-for-android` 3.12.0 (JitPack, scoped to its one group), Vosk `vosk-android` 0.3.75 with JNA 5.17.0 (aar;
-5.13.0 is not 16 KB page-aligned), and MapLibre 13.7.1 + OkHttp 4.12.0 as **debugImplementation only** (spike). Every
+5.13.0 is not 16 KB page-aligned), and MapLibre 13.7.1 + OkHttp 4.12.0 as **debugImplementation only** (spike). For
+the wipe's crypto-erase (owner 12-10, "Yes" to adding SQLCipher; task wipe-3): SQLCipher for Android 4.21.0 (Zetetic
+BSD-style; brings androidx.sqlite 2.7.0) and Tink 1.24.0 (Apache-2.0; the 11-30 wipe spec's "optionally Tink"). Every
 artifact's SHA-256 is in `gradle/verification-metadata.xml`: after adding or changing a dependency, regenerate with
 `--refresh-dependencies --write-verification-metadata sha256` (a warm cache misses parent POMs and CI then fails).
 Lint is a gate (`app/lint-baseline.xml`, warnings are errors); CI (`.github/workflows/android.yml`) runs JVM tests and
