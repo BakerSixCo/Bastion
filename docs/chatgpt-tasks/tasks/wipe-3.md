@@ -1,7 +1,7 @@
 ---
 id: wipe-3
 lane: A
-status: ready
+status: done  # blessed 12-10 (Claude): merged with review + emulator fixes (2a27c788); release smoke and S24+ speed not yet measured
 order: 5
 branch: chatgpt/wipe-3
 updated: 2026-12-10 18:20

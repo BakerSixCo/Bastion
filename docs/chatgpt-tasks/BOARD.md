@@ -5,12 +5,6 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 
 **Now:** **ChatGPT reset Thu 12-10; the lanes are back (owner 12-10: "Chat got should be ready to rock"), run headless by Claude through the Codex CLI (`tools/chatgpt/lane_run.py`; owner: "I want to work through you and you interact with our models").** The source-card pipeline Claude took on 12-07 is built and blessed. Guides (official pages, word for word) replaced Ask and the chat model is out of release builds (owner 12-07); Guides search is Claude's work (guide-challenge-5 runs now), so no lane touches `guide/` or `tools/knowledge/source-pilot/`. Open work, in order: Lane A (phone code) runs `one-message-1`, `gps-off-1`, `harden-1`, `wipe-2`; Lane B (library data) runs `lib-overlap-5`, then `library-coverage-map-1`; Lane C runs `redbook-extract-1-fix` (Docling in place of markdownify). Lane D has no open work: `lib-medical-labels-1` waits on section records, and the written-card gate tasks stay parked (no medical text of ours ships, build-sheet decision 22). Lane E stays decommissioned.
 
-## Lane A
-
-| # | Task | Status | Branch |
-|---|---|---|---|
-| 5 | [wipe-3: crypto-erase on ordinary installs (stage 2 of the 11-30 wipe decision)](tasks/wipe-3.md) | ready | `chatgpt/wipe-3` |
-
 ## Lane C
 
 - Parked: [lib-headings-4-fix](tasks/lib-headings-4-fix.md)
@@ -22,4 +16,4 @@ open tasks top to bottom; `checkin.py` prints the lane's list with live progress
 - Parked: [hazard-register-1](tasks/hazard-register-1.md)
 - Parked: [natural-defects-1](tasks/natural-defects-1.md)
 
-Done: 31 task files (status `done`).
+Done: 32 task files (status `done`).

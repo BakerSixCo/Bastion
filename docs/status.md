@@ -41,6 +41,42 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### Wipe crypto-erase, stage 2: private stores encrypted (wipe-3, 2026-12-10, owner "Yes" to SQLCipher)
+
+A Tink keyset, wrapped by a non-exportable Android Keystore key, encrypts BASTION's private stores:
+- SQLCipher: the library index and the mesh inbox;
+- streaming AEAD: library originals and extracted text;
+- AEAD: the casualty log, the TAK package and the approved radios.
+
+The wipe deletes the Keystore key first (NIST SP 800-88 cryptographic erase), then the files. Existing data migrates on
+first start and can be resumed. Lane A wrote it; Claude reviewed it and fixed it on the emulator (2a27c788).
+- **Tested on emulator:**
+  - **Migration over the emulator's real data:** 304 documents with a 160 MB index, about 100 s for the index and
+    165 s for the files. Afterwards every store is encrypted on disk, with the same document count and size. The
+    data was backed up to the PC first.
+  - **Device tests pass:** `EncryptedDatabaseTest`, `OriginalPdfTest`, `AppLockTest`, `MeshAuthorizationTest`,
+    `OriginalPdfScreenUiTest`, `DocImportTest`, `PackScopeTest` and `SendToAtakDeviceTest` (ATAK installed).
+  - **Evals:** `RetrievalEvalTest` 13/13. `ZimRetrievalEvalTest` 13/14: the same CPR miss and average passage length
+    the base has recorded on this WikiMed file since 12-07.
+- **Found on the emulator and fixed:**
+  - Migration crashed BASTION. SQLite's ATTACH opens with the source's flags, which lacked CREATE_IF_NECESSARY.
+  - An encryption or key failure crashed every start. Now the Library and Mesh screens say why and list nothing.
+- **Search speed (tested on emulator, `LibrarySearchSpeedTest`, BASTION's own library):**
+
+  | | Plain SQLite (median) | SQLCipher, tuned (median) |
+  |---|---|---|
+  | Library search | 467–508 ms | 1,385–1,664 ms |
+  | Retrieve | 162–193 ms | 288–319 ms |
+
+  Tuning: a 16 MB page cache and memory security off, on every connection. Library search reads whole documents for
+  its snippets, which is where the encryption cost shows.
+- **Tested on the PC:** 555 JVM tests, lint, and the release build.
+- **Not tested:**
+  - the R8 release smoke test: it needs a second emulator, and there was not enough RAM or disk;
+  - speed and migration on the S24+;
+  - the wipe itself on a device (it is never run in an instrumented test);
+  - recovery from physical flash.
+
 ### Guides filter: common words need a rarer one (2026-12-08, owner "Yes")
 
 The phone's Guides filter now uses Elasticsearch's common-terms rule over "any word" (`guide/GuideFilter.kt`; the PC
