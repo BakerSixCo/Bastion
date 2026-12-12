@@ -121,6 +121,22 @@ Milestone 2.
    references and maps (microSD preferred). Judged, to confirm on phones: ≥8 GB RAM (12 GB for
    Gemma 4 E4B), a mid-range chip, OpenCL GPU optional (CPU fallback). Per-phone measurements to
    record: model load time, tokens/s, app RAM, battery per hour, routing time on a state pack.
+10. **JS8Call over HF: maybe** (owner 2026-12-11, "Log it as a maybe"; not planned, not started). This is long-range
+    text over HF radio, hundreds to thousands of miles with no infrastructure, beyond Meshtastic's range.
+    - JS8Android, the official Android port of JS8Call, has had stable releases since 2026-09. It is GPL-3.0 and
+      published as GitHub APKs, so it needs no Google account.
+    - It sends and receives, and it controls the radio over USB.
+    - It has no API for other apps: no share target, and no local API like the desktop version's.
+    - If taken up, follow the reuse rule. Add it as a kit companion app (like Meshtastic and ATAK), test it on the Pixel
+      9a with a real radio, and ask upstream for a share target or API before any BASTION code. Do not embed the engine.
+    - Needs:
+      - an amateur licence to transmit (in the US, General for the usual JS8 frequencies; Technician only on 10 m);
+      - an HF radio, such as a (tr)uSDX, and a wire antenna;
+      - the owner's OK to download the APK.
+    - Limits:
+      - no encryption on amateur bands, so all traffic is public;
+      - slow, about a minute per short message;
+      - the phone's one USB-C port is shared with the planned radio pod.
 
 ## Licensing watchlist (for resale ambitions)
 
