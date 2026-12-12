@@ -163,8 +163,10 @@ first start and can be resumed. Lane A wrote it; Claude reviewed it and fixed it
     - Search speed, measured the same way as before the update (rattle snake bite, water purification bleach,
       hypothermia treatment, twice each; the time BASTION logs per search): 2,190–3,406 ms, median 2,905 ms, against
       2,329–3,698 ms, median 2,646 ms, before encryption. The median is about 10% slower.
-    - `phone-check.ps1`: everything passes except device owner and home screen, because BASTION is no longer device
-      owner. The phone has no accounts, so `provision.ps1` can set it again.
+    - `phone-check.ps1`: everything passed except device owner and home screen, because BASTION was no longer device
+      owner. With the owner's "Yes", Claude set it again over USB (`provision.ps1`'s `dpm set-device-owner` step; the
+      phone has no accounts) and tapped "Apply setup" (permissions, Location, home screen). Kiosk stayed off and adb
+      stayed connected. `phone-check.ps1` then passed every check.
   - Not verified on the S24+: that the stores are encrypted on disk (a release build cannot be read over adb; checked
     on the emulator), and kiosk mode on this build.
 - **Not tested:**
