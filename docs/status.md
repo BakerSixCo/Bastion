@@ -154,9 +154,19 @@ first start and can be resumed. Lane A wrote it; Claude reviewed it and fixed it
     hardening's device-owner checks had not been run, and I did not flag it before installing.
   - The kiosk switch did not say it turns off USB debugging. It now says so, and `phone-check.ps1` gives that hint
     when it finds no phone.
-  - Migration and search speed on the S24+ are not yet verified. They wait until the owner turns kiosk mode off,
-    restarts the phone (the build on it needs the restart, see the harden-1 checks above), and turns USB debugging back
-    on.
+  - The owner turned kiosk off, restarted the phone and turned USB debugging back on; adb came back. BASTION was no
+    longer device owner by then (only Samsung's own Knox Guard admin was listed) and no user restrictions were in force.
+  - **Tested on Galaxy S24+ (12-11, release build from d8d23c3f, APK SHA-256 e53688ed…):**
+    - It installed as an update. No BASTION crash or ANR is on record since the morning's wipe-3 install.
+    - Migration: SQLCipher loads, the Library still lists 2,048 documents, and library + reference search returns 5
+      sources for each question.
+    - Search speed, measured the same way as before the update (rattle snake bite, water purification bleach,
+      hypothermia treatment, twice each; the time BASTION logs per search): 2,190–3,406 ms, median 2,905 ms, against
+      2,329–3,698 ms, median 2,646 ms, before encryption. The median is about 10% slower.
+    - `phone-check.ps1`: everything passes except device owner and home screen, because BASTION is no longer device
+      owner. The phone has no accounts, so `provision.ps1` can set it again.
+  - Not verified on the S24+: that the stores are encrypted on disk (a release build cannot be read over adb; checked
+    on the emulator), and kiosk mode on this build.
 - **Not tested:**
   - the wipe itself on a device (it is never run in an instrumented test);
   - recovery from physical flash.
