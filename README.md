@@ -2,17 +2,16 @@
 
 # BASTION
 
-**A free, open-source Android app for when there is no signal.** Offline maps, an offline reference library,
-first-aid and survival cards, and text messaging over Meshtastic radios. No account, no ads, no tracking, and it never
-connects to the internet.
+**An Android app for when there is no signal.** It puts official first-aid and survival guides, an offline library,
+offline topo maps with routes, and team messaging over Meshtastic radios on one phone. Free and open source. No
+account, no ads, no tracking, and it never connects to the internet.
 
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 ![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84)
 [![CI](https://github.com/BakerSixCo/Bastion/actions/workflows/android.yml/badge.svg)](https://github.com/BakerSixCo/Bastion/actions/workflows/android.yml)
 
 > [!IMPORTANT]
-> **In development, not ready for field use.** There is no download yet; you can build it from source. The first-aid
-> and survival cards are being checked and do not ship in the app until they pass. [You can help check them.](#help-wanted)
+> **In development, not ready for field use.** There is no release download yet. You can build it from source.
 
 <p align="center">
   <img src="docs/screens/readme/home.webp" width="240" alt="Home screen: emergency button, battery, GPS and radio state, companion apps, position and mesh inbox">
@@ -24,62 +23,69 @@ BASTION stands for *Backcountry AI & Situational Terminal for Information & Off-
 hikers, search-and-rescue teams, preppers and anyone who may need to look something up, find their way or reach their
 group where phones do not work.
 
-## What it does
+## Features
 
-- **Offline maps.** USGS topo, public land (BLM), trails, forest roads, streams, shaded relief, steepness, an MGRS
-  grid, and sun and shade. Walking routes are worked out on the phone from elevation; driving routes use OpenStreetMap
-  roads and cross state lines. Every route says what it cannot know: rivers, small cliffs, deadfall, snow, closures,
-  private land. Map packs are built on a PC and copied to the phone; BASTION never downloads map data.
-- **Offline library.** Import PDFs, text and your own notes, and search them all at once together with offline
-  references such as WikiMed (Kiwix ZIM files). Every result opens the original page.
-- **Field cards.** Short steps for emergencies (bleeding, hypothermia, snakebite, safe water and more), each line
-  quoted word for word from an official source: US Army, CDC, FEMA, EPA, the military's Joint Trauma System, WHO and
-  others. Ask in your own words; BASTION shows the matching card, or says plainly that it has none and shows what to
-  read instead.
-- **Off-grid messaging** with the [Meshtastic](https://meshtastic.org) app and a LoRa radio: a mesh inbox, positions
-  and bearings to teammates, and, off by default, automatic replies to radios you approve, so a person with only a
-  radio can ask for a card. With ATAK, BASTION also shows the team's alerts, markers and routes (read-only).
-- **Field tools.** Bleach-for-water calculator, MOA/MRAD, windage and elevation, north star, moon and twilight.
-  Push-to-talk questions use a voice recognizer that runs on the phone.
-- **Lock and wipe.** An optional app PIN, and a wipe PIN that erases BASTION's private data.
+### Guides
+- Official first-aid and survival pages from the CDC, the National Park Service, MedlinePlus (National Library of
+  Medicine), NOAA, FEMA and other US government sources. Each is shown word for word, with its publisher and edition.
+- Browse by topic, or type or speak a few words to find pages by topic name, heading and meaning. Search finds pages;
+  it never writes an answer. Words that appear in no guide are named.
+- One tap on **EMERGENCY** opens the most urgent pages, your position in large print, and "walk back the way I came".
 
-## How it keeps answers honest
+### Library
+- Import PDFs, text files and your own notes. Search them together with offline references in Kiwix's ZIM format,
+  such as WikiMed. Each result shows the matching passage and opens the original page.
+- Packs group documents for a trip, a hunt or a team, each with its own search setting.
 
-- **Nothing on screen is written by AI.** Answers are cards written and checked ahead of time. The phone only picks
-  the card that matches your question, or tells you it is not covered.
-- **Every card line is quoted from its source,** and code checks that every number in a line appears in the quote.
-  Cards then go through independent reviews, and people who do this work for real (paramedics, EMTs, nurses, search
-  and rescue, survival instructors) check them.
-- **Nothing is faked.** No GPS fix, no radio, no card, no model: the app says so.
-- **Nothing written by AI goes out over the radio.**
+### Maps and navigation
+- Offline map packs: USGS topo, BLM public land, trails, forest roads, streams, shaded relief, steepness, an MGRS
+  grid, and sun and shade.
+- Walking routes are worked out on the phone from elevation. Driving routes use OpenStreetMap roads, cross state
+  lines, offer up to three choices and avoid roads you mark blocked.
+- Every route lists what it cannot know: rivers, small cliffs, deadfall, snow, closures and private land.
+- Your position in MGRS and latitude/longitude, and a trail recorder that guides you back the way you came.
+- Map packs are built on a PC from public data and copied to the phone. The app never downloads map data.
+
+### Team messaging (Meshtastic)
+- A mesh inbox for messages that reach the [Meshtastic](https://meshtastic.org) app through a LoRa radio. You can
+  reply from the inbox.
+- Distance and bearing to teammates, and a "Send HELP by mesh" message from the position page.
+- Optional automatic replies, off by default, to radios you approve: where a unit is (`@`) and map pins (`+`).
+- With ATAK-CIV, the team's alerts, markers, routes and shapes are shown read-only.
+
+### Field tools
+Bleach-for-water calculator, MOA/MRAD, windage and elevation, north star, moon and twilight.
+
+### Security
+- An optional app PIN, and a wipe PIN. BASTION's private data is encrypted with a key kept in the phone's hardware
+  keystore. The wipe destroys that key first, then the files.
+- **Dedicated-phone mode.** On a phone set up for it, BASTION becomes the device manager and the home screen. It
+  installs its companion apps from a local kit folder and can lock the phone to BASTION and those apps. Its wipe PIN
+  then erases the whole phone.
+
+## Principles
+
+- **Offline only.** BASTION's one network connection is to the Meshtastic app on the same phone (127.0.0.1). An
+  automated test fails the build if any other network code appears.
+- **No AI-written answers.** Guides and library results are the publishers' own words. Nothing written by AI is shown
+  as an answer or sent over the radio.
+- **Limited on-phone AI.** It is used only for speech recognition (push-to-talk) and to rank guide pages by meaning.
+  Both models run on the phone.
+- **Computed, not generated.** Every route, distance, bearing and position is calculated.
+- **Honest states.** With no GPS fix, no radio, no model or a missing file, the app says so instead of pretending.
 
 ## Privacy
 
-- **It never connects to the internet.** Its only network connection is to the Meshtastic app on the same phone
-  (127.0.0.1), and an automated test fails if any other network code appears.
-- No accounts, no analytics, no ads. Phone backups are off, and your position is kept in memory only.
-- Free and not for sale. Nobody makes money from BASTION.
+- No accounts, analytics or ads.
+- Phone backups are off. Your position and trail are kept in memory only.
+- Message text and keys are never written to logs.
 
-## Help wanted
+## Requirements
 
-BASTION is a community project, and most of the help it needs is not code.
-
-- **Check the cards.** If you are a paramedic, EMT, nurse, physician, wilderness medic, survival or SAR instructor,
-  or work in emergency management or public health, one batch is about 6 cards and takes under an hour on a phone.
-  [Volunteer here](https://github.com/BakerSixCo/Bastion/issues/new?template=volunteer-review.yml).
-- **Report a problem with a card** with [this form](https://github.com/BakerSixCo/Bastion/issues/new?template=card-problem.yml).
-- **Test it** on your phone and radios, and [report bugs](https://github.com/BakerSixCo/Bastion/issues/new/choose).
-
-Details are in [CONTRIBUTING.md](CONTRIBUTING.md). Volunteers who chose to be credited are listed in
-[CONTRIBUTORS.md](CONTRIBUTORS.md).
-
-## What you need
-
-- An Android 10 or newer phone with a 64-bit (arm64) processor. Maps, the library and cards work on any such phone;
-  the optional on-phone AI model needs 12 GB of memory. Development and testing use a Samsung Galaxy S24+ and the
-  Android emulator.
-- For messaging: the Meshtastic app and a Meshtastic radio. Optional: ATAK-CIV for the team picture, Kiwix for
-  reading ZIM files.
+- Android 10 or newer on a 64-bit (arm64) phone.
+- Room for map packs and reference files, which can run to tens of gigabytes. Reference files can go on an SD card.
+- For messaging: the Meshtastic app and a Meshtastic radio.
+- Optional: ATAK-CIV and Kiwix.
 
 ## Build from source
 
@@ -89,36 +95,39 @@ cd android
 ./gradlew :app:testDebugUnitTest    # unit tests
 ```
 
-Needs JDK 17 or newer and the Android SDK (platform 36, build-tools 35.0.0), or open `android/` in Android Studio.
-Install the `arm64-v8a` APK on a phone, `x86_64` on the emulator. Map packs are built with `tools/map-build.ps1`, and
-a phone is set up with `tools/provision.ps1` (Windows PowerShell).
+- You need JDK 17 or newer and the Android SDK (platform 36, build-tools 35.0.0), or open `android/` in Android Studio.
+- Install the `arm64-v8a` APK on a phone, or `x86_64` on the emulator.
+- Map packs are built with `tools/map-build.ps1`.
+- `tools/provision.ps1` (Windows PowerShell, over USB) sets a phone up. It copies the map packs, reference files and
+  models, and can make BASTION the device manager on a phone that has no accounts.
 
 ## Documentation
 
 - [docs/FAQ.md](docs/FAQ.md): questions and answers.
-- [docs/build-sheet.md](docs/build-sheet.md): specifications, component choices and open decisions.
-- [docs/status.md](docs/status.md): progress and test results, each labelled emulator, named phone, simulated or not
-  tested.
-- [CLAUDE.md](CLAUDE.md): the project's rules and decisions. BASTION is built with help from AI coding assistants
-  (Claude and others) working under these rules; the maintainer sets the direction, and every change is tested.
+- [docs/build-sheet.md](docs/build-sheet.md): specifications and component choices.
+- [docs/status.md](docs/status.md): progress and test results.
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License and credits
 
 - **Code:** [GPL-3.0](LICENSE).
-- **Card text** keeps its sources' terms. Most quotes are from US government works, which are public domain. Quotes
-  from WHO and ICRC's *Basic Emergency Care* (2018) are © WHO and ICRC, used under
-  [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/).
-- **Map data:** USGS and BLM (public domain); roads © [OpenStreetMap](https://www.openstreetmap.org/copyright)
+- **Guide pages** are works of the US government. Reference files keep their publishers' terms.
+- **Map data:** USGS and BLM (public domain). Roads © [OpenStreetMap](https://www.openstreetmap.org/copyright)
   contributors (ODbL).
-- **Built on** [Kiwix](https://kiwix.org) (libkiwix, GPL-3.0), [Meshtastic](https://meshtastic.org) protobufs
-  (GPL-3.0), Google's LiteRT-LM (Apache-2.0), PdfBox-Android (Apache-2.0) and [Vosk](https://alphacephei.com/vosk/)
-  (Apache-2.0).
+- **Built on:**
+  - [Kiwix](https://kiwix.org) (libkiwix, GPL-3.0) and [Meshtastic](https://meshtastic.org) protobufs (GPL-3.0);
+  - Google's LiteRT-LM and EmbeddingGemma (Apache-2.0);
+  - [Vosk](https://alphacephei.com/vosk/) (Apache-2.0) and PdfBox-Android (Apache-2.0);
+  - SQLCipher (BSD-style), Tink (Apache-2.0) and usb-serial-for-android (MIT).
 
-BASTION is an independent project. It is not affiliated with or endorsed by Meshtastic, TAK, Kiwix, or any government
+BASTION is an independent project. It is not affiliated with or endorsed by Meshtastic, TAK, Kiwix or any government
 agency.
 
 ## Disclaimer
 
-BASTION gives best-effort emergency information. It is not medical advice and does not replace training, a paper map
-and compass, or calling for help. Check a card against its source when you can, and if you can reach emergency
-services, call them. BASTION is provided as is, without warranty (GPL-3.0, sections 15 and 16).
+BASTION gives best-effort emergency information. It is not medical advice, and it does not replace training, a paper
+map and compass, or calling for help. If you can reach emergency services, call them. BASTION is provided as is,
+without warranty (GPL-3.0, sections 15 and 16).

@@ -6,9 +6,8 @@ Please report security problems privately, not in a public issue: use GitHub's
 [private reporting form](https://github.com/BakerSixCo/Bastion/security/advisories/new). Only the maintainers can see
 it. Say what you found, how to reproduce it, and which version or commit you tested.
 
-A dangerous error in a first-aid or survival card is a safety problem, not a security problem: report it with the
-[card problem form](https://github.com/BakerSixCo/Bastion/issues/new?template=card-problem.yml) so it is fixed in the
-open. It is looked at first.
+A wrong or outdated first-aid or survival page is a safety problem, not a security problem. Report it with the
+[bug report form](https://github.com/BakerSixCo/Bastion/issues/new?template=bug-report.yml) so it is fixed in the open.
 
 ## What counts
 

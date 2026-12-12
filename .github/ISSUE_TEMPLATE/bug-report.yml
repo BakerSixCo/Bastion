@@ -1,13 +1,12 @@
 name: Report a bug
-description: Something in the app does not work as it should (not a problem with a card's text).
+description: Something in the app does not work as it should, or a guide page is wrong or outdated.
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        For a wrong or unsafe card, use **Report a problem with a card** instead. For a security problem, use the
-        private form linked in SECURITY.md. Issues are public: do not include anyone's personal or medical details,
-        or your position.
+        For a security problem, use the private form linked in SECURITY.md. Issues are public: do not include
+        anyone's personal or medical details, or your position.
   - type: textarea
     id: what
     attributes:
