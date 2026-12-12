@@ -41,6 +41,28 @@ Implemented (v0.1.0, `android/`):
 
 ## Test evidence
 
+### guide-challenge-5: the second door stays out; the phone keeps revised (2026-12-11, tested on the PC)
+
+The pre-registered challenge (plan 0c49516c, amendment 719c7247, freeze e9ad9168) was opened once. It compared
+revised plus door 2 (rule O, θ 0.30) against revised, paired by unit. Report:
+`docs/chatgpt-tasks/guide-challenge-5-report.md`; numbers in `tools/knowledge/source-pilot/guide-challenge-5/results.json`.
+- **Set:** 3,592 lines, written by Gemini, Qwen2.5-14B and Phi-4. 403 uncovered topics (named 170, described 180,
+  sibling 53), 420 lay units, 75 details. Two blind Claude Sonnet audits dropped 39 topics and 1 lay unit. The local
+  families came out short of their targets; the stopping rule was fixed in advance, so the set stands.
+- **Outcome: rule 2, the phone keeps revised.** The door met three of the four conditions:
+  - lay 344 vs 329 of 420 (15 better, 0 worse, exact one-sided McNemar p = 3.1e-5);
+  - uncovered honest 289 vs 289;
+  - detail 73 vs 73 of 75.
+  It failed the standing uncovered bar: 114 of 403 not honest, one-sided 95% upper bound 32.2% (bar 5%).
+- **The bar fails on today's phone search, not on the door.** Door, revised and the hybrid give identical uncovered
+  results (0 discordant units). Most misses are the new "described" topics, where a topic is told without its name:
+  revised is honest on 75 of 180 of them, against 165/170 named and 49/53 sibling. Named and sibling alone give 9 of
+  223 not honest, a 6.9% bound (post hoc, context only).
+- Claude rechecked the decision numbers with separate code: p = 0.5^15 = 3.05e-5; Clopper-Pearson bounds 32.21% and
+  6.94%; slack 4.
+- **Open:** the phone's search lists a page for most described topics that no guide covers. Whether to plan a fix is
+  the owner's call. Nothing was changed.
+
 ### Kiosk, kit pins and app PIN hardening, device checks (harden-1, 2026-12-11)
 
 harden-1 (lane A, merged 12-10) changed kiosk mode, kit installs and the app PIN without any device run. These checks
